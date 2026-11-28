@@ -1,0 +1,331 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-11-28T19:09:54.471058+00:00",
+  "local_time": "Saturday, November 28, 2026 · 2:09 PM EST",
+  "local_date": "Nov 28, 2026",
+  "slug": "2026-11-28-1409-midday",
+  "mode": "ai",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "A fairly gentle Saturday edition: Southern California got a good shake but no reported injuries, the Soul Train Awards made a happy comeback, and North Carolina drivers may want to top off their tanks before Monday. There's also some civic news from Jamaica and a couple of curious science nuggets about colds, asthma and how our brains spot patterns.",
+  "stories": [
+    {
+      "id": "s2",
+      "headline": "Moderate earthquake rattles the Los Angeles area, no injuries reported",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "An earthquake struck offshore near Manhattan Beach on Saturday morning, and people felt it across much of the LA area. There were no immediate reports of injuries or major damage. The fire department sent crews from all 106 neighborhood stations to check things over. A few small aftershocks followed within about half an hour.",
+      "key_facts": [
+        "Struck around 9:30 a.m. local time, a few miles off Manhattan Beach",
+        "USGS ShakeAlert early warning system was activated",
+        "At least three aftershocks, measuring 2.5 to 3.5",
+        "Smaller quakes hit the same area on November 20 and 22"
+      ],
+      "perspectives": [],
+      "disputed": [
+        "Newsweek reported magnitude 5.0 citing USGS, while AllHipHop cited a preliminary 4.7 from the San Francisco Chronicle",
+        "The fault responsible was not yet identified in early reports",
+        "Experts note small clusters of quakes don't necessarily mean a bigger one is coming"
+      ],
+      "why": "Officials say to be ready for aftershocks: Drop, Cover, and Hold On, away from windows.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong Earthquake Strikes Off Los Angeles Coast",
+          "url": "https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940",
+          "published": "2026-11-28T18:01:51+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Los Angeles Earthquake Rattled Buildings Near Manhattan Beach",
+          "url": "https://allhiphop.com/rumors/los-angeles-earthquake-rattled-buildings-near-manhattan-beach/",
+          "published": "2026-11-28T19:08:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "The Soul Train Awards are back, with Tyla, Chaka Khan and a big cypher",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "After a two-year break, the Soul Train Awards returned to BET and CBS on Friday, hosted by Anthony Anderson. Tyla's 'Chanel' won R&B/soul song of the year, and Kirk Franklin got the crowd on its feet to open the show. One sweet moment: rising singer Elmiene dedicated his New Soul honor, 'and the next 15 awards of mine,' to his hero D'Angelo, whose songs got him started.",
+      "key_facts": [
+        "Pre-taped November 5 at Chicago's Harris Theater, aired November 27",
+        "PARTYNEXTDOOR won Spotify's RNB X international artist award",
+        "Erykah Badu led a Soul Cypher with Rapsody, CeeLo Green, Dave Hollister and Avery Wilson",
+        "Elmiene went viral in 2021 singing a D'Angelo song outside his student house, and Missy Elliott and Questlove shared it"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "It was a feel-good celebration of soul music's history, including tributes to Soul Train creator Don Cornelius, and its future.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards",
+          "url": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/",
+          "published": "2026-11-28T16:01:24+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Elmiene Dedicates His Soul Train Award & His Next 15 To D’Angelo",
+          "url": "https://allhiphop.com/news/elmiene-dedicates-his-soul-train-award-his-next-15-to-dangelo/",
+          "published": "2026-11-28T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "North Carolina gas prices set to jump as tax break ends Monday",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "North Carolina's temporary suspension of its 41-cent-per-gallon gas tax runs out on Monday, November 30. Unless lawmakers extend it, prices are expected to rise by that amount. At least one lawmaker is considering extending the break through the holidays.",
+      "key_facts": [
+        "The suspension began October 10 after Gov. Josh Stein signed it into law",
+        "Prices would rise about 41 cents per gallon",
+        "The state average would be around $3.31 a gallon if it isn't extended"
+      ],
+      "perspectives": [],
+      "disputed": [
+        "It's not yet clear whether lawmakers will extend the suspension"
+      ],
+      "why": "If you drive in NC, filling up before Monday could save you some money.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NC gas prices to rise as tax suspension set to end",
+          "url": "https://www.wsoctv.com/news/local/nc-gas-prices-rise-tax-suspension-set-end/T3NKX5NENBC5PJTHZQ2HOZ2R34/",
+          "published": "2026-11-28T16:33:43+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NC gas tax break set to expire; lawmaker considers extending it through the holidays",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-break-set-to-expire-lawmaker-considers-extending-it-through-the-holidays/",
+          "published": "2026-11-28T01:44:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Eight countries urge Palestinian elections in early 2027",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "France, the UK, Canada, Australia, Belgium, Luxembourg, Norway and Poland issued a joint statement calling for Palestinian legislative elections in the first three months of 2027. President Mahmoud Abbas recently postponed the vote, originally set for November 28, to September 2027. His office blamed Israeli measures and conditions on the ground. Israel rejected any responsibility for the delay.",
+      "key_facts": [
+        "These would be the first Palestinian legislative elections since 2006",
+        "The countries tied continued support for the Palestinian Authority to reform and democratic renewal",
+        "A presidential election had been expected in early 2027"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "It shows international pressure building for Palestinians to get a chance to vote after 20 years.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "France, UK and six other countries call for Palestinian elections in early 2027",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/france-uk-six-countries-call-palestinian-elections-early-2027/",
+          "published": "2026-11-28T18:20:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Jamaica's churches back a new national anti-corruption plan",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Jamaica Council of Churches has endorsed the Integrity Commission's effort to build a National Anti-Corruption Strategy and praised it for inviting public input. The council wants strong, independent, well-funded watchdog institutions and more transparency in public contracts and spending. It said no party or institution should be exempt from scrutiny.",
+      "key_facts": [
+        "The statement was signed by JCC president Rt Revd Garth Minott, Suffragan Bishop of Kingston",
+        "The Integrity Commission is inviting citizens and groups to contribute",
+        "Priorities named: independent accountability bodies and transparent procurement"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Jamaicans have a chance to help shape how the country tackles corruption.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Council of Churches welcomes development of Integrity Commission’s National Anti-Corruption Strategy",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/council-churches-welcomes-development-integrity-commissions-national-anti-corruption-strategy/",
+          "published": "2026-11-28T16:56:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Coast Guard stops suspected smuggling boat off Florida",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The US Coast Guard and Customs and Border Protection intercepted a 25-foot boat off Boca Raton carrying four Dominican Republic nationals and two US citizens. Five people were handed to Homeland Security Investigations, and one migrant was transferred to The Bahamas.",
+      "key_facts": [
+        "The boat was intercepted off Boca Raton, Florida",
+        "Six people were aboard: four Dominican nationals and two US citizens",
+        "One person was transferred to The Bahamas"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "The Coast Guard says these trips are very dangerous and that it keeps patrolling to protect lives at sea.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Coast Guard intercepts suspected migrant smuggling vessel off Florida",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/us-coast-guard-intercepts-suspected-migrant-smuggling-vessel-off-florida/",
+          "published": "2026-11-28T15:41:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Jamaica's Senate president declines former PMs' offer to mediate",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Two former prime ministers, Bruce Golding and PJ Patterson, offered to help restore civility in Parliament after a heated November 3 House sitting. Senate President Tom Tavares-Finson said he doesn't need to hear from them and put the responsibility on Opposition Leader Mark Golding. Opposition Senator Lambert Brown had urged colleagues to accept the offer. The exchange happened during a debate on suspending fiscal rules, a move that has support from both parties.",
+      "key_facts": [
+        "The fiscal rules would be suspended until March 31, 2028, to aid recovery from Hurricane Melissa",
+        "The November 3 sitting erupted in a dispute between MPs Mikael Phillips and Desmond McKenzie",
+        "Phillips apologised for an expletive and was referred to the Privileges Committee"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Both sides agree on giving the economy breathing room, even while they argue about manners.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "No need to hear from former PMs, says Senate president",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/no-need-hear-former-pms-says-senate-president/",
+          "published": "2026-11-28T05:28:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "headline": "Why a cold can set off asthma: one protein may be the culprit",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "Researchers looked at G-CSF, a protein that rises during cold-triggered asthma flare-ups and controls a type of infection-fighting white blood cell. The study explored whether this one protein drives severe lung inflammation and whether blocking it could become a new treatment.",
+      "key_facts": [
+        "Rhinovirus, a common cold virus, is a frequent asthma trigger",
+        "G-CSF regulates neutrophils, a type of white blood cell"
+      ],
+      "perspectives": [],
+      "disputed": [
+        "This is research-stage work; the article doesn't say whether it was done in animals, cells or people",
+        "Blocking G-CSF is a possible treatment idea, not an approved therapy"
+      ],
+      "why": "It could eventually point to new ways to calm asthma flare-ups during cold season.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation",
+          "url": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html",
+          "published": "2026-11-28T18:40:01+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 11,
+    "right": 0
+  },
+  "stats": {
+    "articles": 163,
+    "stories_found": 146,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}

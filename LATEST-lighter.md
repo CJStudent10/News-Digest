@@ -1,149 +1,154 @@
-# The Lighter Brief: Evening edition
-_Friday, November 27, 2026 · 11:18 PM EST · 197 articles from 23 outlets · summaries by Claude_
+# The Lighter Brief: Midday edition
+_Saturday, November 28, 2026 · 2:09 PM EST · 163 articles from 23 outlets · summaries by Claude_
 
-> A mixed bag of a holiday weekend: Thanksgiving storms soaked both US coasts and snarled travel, but skies should clear by Saturday as people head home. On the brighter side, Jamaica's Reggae Girlz booked another World Cup trip, a reggae legend revived a classic for hurricane relief, and a Charlotte mental health center turned ten.
+> A fairly gentle Saturday edition: Southern California got a good shake but no reported injuries, the Soul Train Awards made a happy comeback, and North Carolina drivers may want to top off their tanks before Monday. There's also some civic news from Jamaica and a couple of curious science nuggets about colds, asthma and how our brains spot patterns.
 
 
 
 ---
 
-## 1. Thanksgiving storms soak both coasts, but clearer skies are coming
-`US Headlines` · Covered by 3 outlets
-
-Powerful storms hit the East Coast, the Midwest and the West Coast over Thanksgiving, causing flooding, fallen trees and widespread power outages. Hundreds of flights were cancelled or delayed during one of the busiest travel weeks of the year. Some bridges in New Jersey closed, and people were seen kayaking down streets in coastal Virginia. The storms are expected to move out and the tides to recede heading into Saturday.
-
-**Key facts**
-- About 490,000 customers were without power Friday afternoon, per poweroutage.us
-- Nearly 201,000 of those were in New Jersey and Pennsylvania
-- Very high 'King Tides' have been hitting the West Coast
-- President Trump said he would consider releasing emergency funds
-
-**Worth knowing:** If you're traveling home this weekend, check your flight and road conditions, though the weather should be improving by Saturday.
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss): Severe Thanksgiving storms leave roads flooded and trees fallen
-- [NPR](https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court): Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels
-- [The Hill](https://thehill.com/homenews/state-watch/6245503-black-friday-thanksgiving-storms-flight-delayed-macys-parade/): Thousands still without power after Thanksgiving storms
-
-
-## 2. Justin Timberlake explains why he finally opened up for a docuseries
+## 1. Moderate earthquake rattles the Los Angeles area, no injuries reported
 `Hip Hop & Celebrity` · Covered by 2 outlets
 
-On The Tonight Show, Justin Timberlake told Jimmy Fallon he was 'really reluctant' to make a documentary about himself, calling himself 'famously private.' Conversations with director Fisher Stevens changed his mind, and he said the process turned out to be 'really cathartic.' He also celebrated 20 years of his album FutureSex/LoveSounds with live medleys.
+An earthquake struck offshore near Manhattan Beach on Saturday morning, and people felt it across much of the LA area. There were no immediate reports of injuries or major damage. The fire department sent crews from all 106 neighborhood stations to check things over. A few small aftershocks followed within about half an hour.
 
 **Key facts**
-- 'Timberlake' is a four-part series on Apple TV
-- Episodes 1–2 arrive Dec. 11, episode 3 on Dec. 18, and the finale on Dec. 23
-- It includes never-before-seen archival footage and interviews with family, including Jessica Biel
+- Struck around 9:30 a.m. local time, a few miles off Manhattan Beach
+- USGS ShakeAlert early warning system was activated
+- At least three aftershocks, measuring 2.5 to 3.5
+- Smaller quakes hit the same area on November 20 and 22
 
 **Good to know**
-- Confirmed: the series, its release dates and Timberlake's comments on the show
-- He didn't say which private stories he shares; per AllHipHop, the trailer revisits his 2004 Super Bowl appearance, his relationship with Britney Spears, and the arrest that led to a 2024 guilty plea on a reduced impaired-driving charge
+- Newsweek reported magnitude 5.0 citing USGS, while AllHipHop cited a preliminary 4.7 from the San Francisco Chronicle
+- The fault responsible was not yet identified in early reports
+- Experts note small clusters of quakes don't necessarily mean a bigger one is coming
 
-**Worth knowing:** He says he hopes being open about his own struggles helps viewers going through hard times of their own.
+**Worth knowing:** Officials say to be ready for aftershocks: Drop, Cover, and Hold On, away from windows.
 
 **Read it yourself:**
-- [Billboard](https://www.billboard.com/music/pop/justin-timberlake-tonight-show-documentary-series-interview-1236390349/): Justin Timberlake Explains Why He Was ‘Reluctant’ to Make New Docuseries During ‘Tonight Show’ Interview
-- [AllHipHop](https://allhiphop.com/news/justin-timberlake-tells-jimmy-fallon-why-he-opened-up-for-apple-tv-documentary/): Justin Timberlake Tells Jimmy Fallon Why He Opened Up For Apple TV Documentary
+- [Newsweek](https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940): Strong Earthquake Strikes Off Los Angeles Coast
+- [AllHipHop](https://allhiphop.com/rumors/los-angeles-earthquake-rattled-buildings-near-manhattan-beach/): Los Angeles Earthquake Rattled Buildings Near Manhattan Beach
 
 
-## 3. North Carolina gas could jump 41 cents a gallon as tax break ends
-`Charlotte` `US Headlines` · Covered by 2 outlets
+## 2. The Soul Train Awards are back, with Tyla, Chaka Khan and a big cypher
+`Hip Hop & Celebrity` · Covered by 2 outlets
 
-North Carolina's temporary gas tax suspension, which lawmakers passed in October to ease the cost of living, is set to end. That's expected to raise prices by about 41 cents per gallon. Charlotte-area drivers and small businesses are bracing for it, and one lawmaker is considering extending the break through the holidays.
+After a two-year break, the Soul Train Awards returned to BET and CBS on Friday, hosted by Anthony Anderson. Tyla's 'Chanel' won R&B/soul song of the year, and Kirk Franklin got the crowd on its feet to open the show. One sweet moment: rising singer Elmiene dedicated his New Soul honor, 'and the next 15 awards of mine,' to his hero D'Angelo, whose songs got him started.
 
 **Key facts**
-- Expected increase: about 41 cents per gallon
-- The General Assembly suspended the tax in October
-- A possible extension through the holidays is being considered, but has not been decided
+- Pre-taped November 5 at Chicago's Harris Theater, aired November 27
+- PARTYNEXTDOOR won Spotify's RNB X international artist award
+- Erykah Badu led a Soul Cypher with Rapsody, CeeLo Green, Dave Hollister and Avery Wilson
+- Elmiene went viral in 2021 singing a D'Angelo song outside his student house, and Missy Elliott and Questlove shared it
 
-**Worth knowing:** If you drive in North Carolina, filling up soon could save you a little money.
+**Worth knowing:** It was a feel-good celebration of soul music's history, including tributes to Soul Train creator Don Cornelius, and its future.
 
 **Read it yourself:**
+- [Billboard](https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/): Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards
+- [AllHipHop](https://allhiphop.com/news/elmiene-dedicates-his-soul-train-award-his-next-15-to-dangelo/): Elmiene Dedicates His Soul Train Award & His Next 15 To D’Angelo
+
+
+## 3. North Carolina gas prices set to jump as tax break ends Monday
+`Charlotte` `US Headlines` · Covered by 2 outlets
+
+North Carolina's temporary suspension of its 41-cent-per-gallon gas tax runs out on Monday, November 30. Unless lawmakers extend it, prices are expected to rise by that amount. At least one lawmaker is considering extending the break through the holidays.
+
+**Key facts**
+- The suspension began October 10 after Gov. Josh Stein signed it into law
+- Prices would rise about 41 cents per gallon
+- The state average would be around $3.31 a gallon if it isn't extended
+
+**Good to know**
+- It's not yet clear whether lawmakers will extend the suspension
+
+**Worth knowing:** If you drive in NC, filling up before Monday could save you some money.
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/nc-gas-prices-rise-tax-suspension-set-end/T3NKX5NENBC5PJTHZQ2HOZ2R34/): NC gas prices to rise as tax suspension set to end
 - [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-break-set-to-expire-lawmaker-considers-extending-it-through-the-holidays/): NC gas tax break set to expire; lawmaker considers extending it through the holidays
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/gas-prices/nc-gas-prices-to-rise-41-cents-per-gallon/275-c85dcf8c-c8d5-41a3-b97a-e067770983be): NC gas prices to rise 41 cents per gallon as tax suspension set to end
 
 
-## 4. Jamaica's Justice Ministry rejects interference claim over legal honor
+## 4. Eight countries urge Palestinian elections in early 2027
 `Jamaica` · Covered by 1 outlet
 
-Jamaica's Ministry of Justice pushed back on a claim by PNP figure Paul Buchanan that attorney Hugh Wildman was denied the King's Counsel title over a political objection. The ministry, which didn't name either man, said appointments are decided on merit through a panel of senior lawyers and a committee chaired by the chief justice. It called the allegation 'unworthy and without merit.'
+France, the UK, Canada, Australia, Belgium, Luxembourg, Norway and Poland issued a joint statement calling for Palestinian legislative elections in the first three months of 2027. President Mahmoud Abbas recently postponed the vote, originally set for November 28, to September 2027. His office blamed Israeli measures and conditions on the ground. Israel rejected any responsibility for the delay.
 
 **Key facts**
-- Buchanan reportedly made the claim at an opposition PNP protest on Wednesday
-- The ministry said 'the prime minister is not involved in this process'
-- Applicants are assessed by existing King's Counsel, then by a committee chaired by the chief justice
+- These would be the first Palestinian legislative elections since 2006
+- The countries tied continued support for the Palestinian Authority to reform and democratic renewal
+- A presidential election had been expected in early 2027
 
-**Worth knowing:** It's a public disagreement about whether one of Jamaica's top legal honors stays free of politics.
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/27/ministry-justice-rejects-accusations-interference-kings-counsel-appointment/): Ministry of Justice rejects accusations about interference in King’s Counsel appointment
-
-
-## 5. Fort Mill water main break leaves some homes dry over the holiday
-`Charlotte` `US Headlines` · Covered by 2 outlets
-
-A water main break in Fort Mill left some customers with low or no water pressure on Friday. Crews have been working since 9 a.m. near Jackson Street and Ridge Road, where one lane is closed on each road. Some residents said it was the worst outage they'd seen.
-
-**Key facts**
-- Location: Jackson Street and Ridge Road intersection
-- Crews have been on site since 9 a.m. Friday
-- One lane is closed in each direction at the intersection
-
-**Worth knowing:** If you're in Fort Mill, expect spotty water pressure and lane closures near that intersection.
+**Worth knowing:** It shows international pressure building for Palestinians to get a chance to vote after 20 years.
 
 **Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/fort-mill/customers-without-water-after-main-break-in-fort-mill/): Customers without water after main break in Fort Mill
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/fort-mill-residents-frustrated-after-water-main-break-leaves-some-without-water-during-thanksgiving-weekend/275-3bf51d02-1fa0-4385-8824-6dc4b23eee26): Fort Mill residents frustrated after water main break leaves some without water during Thanksgiving weekend
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/france-uk-six-countries-call-palestinian-elections-early-2027/): France, UK and six other countries call for Palestinian elections in early 2027
 
 
-## 6. Reggae Girlz book a third straight Women's World Cup trip
+## 5. Jamaica's churches back a new national anti-corruption plan
 `Jamaica` · Covered by 1 outlet
 
-Jamaica's women's team beat Costa Rica 3-0 in Texas to qualify for the 2027 FIFA Women's World Cup, their third in a row. The win also puts them in the W Championships semi-finals. Since Jamaica co-hosts the 2031 tournament, the team is now set for four straight World Cups.
+The Jamaica Council of Churches has endorsed the Integrity Commission's effort to build a National Anti-Corruption Strategy and praised it for inviting public input. The council wants strong, independent, well-funded watchdog institutions and more transparency in public contracts and spending. It said no party or institution should be exempt from scrutiny.
 
 **Key facts**
-- Goals came from Jody Brown, Kalyssa Van Zanten and captain Khadija 'Bunny' Shaw
-- Shaw's goal was her 68th in 50 appearances, and her seventh straight game with a goal
-- The 2027 World Cup runs June 24 to July 25; the draw is Dec. 11 in Brazil
+- The statement was signed by JCC president Rt Revd Garth Minott, Suffragan Bishop of Kingston
+- The Integrity Commission is inviting citizens and groups to contribute
+- Priorities named: independent accountability bodies and transparent procurement
 
-**Worth knowing:** A big, joyful milestone for Jamaican football, with a star captain on a hot streak.
+**Worth knowing:** Jamaicans have a chance to help shape how the country tackles corruption.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/27/reggae-girlz-third-straight-world-cup-3-0-win-costa-rica/): Reggae Girlz through to third straight World Cup after 3-0 win over Costa Rica
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/council-churches-welcomes-development-integrity-commissions-national-anti-corruption-strategy/): Council of Churches welcomes development of Integrity Commission’s National Anti-Corruption Strategy
 
 
-## 7. Produce prices dip at Kingston's Coronation Market
+## 6. Coast Guard stops suspected smuggling boat off Florida
 `Jamaica` · Covered by 1 outlet
 
-The Jamaica Observer's Market Bag team found several popular items selling for less this week at Coronation Market. Content creator Hakeem 'Uncle' Bryan joined the visit and joked that swinging prices have made him want to quit lettuce and tomatoes altogether.
+The US Coast Guard and Customs and Border Protection intercepted a 25-foot boat off Boca Raton carrying four Dominican Republic nationals and two US citizens. Five people were handed to Homeland Security Investigations, and one migrant was transferred to The Bahamas.
 
 **Key facts**
-- Tomatoes: $200 per pound
-- Scotch bonnet peppers: $300 per pound
-- Onions and Irish potatoes: $250 per pound each
-- Sorrel held steady at $600 per pound
+- The boat was intercepted off Boca Raton, Florida
+- Six people were aboard: four Dominican nationals and two US citizens
+- One person was transferred to The Bahamas
 
-**Worth knowing:** A bit of welcome relief at the market for shoppers in Kingston.
+**Worth knowing:** The Coast Guard says these trips are very dangerous and that it keeps patrolling to protect lives at sea.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/27/market-bag-prices-dip-uncle-joins-observer-curry/): Market Bag: Prices dip as Uncle joins Observer at ‘Curry’
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/us-coast-guard-intercepts-suspected-migrant-smuggling-vessel-off-florida/): US Coast Guard intercepts suspected migrant smuggling vessel off Florida
 
 
-## 8. Ras Michael revives a 1975 classic to help Hurricane Melissa recovery
-`Jamaica` · Covered by 1 outlet
+## 7. Jamaica's Senate president declines former PMs' offer to mediate
+`Jamaica` `US Headlines` · Covered by 1 outlet
 
-Reggae veteran Ras Michael has re-released 'None a Jah Jah Children No Cry' with Maxi Priest, Steel Pulse, Yami Bolo, his son Michael Nkrumah, and archival vocals from the late Sinéad O'Connor. All proceeds go to communities recovering from Hurricane Melissa, and every artist volunteered their time.
+Two former prime ministers, Bruce Golding and PJ Patterson, offered to help restore civility in Parliament after a heated November 3 House sitting. Senate President Tom Tavares-Finson said he doesn't need to hear from them and put the responsibility on Opposition Leader Mark Golding. Opposition Senator Lambert Brown had urged colleagues to accept the offer. The exchange happened during a debate on suspending fiscal rules, a move that has support from both parties.
 
 **Key facts**
-- The remix came out October 12, 2026, on the Zion Disc label
-- Funds will be managed through an Ethiopian Orthodox Tewahedo Church fund in LA and the Fly Away Foundation in Jamaica
-- Beneficiary communities haven't been chosen yet; a benefit concert is being planned
+- The fiscal rules would be suspended until March 31, 2028, to aid recovery from Hurricane Melissa
+- The November 3 sitting erupted in a dispute between MPs Mikael Phillips and Desmond McKenzie
+- Phillips apologised for an expletive and was referred to the Privileges Committee
 
-**Worth knowing:** A 50-year-old song of hope is being put to work helping people rebuild, and you can stream or download it now.
+**Worth knowing:** Both sides agree on giving the economy breathing room, even while they argue about manners.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/27/ras-michael-revives-none-jah-jah-children-no-cry-hurricane-melissa-relief/): Ras Michael revives ‘None a Jah Jah Children No Cry’ for Hurricane Melissa relief
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/no-need-hear-former-pms-says-senate-president/): No need to hear from former PMs, says Senate president
+
+
+## 8. Why a cold can set off asthma: one protein may be the culprit
+`Health & Medicine` · Covered by 1 outlet
+
+Researchers looked at G-CSF, a protein that rises during cold-triggered asthma flare-ups and controls a type of infection-fighting white blood cell. The study explored whether this one protein drives severe lung inflammation and whether blocking it could become a new treatment.
+
+**Key facts**
+- Rhinovirus, a common cold virus, is a frequent asthma trigger
+- G-CSF regulates neutrophils, a type of white blood cell
+
+**Good to know**
+- This is research-stage work; the article doesn't say whether it was done in animals, cells or people
+- Blocking G-CSF is a possible treatment idea, not an approved therapy
+
+**Worth knowing:** It could eventually point to new ways to calm asthma flare-ups during cold season.
+
+**Read it yourself:**
+- [Medical Xpress](https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html): Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation
 
 
 ---

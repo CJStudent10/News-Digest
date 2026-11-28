@@ -1,0 +1,656 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-11-28T19:08:59.533861+00:00",
+  "local_time": "Saturday, November 28, 2026 · 2:08 PM EST",
+  "local_date": "Nov 28, 2026",
+  "slug": "2026-11-28-1408-midday",
+  "mode": "ai",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "This edition leads with the EPA's first test results after the Army's detonation of a lead azide stockpile in Iowa, and with Taiwan's local elections, where the ruling DPP gained ground but lost the Taipei mayor's race. Also covered: a deadly explosion near a school in Afghanistan, the rescheduled 100th Macy's parade, a College Board data breach, protests at Meta's offices in India, and local and Korean news.",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "EPA's initial tests find no lead in Iowa drinking water after Army detonation",
+      "topics": [],
+      "summary": "The EPA said Saturday that early lab results showed no rise in lead in water sources after the Army detonated about five tons of degraded lead azide at the Iowa Army Ammunition Plant in Middletown on Wednesday. No lead was found in 38 post-detonation samples from public water supplies, and air monitors detected none over 30 hours. Results for soil, dust, tap water and more air samples are still pending, out of more than 3,200 samples in total. Army officials called the operation a success. Residents and some officials, including Iowa Gov.-elect Rob Sand, have criticized how the plan was communicated, and environmental groups that sued to stop the blast say they will hold the government responsible for a full cleanup.",
+      "key_facts": [
+        "The EPA found no lead in 38 post-detonation water samples from public water supplies.",
+        "Air monitors detected no airborne lead for 30 consecutive hours after the blast.",
+        "68 drums of lead azide were detonated; the Army said they risked exploding on their own as temperatures fell.",
+        "Residents within five miles were ordered to evacuate.",
+        "An appeals court allowed the detonation after environmental groups won a temporary stay."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR, PBS and The Guardian reported the reassuring results but stressed lingering concerns: that no level of lead exposure is safe, criticism of the Army's transparency, and Gov.-elect Sand's call for an investigation. NPR featured a farmer awaiting independent testing. The Guardian noted experts saying it was too early to declare communities safe and reported environmental groups' claim that their lawsuit forced added safeguards. PBS quoted the Muscatine mayor calling the results a reassurance."
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV and The Hill focused on the EPA data, including low lead levels found at four Illinois and Missouri sites before the blast. WBTV briefly mentioned residents' concerns and the legal fight."
+        },
+        {
+          "lean": "right",
+          "framing": "The Washington Examiner's short item reported the EPA finding and noted the statement came nearly three days after the detonations."
+        }
+      ],
+      "disputed": [
+        "Soil, dust, tap water and further air results are still pending.",
+        "Some experts say it is too early to know whether communities are in the clear.",
+        "Why the stockpile was allowed to degrade to this point remains unanswered; Gov.-elect Sand has called for an investigation."
+      ],
+      "why": "Lead is a lasting toxin that is especially harmful to children, and the full results will show whether people across a wide region were exposed.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "EPA releases preliminary results on lead levels in water supplies following Iowa detonation",
+          "url": "https://www.wbtv.com/2026/11/28/epa-releases-preliminary-results-lead-levels-water-supplies-following-iowa-detonation/",
+          "published": "2026-11-28T13:50:59+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+          "published": "2026-11-28T17:32:26+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "No elevation of lead detected in drinking water after detonations in Iowa, EPA says",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4816843/no-elevation-lead-drinking-water-iowa-epa/",
+          "published": "2026-11-28T14:29:30+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "No drinking water contamination detected after Iowa lead detonation: EPA",
+          "url": "https://thehill.com/policy/energy-environment/6245987-epa-finds-no-water-lead/",
+          "published": "2026-11-28T14:41:11+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+          "published": "2026-11-28T16:42:51+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+          "url": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+          "published": "2026-11-28T16:07:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Taiwan's DPP gains in local elections as KMT holds Taipei",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "In Taiwan's local elections Saturday, the ruling Democratic Progressive Party won at least nine of 22 cities and counties, up from five in 2022, while the Kuomintang kept the capital. KMT incumbent Chiang Wan-an defeated the DPP's Puma Shen, an outspoken critic of Beijing whom China has sanctioned and labeled a separatist. With almost 90% of polling stations counted, Chiang had about 53.8% of the vote to Shen's 45.6%, and Shen conceded. The results are being read as an early signal ahead of the 2028 presidential election, though analysts caution that local races are an unreliable guide.",
+      "key_facts": [
+        "The DPP won at least nine of 22 localities, up from five in 2022.",
+        "Chiang Wan-an led Shen about 53.8% to 45.6% with 1,606 of 1,790 polling stations counted.",
+        "The KMT held New Taipei and is expected to hold Taoyuan; the DPP took back Taichung.",
+        "Taiwan's defense ministry reported about 33 Chinese warplane sorties toward the island around election day.",
+        "Voters also voted on a referendum to overturn a ban on nuclear power."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS (AP) and Al Jazeera presented the outcome as a modest win for the DPP alongside a KMT hold in Taipei. They highlighted Beijing's pressure on Shen, Chinese military activity, and the nuclear referendum. Al Jazeera noted the KMT chair's meeting with Xi Jinping in April."
+        },
+        {
+          "lean": "center",
+          "framing": "DW and CNA framed the story as DPP gains offset by a Taipei loss. They emphasized Chiang's potential presidential prospects and Shen's surprise underdog campaign, and quoted analysts. One, a former KMT adviser, said polls underestimated conservative KMT voters."
+        }
+      ],
+      "disputed": [
+        "Final tallies were incomplete, and two counties were too close to call on Saturday night.",
+        "Outlets differ on when the DPP last won Taipei: 1994 according to AP, 1998 according to DW.",
+        "How much the results predict the 2028 presidential race is debated among analysts."
+      ],
+      "why": "The results shape both parties' 2028 strategies, including how Taiwan approaches its relationship with China.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Taiwan election: DPP gains ground but loses Taipei race",
+          "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T02:37:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+          "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+          "published": "2026-11-28T18:47:18+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "KMT retains Taipei as ruling DPP makes gains in local elections",
+          "url": "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471",
+          "published": "2026-11-28T13:14:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
+          "published": "2026-11-28T12:36:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Explosion near school in Afghanistan's Kunar province kills 10, injures 110",
+      "topics": [],
+      "summary": "An explosion near a primary and middle school in Asadabad, the capital of Kunar province, killed at least 10 people and injured 110 on Saturday morning, most of them children, according to Taliban officials. Officials said initial findings pointed to 'negligence and carelessness' at a nearby depot where mining companies stored explosives. An investigation is ongoing. The AP cited an official saying up to 15 wounded people remain in hospital.",
+      "key_facts": [
+        "The blast occurred around 10 a.m. local time on Saturday.",
+        "At least 10 people were killed and 110 injured, according to the Interior Ministry.",
+        "Officials say the explosives were stored for mining and for clearing rock along a highway."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR relied on vivid eyewitness accounts and noted the poor safety standards common in Afghan mining."
+        },
+        {
+          "lean": "center",
+          "framing": "DW and the BBC presented official findings and scenes of injured children. DW noted this was the third blast near a school in a week, after two earlier ones attributed to unexploded ordnance."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News consistently identified officials as Taliban and wrote that spokesman Qani 'claimed' negligence was the cause. It linked to stories on Taliban restrictions on women and girls. The Washington Examiner ran the AP wire."
+        }
+      ],
+      "disputed": [
+        "The cause is based on preliminary findings, and the official investigation is ongoing.",
+        "Officials warned the death toll could rise."
+      ],
+      "why": "The disaster highlights lax safety standards in Afghanistan's mining industry and the ongoing danger to children near explosives.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Afghanistan: Several killed in blast near middle school",
+          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T17:35:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "published": "2026-11-28T11:32:37+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital",
+          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+          "published": "2026-11-28T15:25:06+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-28T14:10:01+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+          "published": "2026-11-28T18:42:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Macy's 100th Thanksgiving parade held Saturday after first-ever postponement",
+      "topics": [],
+      "summary": "Macy's 100th Thanksgiving Day Parade took place Saturday in New York, two days late, after a powerful storm forced the first postponement in its history. It featured the same balloons and floats, most of the original celebrities, and new additions LL Cool J and Gloria Gaynor. Several out-of-town marching bands raised large sums to extend their stays. The parade also paid tribute to Fiona, the Cincinnati Zoo hippo who died this month.",
+      "key_facts": [
+        "This was the parade's first postponement in 100 years.",
+        "Hawaii's all-state band said it raised more than $800,000 to stay in New York.",
+        "Fiona the hippo died Nov. 19 at age 9 after swallowing a hat.",
+        "More than 186,000 Americans were still without power Saturday morning."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS and The Guardian focused on the bands' fundraising efforts and community support, and on the storm's wider impact."
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV focused on the Fiona tribute and the history of the Blue Hippo balloon. The Hill gave a brief wrap-up."
+        },
+        {
+          "lean": "right",
+          "framing": "The Washington Examiner ran a viewing guide citing Macy's safety statement about the postponement."
+        }
+      ],
+      "disputed": [],
+      "why": "The postponement disrupted a national holiday tradition and imposed real costs on the visiting groups.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Macy’s Thanksgiving Day Parade pays tribute to Fiona the hippo with Blue Hippo balloon",
+          "url": "https://www.wbtv.com/2026/11/28/macys-thanksgiving-day-parade-pays-tribute-fiona-hippo-with-blue-hippo-balloon/",
+          "published": "2026-11-28T18:00:53+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+          "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+          "published": "2026-11-28T17:21:30+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "WATCH LIVE: Macy’s 100th Thanksgiving Day Parade 2026 in NYC",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4816841/watch-live-macy-100th-thanksgiving-day-parade-2026-nyc/",
+          "published": "2026-11-28T13:23:11+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: Postponed Macy’s parade ends; Democrats prepare for Congress takeover",
+          "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/",
+          "published": "2026-11-28T17:07:53+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+          "published": "2026-11-28T15:20:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "College Board confirms data breach affecting account and financial aid systems",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The College Board confirmed that attackers gained access to its account registration and CSS Profile financial aid systems after students reported unauthorized password changes on Thanksgiving. The organization said attackers used AI-powered tools to find a vulnerability in its professional account signup page, exposing basic information such as names and email addresses. A third-party vendor that stores financial aid data suffered a related breach, and investigators are still determining what was accessed. New registrations and CSS Profile access have been suspended, but the College Board says test scores and exam questions were not accessed.",
+      "key_facts": [
+        "Password changes were first reported on Thanksgiving.",
+        "New account registrations and CSS Profile access are temporarily disabled.",
+        "The College Board says only a small portion of users were affected.",
+        "No group has claimed responsibility for the attack."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BleepingComputer reported the breach in technical detail, relying on the College Board's statements and accounts from parents."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News did not cover the College Board breach directly. It ran a general consumer guide on the risks that follow any data breach."
+        }
+      ],
+      "disputed": [
+        "It is unclear what data was taken in the vendor's breach.",
+        "The claim that AI tools were used is a preliminary assessment by the College Board.",
+        "The full number of affected users is not yet known."
+      ],
+      "why": "Millions of students and families use these systems, and financial aid data can be highly sensitive.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "College Board confirms data breach after unauthorized password changes",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "published": "2026-11-28T17:45:59+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "A data breach is only the beginning. Here's what criminals may do next",
+          "url": "https://www.foxnews.com/tech/data-breach-beginning-what-criminals-may-do-next",
+          "published": "2026-11-28T16:57:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Indian police use water cannon on opposition protesters outside Meta office",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Police in Haryana used water cannon on Saturday to disperse youth activists from the opposition Congress party outside Meta's office in Gurugram. Protesters accuse Meta of censoring opposition voices in the interests of Prime Minister Narendra Modi's BJP. Meta says it restricts content in line with local laws and, according to people familiar with the matter, told Congress privately that it is neutral. Congress has sued Meta and the government over new content-removal rules.",
+      "key_facts": [
+        "A few protesters were detained and later released, according to a Reuters witness.",
+        "Congress's youth wing says 'thousands' of accounts remain restricted.",
+        "India is Meta's largest market by users."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge emphasized the escalating police response and the censorship accusations. It noted a reported breach of Meta's Delhi offices last week and that Meta did not comment."
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Reuters) gave Meta's position and the legal challenge more room, and noted state elections next year."
+        }
+      ],
+      "disputed": [
+        "Whether Meta is censoring opposition voices is disputed; Meta says it complies with local laws and remains neutral."
+      ],
+      "why": "The dispute tests how platform moderation affects political speech in the world's largest democracy ahead of elections.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Indian police disperse protest outside Meta offices with water cannon",
+          "url": "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
+          "published": "2026-11-28T12:17:00+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "published": "2026-11-28T16:04:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Dog attacks in west Charlotte leave one dead and one seriously injured",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Charlotte-Mecklenburg police are investigating a death after dog attacks Saturday morning in west Charlotte. One victim on South Cloudman Street was hospitalized with life-threatening injuries, and another found on Morgan Street was pronounced dead. Police said they captured two pit bulls believed to be involved shortly after 1:30 p.m.",
+      "key_facts": [
+        "The first call came just before 8 a.m. on Saturday.",
+        "A second victim was found dead around 9:30 a.m.",
+        "Both dogs were captured after 1:30 p.m."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV's earlier report described only the search for the dogs. WSOC's later report confirmed the attacks and the death."
+        }
+      ],
+      "disputed": [
+        "This is a developing story, and the victims' identities have not been released."
+      ],
+      "why": "It is a fatal public safety incident in a Charlotte neighborhood.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Police searching for 2 ‘aggressive’ dogs in west Charlotte",
+          "url": "https://www.wbtv.com/2026/11/28/police-searching-2-aggressive-dogs-west-charlotte/",
+          "published": "2026-11-28T17:00:53+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One hurt, one dead after dog attack in west Charlotte",
+          "url": "https://www.wsoctv.com/news/local/aggressive-dogs-spark-search-west-charlotte/FD5ZVEQQ7RA2PD2IW74OXBKH4M/",
+          "published": "2026-11-28T19:00:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "North Carolina gas tax suspension set to end Monday",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "North Carolina's suspension of its 41-cent-per-gallon gas tax, signed by Gov. Josh Stein and in effect since Oct. 10, ends Nov. 30. Unless it is extended, the state average price could rise to about $3.31 a gallon. Queen City News reported that a lawmaker is considering an extension through the holidays.",
+      "key_facts": [
+        "The tax is 41 cents per gallon.",
+        "The suspension ends Nov. 30."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Local outlets focused on the impact on drivers and businesses and on the possibility of an extension."
+        }
+      ],
+      "disputed": [
+        "It is unclear whether lawmakers will extend the suspension."
+      ],
+      "why": "Fuel costs for North Carolina drivers could jump within days.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NC gas prices to rise as tax suspension set to end",
+          "url": "https://www.wsoctv.com/news/local/nc-gas-prices-rise-tax-suspension-set-end/T3NKX5NENBC5PJTHZQ2HOZ2R34/",
+          "published": "2026-11-28T16:33:43+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NC gas tax break set to expire; lawmaker considers extending it through the holidays",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-break-set-to-expire-lawmaker-considers-extending-it-through-the-holidays/",
+          "published": "2026-11-28T01:44:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "South Korea's Lee breaks ground on GS Group AI data center",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "President Lee Jae Myung attended the groundbreaking for GS Group's 2.4-gigawatt AI data center campus in Donghae, Gangwon province, pledging to mobilize government resources to lead the AI race. The project, one of three government megaprojects, is estimated at up to 120 trillion won (about $89.79 billion). Its first phase is targeted for 2029.",
+      "key_facts": [
+        "The campus will have 2.4 GW of capacity, built in two 1.2 GW phases.",
+        "The project is valued at up to 120 trillion won.",
+        "Lee called the global AI race 'a silent war at the national level.'"
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap and The Korea Herald ran near-identical reports based on the presidential office's account."
+        }
+      ],
+      "disputed": [],
+      "why": "It is a major bet on AI infrastructure in Asia.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
+          "url": "https://en.yna.co.kr/view/AEN20261128001552315",
+          "published": "2026-11-28T06:39:34+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
+          "url": "https://www.koreaherald.com/article/10952453",
+          "published": "2026-11-28T05:06:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Seoul monitoring speculation about possible Kim Jong-un visit to China",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "South Korea's National Intelligence Service said it is monitoring developments amid reports that North Korean leader Kim Jong-un may soon visit China. The speculation stems from Xi Jinping's briefing to President Lee at a summit last week, but Seoul's presidential office denied that Xi mentioned such a visit. Observers suggest early December, before Xi meets Trump at the G20 in Miami on Dec. 14-15.",
+      "key_facts": [
+        "Kim made a one-day visit to Dandong last month.",
+        "Seoul's presidential office said there was 'no mention to the effect reported by the media.'",
+        "The G20 summit in Miami is set for Dec. 14-15."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap and The Korea Herald presented official statements and anonymous sourcing in largely identical text."
+        }
+      ],
+      "disputed": [
+        "It is unclear whether a visit is planned at all; reports of heightened readiness in Dandong are unconfirmed, and sources say no unusual activity has been seen."
+      ],
+      "why": "A visit could signal coordination between Beijing and Pyongyang ahead of possible US-North Korea talks.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit",
+          "url": "https://en.yna.co.kr/view/AEN20261128000751315",
+          "published": "2026-11-28T05:20:13+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Spy agency says monitoring developments amid speculation over NK leader's possible China visit",
+          "url": "https://www.koreaherald.com/article/10952401",
+          "published": "2026-11-28T02:02:17+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "None of today's articles address AI regulation in the US or EU.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 9,
+    "center": 18,
+    "right": 5
+  },
+  "stats": {
+    "articles": 295,
+    "stories_found": 223,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
