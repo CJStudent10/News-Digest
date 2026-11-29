@@ -1,151 +1,147 @@
-# The Lighter Brief: Evening edition
-_Saturday, November 28, 2026 · 10:20 PM EST · 165 articles from 23 outlets · summaries by Claude_
+# The Lighter Brief: Midday edition
+_Sunday, November 29, 2026 · 2:35 PM EST · 153 articles from 23 outlets · summaries by Claude_
 
-> This edition is full of cheering crowds. Charlotte FC made club history, Jamaica's Reggae Girlz had a whirlwind 24 hours of qualifying, and the 100th Macy's Parade finally marched after a weather delay, with donors stepping up to keep student bands in town. There's also some small-business optimism, a couple of thoughtful policy updates from Jamaica, and a bit of science to chew on.
+> A gentle mix this time: Los Angeles got a good shake (and a lot of spilled wine) but no serious injuries, Charlotte FC made club history, and a Jamaican-designed tower project picked up four international awards. There are also some practical holiday tips on thrifting and leftovers, plus a promising early-stage idea for treating achy joints.
 
 
 
 ---
 
-## 1. Charlotte FC makes history with a last-gasp playoff win
-`Charlotte` · Covered by 4 outlets
+## 1. LA gets a magnitude 5.0 shake, with lots of aftershocks but no serious injuries
+`Hip Hop & Celebrity` · Covered by 2 outlets
 
-Charlotte FC beat the Chicago Fire 2-1 on Saturday to sweep their opening-round series 2-0 and reach the MLS Eastern Conference semifinals for the first time in club history. Idan Toklomati scored the winner deep in stoppage time after a slick heel-flick setup from Pep Biel. Fans are buzzing because it's the team's second straight dramatic late winner.
-
-**Key facts**
-- Final score 2-1, with Toklomati scoring in the 90+5 minute
-- Allan Saint-Maximin opened the scoring in the 8th minute
-- A reported 35,046 fans attended, the biggest crowd of this year's MLS playoffs so far
-- Next opponent will be either Nashville SC or FC Cincinnati; date and time to be determined
-
-**Worth knowing:** It's a first-ever milestone for a young club and a big moment for Charlotte sports fans.
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/): Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/): Charlotte FC advances to first conference semifinal
-- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-advances-to-eastern-conference-semifinals-after-2-1-victory-over-chicago-fire/): Charlotte FC advances to Eastern Conference Semifinals after second 2-1 victory over Chicago Fire
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd): Charlotte FC tops Chicago, advances to first conference semifinal
-
-
-## 2. Reggae Girlz book their trip to the Pan American Games
-`Jamaica` · Covered by 1 outlet
-
-Jamaica's women's football team qualified for the 2027 Pan American Games in Lima, Peru, after finishing as the top Caribbean team at the Concacaf W Championship. That caps a huge 24 hours: the day before, they also locked in a third straight Women's World Cup and their first-ever Olympic Games.
+A magnitude 5.0 earthquake struck off Manhattan Beach on Saturday morning, followed by more than 40 aftershocks. LAX had shattered windows and a closed walkway, and nearby refineries burned off gas through safety flares. The LA Fire Department reported no significant injuries or structural damage. Lizzo, who landed at LAX just as it hit, went to X asking for a seismologist to explain it all.
 
 **Key facts**
-- Pan American Games run July 23 to August 8, 2027, in Lima, Peru
-- Jamaica beat Costa Rica 3-0 to qualify for the World Cup in Brazil
-- It will be the team's first-ever Olympic Games
-- Jamaica plays the USA in the W Championship semifinals on Tuesday in Texas
-
-**Worth knowing:** It's a breakout stretch for Jamaican women's football, and 2027 is shaping up to be a very busy, very exciting year for the team.
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/reggae-girlz-add-pan-american-games-2027-schedule/): Reggae Girlz add Pan American Games to 2027 schedule
-
-
-## 3. The 100th Macy's Parade marches on, with a little help from strangers
-`US Headlines` · Covered by 2 outlets
-
-For the first time ever, the Macy's Thanksgiving Day Parade was postponed for weather, moving from Thursday to Saturday because of forecast gale-force winds. It went ahead smoothly with big crowds, returning classic balloons like Felix the Cat and Underdog, and performers including LL Cool J and Queen Latifah. The delay left student marching bands needing money for extra nights in New York, and donors gave more than a million dollars within about 48 hours.
-
-**Key facts**
-- 2026 marked the 100th parade; it began in 1924 but was cancelled 1942–1944
-- The University of Illinois band needed $175,000 and received over $350,000
-- Seven bands, including Alabama's Million Dollar Band, had to withdraw
-- Alaska and Hawaiian Airlines added a Saturday flight to help get the Hawaii All-State band home
-
-**Worth knowing:** Lots of everyday people chipped in, about $65 on average for the Hawaii band, so hundreds of students still got to march in a historic parade.
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss): Macy's Thanksgiving Day Parade returns for 100th year after historic postponement
-- [NPR](https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york): After historic Macy's Parade postponement, marching bands fundraise to stay in New York
-
-
-## 4. Small Business Saturday: some quiet good news for shop owners
-`US Headlines` `Charlotte` · Covered by 2 outlets
-
-Small Business Saturday wrapped up the busiest shopping weekend of the year. A Small Business Administration official said that after a tough year of tariffs and tight budgets, there are encouraging signs. Many owners hope the weekend sets a positive tone heading into 2027, and Charlotte-area markets were out in force too.
-
-**Key facts**
-- About 36 million small firms make up nearly 99.9% of U.S. businesses
-- The SBA says retail has grown for 13 straight months
-- A record 5.2 million new business applications were filed through October
-- Two out of three new jobs come from small businesses, per the SBA
-
-**Worth knowing:** Small businesses employ almost 45% of U.S. workers, so a decent holiday season for them matters for a lot of households.
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/): Small Business Saturday sends holiday shoppers to local vendors
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/one-day-big-difference-small-business-saturday-is-here/): One Day, big difference: Small Business Saturday is here
-
-
-## 5. Jamaica weighs minimum fish sizes to keep fisheries healthy
-`Jamaica` · Covered by 1 outlet
-
-Agriculture and Fisheries Minister Floyd Green told Parliament the government is actively considering minimum sizes for commercially caught fish, so fish can mature and reproduce before being harvested. He said the policy would be based on science and stock assessments, and fishers will be consulted over the coming months. The update came as part of the sector's recovery after Hurricane Melissa in 2025.
-
-**Key facts**
-- Green spoke in the House of Representatives on November 24
-- The policy is still under consideration, not yet in place
-- Fishers and industry stakeholders will be consulted over the coming months
-
-**Worth knowing:** It aims to protect fish stocks for the long term while bringing fishers into the conversation early.
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/green-touts-minimum-fish-size-policy-ensure-sustainability-fisheries-sector/): Green touts minimum fish size policy to ensure sustainability of fisheries sector
-
-
-## 6. Jamaica's courts move a step closer to going paperless
-`Jamaica` · Covered by 1 outlet
-
-Jamaica's Justice Ministry has moved into the design phase of a new electronic case management system, built with help from Rwanda's government and funded by Jamaica. The goal is to make filing, tracking and managing court cases digital and to let justice agencies share information more easily.
-
-**Key facts**
-- Design and implementation are estimated at US$3.6 million (J$578 million), about 80% of total cost
-- It will connect courts, prosecutors, police, corrections and others
-- Justice Minister Delroy Chuck: "Paper will soon be a thing of the past"
-
-**Worth knowing:** A digital system could make the courts faster and easier to use for everyday people.
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/justice-ministry-closer-implementing-electronic-case-management-system/): Justice Ministry closer to implementing electronic case management system
-
-
-## 7. Grammy-winning rapper and doctor joins Puerto Rico cost-of-living march
-`Hip Hop & Celebrity` · Covered by 1 outlet
-
-PJ Sin Suela, a rapper and physician who just won his first Latin Grammy, joined thousands of demonstrators in San Juan on Black Friday for a "Day of National Outrage." Marchers called on Gov. Jenniffer González to address high electricity bills, rents and teachers' pay and pensions. The protest followed a Puerto Rico Supreme Court ruling that the government's contract extension with Luma Energy was invalid, a decision the governor praised.
-
-**Key facts**
-- The march took place November 27, with more than 30 organizations taking part
-- Some household power bills recently rose from $229 to $271 a month, per the AP
-- PJ Sin Suela won a Latin Grammy for co-writing Jorge Drexler's "Ante la duda, baila"
-
-**Worth knowing:** It shows how housing and energy costs are weighing on people in Puerto Rico, and how artists are adding their voices.
-
-**Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/grammy-winning-rapper-pj-sin-suela-joins-puerto-ricos-black-friday-day-of-outrage/): Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage
-
-
-## 8. Drake finally makes it to a Texas A&M game with Johnny Manziel
-`Hip Hop & Celebrity` · Covered by 1 outlet
-
-Drake joined his longtime friend, former Aggies quarterback Johnny Manziel, at Kyle Field to watch Texas A&M play Texas on November 27. That came nearly a year after an earlier plan fell through when Manziel got sick. Their friendship goes back to 2013, when Manziel says he spent every dollar he had to fly to Toronto to meet Drake.
-
-**Key facts**
-- Texas won 16-6 in front of 109,570 fans
-- The Longhorns clinched a spot in the SEC championship game against Georgia
-- Drake has name-checked Manziel in songs since 2014's "Draft Day"
+- Struck around 9:30 a.m. local time, about six miles off Manhattan Beach (USGS)
+- More than 40 aftershocks recorded
+- A Hermosa Beach wine shop lost around $45,000 worth of bottles
+- Two Delta flights were told to pull up and later landed safely
 
 **Good to know**
-- Confirmed: Drake attended the game, as shown by Texas A&M's welcome post and reports
-- The earlier missed plan comes from Manziel's own account on his podcast
+- Confirmed: Lizzo posted about landing during the quake and seeing flames, which came from Chevron's El Segundo refinery flaring. Chevron said the flaring posed no safety risk to the community.
 
-**Worth knowing:** A sweet story of a long friendship finally getting its stadium moment.
+**Worth knowing:** It's the strongest shaking the area has felt in over a decade, and a handy nudge to earthquake-proof your shelves.
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/drake-makes-it-to-kyle-field-after-johnny-manziels-earlier-plans-fell-through/): Drake Makes It To Kyle Field After Johnny Manziel’s Earlier Plans Fell Through
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss): Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks
+- [AllHipHop](https://allhiphop.com/news/lizzo-demands-answers-from-seismologists-after-earthquakes-rock-los-angeles/): Lizzo Demands Answers From Seismologists After Earthquakes Rock Los Angeles
+
+
+## 2. St Mary MP asks: where's the new Highgate Market?
+`Jamaica` · Covered by 1 outlet
+
+MP Omar Newell pressed Local Government Minister Desmond McKenzie in Parliament about a promised replacement for Highgate Market, which burned down in July 2022. Newell said the market was a 2024 campaign promise and is listed in this fiscal year's budget, but no work has been seen. He also raised water supply, flood protection and the collapsed Cox Street Bridge in Trinity.
+
+**Key facts**
+- Highgate Market was destroyed by fire in July 2022
+- Raised in the State of the Constituency Debate on November 24
+- Newell says some communities get water only one day a week
+
+**Worth knowing:** Local vendors and residents are waiting on clear timelines for basic infrastructure.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/newell-calls-mckenzie-unfulfilled-promise-build-new-highgate-market/): Newell calls out McKenzie on unfulfilled promise to build new Highgate Market
+
+
+## 3. Jamaica's Youth Parliament meets Monday
+`Jamaica` · Covered by 1 outlet
+
+The National Youth Parliament convenes at Gordon House on November 30 under the theme 'Youth Will'. Young parliamentarians will debate issues from volunteerism to AI and digital skills, and submit policy recommendations for the parliamentary record.
+
+**Key facts**
+- Monday, November 30 at 10:00 am
+- Seven debate areas, including environmental stewardship and AI
+- Broadcast live on PBCJ channels
+
+**Worth knowing:** A nice chance to hear young Jamaicans shape ideas for the country's future.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/jamaicas-youth-parliament-convene-monday/): Jamaica’s Youth Parliament to convene on Monday
+
+
+## 4. Charlotte FC makes history with a last-gasp win
+`Charlotte` · Covered by 2 outlets
+
+Idan Toklomati scored in the 94th minute to beat Chicago Fire 2-1, sending Charlotte FC to the Eastern Conference semifinals for the first time ever. Fans are excited, since it's the first time in more than a decade that a Charlotte major pro team has reached a second playoff round.
+
+**Key facts**
+- Charlotte won the series 2-0
+- Next up: FC Cincinnati on Dec. 6 at Bank of America Stadium
+
+**Worth knowing:** A feel-good milestone for the city's sports fans.
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/): Charlotte FC advances to first conference semifinal, will face FC Cincinnati
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-fans-look-forward-to-first-eastern-conference-semifinals-after-huge-win/): Charlotte FC fans look forward to first Eastern Conference semifinal after huge win
+
+
+## 5. Montego Bay's The Pinnacle wins four design awards
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+Design HQ, led by Jamaican chief architect Isiaa Madden, won four categories at the 2026–2027 Americas Property Awards for The Pinnacle, a four-tower development on Montego Bay's Reading Peninsula. The design uses deep balconies, careful orientation and sea breezes to keep cool naturally.
+
+**Key facts**
+- US$450-million development with 351 residences, 12 villas and a 266-key hotel
+- Billed as Jamaica's first branded residence development, with Accor Ennismore
+- Won Hotel Architecture, Mixed Use Architecture, Mixed Use Development and Residential High Rise Architecture
+
+**Worth knowing:** A Jamaican architect's climate-smart design is getting international recognition.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/new-expression-jamaica/): A New Expression of Jamaica
+
+
+## 6. Health agency asks the Americas to keep an eye on mpox
+`Jamaica` · Covered by 1 outlet
+
+The Pan American Health Organization issued an alert after mpox cases rose again since late September, especially in Brazil. It's urging countries to strengthen testing, surveillance and vaccination for higher-risk groups.
+
+**Key facts**
+- 3,269 confirmed cases and four deaths across 13 countries in 2026
+- Brazil has reported 1,325 cases this year
+- Spreads through close physical contact, including skin-to-skin contact
+
+**Good to know**
+- This is a public health alert, not a new emergency declaration. The WHO's global emergency status was lifted in September 2025.
+- Vaccination is recommended for high-risk groups, depending on each country's situation.
+
+**Worth knowing:** If you notice an unexplained rash after a possible exposure, PAHO advises getting checked, and higher-risk travelers can get vaccinated before trips.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/paho-urges-heightened-surveillance-mpox-cases-rise-americas/): PAHO urges heightened surveillance as mpox cases rise in the Americas
+
+
+## 7. Duhaney Park residents get help securing land titles
+`Jamaica` · Covered by 1 outlet
+
+Councillor Michelle Thomas-Nelson hosted a forum where attorneys, surveyors and valuators explained how residents can formalize ownership of land they've lived on for years. MP Anthony Hylton said a title turns an occupant into a legal owner and helps protect against eviction.
+
+**Key facts**
+- Held Saturday at Duhaney Park Primary School
+- Adverse possession currently requires 60 years on Government land, 12 on private land
+- The PNP has proposed cutting the Government-land period to 25 years
+
+**Worth knowing:** Practical help that could give families real security over their homes.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/watch-duhaney-park-residents-urged-regularise-land-ownership/): WATCH: Duhaney Park residents urged to regularise land ownership
+
+
+## 8. 'Thriftmas' shopping and leftover tips
+`US Headlines` `Health & Medicine` · Covered by 2 outlets
+
+NPR reports that many holiday shoppers are heading to thrift stores to get around high prices, with a visit to Fia Thomas's shop in Washington, D.C. Separately, Rutgers food scientist Donald Schaffner shared advice on safely storing and reheating holiday leftovers.
+
+**Key facts**
+- Second-hand shopping is a growing way to save this season
+- Food safety advice from Rutgers' Department of Food Science chair
+
+**Worth knowing:** Two easy ways to save money and avoid a post-holiday tummy ache.
+
+**Read it yourself:**
+- [NPR](https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year): Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year
+- [NPR Health](https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers): Here's how to safely store and eat your holiday leftovers
 
 
 ---

@@ -1,0 +1,325 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-11-29T19:35:36.575816+00:00",
+  "local_time": "Sunday, November 29, 2026 · 2:35 PM EST",
+  "local_date": "Nov 29, 2026",
+  "slug": "2026-11-29-1435-midday",
+  "mode": "ai",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "A gentle mix this time: Los Angeles got a good shake (and a lot of spilled wine) but no serious injuries, Charlotte FC made club history, and a Jamaican-designed tower project picked up four international awards. There are also some practical holiday tips on thrifting and leftovers, plus a promising early-stage idea for treating achy joints.",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "LA gets a magnitude 5.0 shake, with lots of aftershocks but no serious injuries",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "A magnitude 5.0 earthquake struck off Manhattan Beach on Saturday morning, followed by more than 40 aftershocks. LAX had shattered windows and a closed walkway, and nearby refineries burned off gas through safety flares. The LA Fire Department reported no significant injuries or structural damage. Lizzo, who landed at LAX just as it hit, went to X asking for a seismologist to explain it all.",
+      "key_facts": [
+        "Struck around 9:30 a.m. local time, about six miles off Manhattan Beach (USGS)",
+        "More than 40 aftershocks recorded",
+        "A Hermosa Beach wine shop lost around $45,000 worth of bottles",
+        "Two Delta flights were told to pull up and later landed safely"
+      ],
+      "perspectives": [],
+      "disputed": [
+        "Confirmed: Lizzo posted about landing during the quake and seeing flames, which came from Chevron's El Segundo refinery flaring. Chevron said the flaring posed no safety risk to the community."
+      ],
+      "why": "It's the strongest shaking the area has felt in over a decade, and a handy nudge to earthquake-proof your shelves.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T02:00:28+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lizzo Demands Answers From Seismologists After Earthquakes Rock Los Angeles",
+          "url": "https://allhiphop.com/news/lizzo-demands-answers-from-seismologists-after-earthquakes-rock-los-angeles/",
+          "published": "2026-11-29T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "St Mary MP asks: where's the new Highgate Market?",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "MP Omar Newell pressed Local Government Minister Desmond McKenzie in Parliament about a promised replacement for Highgate Market, which burned down in July 2022. Newell said the market was a 2024 campaign promise and is listed in this fiscal year's budget, but no work has been seen. He also raised water supply, flood protection and the collapsed Cox Street Bridge in Trinity.",
+      "key_facts": [
+        "Highgate Market was destroyed by fire in July 2022",
+        "Raised in the State of the Constituency Debate on November 24",
+        "Newell says some communities get water only one day a week"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Local vendors and residents are waiting on clear timelines for basic infrastructure.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Newell calls out McKenzie on unfulfilled promise to build new Highgate Market",
+          "url": "https://www.jamaicaobserver.com/2026/11/29/newell-calls-mckenzie-unfulfilled-promise-build-new-highgate-market/",
+          "published": "2026-11-29T19:24:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Jamaica's Youth Parliament meets Monday",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The National Youth Parliament convenes at Gordon House on November 30 under the theme 'Youth Will'. Young parliamentarians will debate issues from volunteerism to AI and digital skills, and submit policy recommendations for the parliamentary record.",
+      "key_facts": [
+        "Monday, November 30 at 10:00 am",
+        "Seven debate areas, including environmental stewardship and AI",
+        "Broadcast live on PBCJ channels"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "A nice chance to hear young Jamaicans shape ideas for the country's future.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jamaica’s Youth Parliament to convene on Monday",
+          "url": "https://www.jamaicaobserver.com/2026/11/29/jamaicas-youth-parliament-convene-monday/",
+          "published": "2026-11-29T18:13:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Charlotte FC makes history with a last-gasp win",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Idan Toklomati scored in the 94th minute to beat Chicago Fire 2-1, sending Charlotte FC to the Eastern Conference semifinals for the first time ever. Fans are excited, since it's the first time in more than a decade that a Charlotte major pro team has reached a second playoff round.",
+      "key_facts": [
+        "Charlotte won the series 2-0",
+        "Next up: FC Cincinnati on Dec. 6 at Bank of America Stadium"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "A feel-good milestone for the city's sports fans.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to first conference semifinal, will face FC Cincinnati",
+          "url": "https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/",
+          "published": "2026-11-29T15:24:37+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC fans look forward to first Eastern Conference semifinal after huge win",
+          "url": "https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-fans-look-forward-to-first-eastern-conference-semifinals-after-huge-win/",
+          "published": "2026-11-29T03:04:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Montego Bay's The Pinnacle wins four design awards",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Design HQ, led by Jamaican chief architect Isiaa Madden, won four categories at the 2026–2027 Americas Property Awards for The Pinnacle, a four-tower development on Montego Bay's Reading Peninsula. The design uses deep balconies, careful orientation and sea breezes to keep cool naturally.",
+      "key_facts": [
+        "US$450-million development with 351 residences, 12 villas and a 266-key hotel",
+        "Billed as Jamaica's first branded residence development, with Accor Ennismore",
+        "Won Hotel Architecture, Mixed Use Architecture, Mixed Use Development and Residential High Rise Architecture"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "A Jamaican architect's climate-smart design is getting international recognition.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "A New Expression of Jamaica",
+          "url": "https://www.jamaicaobserver.com/2026/11/29/new-expression-jamaica/",
+          "published": "2026-11-29T05:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Health agency asks the Americas to keep an eye on mpox",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Pan American Health Organization issued an alert after mpox cases rose again since late September, especially in Brazil. It's urging countries to strengthen testing, surveillance and vaccination for higher-risk groups.",
+      "key_facts": [
+        "3,269 confirmed cases and four deaths across 13 countries in 2026",
+        "Brazil has reported 1,325 cases this year",
+        "Spreads through close physical contact, including skin-to-skin contact"
+      ],
+      "perspectives": [],
+      "disputed": [
+        "This is a public health alert, not a new emergency declaration. The WHO's global emergency status was lifted in September 2025.",
+        "Vaccination is recommended for high-risk groups, depending on each country's situation."
+      ],
+      "why": "If you notice an unexplained rash after a possible exposure, PAHO advises getting checked, and higher-risk travelers can get vaccinated before trips.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "PAHO urges heightened surveillance as mpox cases rise in the Americas",
+          "url": "https://www.jamaicaobserver.com/2026/11/29/paho-urges-heightened-surveillance-mpox-cases-rise-americas/",
+          "published": "2026-11-29T16:36:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Duhaney Park residents get help securing land titles",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Councillor Michelle Thomas-Nelson hosted a forum where attorneys, surveyors and valuators explained how residents can formalize ownership of land they've lived on for years. MP Anthony Hylton said a title turns an occupant into a legal owner and helps protect against eviction.",
+      "key_facts": [
+        "Held Saturday at Duhaney Park Primary School",
+        "Adverse possession currently requires 60 years on Government land, 12 on private land",
+        "The PNP has proposed cutting the Government-land period to 25 years"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Practical help that could give families real security over their homes.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "WATCH: Duhaney Park residents urged to regularise land ownership",
+          "url": "https://www.jamaicaobserver.com/2026/11/29/watch-duhaney-park-residents-urged-regularise-land-ownership/",
+          "published": "2026-11-29T15:11:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "'Thriftmas' shopping and leftover tips",
+      "topics": [
+        "US Headlines",
+        "Health & Medicine"
+      ],
+      "summary": "NPR reports that many holiday shoppers are heading to thrift stores to get around high prices, with a visit to Fia Thomas's shop in Washington, D.C. Separately, Rutgers food scientist Donald Schaffner shared advice on safely storing and reheating holiday leftovers.",
+      "key_facts": [
+        "Second-hand shopping is a growing way to save this season",
+        "Food safety advice from Rutgers' Department of Food Science chair"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Two easy ways to save money and avoid a post-holiday tummy ache.",
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+          "published": "2026-11-29T13:31:15+00:00"
+        },
+        {
+          "source": "NPR Health",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Here's how to safely store and eat your holiday leftovers",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
+          "published": "2026-11-29T13:31:12+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 9,
+    "right": 0
+  },
+  "stats": {
+    "articles": 153,
+    "stories_found": 135,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}

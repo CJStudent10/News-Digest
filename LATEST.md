@@ -1,297 +1,295 @@
-# My Daily Brief: Evening edition
-_Saturday, November 28, 2026 · 10:19 PM EST · 329 articles from 39 outlets · summaries by Claude_
+# My Daily Brief: Midday edition
+_Sunday, November 29, 2026 · 2:34 PM EST · 356 articles from 39 outlets · summaries by Claude_
 
-> This edition is heavy on cybersecurity: the UK's Department for Work and Pensions confirmed an attack that took benefit portals offline, and the College Board said an AI-assisted breach hit its account and financial aid systems. Also covered: a deadly school blast in Afghanistan, Costa Rica barring UN rapporteur Francesca Albanese, a maritime tribunal ruling against Argentina over Falklands oil, an ACLU lawsuit over subpoenas aimed at online ICE critics, Taiwan's local elections, and protests at Meta's offices in India, plus Charlotte-area items.
+> Israel's coalition standoff deepened after Gadi Eisenkot and Benjamin Netanyahu held unity-government talks that ended without agreement, ahead of a December 6 deadline. Spaniards voted in a snap election that polls suggested could end Pedro Sánchez's eight years in power and bring the far-right Vox into government. In Washington, Nvidia CEO Jensen Huang heads into a week of congressional questioning over an espionage-linked scandal while the White House defends its role in his reinstatement.
 
 
-**Sources linked in this edition:** 10 left · 18 center · 9 right
+**Sources linked in this edition:** 11 left · 17 center · 9 right
 
 ---
 
-## 1. UK pensions and benefits department confirms cyberattack after taking online services offline
-`AI & Cybersecurity` · Covered by 4 outlets (L 1 · C 1 · R 2)
+## 1. Netanyahu and Eisenkot meet on unity government; talks end without a deal
+· Covered by 9 outlets (L 4 · C 3 · R 2)
 
-The UK's Department for Work and Pensions (DWP) confirmed on Saturday that it had been hit by a cyberattack. The department said it detected an attempt to gain unauthorised access late Thursday and took public portals for state pensions, Universal Credit and disability benefits offline as a precaution. Officials said there was no evidence personal data had been compromised and that payments continued as normal. The DWP is working with the National Cyber Security Centre and the Government Cyber Coordination Centre, and some services were still down on Saturday. The origin of the attack has not been disclosed.
+Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met for about two hours on Sunday to discuss a national unity government. The talks followed Netanyahu's offer on Saturday to let Eisenkot serve first as prime minister in a rotation deal. A joint statement called the discussion 'businesslike' and said there were 'substantial differences.' Israeli media reported that no further meetings are planned and that Eisenkot told Netanyahu Likud could join only after his own government is formed. Eisenkot has until December 6 to form a government, with a possible 14-day extension; if he fails, Netanyahu could get the next chance, and new elections are possible.
 
 **Key facts**
-- The DWP detected unauthorised access attempts late Thursday and confirmed an attack on Saturday.
-- Officials said there is no evidence personal data was compromised and that regular payments continued.
-- The DWP makes about 2.5 million payments a day.
-- Downing Street said there was no evidence other government departments were targeted.
-- Internal systems were restored Friday, but public-facing portals remained offline.
+- Israel's October 27 election left neither bloc with the 61 seats needed for a majority in the 120-seat Knesset.
+- President Isaac Herzog tasked Eisenkot with forming a government after he received the most recommendations.
+- Eisenkot's Yashar party has coalition deals with the left-wing Democrats and the right-wing Yisrael Beiteinu, together 36 seats, according to the Guardian.
+- Netanyahu wrote that his responsibility as a leader required him to 'set everything aside' and let Eisenkot serve first.
+- Yair Lapid called the offer a 'scam'; Naftali Bennett welcomed it.
 
 **How it's being framed**
-- **Left:** The Guardian focused on the impact on claimants: cancelled jobcentre appointments, worries about emergency payments, and a possible backlog of manual payments. It quoted Work and Pensions Secretary Pat McFadden and an affected graduate, noted the department's warnings about scams and its pledge that no one would be sanctioned during the outage, and mentioned recent government warnings about Russian sabotage.
-- **Center:** Deutsche Welle placed the attack in a list of UK cyber incidents, including the British Library, Marks & Spencer and Manchester Airports Group. It cited the National Cyber Security Centre's warning about AI-powered attacks on critical infrastructure and MI5 warnings about Russian sabotage, and noted the data watchdog is in contact with the DWP.
-- **Right:** Fox News highlighted McFadden's defence of taking systems offline and linked the incident to a broader wave of attacks and outages, including breaches at the US Air Force, FBI, CIA and Treasury. It noted that the FAA ground stop and the Microsoft outage do not appear to be cyberattacks. The Washington Examiner stressed that the attack's origin was unknown or undisclosed.
+- **Left:** The Guardian and PBS/AP presented Netanyahu as fighting for political survival and Eisenkot as distancing himself from the offer. They quoted opponents who dismissed it, including Lapid ('transparent con by a serial fraudster') and Arab Joint List leader Yousef Jabareen. PBS quoted a pollster who said a unity government is 'another name for kicking the Arabs out.' Both outlets emphasised the gains by Arab parties and Netanyahu's unsupported fraud accusations against them. PBS also noted Bennett's support for the offer.
+- **Center:** Deutsche Welle and The Hill gave a procedural account. They described the meeting as inconclusive and focused on the deadline, the coalition arithmetic and divisions over including Arab-led or ultra-Orthodox parties. The Hill called Netanyahu's offer a 'major concession' as his rivals inch closer to ousting him.
+- **Right:** Fox News led with Netanyahu's offer to 'temporarily relinquish power' and quoted his reasoning about an 'existential threat' at length. A later Fox piece, citing the Times of Israel, said his push 'collapsed.' Fox included Eisenkot's complaint of Likud 'refusal and evasion' but gave little space to Arab parties or other critics of the offer.
 
 **Disputed or unclear**
-- Who carried out the attack and how they tried to gain access is unknown.
-- When all online services will be restored is unclear.
-- The government says reported payment delays are unrelated to the attack; some claimants report problems with emergency payments and appointments.
+- Whether the talks are definitively over: DW called the outcome inconclusive, while Fox, citing the Times of Israel, said the push collapsed and no further meetings are planned.
+- Seat counts are described differently. The Guardian says pro-Netanyahu forces won 53 seats to the Eisenkot bloc's 48, while PBS says Netanyahu's traditional allies won fewer seats than his opponents, apparently counting Arab parties among the opponents.
+- Eisenkot accused Likud of stalling to force new elections; Likud's response is not reported.
+- Whether Eisenkot can reach 61 seats by December 6, given disputes over Arab and ultra-Orthodox parties.
 
-**Why it matters:** Millions of pensioners and benefit claimants rely on these systems, and the attack adds to a run of disruptive cyber incidents in the UK.
+**Why it matters:** The outcome decides whether Netanyahu, Israel's longest-serving prime minister, stays in power or whether Israel heads toward another election.
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf) (center): UK pensions department confirms cyberattack
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services) (lean-left): Department for Work and Pensions confirms cyber-attack on its systems
-- [Fox News](https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution) (right): British government confirms cyberattack on welfare department, systems pulled offline as precaution
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4816973/cyberattack-uk-pension-department-offline/) (lean-right): Cyberattack forces UK pension department offline for days
+- [Deutsche Welle](https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf) (center): Israel: Eisenkot, Netanyahu hold 'unity government' talks
+- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot) (lean-left): Eisenkot appears to reject Netanyahu’s push for unity government deal
+- [Fox News (World)](https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot) (right): Netanyahu offers to temporarily relinquish power in proposed unity government deal
+- [The Hill](https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/) (center): Netanyahu, Eisenkot meet to discuss unity government
+- [PBS NewsHour](https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government) (lean-left): Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'
+- [Fox News](https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel) (right): Netanyahu's push for unity government collapses in Israel
 
 
-## 2. Explosion near school in Afghanistan's Kunar province kills 10 and wounds 110
-· Covered by 8 outlets (L 3 · C 3 · R 2)
+## 2. Spain votes in snap election, with polls favoring the People's Party
+`US Headlines` · Covered by 5 outlets (L 2 · C 2 · R 1)
 
-An explosion at a primary and middle school on the outskirts of Asadabad in eastern Afghanistan's Kunar province killed 10 people and wounded 110, most of them children, on Saturday morning. Afghan officials said initial findings point to negligence at a nearby depot storing explosives that belong to mining companies. An investigation is under way, and provincial officials warned the toll could rise. UNICEF said it was providing medical support to survivors.
+Spaniards voted Sunday in a snap general election that could end Socialist Prime Minister Pedro Sánchez's eight years in office. Pre-election polls put Alberto Núñez Feijóo's conservative People's Party (PP) in first place, likely needing the far-right Vox to reach the 176 seats required for a majority in the 350-seat Congress. Sánchez called the vote after parliament rejected his housing decrees, amid protests over affordability and the eviction of an 87-year-old woman. The provided articles do not include final results; if no party wins a majority, a coalition deal and an investiture vote will follow.
 
 **Key facts**
-- The blast happened around 10 a.m. on Saturday in the Andar Ser area near Asadabad.
-- The Interior Ministry put the toll at 10 dead and 110 wounded, most of them children.
-- Officials blamed preliminary on 'negligence and carelessness' at a mining explosives depot.
-- Part of the school building collapsed.
+- A majority in the Congress of Deputies requires 176 of 350 seats.
+- RTVE's final Sigma Dos survey projected the PP at 131-136 seats and Vox at 44-48, and the Socialists at 119-124.
+- The final El País polling average had the PP at 31.4%, the Socialists at 29.1% and Vox at 17.9%.
+- Spanish inflation was 4.9% in October, the highest since February 2023; the November flash estimate was 4.1%.
+- Spain's economy grew 2.7% year over year in the third quarter, versus 1.3% for the euro zone (CNBC).
 
 **How it's being framed**
-- **Left:** The Guardian and NPR ran the AP account, emphasising eyewitness accounts of rescuers and parents, UNICEF's statement, and the poor safety standards common in Afghanistan's mining industry.
-- **Center:** The Korea Herald carried the same AP report. Deutsche Welle added that this was the third blast near an educational facility in a week, following deadly explosions near religious schools in Kapisa and Farah attributed to old unexploded ordnance. It also reported that the explosives were meant for mining and for clearing rocks along a highway.
-- **Right:** Fox News identified officials as Taliban spokespeople and used the word 'claimed' for the negligence explanation. Its story included links to coverage of Taliban restrictions on women and girls. The Washington Examiner ran a short version of the AP story.
+- **Left:** The Guardian focused on how the election and coalition-building work, noting that the PP won the most seats in 2023 but could not govern. Al Jazeera's live coverage described a possible 'conservative and possibly far-right coalition' and reported that exit polls projected a PP win.
+- **Center:** Deutsche Welle and CNBC centred on the economy: strong growth figures that many Spaniards say they don't feel, housing costs and inflation. CNBC added an international angle, noting that a PP-led government could move Spain closer to Trump's Washington after Sánchez's clashes with him over NATO, Gaza and US use of Spanish bases against Iran.
+- **Right:** Fox News framed the vote as a chance to end 'eight years of Socialist rule.' It quoted a Spanish right-leaning journalist on corruption, immigration and division, and a Foundation for Defense of Democracies analyst who said housing triggered the election but voters link it to immigration and border control. Fox described Vox as 'right-wing,' where other outlets used 'far-right,' and set the vote within right-leaning gains across Europe.
 
 **Disputed or unclear**
-- The cause is preliminary, pending the official investigation.
-- The death toll could rise, according to provincial officials.
-- DW reported 10 students killed, while other outlets said 10 people.
+- Final results were not available in the provided articles; Al Jazeera reported that exit polls projected a PP win.
+- Whether the PP and Vox together will reach 176 seats; the RTVE projection range (175-184) straddles the threshold.
+- Whether Sánchez could again assemble a coalition if the right falls short.
 
-**Why it matters:** The blast highlights the risks of poorly regulated mining operations near civilians, especially children, in Afghanistan.
+**Why it matters:** A PP-Vox government would put the far right in Spain's national government for the first time since the dictatorship and could shift Spain's stance toward the US and NATO.
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10952812) (center): Explosion at a school in eastern Afghanistan kills 10, wounds 110
-- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110) (lean-left): School explosion in eastern Afghanistan kills 10 and wounds 110
-- [Fox News (World)](https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital) (right): Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital
-- [Deutsche Welle](https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf) (center): Afghanistan: Several killed in blast near middle school
-- [NPR](https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan) (lean-left): An explosion at a school in eastern Afghanistan kills 10, wounds 110
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/) (lean-right): An explosion at a school in eastern Afghanistan kills 10, wounds 110
+- [Deutsche Welle](https://www.dw.com/en/polls-close-in-spain-s-snap-election-as-voters-turn-out-in-numbers/live-80088854?maca=en-rss-en-all-1573-rdf) (center): Polls close in Spain's snap election, as voters turn out in numbers
+- [The Guardian (World)](https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results) (lean-left): Spanish general election 2026: live results
+- [Fox News (World)](https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule) (right): Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule
+- [CNBC](https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html) (center): Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington
+- [Al Jazeera English](https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race) (lean-left): Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race
 
 
-## 3. Costa Rica denies entry to UN rapporteur Albanese, who flies on to Mexico
-`Korea` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+## 3. Black Friday spending rises; online sales hit a record as store visits fall
+`Korea` `US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
 
-Costa Rican immigration officials stopped Francesca Albanese, the UN special rapporteur on the occupied Palestinian territories, at San José airport on Thursday. They cited an international alert over alleged ties to terrorism but did not say who issued it or offer evidence. She spent about two nights at the airport and accepted an honorary doctorate from the University of Costa Rica by video. Costa Rica's Constitutional Court halted her deportation and let her go to a hotel, but did not overturn the entry ban. She then flew to Mexico, where supporters welcomed her and she is due to speak at several events.
+Preliminary figures show US Black Friday retail sales, excluding gas and autos, rose 5.8% from last year, according to Mastercard SpendingPulse. Online spending set a record, while trackers reported fewer in-store visitors. Analysts said part of the growth reflects higher prices, which Americans link partly to the Iran war's effect on gasoline and goods, though order volumes also rose. Mastercard expects spending to slow after Black Friday and pick up again near shipping deadlines and the final week before Christmas.
 
 **Key facts**
-- Albanese was stopped on Thursday and arrived in Mexico City on Saturday.
-- Costa Rica cited a terrorism-related 'alert' and national security grounds.
-- UN human rights chief Volker Türk said he was 'deeply concerned'.
-- The US sanctioned Albanese in 2025; she has asked for an investigation into whether the entry ban is linked to those sanctions.
-- Israel's UN envoy, Danny Danon, praised Costa Rica's decision.
+- Adobe Analytics put US online sales at $13.1 billion, up 11%.
+- Salesforce reported record global online sales of $82.7 billion, including $19.1 billion in the US, with order volume up 5%.
+- Mastercard said in-store spending rose 3.8%, the most since 2022.
+- RetailNext reported store foot traffic down 2.9%; Sensormatic reported it down 4.2%.
+- Electronics and software spending rose nearly 8% (7.9%), the top category per Mastercard.
 
 **How it's being framed**
-- **Left:** The Guardian led with the UN human rights chief's criticism, described the hardships of the sanctions on Albanese, and noted the Costa Rican government's closeness to the Trump administration and Israel. It also included Danon's praise. Al Jazeera emphasised the supportive welcome in Mexico and Albanese's description of her treatment as 'disgusting'.
-- **Center:** The Korea Herald (AP) presented the episode as a test of Washington's reach in Latin America, quoted supporters, and noted the Trump administration's antisemitism accusations against her. It highlighted the clash between the court and the government, including former president Rodrigo Chaves calling the court's move a 'usurpation'. DW included Rubio's description of her work and background on the Gaza war.
+- **Left:** PBS ran the AP report unchanged. It balanced record online spending against lower store traffic, the squeeze on household essentials, and Mastercard's view that half of holiday sales growth will come from inflation.
+- **Center:** The Korea Herald ran the same AP report, with the same emphasis on records, falling foot traffic and inflation's role.
+- **Right:** Fox Business led with sales rising 'despite affordability concerns' and highlighted category gains such as electronics, apparel and jewelry, plus a video-game launch spike. It cautioned that the figures are not inflation-adjusted, quoted Mastercard's description of an 'adaptable consumer,' and offered shopping tips from a marketing professor.
 
 **Disputed or unclear**
-- Who issued the terrorism alert and what evidence supports it has not been disclosed.
-- Whether the ban is linked to US sanctions is unconfirmed.
-- The Constitutional Court is still reviewing the legal challenge.
+- Online sales growth figures differ by source: Adobe reports 11%, Mastercard 13.4%, and Salesforce gives a different US dollar total; the outlets note the companies use different data.
+- How much of the increase reflects inflation rather than more buying is not fully clear.
 
-**Why it matters:** The case shows how sanctions and politics around the Gaza war are affecting international travel and the work of UN-appointed experts.
+**Why it matters:** Holiday spending is a key read on how consumers are coping with higher prices.
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10952817) (center): UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport
-- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories) (lean-left): Costa Rica bars UN rapporteur on Palestinian territories from entering the country
-- [Deutsche Welle](https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf) (center): UN expert Albanese arrives in Mexico after Costa Rica denied entry
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga) (lean-left): UN rapporteur Albanese arrives in Mexico after Costa Rica saga
+- [The Korea Herald](https://www.koreaherald.com/article/10952813) (center): US shoppers spent billions on Black Friday
+- [PBS NewsHour](https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals) (lean-left): U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals
+- [Fox Business](https://www.foxbusiness.com/retail/black-friday-sales-rose-despite-affordability-concerns-heres-what-shoppers-spent-big) (lean-right): Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on
 
 
-## 4. Law of the Sea tribunal rejects Argentina's bid to pause Falklands oil project
-`Korea` · Covered by 4 outlets (L 1 · C 3 · R 0)
+## 4. Beach Boys co-founder Mike Love dies at 85
+· Covered by 7 outlets (L 2 · C 3 · R 2)
 
-The International Tribunal for the Law of the Sea in Hamburg voted 18-3 to reject Argentina's request for emergency measures to halt the Sea Lion oil project off the Falkland Islands. The project is led by Israel's Navitas and Britain's Rockhopper. The tribunal said it did not appear to have jurisdiction because the case depends on questions of sovereignty. The UK welcomed the decision and urged Argentina to end its economic pressure on the islands. President Javier Milei said the decision is 'not the final word', Argentina announced sanctions on five unnamed individuals, and an arbitration panel will hear the substance of the dispute.
+Mike Love, co-founder and longtime frontman of the Beach Boys, died Saturday at 85, his publicist Katie Altman said. No official cause of death was given, though he had cancelled shows this year amid health problems. He co-wrote and sang on hits including 'California Girls,' 'I Get Around' and 'Good Vibrations,' and later co-wrote the number-one hit 'Kokomo.' Obituaries also recalled his long, often litigious rivalry with his cousin Brian Wilson, who died last year.
 
 **Key facts**
-- The tribunal voted 18-3 to reject provisional measures.
-- The ruling is preliminary, and a full arbitration hearing could come next year.
-- Drilling is due to start in March, with oil extraction from 2028, according to the Guardian.
-- The oilfield holds an estimated 1.7 billion barrels, according to the BBC.
-- In a 2013 referendum, more than 99% of islanders voted to remain British.
+- Love co-founded the Beach Boys in the early 1960s (1961, per NPR and WSOC) with his cousins Brian, Carl and Dennis Wilson, later joined by Al Jardine.
+- The band sold more than 100 million records worldwide.
+- In the 1990s Love successfully sued for songwriting credits on dozens of songs and acquired legal ownership of the band's name.
+- His publicist's statement called him 'an American cultural icon.'
 
 **How it's being framed**
-- **Left:** The Guardian called the ruling a significant blow to Milei. It emphasised the project's potential to double the islands' GDP and quoted UK officials and Argentina's argument that oil revenue would fund the UK military presence.
-- **Center:** The BBC, DW and the Korea Herald gave both sides. They included Argentina's view that the UK's reading of the ruling is biased and that it never asked the court to rule on sovereignty, along with Chatham House analysis that the claim fell 'spectacularly' at the first hurdle. DW stressed that the ruling is preliminary and the arbitration panel could still rule in Argentina's favour.
+- **Left:** PBS and NPR wrote full career obituaries. They covered his lyrics and stage role alongside his contentious reputation, including the lawsuits against Wilson, the 'I Hate Mike Love' fan groups, and his 1988 Hall of Fame speech insulting other musicians. NPR noted that Wilson criticised Love for performing benefit concerts for Donald Trump in 2020.
+- **Center:** Deutsche Welle and WSOC were brief. DW, like the left-leaning outlets, highlighted the tension with Wilson and Love's control of the band's name.
+- **Right:** The New York Post focused on the circumstances of his death, reporting from dispatch audio obtained by People that he went into cardiac arrest. It described his frail final show in Nashville and quoted John Stamos's tribute, and did not dwell on his feuds. The Washington Examiner ran a brief AP-based notice.
 
 **Disputed or unclear**
-- The UK and Argentina disagree on what the ruling implies about the sovereignty dispute.
-- The final outcome of the arbitration is still to come.
-- The identities of the people Argentina says it will sanction are unknown.
-- Outlets give different distances to the oilfield (about 209–220 km) and different spellings of the project's name.
+- Cause of death has not been officially stated; the dispatch audio indicates cardiac arrest.
+- Reports differ on the cancelled shows: WSOC says remaining 2026 shows were cancelled in October, while the Post says shows were cancelled through September.
+- How much creative credit Love deserves relative to Brian Wilson remains a long-running dispute.
 
-**Why it matters:** The ruling affects a project that could transform the islands' economy and adds to a long-running sovereignty dispute between Britain and Argentina.
+**Why it matters:** Love was one of the last links to a band that defined 1960s American pop.
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf) (center): Mike Love, Beach Boys co-founder, has died aged 85
+- [PBS NewsHour](https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85) (lean-left): Mike Love, co-founder of the Beach Boys, has died at 85
+- [New York Post](https://pagesix.com/2026/11/29/celebrity-news/beach-boys-singer-mike-love-went-into-cardiac-arrest-before-death-911-audio/) (lean-right): Beach Boys singer Mike Love went into cardiac arrest before death: 911 audio
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/mike-love-founding-member-beach-boys-dies-85/I4Q5RI4ZWVDQXHZL7YRRBQIUQU/) (center): Mike Love, founding member of The Beach Boys, dies at 85
+- [NPR](https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit) (lean-left): Beach Boys co-founder Mike Love dies
+- [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4817099/mike-love-beach-boys-california-girls-dead/) (lean-right): Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dead at 85
+
+
+## 5. Nvidia's Jensen Huang faces congressional questioning after reinstatement amid spy concerns
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 4 outlets (L 1 · C 3 · R 0)
+
+Nvidia CEO Jensen Huang is due for closed-door questioning Tuesday by three Republican-led House committees, followed by a public Senate Banking Committee hearing Thursday on AI chip export controls. Huang resigned over extramarital affairs, including one with Alice Huang, whom US intelligence suspects of working for China. Nvidia's board reinstated him 11 days later after the Trump administration pushed for his return. Lawmakers in both parties want to know what information he may have shared and whether advanced Nvidia chips were diverted to China through Megaspeed, the Singapore company Alice Huang formerly led. Democrats, who take control of Congress in January, have promised further investigations.
+
+**Key facts**
+- Nvidia general counsel Tim Teter faces the same House panels Wednesday; Commerce Secretary Howard Lutnick has been asked to testify December 10.
+- Megaspeed bought nearly $5 billion in Nvidia AI chips and hardware and says Alice Huang left the company on August 30, 2025.
+- Trump said Huang had been 'exonerated' and called the intervention 'a great thing.'
+- Nvidia's board reinstated Huang unanimously while its own independent investigation was unfinished.
+- Republicans including Sen. Pete Ricketts and Rep. Don Bacon have criticised the reinstatement.
+
+**How it's being framed**
+- **Left:** The Guardian centred on Democratic lawmakers' plans. It quoted incoming House Intelligence chair Jim Himes on Alice Huang as 'the bridge' for information flowing to China, and Rep. Ro Khanna on alleged chip smuggling through Singapore. It noted China's denial and the $330 billion market-value drop.
+- **Center:** CNA, Newsweek and The Hill stressed the bipartisan nature of the scrutiny and Republicans' rare challenge to Trump. Newsweek laid out questions experts say lawmakers should ask. The Hill reported Himes questioning whether Trump's Nvidia holdings played a role in the reinstatement.
+
+**Disputed or unclear**
+- Whether Alice Huang is a Chinese intelligence asset: US intelligence suspects so, and China denies it.
+- Whether Nvidia chips were smuggled to China via Megaspeed, and what Huang knew, are allegations under investigation.
+- Trump's claim that Huang was 'exonerated' has not been backed by a completed board investigation.
+- Himes's suggestion that Trump's financial interests played a role is unproven.
+- Alice Huang's whereabouts are unconfirmed.
+
+**Why it matters:** The case tests US export controls on advanced AI chips and the administration's role in a private company's leadership decision.
+
+**Read it yourself:**
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496) (center): Chips, China, espionage: Nvidia boss to face scrutiny from US Congress
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang) (lean-left): Democrats to question Jensen Huang on what information he gave Alice Huang
+- [Newsweek](https://www.newsweek.com/nvidia-jensen-huang-senate-testimony-ai-investigation-12776264) (center): What Congress Should Ask Jensen Huang After Trump Says Nvidia CEO Exonerated
+- [The Hill](https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/) (center): Himes questions whether Trump’s Nvidia holdings played a role in Huang’s return
+
+
+## 6. Nikki Haley says GOP won't return to pre-Trump era, backs Iran strikes
+`US Headlines` `Charlotte Local` · Covered by 3 outlets (L 0 · C 1 · R 2) · ⚠️ Mostly covered by right-leaning outlets
+
+Former UN ambassador Nikki Haley said on NBC's 'Meet the Press' that Republicans don't 'want to go back to the days before Trump' despite heavy losses in the 2026 midterms. Asked about Vice President JD Vance blaming the Iran war for the losses, Haley defended the strikes as 'the right thing to do.' She argued the mistake was trying to negotiate with Iran's government afterward and urged the administration to 'finish this.' She said she is not running for president in 2028.
+
+**Key facts**
+- Haley said: 'Trump actually brought people into the Republican Party that we needed.'
+- US and Israeli forces began strikes on Iran on February 28, 2026.
+- Vance wrote on X after the election that losing the Senate 'for the next 6 years' should be weighed against the war.
+- Democrats were projected to win control of both chambers of Congress in November.
+
+**How it's being framed**
+- **Center:** The Hill led with Haley's comments on the party's direction after the midterm losses.
+- **Right:** The Daily Caller focused on Haley's defence of the Iran war and her call to stop negotiating with Tehran, contrasting her with Vance's criticism. The Washington Examiner, like The Hill, led with her remark about not returning to the pre-Trump era, calling the midterm losses 'devastating.'
+
+**Disputed or unclear**
+- Whether the Iran war caused the Republican midterm losses is contested, with Vance saying it did and Haley defending the war.
+
+**Why it matters:** It signals the Republican Party's internal debate over its direction and Iran policy after losing Congress.
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/) (center): Nikki Haley says GOP does not ‘want to go back to the days before Trump’
+- [The Daily Caller](https://dailycaller.com/2026/11/29/nikki-haley-nbc-newskristen-welker-meet-press-iran-war-deal-jd-vance) (right): Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses
+- [Washington Examiner](https://www.washingtonexaminer.com/news/campaigns/congressional/4817120/nikki-haley-gop-days-before-trump/) (lean-right): Nikki Haley: GOP doesn’t want to go back to the days before Trump
+
+
+## 7. Sea tribunal rejects Argentina's bid to pause Falklands oil project
+`Korea` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+The International Tribunal for the Law of the Sea voted 18-3 to reject Argentina's request for emergency measures to halt the Sea Lion oil project off the Falkland Islands. The judges said there did not appear to be a basis for jurisdiction, because the tribunal cannot rule on sovereignty questions. Britain welcomed the decision and urged Argentina to respect islanders' self-determination. Argentine President Javier Milei said 'this decision is not the final word' and vowed to continue through diplomatic and legal channels; the underlying arbitration Argentina launched in September continues.
+
+**Key facts**
+- The vote was 18 to 3.
+- The Sea Lion field is about 220 km from the Falklands.
+- Falkland Islanders voted overwhelmingly in 2013 to remain British; Argentina rejects that outcome.
+- Argentina's foreign minister called Britain's interpretation of the ruling 'biased.'
+
+**How it's being framed**
+- **Left:** Al Jazeera's short video report emphasised Argentina's loss and Milei's refusal to back down.
+- **Center:** The Korea Herald (AFP-style report) set out both governments' arguments in detail, including the history of the 1982 war and Milei's tougher stance since Trump said he was open to reviewing the US position.
+
+**Disputed or unclear**
+- The project's backers are described differently: the Korea Herald says British-Israeli (Rockhopper and Navitas), while Al Jazeera says US-Israeli.
+- Britain and Argentina dispute what the ruling implies about the sovereignty dispute.
+
+**Why it matters:** The ruling lets a contested energy project proceed in a long-running territorial dispute.
 
 **Read it yourself:**
 - [The Korea Herald](https://www.koreaherald.com/article/10952815) (center): Court rejects Argentine bid to halt Falklands oil project
-- [The Guardian (World)](https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal) (lean-left): Argentina fails to block oil drilling off Falkland Islands
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss) (center): Argentina's bid to stop Falklands oil drilling rejected
-- [Deutsche Welle](https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf) (center): Argentina loses bid to stop Falklands oil project, vows to continue
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling) (lean-left): Argentina loses bid to stop Falkland oil drilling
 
 
-## 5. College Board confirms breach of account and financial aid systems, citing AI tools
-`AI & Cybersecurity` · Covered by 4 outlets (L 0 · C 1 · R 3) · ⚠️ Mostly covered by right-leaning outlets
+## 8. Hassett says US can still win AI race despite Nvidia chip concerns
+`AI & Cybersecurity` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
-The College Board, which runs the SAT and AP exams, said attackers gained access to the systems used to create accounts and submit CSS Profile financial aid applications. The intrusion came to light after students reported unexpected password changes on Thanksgiving. The organisation said its preliminary assessment is that 'sophisticated AI tools' were used, and that names and email addresses for a 'small subset' of users were exposed. It has paused new registrations and access to the CSS Profile, notified the FBI, and is investigating a separate, possibly linked breach at a vendor that stores financial aid data.
+National Economic Council Director Kevin Hassett said on CNN's 'State of the Union' that the US can still win the AI race against China. He downplayed concerns that some advanced Nvidia chips may have reached China. Asked about the administration's shifting messages on Jensen Huang, which initially amplified the spy allegations and then backed his return, Hassett attributed the differences to different personalities and perspectives within the administration.
 
 **Key facts**
-- Unauthorised password resets were reported on Thanksgiving.
-- Test scores and exam content were not accessed, the College Board said.
-- New account creation and CSS Profile access are temporarily disabled.
-- The FBI has been notified.
-- No group has claimed responsibility.
+- Hassett appeared on CNN's 'State of the Union' on Sunday.
+- He defended the administration's handling of semiconductor export controls.
 
 **How it's being framed**
-- **Center:** BleepingComputer gave technical detail: AI was used to find a flaw in the signup page for professional accounts, a third-party vendor suffered a related breach, and no attacker has made contact.
-- **Right:** Fox News and the Daily Caller tied the breach to a wave of attacks on federal agencies including the Air Force, FBI, CIA and Treasury. They emphasised the timing during college application season and the sensitivity of family financial data. The Washington Examiner gave a brief factual account.
+- **Center:** The Hill emphasised Hassett's acknowledgment that chips got into 'bad hands' alongside his confidence about the AI race.
+- **Right:** The Washington Examiner focused on the administration's 'mixed messaging' on the Nvidia scandal and Hassett's explanation for it.
 
 **Disputed or unclear**
-- How many users were affected is unknown.
-- What data was taken from the vendor's breach is still under investigation.
-- The role of AI tools is described as a preliminary assessment.
+- The extent to which advanced Nvidia chips reached China is not established.
 
-**Why it matters:** Students and families applying for college aid may have had personal or financial information exposed during a critical stretch of the application season.
+**Why it matters:** It shows how the White House is defending its export-control record ahead of this week's hearings.
 
 **Read it yourself:**
-- [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/) (center): College Board confirms data breach after unauthorized password changes
-- [The Daily Caller](https://dailycaller.com/2026/11/28/college-board-ccyberattack-college-financial-aid-application-affected) (right): College Board Reports Cyberattack As Millions Of Users Plan For Educational Future
-- [Fox News](https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service) (right): College Board hacked as cyberattack exposes user data, disrupts financial aid service
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/) (lean-right): College Board investigates AI cyberattack gaining access to student information
+- [The Hill](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/) (center): Hassett says US can still ‘win the race’ despite chips getting into ‘bad hands’
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/) (lean-right): Kevin Hassett defends Trump administration’s mixed messaging on Nvidia scandal
 
 
-## 6. ACLU sues to block grand jury subpoenas seeking identities of online ICE critics
-`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
+## 9. Turnout rises in Spain's housing-dominated election as far right eyes government role
+`US Headlines` · Covered by 3 outlets (L 2 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-The ACLU filed a class action in federal court in Washington on behalf of four anonymous social media users. It seeks to block what it calls a bad-faith investigation, dubbed 'Investigation 18', that uses grand jury subpoenas to identify critics of ICE. The ACLU says at least 35 subpoenas have gone to platforms such as Meta, Bluesky and X, and argues the investigation violates First Amendment rights. Chief Judge James Boasberg unsealed the case. The government must respond by December 14, and a hearing is set for January 6. DHS and US Attorney Jeanine Pirro's office did not immediately comment.
+Polls closed in Spain on Sunday in an election widely seen as a referendum on Prime Minister Pedro Sánchez, with housing affordability as the dominant issue. Turnout by 6 p.m. was 68%, about 15 points higher than in 2023. Feijóo's People's Party narrowly led polls and is expected to seek a coalition with Santiago Abascal's Vox. That would put the far right in national government for the first time since the dictatorship ended in 1975. Results were expected later Sunday.
 
 **Key facts**
-- Defendants are Attorney General Todd Blanche, DHS Secretary Markwayne Mullin and US Attorney Jeanine Pirro.
-- At least 35 grand jury subpoenas were issued, according to the ACLU.
-- The government's response is due December 14; a hearing is set for January 6.
-- The plaintiffs' posts include 'Burn ICE to the ground' and 'I want to kill ICE'.
+- Turnout reached 68% by 6 p.m., roughly 15 points above 2023.
+- Polls closed at 8 p.m. local time on the mainland, an hour earlier than in the Canary Islands.
+- Sánchez said he was 'feeling optimistic'; Feijóo urged Spaniards to vote 'not with fear, but with memory.'
+- One in five residents of Spain was born abroad, per census data cited by AP.
 
 **How it's being framed**
-- **Left:** PBS and Al Jazeera (both AP) foregrounded the ACLU's claims of retaliation against dissenters, a shift to more secretive grand jury subpoenas, and a possible 'database of dissenters'. They quoted ACLU lawyer Laura Moraff at length.
-- **Center:** The Hill briefly reported the lawsuit as an effort to stop investigations into anonymous critics.
-- **Right:** Fox News led with the most violent-sounding posts, such as 'I want to kill ICE' and a call to 'put down' an agent. It noted that true threats are not protected speech and that prosecutors need no probable cause to issue a grand jury subpoena, while also including the ACLU's arguments.
+- **Left:** PBS/AP and NPR stressed the possibility of far-right gains and the deep polarisation. They quoted voters on both sides, including one worried that Vox would target migrants and then women's and LGBTQ rights, and another who blames Sánchez for a squeezed middle class. They also included Feijóo's criticisms of Sánchez's record: train crashes, the blackout, Ceuta and the lack of a budget.
+- **Center:** The BBC listed the election's triggers as housing, corruption scandals, rail crashes and rising immigration, and described the PP as narrowly ahead.
 
 **Disputed or unclear**
-- The scope and purpose of Investigation 18 are not public.
-- Whether the posts amount to protected speech or true threats is contested.
-- The government has not yet responded.
+- The final outcome and any coalition arrangements were unknown at the time of these reports.
 
-**Why it matters:** The case could shape how far the government can go in unmasking anonymous online critics.
+**Why it matters:** High turnout and a possible far-right role in government make this one of Spain's most consequential votes in decades.
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/) (center): ACLU sues Trump administration over investigations into online ICE critics
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech) (lean-left): US civil rights group challenges ICE subpoenas as attack on speech
-- [Fox News](https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice) (right): Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media) (lean-left): ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media
+- [BBC News (World)](https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss) (center): Why Spain's election is so important
+- [PBS NewsHour](https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains) (lean-left): Polls close in Spain for an election dominated by housing issues and potential far-right gains
+- [NPR](https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez) (lean-left): Spaniards vote in contentious election that could see far-right gains
 
 
-## 7. Small Business Saturday draws shoppers as SBA points to positive retail data
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 2 · R 1)
+## 10. One killed, one injured in Uptown Charlotte shooting; suspect charged
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Small Business Saturday, held November 28, encouraged holiday shoppers to buy from local merchants, with markets across the Charlotte area and elsewhere. SBA officials described a challenging year for small businesses amid tariffs and affordability concerns but pointed to encouraging signs, including 13 straight months of retail growth and record numbers of new business applications. SBA Administrator Kelly Loeffler urged Americans to 'shop small'.
+Charlotte-Mecklenburg Police responded to a shooting around 2:30 a.m. Sunday in the 300 block of North Brevard Street in Uptown and found two people with gunshot wounds. Dawon Tyree Huntley, 25, died at a hospital; the second victim is expected to recover. Myquis Deontre Sidbury-Williams, 30, was arrested shortly afterward and charged with murder and assault with a deadly weapon inflicting serious injury. Police say the investigation is ongoing.
 
 **Key facts**
-- There are 36 million small businesses in the US.
-- Small Business Saturday spending last year was an estimated $18 billion, according to the SBA.
-- A record 5.2 million new business applications were filed through October.
-- The SBA cited estimates that 60 to 68 cents of each dollar spent stays local.
+- The shooting happened around 2:30 a.m. on November 29.
+- The victim was Dawon Tyree Huntley, 25.
+- The suspect, Myquis Deontre Sidbury-Williams, 30, faces murder and assault charges.
 
 **How it's being framed**
-- **Center:** WBTV acknowledged the pressure from tariffs and affordability, alongside the SBA's upbeat data. Queen City News highlighted local Charlotte events.
-- **Right:** Fox Business emphasised record consumer intent to shop small and quoted Loeffler, without discussing economic headwinds.
+- **Center:** All three local TV outlets gave straightforward police-sourced accounts, identifying the victim and suspect.
 
 **Disputed or unclear**
-- The SBA figures differ between articles on how much of each dollar stays local (60 versus 68 cents).
+- Police have not released a motive or the circumstances leading to the shooting.
 
-**Why it matters:** Holiday spending is a key indicator of how small businesses will fare in 2027.
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/) (center): Small Business Saturday sends holiday shoppers to local vendors
-- [Fox Business](https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center) (lean-right): Small Business Saturday puts local American businesses front and center
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/one-day-big-difference-small-business-saturday-is-here/) (center): One Day, big difference: Small Business Saturday is here
-
-
-## 8. Charlotte FC beats Chicago 2-1 to reach its first Eastern Conference semifinal
-`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
-
-Charlotte FC beat the Chicago Fire 2-1 on Saturday to win their playoff series 2-0 and reach the MLS Eastern Conference semifinals for the first time in club history. Allan Saint-Maximin scored early, Chicago equalised in the 54th minute, and Idan Toklomati won it in stoppage time. Charlotte will face Nashville or Cincinnati.
-
-**Key facts**
-- Charlotte won 2-1 and took the series 2-0.
-- Toklomati's winner came at 90+5 minutes.
-- A reported 35,046 fans attended, the largest crowd of these playoffs so far.
-- The semifinal date and venue are to be determined.
-
-**How it's being framed**
-- **Center:** All four local outlets celebrated the historic win. WBTV offered the most detail, including records for late playoff goals.
-
-**Why it matters:** This is the furthest Charlotte FC has gone in the playoffs.
+**Why it matters:** It is a fatal shooting in Charlotte's downtown core, with a suspect now facing a murder charge.
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/) (center): Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/) (center): Charlotte FC advances to first conference semifinal
-- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-advances-to-eastern-conference-semifinals-after-2-1-victory-over-chicago-fire/) (center): Charlotte FC advances to Eastern Conference Semifinals after second 2-1 victory over Chicago Fire
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd) (center): Charlotte FC tops Chicago, advances to first conference semifinal
-
-
-## 9. Taiwan's KMT holds Taipei mayoralty as ruling DPP gains elsewhere in local elections
-`Asia Business & Politics` · Covered by 2 outlets (L 1 · C 1 · R 0)
-
-In Taiwan's local elections, Kuomintang incumbent Chiang Wan-an won about 54% of the vote in Taipei, defeating the Democratic Progressive Party's Puma Shen, whom Beijing has sanctioned. The DPP won nine of 22 cities and counties, up from five in 2022, including areas seen as KMT strongholds such as Taichung. The KMT retained 10, including New Taipei. The results are seen as a gauge of party support ahead of the 2028 presidential election. BBC Verify found the DPP was targeted by AI deepfakes during the campaign, and China's Taiwan Affairs Office said reunification remains inevitable.
-
-**Key facts**
-- Chiang won about 53.8% to Shen's 45.6%, with roughly 90% of polling stations counted.
-- Chiang won more than 67% of the vote four years ago.
-- The DPP has not won Taipei since 1994.
-- Voters also decided a referendum on overturning a ban on nuclear power.
-
-**How it's being framed**
-- **Left:** PBS (AP) presented the results as a modest DPP victory, citing an analyst who said they would unify the party behind President Lai. It noted Chinese pressure, including about 33 warplane sorties, and the nuclear referendum.
-- **Center:** The BBC emphasised Chiang's reduced majority, the KMT's losses in its strongholds, AI deepfakes targeting the DPP, and an analyst's view that Beijing 'dodged their worst nightmare'.
-
-**Disputed or unclear**
-- Two counties were too close to call on Saturday night.
-- The result of the nuclear referendum was not reported.
-- Taiwan accuses Beijing of trying to sow distrust in its elections; Beijing rejects this.
-
-**Why it matters:** The results offer an early read on party strength ahead of Taiwan's 2028 presidential election, amid ongoing pressure from China.
-
-**Read it yourself:**
-- [BBC News (Asia)](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss) (center): Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
-- [PBS NewsHour](https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china) (lean-left): Taiwan's opposition keeps control of Taipei in local elections closely watched by China
-
-
-## 10. Indian police use water cannon on opposition protesters outside Meta office
-`Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
-
-Police in Haryana used water cannon to disperse Congress party youth activists protesting outside Meta's office in Gurugram on Saturday. The protesters accuse Meta of censoring opposition voices in the interests of Prime Minister Narendra Modi's BJP. Meta says it restricts content in line with local law and has reportedly told Congress privately that it remains neutral. The Congress youth wing has sued Meta and the government over rules that expanded content takedowns.
-
-**Key facts**
-- The protest took place in Gurugram on November 28.
-- A few people were detained and later released, according to a Reuters witness.
-- Congress says 'thousands' of its accounts remain restricted.
-- Congress says the restrictions disadvantage it ahead of state elections next year.
-
-**How it's being framed**
-- **Left:** The Verge emphasised the escalating police response, the accusations that Meta bowed to the BJP, and a court filing calling the takedown rules an instrument for suppressing lawful political speech. It noted Meta did not respond to a request for comment.
-- **Center:** CNA (Reuters) described the protests as one of Meta's biggest challenges in its largest market, and included Meta's position and its private assurances of neutrality.
-
-**Disputed or unclear**
-- Whether Meta is acting under government pressure or simply complying with the law is disputed.
-- An alleged breach of Meta's Delhi offices by protesters last week was reported but not confirmed.
-
-**Why it matters:** The dispute raises questions about platform neutrality and free expression in India ahead of state elections.
-
-**Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406) (center): Indian police disperse protest outside Meta offices with water cannon
-- [The Verge](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices) (lean-left): Police reportedly turn water cannons on protesters outside Meta offices in India
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/one-person-killed-another-hurt-uptown-shooting-early-sunday-morning/NH5NAKHQLBEBPAOLUARDH5ITFA/) (center): One person killed, another hurt in Uptown shooting early Sunday morning
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/homicide-investigation-underway-in-uptown/275-4e917952-732d-4091-9e18-d7c64734a331) (center): Police identify victim, suspect in Uptown homicide
+- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/one-dead-another-injured-after-shooting-in-uptown-cmpd/) (center): Man charged after fatal overnight shooting in Uptown: CMPD
 
 
 ---
@@ -300,4 +298,4 @@ Police in Haryana used water cannon to disperse Congress party youth activists p
 
 ### What is happening with AI regulation in the US and EU?
 
-None of this edition's articles address AI regulation in the US or EU, though two stories describe cyberattacks attributed to AI tools.
+No articles addressed AI regulation in the US or EU directly. Related coverage this edition concerns US export controls on Nvidia AI chips, including a Senate Banking Committee hearing on Thursday, but nothing on broader AI rules.
