@@ -1,0 +1,343 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-11-29T03:20:11.307851+00:00",
+  "local_time": "Saturday, November 28, 2026 · 10:20 PM EST",
+  "local_date": "Nov 28, 2026",
+  "slug": "2026-11-28-2220-evening",
+  "mode": "ai",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "This edition is full of cheering crowds. Charlotte FC made club history, Jamaica's Reggae Girlz had a whirlwind 24 hours of qualifying, and the 100th Macy's Parade finally marched after a weather delay, with donors stepping up to keep student bands in town. There's also some small-business optimism, a couple of thoughtful policy updates from Jamaica, and a bit of science to chew on.",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Charlotte FC makes history with a last-gasp playoff win",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Charlotte FC beat the Chicago Fire 2-1 on Saturday to sweep their opening-round series 2-0 and reach the MLS Eastern Conference semifinals for the first time in club history. Idan Toklomati scored the winner deep in stoppage time after a slick heel-flick setup from Pep Biel. Fans are buzzing because it's the team's second straight dramatic late winner.",
+      "key_facts": [
+        "Final score 2-1, with Toklomati scoring in the 90+5 minute",
+        "Allan Saint-Maximin opened the scoring in the 8th minute",
+        "A reported 35,046 fans attended, the biggest crowd of this year's MLS playoffs so far",
+        "Next opponent will be either Nashville SC or FC Cincinnati; date and time to be determined"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "It's a first-ever milestone for a young club and a big moment for Charlotte sports fans.",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win",
+          "url": "https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/",
+          "published": "2026-11-28T22:44:49+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to first conference semifinal",
+          "url": "https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/",
+          "published": "2026-11-28T20:26:15+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to Eastern Conference Semifinals after second 2-1 victory over Chicago Fire",
+          "url": "https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-advances-to-eastern-conference-semifinals-after-2-1-victory-over-chicago-fire/",
+          "published": "2026-11-28T20:14:49+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC tops Chicago, advances to first conference semifinal",
+          "url": "https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd",
+          "published": "2026-11-28T19:55:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Reggae Girlz book their trip to the Pan American Games",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Jamaica's women's football team qualified for the 2027 Pan American Games in Lima, Peru, after finishing as the top Caribbean team at the Concacaf W Championship. That caps a huge 24 hours: the day before, they also locked in a third straight Women's World Cup and their first-ever Olympic Games.",
+      "key_facts": [
+        "Pan American Games run July 23 to August 8, 2027, in Lima, Peru",
+        "Jamaica beat Costa Rica 3-0 to qualify for the World Cup in Brazil",
+        "It will be the team's first-ever Olympic Games",
+        "Jamaica plays the USA in the W Championship semifinals on Tuesday in Texas"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "It's a breakout stretch for Jamaican women's football, and 2027 is shaping up to be a very busy, very exciting year for the team.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Reggae Girlz add Pan American Games to 2027 schedule",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/reggae-girlz-add-pan-american-games-2027-schedule/",
+          "published": "2026-11-29T00:46:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "The 100th Macy's Parade marches on, with a little help from strangers",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "For the first time ever, the Macy's Thanksgiving Day Parade was postponed for weather, moving from Thursday to Saturday because of forecast gale-force winds. It went ahead smoothly with big crowds, returning classic balloons like Felix the Cat and Underdog, and performers including LL Cool J and Queen Latifah. The delay left student marching bands needing money for extra nights in New York, and donors gave more than a million dollars within about 48 hours.",
+      "key_facts": [
+        "2026 marked the 100th parade; it began in 1924 but was cancelled 1942–1944",
+        "The University of Illinois band needed $175,000 and received over $350,000",
+        "Seven bands, including Alabama's Million Dollar Band, had to withdraw",
+        "Alaska and Hawaiian Airlines added a Saturday flight to help get the Hawaii All-State band home"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Lots of everyday people chipped in, about $65 on average for the Hawaii band, so hundreds of students still got to march in a historic parade.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-28T19:54:16+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "published": "2026-11-28T22:30:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Small Business Saturday: some quiet good news for shop owners",
+      "topics": [
+        "US Headlines",
+        "Charlotte"
+      ],
+      "summary": "Small Business Saturday wrapped up the busiest shopping weekend of the year. A Small Business Administration official said that after a tough year of tariffs and tight budgets, there are encouraging signs. Many owners hope the weekend sets a positive tone heading into 2027, and Charlotte-area markets were out in force too.",
+      "key_facts": [
+        "About 36 million small firms make up nearly 99.9% of U.S. businesses",
+        "The SBA says retail has grown for 13 straight months",
+        "A record 5.2 million new business applications were filed through October",
+        "Two out of three new jobs come from small businesses, per the SBA"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "Small businesses employ almost 45% of U.S. workers, so a decent holiday season for them matters for a lot of households.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Small Business Saturday sends holiday shoppers to local vendors",
+          "url": "https://www.wbtv.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/",
+          "published": "2026-11-28T22:04:09+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One Day, big difference: Small Business Saturday is here",
+          "url": "https://www.qcnews.com/news/local-news/one-day-big-difference-small-business-saturday-is-here/",
+          "published": "2026-11-28T12:44:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Jamaica weighs minimum fish sizes to keep fisheries healthy",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Agriculture and Fisheries Minister Floyd Green told Parliament the government is actively considering minimum sizes for commercially caught fish, so fish can mature and reproduce before being harvested. He said the policy would be based on science and stock assessments, and fishers will be consulted over the coming months. The update came as part of the sector's recovery after Hurricane Melissa in 2025.",
+      "key_facts": [
+        "Green spoke in the House of Representatives on November 24",
+        "The policy is still under consideration, not yet in place",
+        "Fishers and industry stakeholders will be consulted over the coming months"
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "It aims to protect fish stocks for the long term while bringing fishers into the conversation early.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Green touts minimum fish size policy to ensure sustainability of fisheries sector",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/green-touts-minimum-fish-size-policy-ensure-sustainability-fisheries-sector/",
+          "published": "2026-11-28T21:17:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Jamaica's courts move a step closer to going paperless",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Jamaica's Justice Ministry has moved into the design phase of a new electronic case management system, built with help from Rwanda's government and funded by Jamaica. The goal is to make filing, tracking and managing court cases digital and to let justice agencies share information more easily.",
+      "key_facts": [
+        "Design and implementation are estimated at US$3.6 million (J$578 million), about 80% of total cost",
+        "It will connect courts, prosecutors, police, corrections and others",
+        "Justice Minister Delroy Chuck: \"Paper will soon be a thing of the past\""
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "A digital system could make the courts faster and easier to use for everyday people.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Justice Ministry closer to implementing electronic case management system",
+          "url": "https://www.jamaicaobserver.com/2026/11/28/justice-ministry-closer-implementing-electronic-case-management-system/",
+          "published": "2026-11-28T20:45:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Grammy-winning rapper and doctor joins Puerto Rico cost-of-living march",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "PJ Sin Suela, a rapper and physician who just won his first Latin Grammy, joined thousands of demonstrators in San Juan on Black Friday for a \"Day of National Outrage.\" Marchers called on Gov. Jenniffer González to address high electricity bills, rents and teachers' pay and pensions. The protest followed a Puerto Rico Supreme Court ruling that the government's contract extension with Luma Energy was invalid, a decision the governor praised.",
+      "key_facts": [
+        "The march took place November 27, with more than 30 organizations taking part",
+        "Some household power bills recently rose from $229 to $271 a month, per the AP",
+        "PJ Sin Suela won a Latin Grammy for co-writing Jorge Drexler's \"Ante la duda, baila\""
+      ],
+      "perspectives": [],
+      "disputed": [],
+      "why": "It shows how housing and energy costs are weighing on people in Puerto Rico, and how artists are adding their voices.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
+          "url": "https://allhiphop.com/news/grammy-winning-rapper-pj-sin-suela-joins-puerto-ricos-black-friday-day-of-outrage/",
+          "published": "2026-11-29T03:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Drake finally makes it to a Texas A&M game with Johnny Manziel",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Drake joined his longtime friend, former Aggies quarterback Johnny Manziel, at Kyle Field to watch Texas A&M play Texas on November 27. That came nearly a year after an earlier plan fell through when Manziel got sick. Their friendship goes back to 2013, when Manziel says he spent every dollar he had to fly to Toronto to meet Drake.",
+      "key_facts": [
+        "Texas won 16-6 in front of 109,570 fans",
+        "The Longhorns clinched a spot in the SEC championship game against Georgia",
+        "Drake has name-checked Manziel in songs since 2014's \"Draft Day\""
+      ],
+      "perspectives": [],
+      "disputed": [
+        "Confirmed: Drake attended the game, as shown by Texas A&M's welcome post and reports",
+        "The earlier missed plan comes from Manziel's own account on his podcast"
+      ],
+      "why": "A sweet story of a long friendship finally getting its stadium moment.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Drake Makes It To Kyle Field After Johnny Manziel’s Earlier Plans Fell Through",
+          "url": "https://allhiphop.com/news/drake-makes-it-to-kyle-field-after-johnny-manziels-earlier-plans-fell-through/",
+          "published": "2026-11-29T03:00:52+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 12,
+    "right": 0
+  },
+  "stats": {
+    "articles": 165,
+    "stories_found": 144,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}

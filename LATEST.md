@@ -1,268 +1,297 @@
-# My Daily Brief: Midday edition
-_Saturday, November 28, 2026 · 2:08 PM EST · 295 articles from 39 outlets · summaries by Claude_
+# My Daily Brief: Evening edition
+_Saturday, November 28, 2026 · 10:19 PM EST · 329 articles from 39 outlets · summaries by Claude_
 
-> This edition leads with the EPA's first test results after the Army's detonation of a lead azide stockpile in Iowa, and with Taiwan's local elections, where the ruling DPP gained ground but lost the Taipei mayor's race. Also covered: a deadly explosion near a school in Afghanistan, the rescheduled 100th Macy's parade, a College Board data breach, protests at Meta's offices in India, and local and Korean news.
+> This edition is heavy on cybersecurity: the UK's Department for Work and Pensions confirmed an attack that took benefit portals offline, and the College Board said an AI-assisted breach hit its account and financial aid systems. Also covered: a deadly school blast in Afghanistan, Costa Rica barring UN rapporteur Francesca Albanese, a maritime tribunal ruling against Argentina over Falklands oil, an ACLU lawsuit over subpoenas aimed at online ICE critics, Taiwan's local elections, and protests at Meta's offices in India, plus Charlotte-area items.
 
 
-**Sources linked in this edition:** 9 left · 18 center · 5 right
+**Sources linked in this edition:** 10 left · 18 center · 9 right
 
 ---
 
-## 1. EPA's initial tests find no lead in Iowa drinking water after Army detonation
-· Covered by 7 outlets (L 4 · C 2 · R 1)
+## 1. UK pensions and benefits department confirms cyberattack after taking online services offline
+`AI & Cybersecurity` · Covered by 4 outlets (L 1 · C 1 · R 2)
 
-The EPA said Saturday that early lab results showed no rise in lead in water sources after the Army detonated about five tons of degraded lead azide at the Iowa Army Ammunition Plant in Middletown on Wednesday. No lead was found in 38 post-detonation samples from public water supplies, and air monitors detected none over 30 hours. Results for soil, dust, tap water and more air samples are still pending, out of more than 3,200 samples in total. Army officials called the operation a success. Residents and some officials, including Iowa Gov.-elect Rob Sand, have criticized how the plan was communicated, and environmental groups that sued to stop the blast say they will hold the government responsible for a full cleanup.
-
-**Key facts**
-- The EPA found no lead in 38 post-detonation water samples from public water supplies.
-- Air monitors detected no airborne lead for 30 consecutive hours after the blast.
-- 68 drums of lead azide were detonated; the Army said they risked exploding on their own as temperatures fell.
-- Residents within five miles were ordered to evacuate.
-- An appeals court allowed the detonation after environmental groups won a temporary stay.
-
-**How it's being framed**
-- **Left:** NPR, PBS and The Guardian reported the reassuring results but stressed lingering concerns: that no level of lead exposure is safe, criticism of the Army's transparency, and Gov.-elect Sand's call for an investigation. NPR featured a farmer awaiting independent testing. The Guardian noted experts saying it was too early to declare communities safe and reported environmental groups' claim that their lawsuit forced added safeguards. PBS quoted the Muscatine mayor calling the results a reassurance.
-- **Center:** WBTV and The Hill focused on the EPA data, including low lead levels found at four Illinois and Missouri sites before the blast. WBTV briefly mentioned residents' concerns and the legal fight.
-- **Right:** The Washington Examiner's short item reported the EPA finding and noted the statement came nearly three days after the detonations.
-
-**Disputed or unclear**
-- Soil, dust, tap water and further air results are still pending.
-- Some experts say it is too early to know whether communities are in the clear.
-- Why the stockpile was allowed to degrade to this point remains unanswered; Gov.-elect Sand has called for an investigation.
-
-**Why it matters:** Lead is a lasting toxin that is especially harmful to children, and the full results will show whether people across a wide region were exposed.
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/epa-releases-preliminary-results-lead-levels-water-supplies-following-iowa-detonation/) (center): EPA releases preliminary results on lead levels in water supplies following Iowa detonation
-- [NPR](https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing) (lean-left): EPA says initial tests show no toxic lead contamination in Iowa following detonation
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/energy-and-environment/4816843/no-elevation-lead-drinking-water-iowa-epa/) (lean-right): No elevation of lead detected in drinking water after detonations in Iowa, EPA says
-- [The Hill](https://thehill.com/policy/energy-environment/6245987-epa-finds-no-water-lead/) (center): No drinking water contamination detected after Iowa lead detonation: EPA
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa) (lean-left): EPA finds no elevated lead levels in drinking water following Iowa explosion
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa) (lean-left): EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa
-
-
-## 2. Taiwan's DPP gains in local elections as KMT holds Taipei
-`Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
-
-In Taiwan's local elections Saturday, the ruling Democratic Progressive Party won at least nine of 22 cities and counties, up from five in 2022, while the Kuomintang kept the capital. KMT incumbent Chiang Wan-an defeated the DPP's Puma Shen, an outspoken critic of Beijing whom China has sanctioned and labeled a separatist. With almost 90% of polling stations counted, Chiang had about 53.8% of the vote to Shen's 45.6%, and Shen conceded. The results are being read as an early signal ahead of the 2028 presidential election, though analysts caution that local races are an unreliable guide.
+The UK's Department for Work and Pensions (DWP) confirmed on Saturday that it had been hit by a cyberattack. The department said it detected an attempt to gain unauthorised access late Thursday and took public portals for state pensions, Universal Credit and disability benefits offline as a precaution. Officials said there was no evidence personal data had been compromised and that payments continued as normal. The DWP is working with the National Cyber Security Centre and the Government Cyber Coordination Centre, and some services were still down on Saturday. The origin of the attack has not been disclosed.
 
 **Key facts**
-- The DPP won at least nine of 22 localities, up from five in 2022.
-- Chiang Wan-an led Shen about 53.8% to 45.6% with 1,606 of 1,790 polling stations counted.
-- The KMT held New Taipei and is expected to hold Taoyuan; the DPP took back Taichung.
-- Taiwan's defense ministry reported about 33 Chinese warplane sorties toward the island around election day.
-- Voters also voted on a referendum to overturn a ban on nuclear power.
+- The DWP detected unauthorised access attempts late Thursday and confirmed an attack on Saturday.
+- Officials said there is no evidence personal data was compromised and that regular payments continued.
+- The DWP makes about 2.5 million payments a day.
+- Downing Street said there was no evidence other government departments were targeted.
+- Internal systems were restored Friday, but public-facing portals remained offline.
 
 **How it's being framed**
-- **Left:** PBS (AP) and Al Jazeera presented the outcome as a modest win for the DPP alongside a KMT hold in Taipei. They highlighted Beijing's pressure on Shen, Chinese military activity, and the nuclear referendum. Al Jazeera noted the KMT chair's meeting with Xi Jinping in April.
-- **Center:** DW and CNA framed the story as DPP gains offset by a Taipei loss. They emphasized Chiang's potential presidential prospects and Shen's surprise underdog campaign, and quoted analysts. One, a former KMT adviser, said polls underestimated conservative KMT voters.
+- **Left:** The Guardian focused on the impact on claimants: cancelled jobcentre appointments, worries about emergency payments, and a possible backlog of manual payments. It quoted Work and Pensions Secretary Pat McFadden and an affected graduate, noted the department's warnings about scams and its pledge that no one would be sanctioned during the outage, and mentioned recent government warnings about Russian sabotage.
+- **Center:** Deutsche Welle placed the attack in a list of UK cyber incidents, including the British Library, Marks & Spencer and Manchester Airports Group. It cited the National Cyber Security Centre's warning about AI-powered attacks on critical infrastructure and MI5 warnings about Russian sabotage, and noted the data watchdog is in contact with the DWP.
+- **Right:** Fox News highlighted McFadden's defence of taking systems offline and linked the incident to a broader wave of attacks and outages, including breaches at the US Air Force, FBI, CIA and Treasury. It noted that the FAA ground stop and the Microsoft outage do not appear to be cyberattacks. The Washington Examiner stressed that the attack's origin was unknown or undisclosed.
 
 **Disputed or unclear**
-- Final tallies were incomplete, and two counties were too close to call on Saturday night.
-- Outlets differ on when the DPP last won Taipei: 1994 according to AP, 1998 according to DW.
-- How much the results predict the 2028 presidential race is debated among analysts.
+- Who carried out the attack and how they tried to gain access is unknown.
+- When all online services will be restored is unclear.
+- The government says reported payment delays are unrelated to the attack; some claimants report problems with emergency payments and appointments.
 
-**Why it matters:** The results shape both parties' 2028 strategies, including how Taiwan approaches its relationship with China.
+**Why it matters:** Millions of pensioners and benefit claimants rely on these systems, and the attack adds to a run of disruptive cyber incidents in the UK.
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf) (center): Taiwan election: DPP gains ground but loses Taipei race
-- [PBS NewsHour](https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china) (lean-left): Taiwan's opposition keeps control of Taipei in local elections closely watched by China
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471) (center): KMT retains Taipei as ruling DPP makes gains in local elections
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race) (lean-left): Taiwan opposition party wins re-election in Taipei mayoral race
+- [Deutsche Welle](https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf) (center): UK pensions department confirms cyberattack
+- [The Guardian (World)](https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services) (lean-left): Department for Work and Pensions confirms cyber-attack on its systems
+- [Fox News](https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution) (right): British government confirms cyberattack on welfare department, systems pulled offline as precaution
+- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4816973/cyberattack-uk-pension-department-offline/) (lean-right): Cyberattack forces UK pension department offline for days
 
 
-## 3. Explosion near school in Afghanistan's Kunar province kills 10, injures 110
-· Covered by 5 outlets (L 1 · C 2 · R 2)
+## 2. Explosion near school in Afghanistan's Kunar province kills 10 and wounds 110
+· Covered by 8 outlets (L 3 · C 3 · R 2)
 
-An explosion near a primary and middle school in Asadabad, the capital of Kunar province, killed at least 10 people and injured 110 on Saturday morning, most of them children, according to Taliban officials. Officials said initial findings pointed to 'negligence and carelessness' at a nearby depot where mining companies stored explosives. An investigation is ongoing. The AP cited an official saying up to 15 wounded people remain in hospital.
+An explosion at a primary and middle school on the outskirts of Asadabad in eastern Afghanistan's Kunar province killed 10 people and wounded 110, most of them children, on Saturday morning. Afghan officials said initial findings point to negligence at a nearby depot storing explosives that belong to mining companies. An investigation is under way, and provincial officials warned the toll could rise. UNICEF said it was providing medical support to survivors.
 
 **Key facts**
-- The blast occurred around 10 a.m. local time on Saturday.
-- At least 10 people were killed and 110 injured, according to the Interior Ministry.
-- Officials say the explosives were stored for mining and for clearing rock along a highway.
+- The blast happened around 10 a.m. on Saturday in the Andar Ser area near Asadabad.
+- The Interior Ministry put the toll at 10 dead and 110 wounded, most of them children.
+- Officials blamed preliminary on 'negligence and carelessness' at a mining explosives depot.
+- Part of the school building collapsed.
 
 **How it's being framed**
-- **Left:** NPR relied on vivid eyewitness accounts and noted the poor safety standards common in Afghan mining.
-- **Center:** DW and the BBC presented official findings and scenes of injured children. DW noted this was the third blast near a school in a week, after two earlier ones attributed to unexploded ordnance.
-- **Right:** Fox News consistently identified officials as Taliban and wrote that spokesman Qani 'claimed' negligence was the cause. It linked to stories on Taliban restrictions on women and girls. The Washington Examiner ran the AP wire.
+- **Left:** The Guardian and NPR ran the AP account, emphasising eyewitness accounts of rescuers and parents, UNICEF's statement, and the poor safety standards common in Afghanistan's mining industry.
+- **Center:** The Korea Herald carried the same AP report. Deutsche Welle added that this was the third blast near an educational facility in a week, following deadly explosions near religious schools in Kapisa and Farah attributed to old unexploded ordnance. It also reported that the explosives were meant for mining and for clearing rocks along a highway.
+- **Right:** Fox News identified officials as Taliban spokespeople and used the word 'claimed' for the negligence explanation. Its story included links to coverage of Taliban restrictions on women and girls. The Washington Examiner ran a short version of the AP story.
 
 **Disputed or unclear**
-- The cause is based on preliminary findings, and the official investigation is ongoing.
-- Officials warned the death toll could rise.
+- The cause is preliminary, pending the official investigation.
+- The death toll could rise, according to provincial officials.
+- DW reported 10 students killed, while other outlets said 10 people.
 
-**Why it matters:** The disaster highlights lax safety standards in Afghanistan's mining industry and the ongoing danger to children near explosives.
+**Why it matters:** The blast highlights the risks of poorly regulated mining operations near civilians, especially children, in Afghanistan.
 
 **Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10952812) (center): Explosion at a school in eastern Afghanistan kills 10, wounds 110
+- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110) (lean-left): School explosion in eastern Afghanistan kills 10 and wounds 110
+- [Fox News (World)](https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital) (right): Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital
 - [Deutsche Welle](https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf) (center): Afghanistan: Several killed in blast near middle school
 - [NPR](https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan) (lean-left): An explosion at a school in eastern Afghanistan kills 10, wounds 110
-- [Fox News](https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital) (right): Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss) (center): Afghanistan explosion kills 10 students and injures more than 100, official says
 - [Washington Examiner](https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/) (lean-right): An explosion at a school in eastern Afghanistan kills 10, wounds 110
 
 
-## 4. Macy's 100th Thanksgiving parade held Saturday after first-ever postponement
-· Covered by 5 outlets (L 2 · C 2 · R 1)
+## 3. Costa Rica denies entry to UN rapporteur Albanese, who flies on to Mexico
+`Korea` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-Macy's 100th Thanksgiving Day Parade took place Saturday in New York, two days late, after a powerful storm forced the first postponement in its history. It featured the same balloons and floats, most of the original celebrities, and new additions LL Cool J and Gloria Gaynor. Several out-of-town marching bands raised large sums to extend their stays. The parade also paid tribute to Fiona, the Cincinnati Zoo hippo who died this month.
-
-**Key facts**
-- This was the parade's first postponement in 100 years.
-- Hawaii's all-state band said it raised more than $800,000 to stay in New York.
-- Fiona the hippo died Nov. 19 at age 9 after swallowing a hat.
-- More than 186,000 Americans were still without power Saturday morning.
-
-**How it's being framed**
-- **Left:** PBS and The Guardian focused on the bands' fundraising efforts and community support, and on the storm's wider impact.
-- **Center:** WBTV focused on the Fiona tribute and the history of the Blue Hippo balloon. The Hill gave a brief wrap-up.
-- **Right:** The Washington Examiner ran a viewing guide citing Macy's safety statement about the postponement.
-
-**Why it matters:** The postponement disrupted a national holiday tradition and imposed real costs on the visiting groups.
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/macys-thanksgiving-day-parade-pays-tribute-fiona-hippo-with-blue-hippo-balloon/) (center): Macy’s Thanksgiving Day Parade pays tribute to Fiona the hippo with Blue Hippo balloon
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns) (lean-left): Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns
-- [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4816841/watch-live-macy-100th-thanksgiving-day-parade-2026-nyc/) (lean-right): WATCH LIVE: Macy’s 100th Thanksgiving Day Parade 2026 in NYC
-- [The Hill](https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/) (center): Live updates: Postponed Macy’s parade ends; Democrats prepare for Congress takeover
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york) (lean-left): Storms clear for first ever postponed Macy’s Thanksgiving Day parade
-
-
-## 5. College Board confirms data breach affecting account and financial aid systems
-`AI & Cybersecurity` · Covered by 2 outlets (L 0 · C 1 · R 1)
-
-The College Board confirmed that attackers gained access to its account registration and CSS Profile financial aid systems after students reported unauthorized password changes on Thanksgiving. The organization said attackers used AI-powered tools to find a vulnerability in its professional account signup page, exposing basic information such as names and email addresses. A third-party vendor that stores financial aid data suffered a related breach, and investigators are still determining what was accessed. New registrations and CSS Profile access have been suspended, but the College Board says test scores and exam questions were not accessed.
+Costa Rican immigration officials stopped Francesca Albanese, the UN special rapporteur on the occupied Palestinian territories, at San José airport on Thursday. They cited an international alert over alleged ties to terrorism but did not say who issued it or offer evidence. She spent about two nights at the airport and accepted an honorary doctorate from the University of Costa Rica by video. Costa Rica's Constitutional Court halted her deportation and let her go to a hotel, but did not overturn the entry ban. She then flew to Mexico, where supporters welcomed her and she is due to speak at several events.
 
 **Key facts**
-- Password changes were first reported on Thanksgiving.
-- New account registrations and CSS Profile access are temporarily disabled.
-- The College Board says only a small portion of users were affected.
-- No group has claimed responsibility for the attack.
+- Albanese was stopped on Thursday and arrived in Mexico City on Saturday.
+- Costa Rica cited a terrorism-related 'alert' and national security grounds.
+- UN human rights chief Volker Türk said he was 'deeply concerned'.
+- The US sanctioned Albanese in 2025; she has asked for an investigation into whether the entry ban is linked to those sanctions.
+- Israel's UN envoy, Danny Danon, praised Costa Rica's decision.
 
 **How it's being framed**
-- **Center:** BleepingComputer reported the breach in technical detail, relying on the College Board's statements and accounts from parents.
-- **Right:** Fox News did not cover the College Board breach directly. It ran a general consumer guide on the risks that follow any data breach.
+- **Left:** The Guardian led with the UN human rights chief's criticism, described the hardships of the sanctions on Albanese, and noted the Costa Rican government's closeness to the Trump administration and Israel. It also included Danon's praise. Al Jazeera emphasised the supportive welcome in Mexico and Albanese's description of her treatment as 'disgusting'.
+- **Center:** The Korea Herald (AP) presented the episode as a test of Washington's reach in Latin America, quoted supporters, and noted the Trump administration's antisemitism accusations against her. It highlighted the clash between the court and the government, including former president Rodrigo Chaves calling the court's move a 'usurpation'. DW included Rubio's description of her work and background on the Gaza war.
 
 **Disputed or unclear**
-- It is unclear what data was taken in the vendor's breach.
-- The claim that AI tools were used is a preliminary assessment by the College Board.
-- The full number of affected users is not yet known.
+- Who issued the terrorism alert and what evidence supports it has not been disclosed.
+- Whether the ban is linked to US sanctions is unconfirmed.
+- The Constitutional Court is still reviewing the legal challenge.
 
-**Why it matters:** Millions of students and families use these systems, and financial aid data can be highly sensitive.
+**Why it matters:** The case shows how sanctions and politics around the Gaza war are affecting international travel and the work of UN-appointed experts.
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10952817) (center): UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport
+- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories) (lean-left): Costa Rica bars UN rapporteur on Palestinian territories from entering the country
+- [Deutsche Welle](https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf) (center): UN expert Albanese arrives in Mexico after Costa Rica denied entry
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga) (lean-left): UN rapporteur Albanese arrives in Mexico after Costa Rica saga
+
+
+## 4. Law of the Sea tribunal rejects Argentina's bid to pause Falklands oil project
+`Korea` · Covered by 4 outlets (L 1 · C 3 · R 0)
+
+The International Tribunal for the Law of the Sea in Hamburg voted 18-3 to reject Argentina's request for emergency measures to halt the Sea Lion oil project off the Falkland Islands. The project is led by Israel's Navitas and Britain's Rockhopper. The tribunal said it did not appear to have jurisdiction because the case depends on questions of sovereignty. The UK welcomed the decision and urged Argentina to end its economic pressure on the islands. President Javier Milei said the decision is 'not the final word', Argentina announced sanctions on five unnamed individuals, and an arbitration panel will hear the substance of the dispute.
+
+**Key facts**
+- The tribunal voted 18-3 to reject provisional measures.
+- The ruling is preliminary, and a full arbitration hearing could come next year.
+- Drilling is due to start in March, with oil extraction from 2028, according to the Guardian.
+- The oilfield holds an estimated 1.7 billion barrels, according to the BBC.
+- In a 2013 referendum, more than 99% of islanders voted to remain British.
+
+**How it's being framed**
+- **Left:** The Guardian called the ruling a significant blow to Milei. It emphasised the project's potential to double the islands' GDP and quoted UK officials and Argentina's argument that oil revenue would fund the UK military presence.
+- **Center:** The BBC, DW and the Korea Herald gave both sides. They included Argentina's view that the UK's reading of the ruling is biased and that it never asked the court to rule on sovereignty, along with Chatham House analysis that the claim fell 'spectacularly' at the first hurdle. DW stressed that the ruling is preliminary and the arbitration panel could still rule in Argentina's favour.
+
+**Disputed or unclear**
+- The UK and Argentina disagree on what the ruling implies about the sovereignty dispute.
+- The final outcome of the arbitration is still to come.
+- The identities of the people Argentina says it will sanction are unknown.
+- Outlets give different distances to the oilfield (about 209–220 km) and different spellings of the project's name.
+
+**Why it matters:** The ruling affects a project that could transform the islands' economy and adds to a long-running sovereignty dispute between Britain and Argentina.
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10952815) (center): Court rejects Argentine bid to halt Falklands oil project
+- [The Guardian (World)](https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal) (lean-left): Argentina fails to block oil drilling off Falkland Islands
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss) (center): Argentina's bid to stop Falklands oil drilling rejected
+- [Deutsche Welle](https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf) (center): Argentina loses bid to stop Falklands oil project, vows to continue
+
+
+## 5. College Board confirms breach of account and financial aid systems, citing AI tools
+`AI & Cybersecurity` · Covered by 4 outlets (L 0 · C 1 · R 3) · ⚠️ Mostly covered by right-leaning outlets
+
+The College Board, which runs the SAT and AP exams, said attackers gained access to the systems used to create accounts and submit CSS Profile financial aid applications. The intrusion came to light after students reported unexpected password changes on Thanksgiving. The organisation said its preliminary assessment is that 'sophisticated AI tools' were used, and that names and email addresses for a 'small subset' of users were exposed. It has paused new registrations and access to the CSS Profile, notified the FBI, and is investigating a separate, possibly linked breach at a vendor that stores financial aid data.
+
+**Key facts**
+- Unauthorised password resets were reported on Thanksgiving.
+- Test scores and exam content were not accessed, the College Board said.
+- New account creation and CSS Profile access are temporarily disabled.
+- The FBI has been notified.
+- No group has claimed responsibility.
+
+**How it's being framed**
+- **Center:** BleepingComputer gave technical detail: AI was used to find a flaw in the signup page for professional accounts, a third-party vendor suffered a related breach, and no attacker has made contact.
+- **Right:** Fox News and the Daily Caller tied the breach to a wave of attacks on federal agencies including the Air Force, FBI, CIA and Treasury. They emphasised the timing during college application season and the sensitivity of family financial data. The Washington Examiner gave a brief factual account.
+
+**Disputed or unclear**
+- How many users were affected is unknown.
+- What data was taken from the vendor's breach is still under investigation.
+- The role of AI tools is described as a preliminary assessment.
+
+**Why it matters:** Students and families applying for college aid may have had personal or financial information exposed during a critical stretch of the application season.
 
 **Read it yourself:**
 - [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/) (center): College Board confirms data breach after unauthorized password changes
-- [Fox News](https://www.foxnews.com/tech/data-breach-beginning-what-criminals-may-do-next) (right): A data breach is only the beginning. Here's what criminals may do next
+- [The Daily Caller](https://dailycaller.com/2026/11/28/college-board-ccyberattack-college-financial-aid-application-affected) (right): College Board Reports Cyberattack As Millions Of Users Plan For Educational Future
+- [Fox News](https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service) (right): College Board hacked as cyberattack exposes user data, disrupts financial aid service
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/) (lean-right): College Board investigates AI cyberattack gaining access to student information
 
 
-## 6. Indian police use water cannon on opposition protesters outside Meta office
-`Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 6. ACLU sues to block grand jury subpoenas seeking identities of online ICE critics
+`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
 
-Police in Haryana used water cannon on Saturday to disperse youth activists from the opposition Congress party outside Meta's office in Gurugram. Protesters accuse Meta of censoring opposition voices in the interests of Prime Minister Narendra Modi's BJP. Meta says it restricts content in line with local laws and, according to people familiar with the matter, told Congress privately that it is neutral. Congress has sued Meta and the government over new content-removal rules.
+The ACLU filed a class action in federal court in Washington on behalf of four anonymous social media users. It seeks to block what it calls a bad-faith investigation, dubbed 'Investigation 18', that uses grand jury subpoenas to identify critics of ICE. The ACLU says at least 35 subpoenas have gone to platforms such as Meta, Bluesky and X, and argues the investigation violates First Amendment rights. Chief Judge James Boasberg unsealed the case. The government must respond by December 14, and a hearing is set for January 6. DHS and US Attorney Jeanine Pirro's office did not immediately comment.
 
 **Key facts**
-- A few protesters were detained and later released, according to a Reuters witness.
-- Congress's youth wing says 'thousands' of accounts remain restricted.
-- India is Meta's largest market by users.
+- Defendants are Attorney General Todd Blanche, DHS Secretary Markwayne Mullin and US Attorney Jeanine Pirro.
+- At least 35 grand jury subpoenas were issued, according to the ACLU.
+- The government's response is due December 14; a hearing is set for January 6.
+- The plaintiffs' posts include 'Burn ICE to the ground' and 'I want to kill ICE'.
 
 **How it's being framed**
-- **Left:** The Verge emphasized the escalating police response and the censorship accusations. It noted a reported breach of Meta's Delhi offices last week and that Meta did not comment.
-- **Center:** CNA (Reuters) gave Meta's position and the legal challenge more room, and noted state elections next year.
+- **Left:** PBS and Al Jazeera (both AP) foregrounded the ACLU's claims of retaliation against dissenters, a shift to more secretive grand jury subpoenas, and a possible 'database of dissenters'. They quoted ACLU lawyer Laura Moraff at length.
+- **Center:** The Hill briefly reported the lawsuit as an effort to stop investigations into anonymous critics.
+- **Right:** Fox News led with the most violent-sounding posts, such as 'I want to kill ICE' and a call to 'put down' an agent. It noted that true threats are not protected speech and that prosecutors need no probable cause to issue a grand jury subpoena, while also including the ACLU's arguments.
 
 **Disputed or unclear**
-- Whether Meta is censoring opposition voices is disputed; Meta says it complies with local laws and remains neutral.
+- The scope and purpose of Investigation 18 are not public.
+- Whether the posts amount to protected speech or true threats is contested.
+- The government has not yet responded.
 
-**Why it matters:** The dispute tests how platform moderation affects political speech in the world's largest democracy ahead of elections.
+**Why it matters:** The case could shape how far the government can go in unmasking anonymous online critics.
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/) (center): ACLU sues Trump administration over investigations into online ICE critics
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech) (lean-left): US civil rights group challenges ICE subpoenas as attack on speech
+- [Fox News](https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice) (right): Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media) (lean-left): ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media
+
+
+## 7. Small Business Saturday draws shoppers as SBA points to positive retail data
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 2 · R 1)
+
+Small Business Saturday, held November 28, encouraged holiday shoppers to buy from local merchants, with markets across the Charlotte area and elsewhere. SBA officials described a challenging year for small businesses amid tariffs and affordability concerns but pointed to encouraging signs, including 13 straight months of retail growth and record numbers of new business applications. SBA Administrator Kelly Loeffler urged Americans to 'shop small'.
+
+**Key facts**
+- There are 36 million small businesses in the US.
+- Small Business Saturday spending last year was an estimated $18 billion, according to the SBA.
+- A record 5.2 million new business applications were filed through October.
+- The SBA cited estimates that 60 to 68 cents of each dollar spent stays local.
+
+**How it's being framed**
+- **Center:** WBTV acknowledged the pressure from tariffs and affordability, alongside the SBA's upbeat data. Queen City News highlighted local Charlotte events.
+- **Right:** Fox Business emphasised record consumer intent to shop small and quoted Loeffler, without discussing economic headwinds.
+
+**Disputed or unclear**
+- The SBA figures differ between articles on how much of each dollar stays local (60 versus 68 cents).
+
+**Why it matters:** Holiday spending is a key indicator of how small businesses will fare in 2027.
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/) (center): Small Business Saturday sends holiday shoppers to local vendors
+- [Fox Business](https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center) (lean-right): Small Business Saturday puts local American businesses front and center
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/one-day-big-difference-small-business-saturday-is-here/) (center): One Day, big difference: Small Business Saturday is here
+
+
+## 8. Charlotte FC beats Chicago 2-1 to reach its first Eastern Conference semifinal
+`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+
+Charlotte FC beat the Chicago Fire 2-1 on Saturday to win their playoff series 2-0 and reach the MLS Eastern Conference semifinals for the first time in club history. Allan Saint-Maximin scored early, Chicago equalised in the 54th minute, and Idan Toklomati won it in stoppage time. Charlotte will face Nashville or Cincinnati.
+
+**Key facts**
+- Charlotte won 2-1 and took the series 2-0.
+- Toklomati's winner came at 90+5 minutes.
+- A reported 35,046 fans attended, the largest crowd of these playoffs so far.
+- The semifinal date and venue are to be determined.
+
+**How it's being framed**
+- **Center:** All four local outlets celebrated the historic win. WBTV offered the most detail, including records for late playoff goals.
+
+**Why it matters:** This is the furthest Charlotte FC has gone in the playoffs.
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/) (center): Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/) (center): Charlotte FC advances to first conference semifinal
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-advances-to-eastern-conference-semifinals-after-2-1-victory-over-chicago-fire/) (center): Charlotte FC advances to Eastern Conference Semifinals after second 2-1 victory over Chicago Fire
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd) (center): Charlotte FC tops Chicago, advances to first conference semifinal
+
+
+## 9. Taiwan's KMT holds Taipei mayoralty as ruling DPP gains elsewhere in local elections
+`Asia Business & Politics` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+In Taiwan's local elections, Kuomintang incumbent Chiang Wan-an won about 54% of the vote in Taipei, defeating the Democratic Progressive Party's Puma Shen, whom Beijing has sanctioned. The DPP won nine of 22 cities and counties, up from five in 2022, including areas seen as KMT strongholds such as Taichung. The KMT retained 10, including New Taipei. The results are seen as a gauge of party support ahead of the 2028 presidential election. BBC Verify found the DPP was targeted by AI deepfakes during the campaign, and China's Taiwan Affairs Office said reunification remains inevitable.
+
+**Key facts**
+- Chiang won about 53.8% to Shen's 45.6%, with roughly 90% of polling stations counted.
+- Chiang won more than 67% of the vote four years ago.
+- The DPP has not won Taipei since 1994.
+- Voters also decided a referendum on overturning a ban on nuclear power.
+
+**How it's being framed**
+- **Left:** PBS (AP) presented the results as a modest DPP victory, citing an analyst who said they would unify the party behind President Lai. It noted Chinese pressure, including about 33 warplane sorties, and the nuclear referendum.
+- **Center:** The BBC emphasised Chiang's reduced majority, the KMT's losses in its strongholds, AI deepfakes targeting the DPP, and an analyst's view that Beijing 'dodged their worst nightmare'.
+
+**Disputed or unclear**
+- Two counties were too close to call on Saturday night.
+- The result of the nuclear referendum was not reported.
+- Taiwan accuses Beijing of trying to sow distrust in its elections; Beijing rejects this.
+
+**Why it matters:** The results offer an early read on party strength ahead of Taiwan's 2028 presidential election, amid ongoing pressure from China.
+
+**Read it yourself:**
+- [BBC News (Asia)](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss) (center): Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
+- [PBS NewsHour](https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china) (lean-left): Taiwan's opposition keeps control of Taipei in local elections closely watched by China
+
+
+## 10. Indian police use water cannon on opposition protesters outside Meta office
+`Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+Police in Haryana used water cannon to disperse Congress party youth activists protesting outside Meta's office in Gurugram on Saturday. The protesters accuse Meta of censoring opposition voices in the interests of Prime Minister Narendra Modi's BJP. Meta says it restricts content in line with local law and has reportedly told Congress privately that it remains neutral. The Congress youth wing has sued Meta and the government over rules that expanded content takedowns.
+
+**Key facts**
+- The protest took place in Gurugram on November 28.
+- A few people were detained and later released, according to a Reuters witness.
+- Congress says 'thousands' of its accounts remain restricted.
+- Congress says the restrictions disadvantage it ahead of state elections next year.
+
+**How it's being framed**
+- **Left:** The Verge emphasised the escalating police response, the accusations that Meta bowed to the BJP, and a court filing calling the takedown rules an instrument for suppressing lawful political speech. It noted Meta did not respond to a request for comment.
+- **Center:** CNA (Reuters) described the protests as one of Meta's biggest challenges in its largest market, and included Meta's position and its private assurances of neutrality.
+
+**Disputed or unclear**
+- Whether Meta is acting under government pressure or simply complying with the law is disputed.
+- An alleged breach of Meta's Delhi offices by protesters last week was reported but not confirmed.
+
+**Why it matters:** The dispute raises questions about platform neutrality and free expression in India ahead of state elections.
 
 **Read it yourself:**
 - [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406) (center): Indian police disperse protest outside Meta offices with water cannon
 - [The Verge](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices) (lean-left): Police reportedly turn water cannons on protesters outside Meta offices in India
-
-
-## 7. Dog attacks in west Charlotte leave one dead and one seriously injured
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-Charlotte-Mecklenburg police are investigating a death after dog attacks Saturday morning in west Charlotte. One victim on South Cloudman Street was hospitalized with life-threatening injuries, and another found on Morgan Street was pronounced dead. Police said they captured two pit bulls believed to be involved shortly after 1:30 p.m.
-
-**Key facts**
-- The first call came just before 8 a.m. on Saturday.
-- A second victim was found dead around 9:30 a.m.
-- Both dogs were captured after 1:30 p.m.
-
-**How it's being framed**
-- **Center:** WBTV's earlier report described only the search for the dogs. WSOC's later report confirmed the attacks and the death.
-
-**Disputed or unclear**
-- This is a developing story, and the victims' identities have not been released.
-
-**Why it matters:** It is a fatal public safety incident in a Charlotte neighborhood.
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/police-searching-2-aggressive-dogs-west-charlotte/) (center): Police searching for 2 ‘aggressive’ dogs in west Charlotte
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/aggressive-dogs-spark-search-west-charlotte/FD5ZVEQQ7RA2PD2IW74OXBKH4M/) (center): One hurt, one dead after dog attack in west Charlotte
-
-
-## 8. North Carolina gas tax suspension set to end Monday
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-North Carolina's suspension of its 41-cent-per-gallon gas tax, signed by Gov. Josh Stein and in effect since Oct. 10, ends Nov. 30. Unless it is extended, the state average price could rise to about $3.31 a gallon. Queen City News reported that a lawmaker is considering an extension through the holidays.
-
-**Key facts**
-- The tax is 41 cents per gallon.
-- The suspension ends Nov. 30.
-
-**How it's being framed**
-- **Center:** Local outlets focused on the impact on drivers and businesses and on the possibility of an extension.
-
-**Disputed or unclear**
-- It is unclear whether lawmakers will extend the suspension.
-
-**Why it matters:** Fuel costs for North Carolina drivers could jump within days.
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/nc-gas-prices-rise-tax-suspension-set-end/T3NKX5NENBC5PJTHZQ2HOZ2R34/) (center): NC gas prices to rise as tax suspension set to end
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-break-set-to-expire-lawmaker-considers-extending-it-through-the-holidays/) (center): NC gas tax break set to expire; lawmaker considers extending it through the holidays
-
-
-## 9. South Korea's Lee breaks ground on GS Group AI data center
-`AI & Cybersecurity` `Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-President Lee Jae Myung attended the groundbreaking for GS Group's 2.4-gigawatt AI data center campus in Donghae, Gangwon province, pledging to mobilize government resources to lead the AI race. The project, one of three government megaprojects, is estimated at up to 120 trillion won (about $89.79 billion). Its first phase is targeted for 2029.
-
-**Key facts**
-- The campus will have 2.4 GW of capacity, built in two 1.2 GW phases.
-- The project is valued at up to 120 trillion won.
-- Lee called the global AI race 'a silent war at the national level.'
-
-**How it's being framed**
-- **Center:** Yonhap and The Korea Herald ran near-identical reports based on the presidential office's account.
-
-**Why it matters:** It is a major bet on AI infrastructure in Asia.
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261128001552315) (center): (2nd LD) Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon
-- [The Korea Herald](https://www.koreaherald.com/article/10952453) (center): Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon
-
-
-## 10. Seoul monitoring speculation about possible Kim Jong-un visit to China
-`Korea` `Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-South Korea's National Intelligence Service said it is monitoring developments amid reports that North Korean leader Kim Jong-un may soon visit China. The speculation stems from Xi Jinping's briefing to President Lee at a summit last week, but Seoul's presidential office denied that Xi mentioned such a visit. Observers suggest early December, before Xi meets Trump at the G20 in Miami on Dec. 14-15.
-
-**Key facts**
-- Kim made a one-day visit to Dandong last month.
-- Seoul's presidential office said there was 'no mention to the effect reported by the media.'
-- The G20 summit in Miami is set for Dec. 14-15.
-
-**How it's being framed**
-- **Center:** Yonhap and The Korea Herald presented official statements and anonymous sourcing in largely identical text.
-
-**Disputed or unclear**
-- It is unclear whether a visit is planned at all; reports of heightened readiness in Dandong are unconfirmed, and sources say no unusual activity has been seen.
-
-**Why it matters:** A visit could signal coordination between Beijing and Pyongyang ahead of possible US-North Korea talks.
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261128000751315) (center): (LEAD) Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit
-- [The Korea Herald](https://www.koreaherald.com/article/10952401) (center): Spy agency says monitoring developments amid speculation over NK leader's possible China visit
 
 
 ---
@@ -271,4 +300,4 @@ South Korea's National Intelligence Service said it is monitoring developments a
 
 ### What is happening with AI regulation in the US and EU?
 
-None of today's articles address AI regulation in the US or EU.
+None of this edition's articles address AI regulation in the US or EU, though two stories describe cyberattacks attributed to AI tools.

@@ -1,154 +1,151 @@
-# The Lighter Brief: Midday edition
-_Saturday, November 28, 2026 · 2:09 PM EST · 163 articles from 23 outlets · summaries by Claude_
+# The Lighter Brief: Evening edition
+_Saturday, November 28, 2026 · 10:20 PM EST · 165 articles from 23 outlets · summaries by Claude_
 
-> A fairly gentle Saturday edition: Southern California got a good shake but no reported injuries, the Soul Train Awards made a happy comeback, and North Carolina drivers may want to top off their tanks before Monday. There's also some civic news from Jamaica and a couple of curious science nuggets about colds, asthma and how our brains spot patterns.
+> This edition is full of cheering crowds. Charlotte FC made club history, Jamaica's Reggae Girlz had a whirlwind 24 hours of qualifying, and the 100th Macy's Parade finally marched after a weather delay, with donors stepping up to keep student bands in town. There's also some small-business optimism, a couple of thoughtful policy updates from Jamaica, and a bit of science to chew on.
 
 
 
 ---
 
-## 1. Moderate earthquake rattles the Los Angeles area, no injuries reported
-`Hip Hop & Celebrity` · Covered by 2 outlets
+## 1. Charlotte FC makes history with a last-gasp playoff win
+`Charlotte` · Covered by 4 outlets
 
-An earthquake struck offshore near Manhattan Beach on Saturday morning, and people felt it across much of the LA area. There were no immediate reports of injuries or major damage. The fire department sent crews from all 106 neighborhood stations to check things over. A few small aftershocks followed within about half an hour.
-
-**Key facts**
-- Struck around 9:30 a.m. local time, a few miles off Manhattan Beach
-- USGS ShakeAlert early warning system was activated
-- At least three aftershocks, measuring 2.5 to 3.5
-- Smaller quakes hit the same area on November 20 and 22
-
-**Good to know**
-- Newsweek reported magnitude 5.0 citing USGS, while AllHipHop cited a preliminary 4.7 from the San Francisco Chronicle
-- The fault responsible was not yet identified in early reports
-- Experts note small clusters of quakes don't necessarily mean a bigger one is coming
-
-**Worth knowing:** Officials say to be ready for aftershocks: Drop, Cover, and Hold On, away from windows.
-
-**Read it yourself:**
-- [Newsweek](https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940): Strong Earthquake Strikes Off Los Angeles Coast
-- [AllHipHop](https://allhiphop.com/rumors/los-angeles-earthquake-rattled-buildings-near-manhattan-beach/): Los Angeles Earthquake Rattled Buildings Near Manhattan Beach
-
-
-## 2. The Soul Train Awards are back, with Tyla, Chaka Khan and a big cypher
-`Hip Hop & Celebrity` · Covered by 2 outlets
-
-After a two-year break, the Soul Train Awards returned to BET and CBS on Friday, hosted by Anthony Anderson. Tyla's 'Chanel' won R&B/soul song of the year, and Kirk Franklin got the crowd on its feet to open the show. One sweet moment: rising singer Elmiene dedicated his New Soul honor, 'and the next 15 awards of mine,' to his hero D'Angelo, whose songs got him started.
+Charlotte FC beat the Chicago Fire 2-1 on Saturday to sweep their opening-round series 2-0 and reach the MLS Eastern Conference semifinals for the first time in club history. Idan Toklomati scored the winner deep in stoppage time after a slick heel-flick setup from Pep Biel. Fans are buzzing because it's the team's second straight dramatic late winner.
 
 **Key facts**
-- Pre-taped November 5 at Chicago's Harris Theater, aired November 27
-- PARTYNEXTDOOR won Spotify's RNB X international artist award
-- Erykah Badu led a Soul Cypher with Rapsody, CeeLo Green, Dave Hollister and Avery Wilson
-- Elmiene went viral in 2021 singing a D'Angelo song outside his student house, and Missy Elliott and Questlove shared it
+- Final score 2-1, with Toklomati scoring in the 90+5 minute
+- Allan Saint-Maximin opened the scoring in the 8th minute
+- A reported 35,046 fans attended, the biggest crowd of this year's MLS playoffs so far
+- Next opponent will be either Nashville SC or FC Cincinnati; date and time to be determined
 
-**Worth knowing:** It was a feel-good celebration of soul music's history, including tributes to Soul Train creator Don Cornelius, and its future.
-
-**Read it yourself:**
-- [Billboard](https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/): Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards
-- [AllHipHop](https://allhiphop.com/news/elmiene-dedicates-his-soul-train-award-his-next-15-to-dangelo/): Elmiene Dedicates His Soul Train Award & His Next 15 To D’Angelo
-
-
-## 3. North Carolina gas prices set to jump as tax break ends Monday
-`Charlotte` `US Headlines` · Covered by 2 outlets
-
-North Carolina's temporary suspension of its 41-cent-per-gallon gas tax runs out on Monday, November 30. Unless lawmakers extend it, prices are expected to rise by that amount. At least one lawmaker is considering extending the break through the holidays.
-
-**Key facts**
-- The suspension began October 10 after Gov. Josh Stein signed it into law
-- Prices would rise about 41 cents per gallon
-- The state average would be around $3.31 a gallon if it isn't extended
-
-**Good to know**
-- It's not yet clear whether lawmakers will extend the suspension
-
-**Worth knowing:** If you drive in NC, filling up before Monday could save you some money.
+**Worth knowing:** It's a first-ever milestone for a young club and a big moment for Charlotte sports fans.
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/nc-gas-prices-rise-tax-suspension-set-end/T3NKX5NENBC5PJTHZQ2HOZ2R34/): NC gas prices to rise as tax suspension set to end
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-break-set-to-expire-lawmaker-considers-extending-it-through-the-holidays/): NC gas tax break set to expire; lawmaker considers extending it through the holidays
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/): Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/): Charlotte FC advances to first conference semifinal
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-advances-to-eastern-conference-semifinals-after-2-1-victory-over-chicago-fire/): Charlotte FC advances to Eastern Conference Semifinals after second 2-1 victory over Chicago Fire
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd): Charlotte FC tops Chicago, advances to first conference semifinal
 
 
-## 4. Eight countries urge Palestinian elections in early 2027
+## 2. Reggae Girlz book their trip to the Pan American Games
 `Jamaica` · Covered by 1 outlet
 
-France, the UK, Canada, Australia, Belgium, Luxembourg, Norway and Poland issued a joint statement calling for Palestinian legislative elections in the first three months of 2027. President Mahmoud Abbas recently postponed the vote, originally set for November 28, to September 2027. His office blamed Israeli measures and conditions on the ground. Israel rejected any responsibility for the delay.
+Jamaica's women's football team qualified for the 2027 Pan American Games in Lima, Peru, after finishing as the top Caribbean team at the Concacaf W Championship. That caps a huge 24 hours: the day before, they also locked in a third straight Women's World Cup and their first-ever Olympic Games.
 
 **Key facts**
-- These would be the first Palestinian legislative elections since 2006
-- The countries tied continued support for the Palestinian Authority to reform and democratic renewal
-- A presidential election had been expected in early 2027
+- Pan American Games run July 23 to August 8, 2027, in Lima, Peru
+- Jamaica beat Costa Rica 3-0 to qualify for the World Cup in Brazil
+- It will be the team's first-ever Olympic Games
+- Jamaica plays the USA in the W Championship semifinals on Tuesday in Texas
 
-**Worth knowing:** It shows international pressure building for Palestinians to get a chance to vote after 20 years.
+**Worth knowing:** It's a breakout stretch for Jamaican women's football, and 2027 is shaping up to be a very busy, very exciting year for the team.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/france-uk-six-countries-call-palestinian-elections-early-2027/): France, UK and six other countries call for Palestinian elections in early 2027
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/reggae-girlz-add-pan-american-games-2027-schedule/): Reggae Girlz add Pan American Games to 2027 schedule
 
 
-## 5. Jamaica's churches back a new national anti-corruption plan
+## 3. The 100th Macy's Parade marches on, with a little help from strangers
+`US Headlines` · Covered by 2 outlets
+
+For the first time ever, the Macy's Thanksgiving Day Parade was postponed for weather, moving from Thursday to Saturday because of forecast gale-force winds. It went ahead smoothly with big crowds, returning classic balloons like Felix the Cat and Underdog, and performers including LL Cool J and Queen Latifah. The delay left student marching bands needing money for extra nights in New York, and donors gave more than a million dollars within about 48 hours.
+
+**Key facts**
+- 2026 marked the 100th parade; it began in 1924 but was cancelled 1942–1944
+- The University of Illinois band needed $175,000 and received over $350,000
+- Seven bands, including Alabama's Million Dollar Band, had to withdraw
+- Alaska and Hawaiian Airlines added a Saturday flight to help get the Hawaii All-State band home
+
+**Worth knowing:** Lots of everyday people chipped in, about $65 on average for the Hawaii band, so hundreds of students still got to march in a historic parade.
+
+**Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss): Macy's Thanksgiving Day Parade returns for 100th year after historic postponement
+- [NPR](https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york): After historic Macy's Parade postponement, marching bands fundraise to stay in New York
+
+
+## 4. Small Business Saturday: some quiet good news for shop owners
+`US Headlines` `Charlotte` · Covered by 2 outlets
+
+Small Business Saturday wrapped up the busiest shopping weekend of the year. A Small Business Administration official said that after a tough year of tariffs and tight budgets, there are encouraging signs. Many owners hope the weekend sets a positive tone heading into 2027, and Charlotte-area markets were out in force too.
+
+**Key facts**
+- About 36 million small firms make up nearly 99.9% of U.S. businesses
+- The SBA says retail has grown for 13 straight months
+- A record 5.2 million new business applications were filed through October
+- Two out of three new jobs come from small businesses, per the SBA
+
+**Worth knowing:** Small businesses employ almost 45% of U.S. workers, so a decent holiday season for them matters for a lot of households.
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/): Small Business Saturday sends holiday shoppers to local vendors
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/one-day-big-difference-small-business-saturday-is-here/): One Day, big difference: Small Business Saturday is here
+
+
+## 5. Jamaica weighs minimum fish sizes to keep fisheries healthy
 `Jamaica` · Covered by 1 outlet
 
-The Jamaica Council of Churches has endorsed the Integrity Commission's effort to build a National Anti-Corruption Strategy and praised it for inviting public input. The council wants strong, independent, well-funded watchdog institutions and more transparency in public contracts and spending. It said no party or institution should be exempt from scrutiny.
+Agriculture and Fisheries Minister Floyd Green told Parliament the government is actively considering minimum sizes for commercially caught fish, so fish can mature and reproduce before being harvested. He said the policy would be based on science and stock assessments, and fishers will be consulted over the coming months. The update came as part of the sector's recovery after Hurricane Melissa in 2025.
 
 **Key facts**
-- The statement was signed by JCC president Rt Revd Garth Minott, Suffragan Bishop of Kingston
-- The Integrity Commission is inviting citizens and groups to contribute
-- Priorities named: independent accountability bodies and transparent procurement
+- Green spoke in the House of Representatives on November 24
+- The policy is still under consideration, not yet in place
+- Fishers and industry stakeholders will be consulted over the coming months
 
-**Worth knowing:** Jamaicans have a chance to help shape how the country tackles corruption.
+**Worth knowing:** It aims to protect fish stocks for the long term while bringing fishers into the conversation early.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/council-churches-welcomes-development-integrity-commissions-national-anti-corruption-strategy/): Council of Churches welcomes development of Integrity Commission’s National Anti-Corruption Strategy
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/green-touts-minimum-fish-size-policy-ensure-sustainability-fisheries-sector/): Green touts minimum fish size policy to ensure sustainability of fisheries sector
 
 
-## 6. Coast Guard stops suspected smuggling boat off Florida
+## 6. Jamaica's courts move a step closer to going paperless
 `Jamaica` · Covered by 1 outlet
 
-The US Coast Guard and Customs and Border Protection intercepted a 25-foot boat off Boca Raton carrying four Dominican Republic nationals and two US citizens. Five people were handed to Homeland Security Investigations, and one migrant was transferred to The Bahamas.
+Jamaica's Justice Ministry has moved into the design phase of a new electronic case management system, built with help from Rwanda's government and funded by Jamaica. The goal is to make filing, tracking and managing court cases digital and to let justice agencies share information more easily.
 
 **Key facts**
-- The boat was intercepted off Boca Raton, Florida
-- Six people were aboard: four Dominican nationals and two US citizens
-- One person was transferred to The Bahamas
+- Design and implementation are estimated at US$3.6 million (J$578 million), about 80% of total cost
+- It will connect courts, prosecutors, police, corrections and others
+- Justice Minister Delroy Chuck: "Paper will soon be a thing of the past"
 
-**Worth knowing:** The Coast Guard says these trips are very dangerous and that it keeps patrolling to protect lives at sea.
+**Worth knowing:** A digital system could make the courts faster and easier to use for everyday people.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/us-coast-guard-intercepts-suspected-migrant-smuggling-vessel-off-florida/): US Coast Guard intercepts suspected migrant smuggling vessel off Florida
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/justice-ministry-closer-implementing-electronic-case-management-system/): Justice Ministry closer to implementing electronic case management system
 
 
-## 7. Jamaica's Senate president declines former PMs' offer to mediate
-`Jamaica` `US Headlines` · Covered by 1 outlet
+## 7. Grammy-winning rapper and doctor joins Puerto Rico cost-of-living march
+`Hip Hop & Celebrity` · Covered by 1 outlet
 
-Two former prime ministers, Bruce Golding and PJ Patterson, offered to help restore civility in Parliament after a heated November 3 House sitting. Senate President Tom Tavares-Finson said he doesn't need to hear from them and put the responsibility on Opposition Leader Mark Golding. Opposition Senator Lambert Brown had urged colleagues to accept the offer. The exchange happened during a debate on suspending fiscal rules, a move that has support from both parties.
+PJ Sin Suela, a rapper and physician who just won his first Latin Grammy, joined thousands of demonstrators in San Juan on Black Friday for a "Day of National Outrage." Marchers called on Gov. Jenniffer González to address high electricity bills, rents and teachers' pay and pensions. The protest followed a Puerto Rico Supreme Court ruling that the government's contract extension with Luma Energy was invalid, a decision the governor praised.
 
 **Key facts**
-- The fiscal rules would be suspended until March 31, 2028, to aid recovery from Hurricane Melissa
-- The November 3 sitting erupted in a dispute between MPs Mikael Phillips and Desmond McKenzie
-- Phillips apologised for an expletive and was referred to the Privileges Committee
+- The march took place November 27, with more than 30 organizations taking part
+- Some household power bills recently rose from $229 to $271 a month, per the AP
+- PJ Sin Suela won a Latin Grammy for co-writing Jorge Drexler's "Ante la duda, baila"
 
-**Worth knowing:** Both sides agree on giving the economy breathing room, even while they argue about manners.
+**Worth knowing:** It shows how housing and energy costs are weighing on people in Puerto Rico, and how artists are adding their voices.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/28/no-need-hear-former-pms-says-senate-president/): No need to hear from former PMs, says Senate president
+- [AllHipHop](https://allhiphop.com/news/grammy-winning-rapper-pj-sin-suela-joins-puerto-ricos-black-friday-day-of-outrage/): Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage
 
 
-## 8. Why a cold can set off asthma: one protein may be the culprit
-`Health & Medicine` · Covered by 1 outlet
+## 8. Drake finally makes it to a Texas A&M game with Johnny Manziel
+`Hip Hop & Celebrity` · Covered by 1 outlet
 
-Researchers looked at G-CSF, a protein that rises during cold-triggered asthma flare-ups and controls a type of infection-fighting white blood cell. The study explored whether this one protein drives severe lung inflammation and whether blocking it could become a new treatment.
+Drake joined his longtime friend, former Aggies quarterback Johnny Manziel, at Kyle Field to watch Texas A&M play Texas on November 27. That came nearly a year after an earlier plan fell through when Manziel got sick. Their friendship goes back to 2013, when Manziel says he spent every dollar he had to fly to Toronto to meet Drake.
 
 **Key facts**
-- Rhinovirus, a common cold virus, is a frequent asthma trigger
-- G-CSF regulates neutrophils, a type of white blood cell
+- Texas won 16-6 in front of 109,570 fans
+- The Longhorns clinched a spot in the SEC championship game against Georgia
+- Drake has name-checked Manziel in songs since 2014's "Draft Day"
 
 **Good to know**
-- This is research-stage work; the article doesn't say whether it was done in animals, cells or people
-- Blocking G-CSF is a possible treatment idea, not an approved therapy
+- Confirmed: Drake attended the game, as shown by Texas A&M's welcome post and reports
+- The earlier missed plan comes from Manziel's own account on his podcast
 
-**Worth knowing:** It could eventually point to new ways to calm asthma flare-ups during cold season.
+**Worth knowing:** A sweet story of a long friendship finally getting its stadium moment.
 
 **Read it yourself:**
-- [Medical Xpress](https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html): Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation
+- [AllHipHop](https://allhiphop.com/news/drake-makes-it-to-kyle-field-after-johnny-manziels-earlier-plans-fell-through/): Drake Makes It To Kyle Field After Johnny Manziel’s Earlier Plans Fell Through
 
 
 ---

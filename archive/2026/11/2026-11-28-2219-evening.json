@@ -1,0 +1,727 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-11-29T03:19:00.937434+00:00",
+  "local_time": "Saturday, November 28, 2026 · 10:19 PM EST",
+  "local_date": "Nov 28, 2026",
+  "slug": "2026-11-28-2219-evening",
+  "mode": "ai",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "This edition is heavy on cybersecurity: the UK's Department for Work and Pensions confirmed an attack that took benefit portals offline, and the College Board said an AI-assisted breach hit its account and financial aid systems. Also covered: a deadly school blast in Afghanistan, Costa Rica barring UN rapporteur Francesca Albanese, a maritime tribunal ruling against Argentina over Falklands oil, an ACLU lawsuit over subpoenas aimed at online ICE critics, Taiwan's local elections, and protests at Meta's offices in India, plus Charlotte-area items.",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "UK pensions and benefits department confirms cyberattack after taking online services offline",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The UK's Department for Work and Pensions (DWP) confirmed on Saturday that it had been hit by a cyberattack. The department said it detected an attempt to gain unauthorised access late Thursday and took public portals for state pensions, Universal Credit and disability benefits offline as a precaution. Officials said there was no evidence personal data had been compromised and that payments continued as normal. The DWP is working with the National Cyber Security Centre and the Government Cyber Coordination Centre, and some services were still down on Saturday. The origin of the attack has not been disclosed.",
+      "key_facts": [
+        "The DWP detected unauthorised access attempts late Thursday and confirmed an attack on Saturday.",
+        "Officials said there is no evidence personal data was compromised and that regular payments continued.",
+        "The DWP makes about 2.5 million payments a day.",
+        "Downing Street said there was no evidence other government departments were targeted.",
+        "Internal systems were restored Friday, but public-facing portals remained offline."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian focused on the impact on claimants: cancelled jobcentre appointments, worries about emergency payments, and a possible backlog of manual payments. It quoted Work and Pensions Secretary Pat McFadden and an affected graduate, noted the department's warnings about scams and its pledge that no one would be sanctioned during the outage, and mentioned recent government warnings about Russian sabotage."
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle placed the attack in a list of UK cyber incidents, including the British Library, Marks & Spencer and Manchester Airports Group. It cited the National Cyber Security Centre's warning about AI-powered attacks on critical infrastructure and MI5 warnings about Russian sabotage, and noted the data watchdog is in contact with the DWP."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News highlighted McFadden's defence of taking systems offline and linked the incident to a broader wave of attacks and outages, including breaches at the US Air Force, FBI, CIA and Treasury. It noted that the FAA ground stop and the Microsoft outage do not appear to be cyberattacks. The Washington Examiner stressed that the attack's origin was unknown or undisclosed."
+        }
+      ],
+      "disputed": [
+        "Who carried out the attack and how they tried to gain access is unknown.",
+        "When all online services will be restored is unclear.",
+        "The government says reported payment delays are unrelated to the attack; some claimants report problems with emergency payments and appointments."
+      ],
+      "why": "Millions of pensioners and benefit claimants rely on these systems, and the attack adds to a run of disruptive cyber incidents in the UK.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UK pensions department confirms cyberattack",
+          "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T19:16:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+          "published": "2026-11-28T20:00:47+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
+          "url": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution",
+          "published": "2026-11-29T02:56:12+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Cyberattack forces UK pension department offline for days",
+          "url": "https://www.washingtonexaminer.com/news/world/4816973/cyberattack-uk-pension-department-offline/",
+          "published": "2026-11-28T20:56:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Explosion near school in Afghanistan's Kunar province kills 10 and wounds 110",
+      "topics": [],
+      "summary": "An explosion at a primary and middle school on the outskirts of Asadabad in eastern Afghanistan's Kunar province killed 10 people and wounded 110, most of them children, on Saturday morning. Afghan officials said initial findings point to negligence at a nearby depot storing explosives that belong to mining companies. An investigation is under way, and provincial officials warned the toll could rise. UNICEF said it was providing medical support to survivors.",
+      "key_facts": [
+        "The blast happened around 10 a.m. on Saturday in the Andar Ser area near Asadabad.",
+        "The Interior Ministry put the toll at 10 dead and 110 wounded, most of them children.",
+        "Officials blamed preliminary on 'negligence and carelessness' at a mining explosives depot.",
+        "Part of the school building collapsed."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian and NPR ran the AP account, emphasising eyewitness accounts of rescuers and parents, UNICEF's statement, and the poor safety standards common in Afghanistan's mining industry."
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald carried the same AP report. Deutsche Welle added that this was the third blast near an educational facility in a week, following deadly explosions near religious schools in Kapisa and Farah attributed to old unexploded ordnance. It also reported that the explosives were meant for mining and for clearing rocks along a highway."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News identified officials as Taliban spokespeople and used the word 'claimed' for the negligence explanation. Its story included links to coverage of Taliban restrictions on women and girls. The Washington Examiner ran a short version of the AP story."
+        }
+      ],
+      "disputed": [
+        "The cause is preliminary, pending the official investigation.",
+        "The death toll could rise, according to provincial officials.",
+        "DW reported 10 students killed, while other outlets said 10 people."
+      ],
+      "why": "The blast highlights the risks of poorly regulated mining operations near civilians, especially children, in Afghanistan.",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 2
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.koreaherald.com/article/10952812",
+          "published": "2026-11-29T03:08:03+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "published": "2026-11-28T20:40:49+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+          "published": "2026-11-28T15:25:06+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Afghanistan: Several killed in blast near middle school",
+          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T17:35:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "published": "2026-11-28T11:32:37+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+          "published": "2026-11-28T18:42:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Costa Rica denies entry to UN rapporteur Albanese, who flies on to Mexico",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Costa Rican immigration officials stopped Francesca Albanese, the UN special rapporteur on the occupied Palestinian territories, at San José airport on Thursday. They cited an international alert over alleged ties to terrorism but did not say who issued it or offer evidence. She spent about two nights at the airport and accepted an honorary doctorate from the University of Costa Rica by video. Costa Rica's Constitutional Court halted her deportation and let her go to a hotel, but did not overturn the entry ban. She then flew to Mexico, where supporters welcomed her and she is due to speak at several events.",
+      "key_facts": [
+        "Albanese was stopped on Thursday and arrived in Mexico City on Saturday.",
+        "Costa Rica cited a terrorism-related 'alert' and national security grounds.",
+        "UN human rights chief Volker Türk said he was 'deeply concerned'.",
+        "The US sanctioned Albanese in 2025; she has asked for an investigation into whether the entry ban is linked to those sanctions.",
+        "Israel's UN envoy, Danny Danon, praised Costa Rica's decision."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian led with the UN human rights chief's criticism, described the hardships of the sanctions on Albanese, and noted the Costa Rican government's closeness to the Trump administration and Israel. It also included Danon's praise. Al Jazeera emphasised the supportive welcome in Mexico and Albanese's description of her treatment as 'disgusting'."
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald (AP) presented the episode as a test of Washington's reach in Latin America, quoted supporters, and noted the Trump administration's antisemitism accusations against her. It highlighted the clash between the court and the government, including former president Rodrigo Chaves calling the court's move a 'usurpation'. DW included Rubio's description of her work and background on the Gaza war."
+        }
+      ],
+      "disputed": [
+        "Who issued the terrorism alert and what evidence supports it has not been disclosed.",
+        "Whether the ban is linked to US sanctions is unconfirmed.",
+        "The Constitutional Court is still reviewing the legal challenge."
+      ],
+      "why": "The case shows how sanctions and politics around the Gaza war are affecting international travel and the work of UN-appointed experts.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+          "url": "https://www.koreaherald.com/article/10952817",
+          "published": "2026-11-29T03:10:25+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "published": "2026-11-28T18:44:41+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+          "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-29T01:15:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga",
+          "published": "2026-11-28T22:00:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Law of the Sea tribunal rejects Argentina's bid to pause Falklands oil project",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "The International Tribunal for the Law of the Sea in Hamburg voted 18-3 to reject Argentina's request for emergency measures to halt the Sea Lion oil project off the Falkland Islands. The project is led by Israel's Navitas and Britain's Rockhopper. The tribunal said it did not appear to have jurisdiction because the case depends on questions of sovereignty. The UK welcomed the decision and urged Argentina to end its economic pressure on the islands. President Javier Milei said the decision is 'not the final word', Argentina announced sanctions on five unnamed individuals, and an arbitration panel will hear the substance of the dispute.",
+      "key_facts": [
+        "The tribunal voted 18-3 to reject provisional measures.",
+        "The ruling is preliminary, and a full arbitration hearing could come next year.",
+        "Drilling is due to start in March, with oil extraction from 2028, according to the Guardian.",
+        "The oilfield holds an estimated 1.7 billion barrels, according to the BBC.",
+        "In a 2013 referendum, more than 99% of islanders voted to remain British."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian called the ruling a significant blow to Milei. It emphasised the project's potential to double the islands' GDP and quoted UK officials and Argentina's argument that oil revenue would fund the UK military presence."
+        },
+        {
+          "lean": "center",
+          "framing": "The BBC, DW and the Korea Herald gave both sides. They included Argentina's view that the UK's reading of the ruling is biased and that it never asked the court to rule on sovereignty, along with Chatham House analysis that the claim fell 'spectacularly' at the first hurdle. DW stressed that the ruling is preliminary and the arbitration panel could still rule in Argentina's favour."
+        }
+      ],
+      "disputed": [
+        "The UK and Argentina disagree on what the ruling implies about the sovereignty dispute.",
+        "The final outcome of the arbitration is still to come.",
+        "The identities of the people Argentina says it will sanction are unknown.",
+        "Outlets give different distances to the oilfield (about 209–220 km) and different spellings of the project's name."
+      ],
+      "why": "The ruling affects a project that could transform the islands' economy and adds to a long-running sovereignty dispute between Britain and Argentina.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Court rejects Argentine bid to halt Falklands oil project",
+          "url": "https://www.koreaherald.com/article/10952815",
+          "published": "2026-11-29T03:09:34+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Argentina fails to block oil drilling off Falkland Islands",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "published": "2026-11-28T13:22:10+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-28T18:01:05+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+          "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T17:28:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "College Board confirms breach of account and financial aid systems, citing AI tools",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The College Board, which runs the SAT and AP exams, said attackers gained access to the systems used to create accounts and submit CSS Profile financial aid applications. The intrusion came to light after students reported unexpected password changes on Thanksgiving. The organisation said its preliminary assessment is that 'sophisticated AI tools' were used, and that names and email addresses for a 'small subset' of users were exposed. It has paused new registrations and access to the CSS Profile, notified the FBI, and is investigating a separate, possibly linked breach at a vendor that stores financial aid data.",
+      "key_facts": [
+        "Unauthorised password resets were reported on Thanksgiving.",
+        "Test scores and exam content were not accessed, the College Board said.",
+        "New account creation and CSS Profile access are temporarily disabled.",
+        "The FBI has been notified.",
+        "No group has claimed responsibility."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BleepingComputer gave technical detail: AI was used to find a flaw in the signup page for professional accounts, a third-party vendor suffered a related breach, and no attacker has made contact."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News and the Daily Caller tied the breach to a wave of attacks on federal agencies including the Air Force, FBI, CIA and Treasury. They emphasised the timing during college application season and the sensitivity of family financial data. The Washington Examiner gave a brief factual account."
+        }
+      ],
+      "disputed": [
+        "How many users were affected is unknown.",
+        "What data was taken from the vendor's breach is still under investigation.",
+        "The role of AI tools is described as a preliminary assessment."
+      ],
+      "why": "Students and families applying for college aid may have had personal or financial information exposed during a critical stretch of the application season.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 3
+      },
+      "n_outlets": 4,
+      "blindspot": "right",
+      "links": [
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "College Board confirms data breach after unauthorized password changes",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "published": "2026-11-28T17:45:59+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "College Board Reports Cyberattack As Millions Of Users Plan For Educational Future",
+          "url": "https://dailycaller.com/2026/11/28/college-board-ccyberattack-college-financial-aid-application-affected",
+          "published": "2026-11-29T01:00:03+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+          "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+          "published": "2026-11-29T02:15:54+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "College Board investigates AI cyberattack gaining access to student information",
+          "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
+          "published": "2026-11-28T21:14:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "ACLU sues to block grand jury subpoenas seeking identities of online ICE critics",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The ACLU filed a class action in federal court in Washington on behalf of four anonymous social media users. It seeks to block what it calls a bad-faith investigation, dubbed 'Investigation 18', that uses grand jury subpoenas to identify critics of ICE. The ACLU says at least 35 subpoenas have gone to platforms such as Meta, Bluesky and X, and argues the investigation violates First Amendment rights. Chief Judge James Boasberg unsealed the case. The government must respond by December 14, and a hearing is set for January 6. DHS and US Attorney Jeanine Pirro's office did not immediately comment.",
+      "key_facts": [
+        "Defendants are Attorney General Todd Blanche, DHS Secretary Markwayne Mullin and US Attorney Jeanine Pirro.",
+        "At least 35 grand jury subpoenas were issued, according to the ACLU.",
+        "The government's response is due December 14; a hearing is set for January 6.",
+        "The plaintiffs' posts include 'Burn ICE to the ground' and 'I want to kill ICE'."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS and Al Jazeera (both AP) foregrounded the ACLU's claims of retaliation against dissenters, a shift to more secretive grand jury subpoenas, and a possible 'database of dissenters'. They quoted ACLU lawyer Laura Moraff at length."
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill briefly reported the lawsuit as an effort to stop investigations into anonymous critics."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News led with the most violent-sounding posts, such as 'I want to kill ICE' and a call to 'put down' an agent. It noted that true threats are not protected speech and that prosecutors need no probable cause to issue a grand jury subpoena, while also including the ACLU's arguments."
+        }
+      ],
+      "disputed": [
+        "The scope and purpose of Investigation 18 are not public.",
+        "Whether the posts amount to protected speech or true threats is contested.",
+        "The government has not yet responded."
+      ],
+      "why": "The case could shape how far the government can go in unmasking anonymous online critics.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "ACLU sues Trump administration over investigations into online ICE critics",
+          "url": "https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/",
+          "published": "2026-11-28T13:38:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+          "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech",
+          "published": "2026-11-28T18:27:22+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'",
+          "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+          "published": "2026-11-28T21:28:33+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+          "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
+          "published": "2026-11-28T15:38:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Small Business Saturday draws shoppers as SBA points to positive retail data",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Small Business Saturday, held November 28, encouraged holiday shoppers to buy from local merchants, with markets across the Charlotte area and elsewhere. SBA officials described a challenging year for small businesses amid tariffs and affordability concerns but pointed to encouraging signs, including 13 straight months of retail growth and record numbers of new business applications. SBA Administrator Kelly Loeffler urged Americans to 'shop small'.",
+      "key_facts": [
+        "There are 36 million small businesses in the US.",
+        "Small Business Saturday spending last year was an estimated $18 billion, according to the SBA.",
+        "A record 5.2 million new business applications were filed through October.",
+        "The SBA cited estimates that 60 to 68 cents of each dollar spent stays local."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV acknowledged the pressure from tariffs and affordability, alongside the SBA's upbeat data. Queen City News highlighted local Charlotte events."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business emphasised record consumer intent to shop small and quoted Loeffler, without discussing economic headwinds."
+        }
+      ],
+      "disputed": [
+        "The SBA figures differ between articles on how much of each dollar stays local (60 versus 68 cents)."
+      ],
+      "why": "Holiday spending is a key indicator of how small businesses will fare in 2027.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Small Business Saturday sends holiday shoppers to local vendors",
+          "url": "https://www.wbtv.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/",
+          "published": "2026-11-28T22:04:09+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Small Business Saturday puts local American businesses front and center",
+          "url": "https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center",
+          "published": "2026-11-28T10:00:02+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One Day, big difference: Small Business Saturday is here",
+          "url": "https://www.qcnews.com/news/local-news/one-day-big-difference-small-business-saturday-is-here/",
+          "published": "2026-11-28T12:44:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Charlotte FC beats Chicago 2-1 to reach its first Eastern Conference semifinal",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Charlotte FC beat the Chicago Fire 2-1 on Saturday to win their playoff series 2-0 and reach the MLS Eastern Conference semifinals for the first time in club history. Allan Saint-Maximin scored early, Chicago equalised in the 54th minute, and Idan Toklomati won it in stoppage time. Charlotte will face Nashville or Cincinnati.",
+      "key_facts": [
+        "Charlotte won 2-1 and took the series 2-0.",
+        "Toklomati's winner came at 90+5 minutes.",
+        "A reported 35,046 fans attended, the largest crowd of these playoffs so far.",
+        "The semifinal date and venue are to be determined."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "All four local outlets celebrated the historic win. WBTV offered the most detail, including records for late playoff goals."
+        }
+      ],
+      "disputed": [],
+      "why": "This is the furthest Charlotte FC has gone in the playoffs.",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win",
+          "url": "https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/",
+          "published": "2026-11-28T22:44:49+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to first conference semifinal",
+          "url": "https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/",
+          "published": "2026-11-28T20:26:15+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to Eastern Conference Semifinals after second 2-1 victory over Chicago Fire",
+          "url": "https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-advances-to-eastern-conference-semifinals-after-2-1-victory-over-chicago-fire/",
+          "published": "2026-11-28T20:14:49+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC tops Chicago, advances to first conference semifinal",
+          "url": "https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd",
+          "published": "2026-11-28T19:55:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Taiwan's KMT holds Taipei mayoralty as ruling DPP gains elsewhere in local elections",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "In Taiwan's local elections, Kuomintang incumbent Chiang Wan-an won about 54% of the vote in Taipei, defeating the Democratic Progressive Party's Puma Shen, whom Beijing has sanctioned. The DPP won nine of 22 cities and counties, up from five in 2022, including areas seen as KMT strongholds such as Taichung. The KMT retained 10, including New Taipei. The results are seen as a gauge of party support ahead of the 2028 presidential election. BBC Verify found the DPP was targeted by AI deepfakes during the campaign, and China's Taiwan Affairs Office said reunification remains inevitable.",
+      "key_facts": [
+        "Chiang won about 53.8% to Shen's 45.6%, with roughly 90% of polling stations counted.",
+        "Chiang won more than 67% of the vote four years ago.",
+        "The DPP has not won Taipei since 1994.",
+        "Voters also decided a referendum on overturning a ban on nuclear power."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS (AP) presented the results as a modest DPP victory, citing an analyst who said they would unify the party behind President Lai. It noted Chinese pressure, including about 33 warplane sorties, and the nuclear referendum."
+        },
+        {
+          "lean": "center",
+          "framing": "The BBC emphasised Chiang's reduced majority, the KMT's losses in its strongholds, AI deepfakes targeting the DPP, and an analyst's view that Beijing 'dodged their worst nightmare'."
+        }
+      ],
+      "disputed": [
+        "Two counties were too close to call on Saturday night.",
+        "The result of the nuclear referendum was not reported.",
+        "Taiwan accuses Beijing of trying to sow distrust in its elections; Beijing rejects this."
+      ],
+      "why": "The results offer an early read on party strength ahead of Taiwan's 2028 presidential election, amid ongoing pressure from China.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T02:17:31+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+          "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+          "published": "2026-11-28T18:47:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Indian police use water cannon on opposition protesters outside Meta office",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Police in Haryana used water cannon to disperse Congress party youth activists protesting outside Meta's office in Gurugram on Saturday. The protesters accuse Meta of censoring opposition voices in the interests of Prime Minister Narendra Modi's BJP. Meta says it restricts content in line with local law and has reportedly told Congress privately that it remains neutral. The Congress youth wing has sued Meta and the government over rules that expanded content takedowns.",
+      "key_facts": [
+        "The protest took place in Gurugram on November 28.",
+        "A few people were detained and later released, according to a Reuters witness.",
+        "Congress says 'thousands' of its accounts remain restricted.",
+        "Congress says the restrictions disadvantage it ahead of state elections next year."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge emphasised the escalating police response, the accusations that Meta bowed to the BJP, and a court filing calling the takedown rules an instrument for suppressing lawful political speech. It noted Meta did not respond to a request for comment."
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Reuters) described the protests as one of Meta's biggest challenges in its largest market, and included Meta's position and its private assurances of neutrality."
+        }
+      ],
+      "disputed": [
+        "Whether Meta is acting under government pressure or simply complying with the law is disputed.",
+        "An alleged breach of Meta's Delhi offices by protesters last week was reported but not confirmed."
+      ],
+      "why": "The dispute raises questions about platform neutrality and free expression in India ahead of state elections.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Indian police disperse protest outside Meta offices with water cannon",
+          "url": "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
+          "published": "2026-11-28T12:17:00+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "published": "2026-11-28T16:04:47+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "None of this edition's articles address AI regulation in the US or EU, though two stories describe cyberattacks attributed to AI tools.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 18,
+    "right": 9
+  },
+  "stats": {
+    "articles": 329,
+    "stories_found": 240,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
