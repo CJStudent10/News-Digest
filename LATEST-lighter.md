@@ -1,150 +1,154 @@
 # The Lighter Brief: Evening edition
-_Sunday, November 29, 2026 · 10:44 PM EST · 167 articles from 23 outlets · summaries by Claude_
+_Monday, November 30, 2026 · 7:24 PM EST · 279 articles from 23 outlets · summaries by Claude_
 
-> Post-Thanksgiving travel was a slog for many, with weather and crowds causing thousands of flight delays, though drivers in the Carolinas mostly kept their spirits up. On the brighter side, Charlotte FC made club history, Jamaica's basketball team cruised to a big win, and thrifting is having a cozy holiday moment. There's also some practical leftover advice and a new study for the night owls among us.
+> A gentle mix today: a service dog earned his very own 'Dogtorate,' Jamaica's Reggae Girlz picked up some well-deserved honors, and the Panthers headed into a big Monday night game. On the practical side, North Carolina's gas tax is back as of December 1, the Supreme Court heard some notable cases, and there's cautious progress on both a lung cancer drug and an Ebola vaccine trial.
 
 
 
 ---
 
-## 1. Busy, Breezy Trip Home After Thanksgiving
+## 1. Supreme Court Hears Workplace and Gun Cases
 `US Headlines` · Covered by 3 outlets
 
-Sunday was expected to be the busiest travel day of the year, and strong winds plus big crowds caused delays at airports around the US. San Francisco and Austin briefly held planes on the ground, and Newark saw departure delays of over 70 minutes. More stormy weather is forecast this week on both coasts. On the roads, many drivers were in surprisingly good spirits.
+The Supreme Court heard arguments over whether two former University of Georgia system employees can sue under Title IX, the federal law against sex discrimination at federally funded schools. Lower courts said no, and the justices appeared split. Separately, the Court is hearing cases this week on whether state bans on semi-automatic 'assault weapons' violate the Second Amendment.
 
 **Key facts**
-- About 3 million people were expected to pass through US airport security on Sunday, Nov. 29.
-- FlightAware counted more than 6,250 delays and 649 cancellations by Sunday evening.
-- AAA projected about 73 million people would travel by car, down from last year partly due to higher gas prices.
-- North Carolina's 41-cent-per-gallon gas tax suspension ends Monday, with the tax returning Dec. 1 unless lawmakers extend it.
+- The Title IX case involves former Georgia Tech women's basketball coach MaChelle Joseph and fine arts professor Thomas Crowther.
+- Most job discrimination suits go through Title VII, which has different rules and a longer process.
+- The university system says gender played no role and that the two were fired for mistreating students.
+- Decisions usually come out in the summer.
 
-**Worth knowing:** If you're still traveling this week, the TSA suggests arriving two hours early for domestic flights and checking the forecast, especially in Southern California, where flash flooding is possible Tuesday into Wednesday.
+**Worth knowing:** Both rulings could change how workers can bring discrimination claims and what gun laws states are allowed to pass.
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss): Flights delayed across US on one of busiest travel days of the year
-- [NPR](https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather): Storms expected to affect travel for some as millions head home after Thanksgiving
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/millions-drivers-hit-road-busiest-day-holiday-travel/6ONBLQ32BRCIFDSBAHSDUMCGJI/): Millions of drivers hit the road for the busiest day of holiday travel
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/01/supreme-court-considers-employment-cases/): Supreme Court considers employment cases
+- [NPR](https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws): The Supreme Court case that could change America's gun laws
+- [The Hill](https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/): Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX
 
 
-## 2. Jamaica Rolls Past Guyana by 51 Points
-`Jamaica` · Covered by 1 outlet
+## 2. North Carolina's Gas Tax Returns December 1
+`US Headlines` `Charlotte` · Covered by 3 outlets
 
-Jamaica's basketball team beat Guyana 115-64 in a FIBA AmeriCup 2029 Pre-Qualifier game in Managua, Nicaragua. Chase Audige led the way with 29 points, and Jamaica won every quarter. It was their second straight win after topping Costa Rica on Friday.
+North Carolina's temporary gas tax suspension ended Monday, so the 41-cents-per-gallon tax is back as of December 1. GasBuddy's Patrick De Haan says prices won't jump all at once, because stations refill their tanks at different times and none want to raise prices first. Nationally, gas has been getting cheaper.
 
 **Key facts**
-- Final score: Jamaica 115, Guyana 64.
-- Chase Audige scored 29 points.
-- Tyran De Lattibeaudiere went 4-for-4 from three-point range.
-- Jamaica beat Costa Rica 89-66 the day before.
+- The tax adds 41 cents per gallon.
+- The suspension was projected to cost the state $360 million in transportation revenue, covered with state reserves.
+- AAA's national average is about $3.51 a gallon, 69 cents cheaper than a month ago.
 
-**Worth knowing:** A strong start for Jamaica on the long road toward the 2029 AmeriCup.
+**Worth knowing:** If you drive in North Carolina, expect pump prices to creep up over the coming days rather than overnight.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/audige-inspires-jamaica-51-point-rout-guyana-americup-basketball/): Audige inspires Jamaica to 51-point rout of Guyana in AmeriCup basketball
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/north-carolinas-gas-tax-is-coming-back-how-long-will-it-take-prices-go-up/JZW5QQKWPVANDPDHSYTRQ4GPMQ/): North Carolina’s gas tax is coming back. How long will it take for prices to go up?
+- [The Hill](https://thehill.com/business/6248241-crude-oil-decline-lowers-fuel-costs/): Gas prices approaching $3.50 per gallon: AAA
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/gas-prices/nc-gas-prices-to-rise-41-cents-per-gallon/275-c85dcf8c-c8d5-41a3-b97a-e067770983be): NC gas tax suspension to end, adding 41 cents per gallon starting Dec. 1
 
 
-## 3. Jamaica Labour Party Keeps Its Leadership Team
-`Jamaica` · Covered by 1 outlet
+## 3. Panthers Chase a Bigger Division Lead in Tampa
+`Charlotte` · Covered by 3 outlets
 
-The Jamaica Labour Party's officer corps was returned unopposed at a Central Executive meeting on Sunday, wrapping up its annual conference. Robert Montague stays on as chairman and Dr Horace Chang as general secretary. The party also recommended renaming the Montego Bay Perimeter Road in Dr Chang's honour.
+The Carolina Panthers took on the Tampa Bay Buccaneers on Monday Night Football with a two-game lead in the NFC South. A win would stretch that lead to three games with six left to play. It was also a shot at payback after Tampa beat Carolina 43-13 in October.
 
 **Key facts**
-- Daryl Vaz returns as treasurer, with Senator Aubyn Hill as deputy treasurer.
-- Tom Tavares-Finson, Williams 'JC' Hutchinson and Fay Hutchinson were named new trustees.
-- The party said an opposition-aligned activist made false claims about MP Floyd Green and later apologized.
+- A win would push Carolina's playoff chances above 80%; a loss would drop them to around 40%.
+- Carolina came in on back-to-back wins over the Saints and Ravens.
+- The Panthers hadn't won in Tampa since 2017.
+- Kickoff was 8:15 p.m. on ESPN, and Tampa was a three-point favorite.
 
-**Worth knowing:** It signals continuity at the top of one of Jamaica's two major parties.
+**Worth knowing:** It's a big moment in a fun season for Panthers fans, and the result shapes the playoff picture.
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/jlp-officer-corp-returned-unopposed-central-executive-meeting/): JLP Officer Corp returned unopposed at Central Executive meeting
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/30/panthers-have-massive-opportunity-boost-playoff-chances-against-rival-team/): Panthers have huge opportunity to boost playoff chances against rival team
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/panthers-look-extend-nfc-south-lead-against-buccaneers/GKBE6FZP4RFVHJGLPFS72SBE2M/): Panthers look to extend NFC South lead against Buccaneers
+- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/breaking-down-the-panthers-monday-night-matchup-with-tampa-bay/): Breaking down the Panthers Monday night matchup with Tampa Bay
 
 
-## 4. Jamaica's PM Asks for Full Report on Hurricane Relief
-`Jamaica` · Covered by 1 outlet
+## 4. Lung Cancer Drug Outperforms Keytruda in Big Trial
+`Health & Medicine` · Covered by 3 outlets
 
-Prime Minister Andrew Holness has directed Jamaica's disaster agency, ODPEM, to submit a comprehensive report on how it handled Hurricane Melissa relief. This follows an auditor general's report that found discrepancies in how relief supplies were handled. The report must cover accounting, warehouses, inventory and coordination with partners.
-
-**Key facts**
-- The directive was issued at a National Security Council meeting on Nov. 26.
-- Hurricane Melissa was a Category 5 storm that hit Jamaica in October 2025.
-- There have been calls for ODPEM Director General Commander Alvin Gayle to resign.
-- Holness said the auditor general's findings strengthened his determination to complete reforms at ODPEM.
-
-**Worth knowing:** It's a step toward accountability for how donations and supplies reach people recovering from the storm.
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/holness-directs-odpem-submit-full-report-hurricane-melissa-relief-operations/): Holness directs ODPEM to submit full report on Hurricane Melissa relief operations
-
-
-## 5. Tru-Juice Stay on Top of Jamaica's Premier League
-`Jamaica` · Covered by 1 outlet
-
-League leaders Tru-Juice FC beat Cavalier 2-0, with Tyrone Mullings scoring both goals. Second-placed Montego Bay United cruised past Humble Lion 5-1, and Dunbeholden grabbed a late penalty to draw 2-2 with Racing United.
+Summit Therapeutics says its drug ivonescimab, given with chemotherapy, beat Merck's Keytruda plus chemo in a global phase 3 trial for a common type of lung cancer. Patients went longer before their cancer worsened, but whether they also live longer is still being studied.
 
 **Key facts**
-- Tru-Juice have 26 points from 11 games; MBU have 22.
-- Tyrone Mullings now leads the league with 10 goals.
-- MBU won back-to-back games for the first time since mid-October.
-
-**Worth knowing:** The title race is shaping up as a two-team chase for now.
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/29/tru-juice-blank-cavalier-maintain-jpl-lead-mbu-also-win/): Tru-Juice blank Cavalier to maintain JPL lead, MBU also win
-
-
-## 6. Charlotte FC Makes History With Late Winner
-`Charlotte` · Covered by 2 outlets
-
-Charlotte FC beat Chicago Fire 2-1 thanks to a 94th-minute goal from Idan Toklomati, sending the club to the Eastern Conference semifinals for the first time ever. They'll host FC Cincinnati next.
-
-**Key facts**
-- Charlotte won the series 2-0.
-- The semifinal is Dec. 6 at Bank of America Stadium.
-- The winner advances to the Conference Final.
-
-**Worth knowing:** A milestone moment for Charlotte soccer fans, sealed in dramatic fashion.
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/): Charlotte FC advances to first conference semifinal, will face FC Cincinnati
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-tops-chicago-advances-to-first-conference-semifinal/275-04d91811-f4f9-4828-a5ec-be6524af35fd): Charlotte FC tops Chicago, advances to first conference semifinal
-
-
-## 7. Is Mayweather's Bangkok Fight On or Off?
-`Hip Hop & Celebrity` · Covered by 1 outlet
-
-Floyd Mayweather Jr.'s Dec. 19 exhibition in Bangkok lost its promoter over a contract dispute, and one network reported it canceled. But his opponent, Australian boxer Matty Floyd, insists it's still happening. It's the latest twist in a series of legal fights around Mayweather's business deals.
-
-**Key facts**
-- The Order Promotions withdrew Saturday and promised refunds to direct pay-per-view buyers.
-- CSI Sports is suing Mayweather in New York, alleging it paid $4.65 million in advances.
-- Mayweather is seeking at least $340 million from Showtime and a former executive.
-- Criminal charges in Las Vegas over a watch purchase were dismissed Nov. 18 at prosecutors' request.
+- The drug cut the risk of disease progression or death by 30%.
+- Median progression-free survival was 10.4 months, versus 6.4 months with Keytruda.
+- The trial, called Harmoni-3, looked at first-line squamous non-small cell lung cancer.
+- Summit reported a 'favorable trend' in overall survival but shared no details.
 
 **Good to know**
-- Confirmed: the promoter withdrew. Unclear: whether the fight will go ahead, since Matty Floyd named no new promoter.
-- CSI's claims are allegations; Mayweather denies them, and a judge has not decided who breached the agreements.
+- This is a phase 3 trial result announced by the company; the drug is not FDA approved.
+- Overall survival, which analysts call the most important measure, has no definitive result yet.
+- The FDA recently rejected ivonescimab for a different lung cancer use, citing a lack of survival data and a trial population that was mostly Chinese patients.
 
-**Worth knowing:** If you bought the pay-per-view, keep an eye out for refund details.
+**Worth knowing:** If the survival data holds up, this could become a new standard option for many lung cancer patients.
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/floyd-mayweather-bangkok-boxing-bout-promoter-withdraws/): Floyd Mayweather’s Bangkok Bout Loses Promoter, But Opponent Says It’s Still On
+- [Fierce Pharma](https://www.fiercepharma.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death): Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit
+- [Medical Xpress](https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html): Global lung cancer trial shows potential path to reduce recurrence after surgery
+- [BioPharma Dive](https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/): Summit shares rebound with frontline lung cancer data
 
 
-## 8. Merry Thriftmas, and Smart Leftover Tips
-`US Headlines` `Health & Medicine` · Covered by 2 outlets
+## 5. Three Reggae Girlz Named to Concacaf Best XI
+`Jamaica` · Covered by 1 outlet
 
-Many shoppers are turning to thrift stores this holiday season to save money, and shop owners say it's also fun, like a treasure hunt. Meanwhile, a Rutgers food scientist shared tips for keeping Thanksgiving leftovers safe and tasty.
+Jamaica's Rebecca Spencer, Kiki Van Zanten and captain Khadija Shaw made the Best XI for the Concacaf W Championship quarter-final round. That round was played in Texas, where Jamaica beat Costa Rica 3-0. The win sent the team to its third straight Women's World Cup and its first-ever Olympics.
 
 **Key facts**
-- Keep your fridge at 40°F or below; a cheap fridge thermometer can help.
-- General guidance: leftovers last 3 to 4 days in the fridge.
-- For longer storage, move food to the freezer and wrap it to prevent freezer burn.
+- Goalkeeper Spencer made three saves for a clean sheet.
+- Van Zanten scored a goal and added an assist.
+- Shaw, who finished third in recent Ballon d'Or voting, also scored.
+- The World Cup is in Brazil in 2027, and the Olympics follow in 2028.
 
-**Worth knowing:** Two easy ways to stretch your holiday budget a little further.
+**Worth knowing:** It's a historic stretch for Jamaican women's football, including the team's first Olympic berth.
 
 **Read it yourself:**
-- [NPR](https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year): Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year
-- [NPR Health](https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers): Here's how to safely store and eat your holiday leftovers
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/30/spencer-shaw-van-zanten-named-concacaf-w-championship-best-xi/): Spencer, Shaw, Van Zanten named in Concacaf W Championship Best XI
+
+
+## 6. UN Flags Rise in Deportations to Haiti
+`Jamaica` · Covered by 1 outlet
+
+The UN says nearly 256,000 people were returned to Haiti between January and October, and that aid needs are outpacing the response. The increase follows expanded US deportation flights after Temporary Protected Status for Haitians ended, along with large-scale deportations from the Dominican Republic.
+
+**Key facts**
+- US TPS for Haitians ended July 27, 2026, after a June Supreme Court ruling, affecting an estimated 300,000 to 350,000 people.
+- The US Department of Homeland Security says TPS was meant to be temporary and Haiti no longer meets the criteria.
+- The UN's $880 million humanitarian plan for Haiti is just over half funded.
+
+**Worth knowing:** It's a major immigration policy shift with real effects on families and on the wider Caribbean region.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/30/un-warns-surge-haitians-deported/): UN warns of surge in Haitians being deported
+
+
+## 7. New Outpatient Department Opens at Savanna-la-Mar Hospital
+`Jamaica` · Covered by 1 outlet
+
+Jamaica's Westmoreland region has a newly built outpatient department at Savanna-la-Mar Hospital. It replaces a temporary field hospital set up with help from the Barbados Defence Force after Hurricane Melissa. Health Minister Christopher Tufton opened it on Friday.
+
+**Key facts**
+- The National Health Fund is paying to restore the outpatient department, the medical-surgical ward and the operating theatre.
+- The isolation and maternity ward has already been refurbished and is seeing patients.
+- Work on the operating theatre is still underway.
+
+**Worth knowing:** It's a solid step in rebuilding local healthcare, with neighbors like Barbados pitching in along the way.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/30/new-patient-department-officially-opens-savanna-la-mar-hospital/): New out-patient department officially opens at Savanna-la-Mar Hospital
+
+
+## 8. How Jamaica Keeps an Eye on Its Air
+`Jamaica` · Covered by 1 outlet
+
+The latest episode of the Jamaica Observer's 'Fi Wi Land' series looks at air quality. NEPA air quality officer Douglas Brown explains how the agency monitors pollution, regulates industrial emissions and responds to concerns.
+
+**Key facts**
+- Main pollution sources include industry, vehicle exhaust and garbage burning.
+- The episode is on the Jamaica Observer's YouTube channel.
+
+**Worth knowing:** It's a useful explainer on who looks after the air you breathe and how you can help.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/30/fi-wi-land-every-breath-matters-jamaicas-fight-cleaner-air/): Fi Wi Land: Every breath matters – Jamaica’s fight for cleaner air
 
 
 ---

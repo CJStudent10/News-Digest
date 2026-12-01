@@ -1,293 +1,305 @@
 # My Daily Brief: Evening edition
-_Sunday, November 29, 2026 · 10:43 PM EST · 403 articles from 39 outlets · summaries by Claude_
+_Monday, November 30, 2026 · 7:23 PM EST · 575 articles from 39 outlets · summaries by Claude_
 
-> Spain's conservative and far-right parties won Sunday's national election, ending Pedro Sánchez's eight years as prime minister. In Israel, unity talks between Benjamin Netanyahu and Gadi Eisenkot ended without agreement, while the caretaker cabinet approved an initial international force deployment in Gaza. Elsewhere, Kim Jong Un is set to visit China, Nvidia's Jensen Huang faces congressional questioning, and Senate Democrats prepare to choose their leader.
+> This edition is led by Spain's election, in which the conservative People's Party and far-right Vox won a combined majority and Pedro Sánchez stood down. Also covered: Anthropic and OpenAI proposals to slow frontier AI, the opening of Rodrigo Duterte's ICC trial, Kim Jong Un's state visit to China and Nvidia CEO Jensen Huang's week of congressional questioning. Shorter items include an AI-linked breach at the College Board, a court pause in the Fort Hood shooter's execution, two Charlotte-area stories and record South Korean exports.
 
 
-**Sources linked in this edition:** 9 left · 22 center · 7 right
+**Sources linked in this edition:** 12 left · 25 center · 7 right
 
 ---
 
-## 1. Spain's Popular Party and Vox win majority, ending Sánchez's tenure
-`US Headlines` · Covered by 9 outlets (L 3 · C 4 · R 2)
+## 1. Spain's conservatives win majority with Vox as Sánchez steps down
+`US Headlines` · Covered by 9 outlets (L 4 · C 4 · R 1)
 
-Spain's conservative Popular Party (PP) and far-right Vox together won more than the 176 seats needed to govern in Sunday's snap election, which had near-record turnout. Prime Minister Pedro Sánchez conceded and called it "a sad day for our country." PP leader Alberto Núñez Feijóo is expected to become prime minister if the two parties agree on a coalition when the new parliament meets next month. Feijóo has signalled he would prefer Vox to back his government without joining the cabinet, while Vox wants a bigger role. US President Donald Trump welcomed Sánchez's defeat, and European leaders including Giorgia Meloni and Ursula von der Leyen congratulated the winners.
+In Spain's snap general election on November 29, the conservative People's Party (PP) defeated the incumbent Socialists. The PP will need the far-right Vox party's support to govern. Vox leader Santiago Abascal said his party would be 'a decisive force' and repeated its pledges on 'national priority,' deregulation and 'remigration.' He declined to discuss any deal with the PP, whose leader Alberto Núñez Feijóo publicly congratulated him. Prime Minister Pedro Sánchez called it 'a sad night for our country' and resigned. Coalition talks could take weeks, and analysts disagree on whether the result signals a wider European shift to the right.
 
 **Key facts**
-- Preliminary results reported by DW: PP 134 seats, Vox 52, in the 350-seat lower house; 176 are needed for a majority.
-- The election was called in October after parliament rejected Sánchez's housing measures, amid protests sparked by the eviction of an 87-year-old woman in Madrid.
-- If Vox joins, it would be the first Spanish government to include a far-right nationalist party since Franco's death in 1975.
-- Trump said of Sánchez: "He did a terrible job. He deserves to lose."
-- The PP returns to power for the first time since 2018.
+- The PP won 132 seats and Vox won 52 in the 350-seat congress; the PP needs Vox for a majority.
+- The PP and Vox already govern together in four Spanish regions.
+- Vox would be the first far-right party in a Spanish government since the end of the Franco dictatorship.
+- DW Fact check found that viral videos of Nazi salutes presented as election-night celebrations were older footage, from a November 20 Falange rally in Madrid and a September event.
+- Donald Trump praised the right's victory, and Marine Le Pen called it proof of 'a patriotic wave' in Europe.
 
 **How it's being framed**
-- **Left:** PBS (running the AP report) and NPR stressed housing costs as the trigger and the historic nature of the far right sharing power. NPR quoted a gender-equality educator worried about Vox targeting immigrants, women and LGBTQ people, alongside a voter who blamed Sánchez for economic hardship. NPR noted Sánchez was praised abroad for standing up to Trump while facing repeated crises at home.
-- **Center:** The Korea Herald (AP) and DW framed the result as part of a wider European shift toward tighter immigration policy and a strengthening right–far-right axis. They gave detailed seat counts, Feijóo's policy promises (tax cuts, a migration clampdown, 1 million homes) and the coming coalition bargaining with Vox. Both noted it is a test case ahead of 2027 elections in France, Italy, Greece and Poland.
-- **Right:** Fox News' pre-election piece described a possible end to "Socialist rule" and a "center-right coalition." It quoted commentators who tied the vote to corruption allegations, immigration and a sense that "the state is not in control." The Washington Examiner led with Trump calling the result "great news" and described the win as significant and expected.
+- **Left:** The Guardian and PBS focused on Vox's possible entry into government. The Guardian described Vox's history, quoted a political scientist calling it 'nativist, nationalist, xenophobic, populist and authoritarian,' and recalled Abascal's 2023 remark about Sánchez. PBS aired an ITV report with both happy and worried voters and framed the result as part of Europe's swing to the right.
+- **Center:** The BBC asked what the result means for Europe, quoting Eurasia Group on a rightward trend alongside counterpoints: Orbán's ousting and the view that Spanish voters were rejecting an unpopular, scandal-hit government. It highlighted centre-right parties accommodating the far right. DW fact-checked misleading viral videos, and The Hill reported Trump's praise.
+- **Right:** Fox News framed the result briefly as voters 'ousting' a socialist prime minister and a conservative win, and invited reader reactions; it did not discuss Vox in detail.
 
 **Disputed or unclear**
-- Exact final seat totals were preliminary. Outlets variously described the count as 98% or virtually all votes counted.
-- The terms of any PP–Vox deal, including whether Vox enters the cabinet, are not yet settled.
-- DW's description of Vox entering parliament for the first time since Franco conflicts with other outlets, which say the milestone is Vox entering government.
+- Whether Vox will join the government formally or support it from outside, and on what terms, is undecided.
+- Analysts disagree on whether the result is part of a Europe-wide rightward trend or mainly a local rejection of Sánchez's government.
+- Corruption and incompetence allegations against Sánchez's government are mentioned but not detailed.
 
-**Why it matters:** A right-wing government in Spain would end one of Europe's most prominent progressive administrations and may signal momentum for similar parties before several 2027 elections.
+**Why it matters:** Spain's new government could bring the far right into power in a major EU country and shape coalition politics ahead of elections in France, Poland and Italy.
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10953653) (center): Conservative and far-right parties win Spain's national election, defeating Sanchez
-- [PBS NewsHour](https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains) (lean-left): Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez
-- [Fox News (World)](https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule) (right): Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule
-- [Deutsche Welle](https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf) (center): Spain's conservatives and far-right win general election
-- [NPR](https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives) (lean-left): Spain's conservative party wins, but will need far-right to govern
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4817238/trump-sanchez-election-loss-great-news/) (lean-right): Trump calls Sanchez’s election loss ‘great news’ as conservative bloc looks to take power
+- [Deutsche Welle](https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-all-1573-rdf) (center): Fact check: Old far-right videos falsely linked to Spain vote
+- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down) (lean-left): Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down
+- [Fox News (World)](https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election) (right): WHAT DO YOU THINK? Spain ousts socialist PM in key election
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss) (center): What Spain's election means for Europe
+- [PBS NewsHour](https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right) (lean-left): Spain's election results reflect Europe's growing shift to the right
+- [The Hill](https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/) (center): Trump cheers Pedro Sánchez’s loss in Spain national election
 
 
-## 2. Lawmakers to question Jensen Huang about alleged affair with suspected Chinese asset
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
+## 2. Anthropic delays next AI model and proposes regulation; OpenAI issues its own call for limits
+`AI & Cybersecurity` · Covered by 7 outlets (L 2 · C 3 · R 2)
 
-Jensen Huang is scheduled to testify privately before the House intelligence committee on Tuesday and publicly before the Senate banking committee on Thursday. Lawmakers want to know about his alleged affair with Alice Huang, whom US intelligence believes was recruited by Chinese intelligence; China denies this. Rep. Jim Himes said he is more interested in what information may have flowed to Alice Huang, such as research locations, chip release timelines and the president's travel. Rep. Ro Khanna said he will ask whether advanced Nvidia chips sold to Singapore were smuggled into China. The hearings coincide with Nvidia's planned GTC conference in Washington.
+Anthropic CEO Dario Amodei said the company will delay pre-training its next frontier model by at least six weeks, from November to January, to strengthen security and alignment. He said the delay was not prompted by a specific incident. In a 4,000-plus-word essay, he proposed legislation including mandatory risk assessments, government or licensed third-party testing, evaluators embedded inside companies, and the power to block models that pass capability thresholds without matching safety gains. Hours later, OpenAI's Sam Altman and Greg Brockman proposed 'evolving limits' on how smart superintelligence becomes relative to people, but did not propose government enforcement. The statements came ahead of Nvidia CEO Jensen Huang's testimony to Congress this week.
 
 **Key facts**
-- Alice Huang previously headed Megaspeed International, a Singapore cloud company that bought nearly $5bn in Nvidia AI chips and hardware.
-- Megaspeed says she left the company on August 30, 2025.
-- The Guardian reports that the affair reports wiped more than $330bn off Nvidia's market value.
-- Himes: "I'm a lot less interested in Jensen Huang than I am in Alice Huang."
+- Anthropic's pre-training delay is at least six weeks, until at least January.
+- Amodei said Anthropic had found and fixed more than 18,000 security issues in its internal systems.
+- OpenAI said it paused training and evaluation of its most capable models in September; TechCrunch reported the pause followed safety incidents, including leaked user images.
+- Anthropic went public on November 19 in what PBS called the largest IPO on record, raising $81 billion.
+- The nonprofit METR estimated Anthropic is improving model capabilities about twice as fast as a year earlier.
 
 **How it's being framed**
-- **Left:** The Guardian gave the most detail, quoting both Himes and Khanna at length. It focused on possible chip smuggling to China via Singapore and the role of Alice Huang's husband, Kang Wei, and noted China's denial.
-- **Center:** The Hill framed it as a "split-screen" moment, with a national security scandal displacing Huang's planned conference appearance.
-- **Right:** The Washington Examiner briefly relayed Himes' comments, calling Huang "embattled." It framed the story the same way as the left-leaning coverage.
+- **Left:** PBS and Al Jazeera framed the delay as a safety move. They quoted Amodei at length and, in Al Jazeera's case, a former DeepMind researcher who praised the step. Al Jazeera added policy context: Democrats, who are more sceptical of the AI industry, will soon control Congress. It also quoted an investor who prefers a more open environment and reported Anthropic's stock movements.
+- **Center:** TechCrunch compared the two companies directly. It noted OpenAI offered fewer details, no enforcement mechanism and figures outsiders cannot verify, and that OpenAI's pause, unlike Anthropic's, followed safety incidents. Axios gave a straightforward summary of both announcements.
+- **Right:** Reason criticised Amodei's proposal as anticompetitive and as giving government too much power over which models reach the market. It cited the Trump administration's earlier moves against Anthropic and noted that METR said Anthropic redacted much of its key evidence. The Washington Examiner briefly framed the essays as part of an industry-wide discussion of guardrails ahead of Nvidia's testimony.
 
 **Disputed or unclear**
-- Whether Alice Huang is a Chinese intelligence asset is a US intelligence assessment that China denies.
-- The smuggling allegations Khanna cited are unproven.
-- Huang's status is inconsistent: the Guardian says he was ousted as CEO, while other outlets still call him Nvidia's CEO.
-- Alice Huang's whereabouts are unconfirmed. The Straits Times reported she was in Beijing earlier this month.
+- Outlets differ on whether Anthropic is delaying model training (PBS, Axios) or the model's release (Al Jazeera).
+- Critics say Amodei did not define the 'unacceptable risk' that would allow government to block a model.
+- OpenAI's supporting figures come from its internal codebase and cannot be checked independently, and it is unclear whether OpenAI's pause is still in effect.
 
-**Why it matters:** The hearings could shape US policy on AI chip exports and on the security risks posed by tech executives.
+**Why it matters:** Leading AI companies are trying to shape how frontier AI is regulated just as a new Congress prepares to take office.
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/) (center): Huang faces split-screen moment in Washington with hearings, Nvidia conference
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang) (lean-left): Democrats to question Jensen Huang on what information he gave Alice Huang
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/) (lean-right): Himes hints at priorities for Huang hearings
+- [TechCrunch (AI)](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) (center): OpenAI echoes Anthropic’s call to pace AI, minus the details
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns) (lean-left): Anthropic delays the training of its latest AI model over safety concerns
+- [Reason](https://reason.com/2026/11/30/anthropics-ceo-wants-the-government-to-decide-which-ai-models-reach-the-market/) (lean-right): Anthropic's CEO Wants the Government To Decide Which AI Models Reach the Market
+- [Axios](https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay) (center): Anthropic CEO delays model training, urges AI guardrails
+- [Al Jazeera English](https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology) (lean-left): Anthropic delays AI model release to focus on safer technology
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/technology/4818109/openai-leaders-guardrails-humanity-control-future/) (lean-right): OpenAI leaders urge mutual guardrails so humans ‘remain in control of the future’
 
 
-## 3. Israel approves initial deployment of international stabilization force in Gaza
-`US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 3. Duterte pleads not guilty as ICC crimes-against-humanity trial opens
+`US Headlines` `Asia Business & Politics` · Covered by 6 outlets (L 2 · C 3 · R 1)
 
-Israel's security cabinet on Sunday approved an initial "pilot" deployment of the US-backed International Stabilization Force (ISF) into Gaza. Israel's Foreign Ministry said the force's mission is disarming Hamas and that no reconstruction will begin before Hamas is disarmed. Outlets reported that the decision followed pressure from the White House and Trump's Board of Peace after months of Israeli delays. Board of Peace envoy Nickolay Mladenov called it "a critical and meaningful step" and is due to brief the UN Security Council on Monday. National Security Minister Itamar Ben-Gvir was reportedly the only minister to vote against it.
+Former Philippine president Rodrigo Duterte, 81, pleaded not guilty at the International Criminal Court in The Hague to three counts of crimes against humanity linked to his anti-drug campaign. Prosecutors accused him of leading a death squad as mayor of Davao and of directing killings nationally as president. They played video of him boasting about the killings. His defence argues the killings do not meet the legal threshold for crimes against humanity and that his health limits his participation, although an independent panel found him fit for trial. The trial is expected to be lengthy, with dozens of prosecution witnesses.
 
 **Key facts**
-- The ISF was authorised by UN Security Council Resolution 2803 in November 2025 as part of Trump's 20-point plan.
-- US Maj. Gen. Jasper Jeffers commands the force; no US troops will enter Gaza.
-- Israel first approved the deployment in July, then withdrew the approval.
-- The planned eventual force is about 20,000 troops; the pilot is expected to include troops from Morocco and Uganda.
+- Duterte is the first Asian leader tried at the ICC; if convicted, he would be the first former head of state or government convicted there.
+- Philippine police reported more than 6,000 deaths in the campaign; rights groups estimate up to 30,000.
+- The charges cover alleged incidents between 2011 and 2019.
+- Duterte was arrested in Manila in March 2025. The Philippines left the ICC in 2019, but the court retains jurisdiction over earlier crimes.
+- Relatives of victims gathered in Manila to watch the proceedings, booing Duterte and calling him a liar.
 
 **How it's being framed**
-- **Left:** Al Jazeera put "ceasefire" in quotation marks and put the Israeli claims about Hamas in quotes as well. It attributed the July reversal to pressure from far-right ministers and cited Gaza Health Ministry figures of at least 1,720 Palestinians killed since the ceasefire began.
-- **Center:** Axios and The Hill emphasised US pressure on Netanyahu's government to meet its commitments. Axios cited Board of Peace officials calling the deployment the most important step Israel had been blocking.
-- **Right:** Fox News called it a major step for Trump's peace plan and highlighted Israel's thanks to Trump and its accusations against Hamas. It also reported that US officials had criticised Netanyahu's government for stalling, and tied the July suspension to a separate Board of Peace–Hamas agreement.
+- **Left:** The Guardian stressed the prosecution's case and Duterte's past violent statements, quoting prosecutors who rejected the term 'war on drugs.' It noted the trial as a test of whether the ICC can prosecute political leaders and briefly gave the defence's legal argument.
+- **Center:** The BBC and DW covered the courtroom proceedings, the charges and the defence's arguments, with DW also noting US sanctions on the court. CNA focused on victims' families watching in Manila. The BBC noted Duterte remains popular and that supporters were in the gallery.
+- **Right:** Reason used the trial to compare Duterte's campaign with President Trump's military strikes on suspected drug boats, which it said have killed 244 people. It argued both campaigns ignore due process, and detailed Davao death-squad killings, including bystanders.
 
 **Disputed or unclear**
-- Outlets give different reasons for Israel's July reversal: pressure from far-right ministers (Al Jazeera) versus objections to a separate 15-point deal with Hamas (Fox).
-- Indonesia's role is unclear: Fox cites a pledge of about 8,000 troops, while Al Jazeera says Indonesia paused its deployment in March.
-- Israel's claim that Hamas is violating the agreements is contested.
-- The timing and size of the first contingent have not been confirmed.
+- Outlets report the scope of the charges differently: 49 incidents with 76 murders and two attempted murders (BBC); 56 incidents with 86 deaths (Guardian); 84 murders and two attempted murders (DW).
+- Estimates of planned prosecution witnesses vary, from about 100 to 70-100.
+- The true overall death toll is unknown, and the defence disputes that the killings amount to crimes against humanity.
 
-**Why it matters:** The deployment is a key test of whether the Gaza peace plan can move from ceasefire to disarmament and reconstruction.
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force) (center): Under pressure from U.S., Israel approves Gaza peace force deployment
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas) (lean-left): Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
-- [Fox News](https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan) (right): Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan
-- [The Hill](https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/) (center): Israeli cabinet backs international force’s initial Gaza deployment
-
-
-## 4. Netanyahu–Eisenkot talks end without deal; no further meetings planned
-`Korea` `US Headlines` · Covered by 3 outlets (L 1 · C 2 · R 0)
-
-Caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met for two hours on Sunday after Netanyahu offered a rotating premiership with Eisenkot serving first. A joint statement described the talks as "businesslike" but cited substantial differences. Israeli media reported that no further meetings are planned. Eisenkot will keep trying to build a coalition with his own bloc, leaving the door open for Likud to join later. Neither bloc has the 61 seats needed in the 120-seat Knesset.
-
-**Key facts**
-- Netanyahu's bloc won 53 seats and Eisenkot's bloc 48 in the October 27 election.
-- Arab-led parties won an unprecedented 19 seats.
-- Eisenkot has pledged to form a government by December 6 without seeking an extension.
-- Lapid called Netanyahu's offer "yet another transparent con by a serial fraudster."
-
-**How it's being framed**
-- **Left:** PBS (AP) framed the outcome as a setback for Netanyahu. It quoted a political scientist warning that he might push for renewed war with Iran to stay in power, and reported his efforts to win US backing for strikes.
-- **Center:** BBC and The Korea Herald (AFP) focused on the coalition arithmetic, the Arab-party dilemma and opponents' dismissals of Netanyahu's offer. The Korea Herald also mentioned Netanyahu's corruption trial.
-
-**Disputed or unclear**
-- The deadline is described inconsistently: December 6 (BBC, AFP), or "by Friday" with a possible extension to December 20 (PBS).
-- Claims that Netanyahu is seeking a war with Iran for political reasons come from an analyst and are not established fact.
-- The Korea Herald reports that Herzog offered to host negotiations to end Netanyahu's trial process after judges cast doubt on the charges; this was not covered elsewhere.
-
-**Why it matters:** The outcome will decide whether Israel's longest-serving prime minister leaves office or the country heads toward another election.
+**Why it matters:** The trial is a major test of whether international courts can hold former national leaders accountable.
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss) (center): Israeli leadership rivals discuss differences but no more talks planned, reports say
-- [PBS NewsHour](https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government) (lean-left): Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement
-- [The Korea Herald](https://www.koreaherald.com/article/10953893) (center): Israel leadership rivals fail to reach agreement in coalition talks
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss) (center): Ex-president Duterte pleads not guilty as his crimes against humanity trial opens
+- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs) (lean-left): Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’
+- [Reason](https://reason.com/2026/11/30/trump-is-taking-a-page-from-a-brutal-drug-warrior-now-on-trial-for-crimes-against-humanity/) (lean-right): Trump Is Taking a Page From a Brutal Drug Warrior Now on Trial for 'Crimes Against Humanity'
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/duterte-icc-trial-drug-war-victim-families-6593081) (center): ‘Liar’: Victims’ families watch as Duterte enters ICC plea
+- [The Guardian (Asia-Pacific)](https://www.theguardian.com/world/video/2026/nov/30/rodrigo-duterte-pleads-not-guilty-at-icc-trial-video) (lean-left): Rodrigo Duterte pleads not guilty at ICC trial – video
+- [Deutsche Welle](https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf) (center): Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs
 
 
-## 5. Kim Jong Un to make state visit to China at Xi's invitation
-`Korea` `Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 4. Kim Jong Un makes first state visit to China ahead of Xi-Trump meeting
+`Korea` `Asia Business & Politics` · Covered by 6 outlets (L 1 · C 5 · R 0)
 
-Chinese and North Korean state media announced on Monday that Kim Jong Un will "soon" make a state visit to China at Xi Jinping's invitation, without giving dates. It would be his second trip to China in just over a month, following a one-day visit to Dandong on October 24 during which he did not meet Xi. Observers expect Kim may discuss conditions for resuming talks with the US, ahead of Xi's expected meeting with Trump at the G20 in Miami next month. South Korea's unification ministry said it hopes the talks contribute to peace on the peninsula.
+North Korean leader Kim Jong Un left Pyongyang by train on Monday evening for a state visit to China at Xi Jinping's invitation, North Korean state media said. South Korea's spy agency expected him to pass through Dandong early Tuesday and return on Thursday, December 3. China's foreign ministry said the two leaders would hold talks, a welcoming ceremony and a banquet. Analysts quoted in several outlets expect Kim to coordinate messages to Washington before Xi meets Donald Trump at the G20 summit in Miami in mid-December. Seoul said it is monitoring the visit and hopes it supports peace on the peninsula.
 
 **Key facts**
-- Yonhap reports this is the first time China has described a Kim visit as a "state visit."
-- A planned Trump–Kim meeting during the APEC summit in Shenzhen did not happen.
+- It is the first state visit to China by a North Korean leader since Kim Il Sung in 1982 and Kim's first since taking power.
+- It is Kim's seventh trip to China and his second in just over a month, after a one-day visit to Dandong on October 24.
+- Kim is accompanied by Foreign Minister Choe Son Hui.
 - Xi made a state visit to Pyongyang in June 2026.
-- Last week North Korean state media showed Kim inspecting nuclear warheads and called the country's nuclear status "irreversible."
+- A widely anticipated Trump-Kim meeting did not happen during the APEC summit in Shenzhen this month.
 
 **How it's being framed**
-- **Center:** All coverage came from center outlets (Yonhap, BBC, CNBC, The Korea Herald). They emphasised the diplomatic timing ahead of the G20 and possible US–North Korea talks. The BBC included an analyst's view that China's ability to mediate is limited.
+- **Left:** The Guardian emphasised the possibility of a Trump-Kim meeting, noting that each of their earlier summits came within two months of a Xi-Kim meeting. It quoted analysts on both Beijing and Pyongyang gaining leverage over Washington, along with South Korean President Lee Jae Myung's cautious welcome.
+- **Center:** Yonhap, the Korea Herald, DW, CNA and the BBC gave detailed logistics and diplomatic history. They emphasised the significance of a 'state visit' and the timing before the Xi-Trump G20 meeting. The Korea Herald quoted an expert saying Kim may demand US recognition of North Korea as a nuclear-armed state. DW added context on the Iran war reinforcing the North's nuclear stance.
 
 **Disputed or unclear**
-- The exact dates are unannounced. JoongAng Ilbo, citing South Korean intelligence, reported Kim would leave by train Monday and pass through Dandong early Tuesday.
-- The agenda and any outcomes are unknown.
+- The agenda and outcome are unknown; expectations that Kim will relay conditions for talks with the US come from analysts and South Korean intelligence.
+- Chinese state media did not specify the location within China; DW reported it as Beijing.
+- Whether the visit leads to a US-North Korea summit, which one analyst suggested could come in the first half of 2027, is speculative.
 
-**Why it matters:** The visit could shape whether US–North Korea nuclear diplomacy resumes.
+**Why it matters:** The visit could shape whether and how US-North Korea nuclear talks resume.
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261130003753315) (center): (2nd LD) N. Korea's Kim to visit China 'soon' at Xi's invitation
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss) (center): Kim Jong Un to visit China, says state media
-- [CNBC](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html) (center): North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report
-- [The Korea Herald](https://www.koreaherald.com/article/10953660) (center): N. Korean leader Kim Jong-un to make state visit to China 'soon'
+- [The Korea Herald](https://www.koreaherald.com/article/10954186) (center): NK's Kim to visit China ahead of Xi-Trump talks
+- [The Guardian (US)](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping) (lean-left): Xi Jinping invites Kim Jong-un to China for state visit
+- [Deutsche Welle](https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf) (center): Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261130003756315) (center): (5th LD) N. Korea's Kim to embark on trip to China, starting Monday at earliest
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/kim-jong-un-north-korea-china-state-visit-6594361) (center): North Korea's Kim Jong Un leaves for China visit, KCNA reports
+- [BBC News (World)](https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss) (center): Will Kim Jong Un's visit to China set up Trump meeting?
 
 
-## 6. Van Hollen says he has 'north of 15' votes in challenge to Schumer
-`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
+## 5. Nvidia's Jensen Huang faces congressional questioning after ouster and reinstatement
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 5 outlets (L 0 · C 4 · R 1)
 
-Sen. Chris Van Hollen, who is challenging Chuck Schumer for Senate Democratic leader, said on CBS's Face the Nation that he has "north of 15" votes ahead of Tuesday's vote. He needs 28 to win. Van Hollen argued that voters want change and "haven't fully hired the Democrats," and called for Medicare for All and possible filibuster reform. Schumer has said he has the votes, citing 16 declared supporters. Both men stressed unity after the contest, as Democrats prepare to control both chambers in January.
+Nvidia CEO Jensen Huang will sit for closed-door House interviews on Tuesday and testify publicly before the Senate Banking Committee on Thursday, December 3. Lawmakers are examining whether Nvidia's advanced AI chips were diverted to China in violation of export controls. Huang resigned in mid-November amid revelations of an affair with Alice Huang, a businesswoman suspected of ties to Chinese intelligence. The board reinstated him on November 23, before its internal probe was finished, after input from the Trump administration. President Trump has defended pushing for his return, while lawmakers from both parties, including Republican Senator Pete Ricketts, remain sceptical.
 
 **Key facts**
-- The leadership vote is on Tuesday, December 1.
-- Van Hollen is 67; Schumer is 76.
-- Seven senators have publicly declared for Van Hollen; Schumer has cited 16.
+- Nvidia's board unanimously reinstated Huang on November 23, 11 days after his resignation.
+- Nvidia General Counsel Tim Teter is also appearing before House panels.
+- Nvidia shares traded around $150 on Monday, down 26% for November and about $2.2 trillion below their October peak, according to Fox Business.
+- Bloomberg reported that Blackwell chips were found at a Shanghai data center site linked to Alice Huang; how they got there has not been established.
+- Trump said 'The board decided to do what we wanted them to do' and compared removing Huang to 'taking Babe Ruth off the Yankees.'
 
 **How it's being framed**
-- **Left:** The Guardian described the race as more ideological than generational, especially on Israel. It covered Van Hollen's policy agenda and reported that some senators want Schumer to commit to this being his last term.
-- **Center:** The Hill focused on Van Hollen's argument that voters want change but haven't fully embraced Democrats.
-- **Right:** The Washington Examiner relayed the same quote, highlighting his description of the midterms as an indictment of Trump that did not amount to an endorsement of Democrats.
+- **Right:** Fox Business focused on stakes for investors: stock losses, S&P's downgrade watch, and Nvidia's new chip-tracking and compliance measures. It reported Trump's support and noted that federal prosecutors and the SEC are still investigating.
+- **Center:** Newsweek, Ars Technica, WBTV and Axios emphasised bipartisan scepticism and divisions between Trump and Republican lawmakers. Newsweek highlighted Ricketts calling Huang a man with 'no credibility' and Hakeem Jeffries vowing Democratic investigations. Ars Technica stressed Trump's role and his personal investment in the company, and reported that House Republicans want a transcript of Trump's communications with Nvidia.
 
 **Disputed or unclear**
-- Van Hollen's claimed vote count is unverified and well above his seven public endorsements.
-- Both candidates claim enough momentum, but the outcome is uncertain.
+- A Justice Department official told Newsweek there is no evidence of wrongdoing, while Fox Business reports federal prosecutors and the SEC are still investigating.
+- Investigators have not formally determined whether Alice Huang was a Chinese spy; her former company, Megaspeed, denies wrongdoing.
+- Reports differ on details: two or three House committees, Huang's resignation on November 11 or 12, and whether Teter appears Tuesday or Wednesday.
 
-**Why it matters:** The result will shape the Senate Democratic majority's agenda and its approach to the Trump administration.
+**Why it matters:** The hearings test US export controls on AI chips to China and the White House's influence over the world's leading AI chipmaker.
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/the-120/6247266-democrats-voters-hunger-change/) (center): Van Hollen says voters are hungry for change, haven’t fully ‘hired’ Democrats
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election) (lean-left): Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4817152/van-hollen-claims-supporters-senate-majority-leader/) (lean-right): Van Hollen claims he has ‘north of 15’ supporters backing his run for Senate majority leader
+- [Newsweek](https://www.newsweek.com/nvidia-jensen-huang-senate-hearing-credibility-12780967) (center): GOP Senator Set to Grill Nvidia CEO Says Jensen Huang Has ‘No Credibility’
+- [Fox Business](https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china) (lean-right): Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/30/congressional-lawmakers-grill-nvidias-huang/) (center): Congressional lawmakers to grill Nvidia’s Huang
+- [Ars Technica](https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/) (center): Nvidia pressured to release Trump transcript before Congress grills Jensen Huang
+- [Axios](https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill) (center): Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.
 
 
-## 7. Eisenkot signals no unity government with Netanyahu after rotation offer
-· Covered by 6 outlets (L 3 · C 2 · R 1)
+## 6. College Board reports breach it says involved 'sophisticated AI tools'
+`AI & Cybersecurity` · Covered by 5 outlets (L 2 · C 3 · R 0)
 
-Gadi Eisenkot met Benjamin Netanyahu on Sunday to discuss Netanyahu's offer of a unity government in which Eisenkot would serve first as prime minister. According to Israeli media, Eisenkot said he was committed to his bloc partners and that Likud could join only after his government is formed. Eisenkot has signed coalition deals with the Democrats and Yisrael Beiteinu, reaching a combined 36 seats, well short of 61. Disputes over including Arab-led or ultra-Orthodox parties are complicating his efforts. If he fails, Netanyahu could get a turn, and new elections are possible.
+The College Board, which runs the SAT and AP exams, said attackers accessed the systems used to create accounts and submit CSS Profile financial aid applications. Attackers obtained basic user information such as names and email addresses and, in some cases, submitted password resets. The organization said it has no evidence that test scores or test content were accessed. It told NPR the incident 'has the markings' of ARTEX, an AI platform that automates cyberattacks. The College Board has paused new account creation, disabled affected accounts, contacted federal law enforcement, and asked colleges to give financial aid applicants flexibility.
 
 **Key facts**
-- The joint statement described the talks as "businesslike, with both sides seeking to bridge the substantial differences between them."
-- Eisenkot's deadline is December 6, with a possible 14-day extension.
-- Lapid called the offer a scam; Naftali Bennett welcomed it.
-- The Knesset defeated a bill to freeze arrests of ultra-Orthodox draft evaders, which Eisenkot's bloc opposed.
+- The College Board said there is no evidence test scores or content were accessed.
+- New accounts cannot be created for now; affected accounts were disabled and an extra login step was added.
+- Microsoft, Amazon and the FBI have issued warnings about ARTEX.
+- Reuters reported that many cybersecurity firms saw a 30 to 100 percent rise in incidents in October due to AI.
 
 **How it's being framed**
-- **Left:** The Guardian, NPR and Al Jazeera emphasised Netanyahu fighting for political survival and quoted Arab party leader Yousef Jabareen and a pollster who called unity government "another name for kicking the Arabs out." Al Jazeera described the Arab parties as representing Palestinian citizens of Israel. The Guardian noted Netanyahu's unsupported fraud allegations against Arab parties.
-- **Center:** DW and The Hill described the offer as a major concession and laid out the deadline and coalition math, citing Channel 12 and Haaretz reporting.
-- **Right:** Fox News said Netanyahu's push "collapsed." It quoted his "existential threat" rationale and highlighted Eisenkot's growing momentum toward a coalition that would oust him.
+- **Left:** The Verge placed the breach within a broader wave of AI-enabled attacks, citing FBI warnings and industry incident data. PBS mentioned it briefly in a news wrap.
+- **Center:** The Record gave the most detail on response measures and listed recent attacks on Kaplan, a California testing contractor and a Connecticut school district. Axios and WBTV framed it as part of growing threats to the education sector and student data.
 
 **Disputed or unclear**
-- The Joint List's role is described inconsistently: Al Jazeera says Jabareen is ready to join an Eisenkot coalition, while the Guardian says the Joint List is expected to support it without joining.
-- Eisenkot's accusation that Likud is stalling to force new elections is disputed.
-- Al Jazeera reports that Eisenkot may attempt a minority government.
+- The attribution to ARTEX is preliminary and comes from the College Board itself.
+- The number of affected users has not been disclosed.
+- The status of CSS Profile is unclear: The Verge says it was suspended, while The Record describes outreach to schools about deadlines.
 
-**Why it matters:** Whether Eisenkot can assemble 61 seats will determine if Netanyahu's long tenure ends.
+**Why it matters:** Students applying for college financial aid may face disruption, and the case shows how AI tools are speeding up cyberattacks.
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf) (center): Israel: Eisenkot, Netanyahu hold 'unity government' talks
-- [The Guardian (World)](https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot) (lean-left): Eisenkot appears to reject Netanyahu’s push for unity government deal
-- [Fox News (World)](https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel) (right): Netanyahu's push for unity government collapses in Israel
-- [The Hill](https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/) (center): Netanyahu, Eisenkot meet to discuss unity government
-- [NPR](https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government) (lean-left): Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu) (lean-left): Eisenkot plays down prospect of forming unity government with Netanyahu
+- [The Record (Recorded Future News)](https://therecord.media/cyberattack-college-board-ai) (center): College Board says ‘sophisticated AI tools’ used to breach user accounts
+- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach) (lean-left): The College Board says SAT test taker data was breached with help from AI
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/) (center): College Board is the latest victim of possible AI hack. Here’s what info could be at risk
+- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack) (lean-left): News Wrap: College Board investigating 'sophisticated AI' cyberattack
+- [Axios](https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai) (center): SAT, college aid hub probes possible cyberattack
 
 
-## 8. Deputies seek man accused of stabbing woman near Kannapolis
-`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 7. Federal judge pauses Fort Hood shooter's firing-squad execution; DOJ appeals
+`US Headlines` · Covered by 4 outlets (L 1 · C 1 · R 2)
 
-The Rowan County Sheriff's Office is searching for Kendric Obrian Cuthrell, accused of stabbing a woman he lived with and was dating at a home on Therrell Road. She was hospitalised with multiple severe injuries. Two children in the home appeared unharmed. Cuthrell fled before first responders arrived and is considered armed and dangerous.
+US District Judge Tony Mattivi stayed the execution of Nidal Hasan, who killed 13 people at Fort Hood in 2009. Hasan had been scheduled to face a military firing squad on Thursday, December 3. The judge gave Hasan until June 1, 2027, to file a habeas corpus petition, his first federal review. Mattivi said Hasan had alleged facts that, if proven, could show his punishment was driven by unconstitutional bias; Hasan claims President Trump and Defense Secretary Pete Hegseth acted out of racial and religious animus. Attorney General Todd Blanche said the government has appealed the 'last-minute stay,' and officials signalled they may go to the Supreme Court.
 
 **Key facts**
-- Deputies responded at about 5:15 a.m.
-- Charge: assault with a deadly weapon with intent to kill, inflicting serious injury.
-- Cuthrell was last seen driving a red 2016 Honda Accord with NC plate U796P.
-- Tips: Rowan County Sheriff's Office, 704-216-8700.
+- The execution would have been the first by the US military since 1961.
+- Trump approved the death sentence in October; a plan to livestream the execution was dropped after backlash.
+- The ACLU supported Hasan as standby counsel.
+- Mattivi is a Trump appointee, according to the Washington Examiner.
+- Hasan has admitted to the 2009 attack, the deadliest non-combat attack on a US military base.
 
 **How it's being framed**
-- **Center:** All four local stations reported the sheriff's office account in similar terms, focusing on the manhunt and public safety.
+- **Left:** The Guardian gave historical context, noting it would be the first military firing squad since 1945. It detailed the judge's reasoning and the livestream controversy, and described the attack and the courtroom scene.
+- **Center:** The BBC covered the ruling, Hasan's bias claims and Blanche's response in balanced terms, alongside background on the attack.
+- **Right:** The Daily Caller led with the DOJ's quick appeal and Blanche's arguments, mentioned victims' families' interest in avoiding delay, and noted Hegseth's commitment to carrying out the sentence. The Washington Examiner noted the judge was appointed by Trump.
 
 **Disputed or unclear**
-- WSOC-TV reports the stabbing happened Saturday morning, while other outlets say Sunday, November 29.
-- The victim's condition has not been updated.
+- Whether the appeals court or the Supreme Court will lift the stay is unresolved.
+- Hasan's claim of unlawful command influence and animus by Trump and Hegseth has not been tested in court.
+- Accounts differ on details: 32 or 30 injured, whether Hasan was paralysed from the chest or the waist down, and whether he represented himself in court.
 
-**Why it matters:** An armed suspect is at large in the Charlotte area.
+**Why it matters:** The case will decide whether the first US military execution in over six decades goes ahead, and raises questions about presidential influence on military justice.
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/11/29/deputies-search-man-accused-stabbing-woman-rowan-county/) (center): Deputies search for man accused of stabbing woman in Rowan County
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/deputies-search-suspect-following-stabbing-kannapolis/EHYI27BV3BHGHJGO6CXFIRXHNE/) (center): Deputies search for suspect following stabbing in Kannapolis
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/armed-and-dangerous-man-wanted-for-allegedly-stabbing-girlfriend-in-kannapolis-sheriff/) (center): 'Armed and dangerous' man wanted for allegedly stabbing girlfriend in Kannapolis: Sheriff
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/police-search-for-man-who-allegedly-stabbed-girlfriend-while-kids-at-home-in-rowan-county/275-981dd1f0-25e1-4357-b48e-4913e78540b0) (center): Police search for man who allegedly stabbed girlfriend while kids at home in Rowan County
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss) (center): US judge pauses planned firing squad execution of Fort Hood attacker
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter) (lean-left): Federal judge pauses planned firing-squad execution of Fort Hood shooter
+- [The Daily Caller](https://dailycaller.com/2026/11/30/fort-hood-nidal-hasan-execution-stay-doj-appeal) (right): Federal Judge Temporarily Halts Nidal Hasan’s Execution Slated For Thursday
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/defense/4817918/judge-delays-execution-fort-hood-shooter-nidal-hasan/) (lean-right): Judge delays execution of Fort Hood shooter Nidal Hasan by six months
 
 
-## 9. Fox host Shannon Bream keeps using 'AI' after Trump urges 'Super Intelligence'
-`AI & Cybersecurity` `US Headlines` · Covered by 2 outlets (L 0 · C 1 · R 1)
+## 8. CMS superintendent search committee finalizes survey and timeline
+`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-Trump wrote on Truth Social that Fox News Sunday host Shannon Bream should say "Super Intelligence" rather than "Artificial Intelligence." He claimed SEC Chairman Paul Atkins would soon make that term mandatory. Bream continued to use "AI" during her special on the technology on Sunday.
+A Charlotte-Mecklenburg Schools board committee finalized a 10-question community survey and a draft request for proposals for search firms to help find a new superintendent. The survey is expected to launch by Friday through email and ParentSquare. If the full board approves next week, the survey and the RFP period will close January 4, with town halls and other community engagement in February and March. The goal is to approve a new superintendent contract by June 21.
 
 **Key facts**
-- Trump: "Can someone please explain to her it's Super Intelligence, not Artificial Intelligence."
-- Bream opened the program referring to tensions over AI and data centers.
+- The survey has 10 questions, including open-ended ones.
+- The survey and the RFP would close January 4.
+- A target contract approval date of June 21 depends on board approval.
+- No cost for a search firm was discussed.
 
 **How it's being framed**
-- **Center:** The Hill described Bream as "doubling down" on the term after Trump's callout.
-- **Right:** The Washington Examiner framed it the same way and quoted Trump's post in full.
+- **Left:** WFAE detailed the survey questions and quoted committee chair Anna London on building a superintendent profile from community input.
+- **Center:** WCNC briefly reported the approved timeline and the expected June decision.
 
 **Disputed or unclear**
-- Trump's claim that the SEC will make the term mandatory is unconfirmed by the SEC in these articles.
+- The full board has not yet approved the timeline or the RFP.
 
-**Why it matters:** It shows the president's effort to shape the language around AI, including a claimed regulatory angle.
+**Why it matters:** Local residents have a chance to influence who leads one of North Carolina's largest school districts.
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/) (center): Bream doubles down on saying ‘AI’ over ‘SI’ after Trump callout
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/technology/4817187/fox-news-ai-pronunciation-trump-callout/) (lean-right): Fox News’s Shannon Bream doubles down on ‘AI’ pronunciation after Trump callout
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/cms-superintendent-search-committee-approves-timeline-with-final-decision-expected-in-june/275-bdfd03f2-a4d1-42ee-a6b2-e70f0846b223) (center): CMS superintendent search committee approves timeline, with final decision expected in June
+- [WFAE (Charlotte NPR)](https://www.wfae.org/education/2026-11-30/who-will-be-next-cms-superintendent-search-committee-launches-survey-this-week-to-get-your-thoughts) (lean-left): Who will be next CMS superintendent? Search committee launches survey this week to get your thoughts
 
 
-## 10. One dead, one hurt in Uptown Charlotte shooting; suspect charged
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
+## 9. Gaston County police review arrest of woman pulled from her home after flashing headlights
+`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-Charlotte-Mecklenburg Police responded to a shooting around 2:30 a.m. Sunday in the 300 block of North Brevard Street and found two people with gunshot wounds. Dawon Tyree Huntley, 25, died at the hospital, and a second person is expected to recover. Myquis Deontre Sidbury-Williams, 30, was arrested shortly afterward and charged with murder and assault with a deadly weapon inflicting serious injury.
+Gaston County police have opened an investigation into their own conduct after porch video showed officers wrestling Hailey Brown to the ground at her Lowell home. Brown said she had flashed her headlights to warn other drivers about a parked police vehicle and did not realize she was being followed until she got home. Police said she was fleeing an active traffic stop. Brown, who was bruised, plans to file a formal complaint, is seeking body-camera footage, and is due in court on January 20.
 
 **Key facts**
-- The shooting happened around 2:30 a.m. on November 29.
-- The victim, Dawon Tyree Huntley, was 25.
-- The suspect, Myquis Deontre Sidbury-Williams, 30, is in custody.
+- Brown was charged with offences including resisting, an expired registration, no current inspection and failing to dim headlights, according to WCNC.
+- She was held for several hours before being released on bond.
+- An attorney told WCNC that flashing headlights to warn drivers is protected speech.
 
 **How it's being framed**
-- **Center:** Local stations relayed the CMPD account consistently, noting that the investigation is ongoing.
+- **Left:** The Guardian centred Brown's account and the video, quoting her and an attorney who questioned the legality of the arrest, and included the police claim that she fled a stop.
+- **Center:** WCNC, which first obtained the footage, framed it around Brown questioning whether the officer's actions were justified.
 
 **Disputed or unclear**
-- No motive has been reported.
+- Police say Brown fled a traffic stop; she says she could not have known officers were trying to stop her.
+- Whether the initial stop, and therefore the resisting charge, was lawful is contested.
+- The full body-camera footage has not been released.
 
-**Why it matters:** It is a fatal shooting in Charlotte's city center, with a suspect now facing a murder charge.
+**Why it matters:** The case raises local questions about police use of force and drivers' rights.
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/one-person-killed-another-hurt-uptown-shooting-early-sunday-morning/NH5NAKHQLBEBPAOLUARDH5ITFA/) (center): One person killed, another hurt in Uptown shooting early Sunday morning
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/homicide-investigation-underway-in-uptown/275-4e917952-732d-4091-9e18-d7c64734a331) (center): Police identify victim, suspect in Uptown homicide
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/one-dead-another-injured-after-shooting-in-uptown-cmpd/) (center): Man charged after fatal overnight shooting in Uptown: CMPD
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/woman-says-she-was-ripped-out-of-home-arrested-after-flashing-headlights-to-warn-drivers-about-police/275-13ffe787-7212-4c0d-895b-3eadc955438f) (center): Woman says she was ripped out of home, arrested after flashing headlights to warn drivers about police
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged) (lean-left): North Carolina police investigated after video shows woman dragged from home
+
+
+## 10. South Korea's November exports hit record $121.6 billion on chip sales
+`Korea` `AI & Cybersecurity` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+South Korea's exports more than doubled from a year earlier to a record $121.6 billion in November, according to the trade ministry. Semiconductor exports rose 265 percent to $62.98 billion. Imports rose 42 percent to $73.03 billion, producing a trade surplus of $48.61 billion.
+
+**Key facts**
+- Total exports were $121.6 billion, up more than 100 percent year on year.
+- Chip exports were $62.98 billion, up 265 percent.
+- The trade surplus was $48.61 billion.
+
+**How it's being framed**
+- **Center:** Yonhap and the Korea Herald ran the same brief report based on government data, without analysis.
+
+**Why it matters:** The figures show how demand for AI chips is driving a major economy's trade.
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261201002800320) (center): S. Korea's monthly exports hit US$121.6 bln in Nov. on record chip sales
+- [The Korea Herald](https://www.koreaherald.com/article/10954753) (center): S. Korea's monthly exports hit $121.6b in Nov. on record chip sales
 
 
 ---
@@ -296,4 +308,5 @@ Charlotte-Mecklenburg Police responded to a shooting around 2:30 a.m. Sunday in 
 
 ### What is happening with AI regulation in the US and EU?
 
-None of today's articles address AI regulation in the US or EU. The only tangential item is Trump's unconfirmed claim that the SEC chair will make the term "Super Intelligence" mandatory (s9).
+🆕 On the US side, the AI safety advocacy group Americans for Responsible Innovation sent lawmakers a letter urging them to question Nvidia CEO Jensen Huang this week about suspected smuggling of advanced AI chips and the company's compliance with export controls. Separately, this edition's AI story covers Anthropic's proposed framework for federal frontier-AI legislation and OpenAI's call for shared safety standards. Al Jazeera notes Democrats, who are more sceptical of the AI industry, will control Congress from January. None of the articles addresses EU regulation.
+- [The Hill](https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/) (center): AI safety group urges lawmakers to press Huang on Nvidia chip diversions
