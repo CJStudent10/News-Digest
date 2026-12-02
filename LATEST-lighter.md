@@ -1,169 +1,159 @@
 # The Lighter Brief: Morning edition
-_Tuesday, December 1, 2026 · 6:15 AM EST · 239 articles from 22 outlets · summaries by Claude_
+_Wednesday, December 2, 2026 · 4:29 AM EST · 298 articles from 22 outlets · summaries by Claude_
 
-> Here's your catch-up. North Carolina's gas tax holiday just ended, Senate Democrats are choosing their next leader, and Southern California is bracing for a big storm. On the lighter side, the Panthers had a huge night, Chicago wants to host the Essence Festival, and Marvel fans think they've spotted a sweet tribute to MF DOOM.
+> This edition says goodbye to Warren Buffett, the folksy 'Oracle of Omaha,' who died at 96 after a long life of investing and giving. Elsewhere, the Supreme Court weighed a very Alaskan case about a beer-carrying plane, Jamaican shops had a lively Black Friday, and the FDA has a new acting chief. There's also a dancehall title spat, three Charlotte commissioners saying goodbye, and a fun look back at what happened on December 2nd in history.
 
 
 
 ---
 
-## 1. NC's gas tax break is over, but prices may creep up rather than jump
-`Charlotte` `US Headlines` · Covered by 4 outlets
+## 1. Warren Buffett, the 'Oracle of Omaha,' dies at 96
+· Covered by 8 outlets
 
-North Carolina's temporary pause on its 41-cent-per-gallon gas tax ended December 1. GasBuddy's Patrick De Haan says prices probably won't rise by the full amount overnight. Stations work through existing fuel at different speeds, and no owner wants to be the first to raise prices. Drivers said the break saved them about $20 to $30 per fill-up, and lawmakers don't appear to be extending it.
+Warren Buffett, who turned a struggling textile company called Berkshire Hathaway into one of the world's largest companies, died peacefully on Tuesday at 96, his company announced. He was known as much for his plain-spoken wisdom and modest lifestyle as for his investing record. He also gave away billions to charity. Friends like Bill Gates are remembering him as a mentor and a father figure.
 
 **Key facts**
-- The tax is 41 cents per gallon.
-- Gov. Josh Stein signed the pause on Oct. 6, and it took effect around Oct. 10.
-- The pause was projected to cost $360 million in transportation revenue, covered by state reserves.
-- One NC pump showed $2.89, compared with $2.76 just across the line in Fort Mill, SC.
+- Buffett took over Berkshire Hathaway in 1965 and stepped down as CEO at the end of 2025 and as chair in September 2026.
+- He gave away at least $60 billion in stock, mostly to the Gates Foundation, and left plans for his remaining Berkshire stock to go to charity.
+- He lived in the Omaha house he bought in 1958, loved hamburgers and root beer floats, and played online bridge as 't-bone'.
+- Gates said: 'Warren's definition of success was simple: Do the people you love, love you back? By that standard, Warren was wildly successful.'
 
-**Worth knowing:** If you drive in NC, expect gradual increases, and topping off sooner rather than later may save a few bucks.
+**Worth knowing:** Buffett showed that one of the richest people on Earth could stay humble, give most of his fortune away, and still enjoy a good burger.
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/north-carolinas-gas-tax-is-coming-back-how-long-will-it-take-prices-go-up/JZW5QQKWPVANDPDHSYTRQ4GPMQ/): Why you might not see prices go up immediately once North Carolina’s gas tax suspension ends
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/01/everybody-will-be-crying-north-carolina-gas-tax-pause-ending-drivers-brace-higher-prices/): ‘Everybody will be crying’: North Carolina gas tax pause ending, drivers brace for higher prices
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/nc-temporary-gas-tax-suspension-to-end-tuesday-extension-unlikely/): NC temporary gas tax suspension to end Tuesday, extension unlikely
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/nc-gas-tax-returns-december-1-heres-how-it-could-affect-your-wallet-beyond-the-pump-florist/83-0ebbbbfc-0874-44ae-b40b-f470ef99be11): NC gas tax returns December 1. Here's how it could affect your wallet beyond the pump
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261202/buffett-one-most-important-people-my-life-gates-says-passing-philanthropist): Buffett one of the most important people in my life, Gates says at passing of philanthropist
+- [NPR](https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway): Legendary investor Warren Buffett dies
+- [Axios](https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary): Warren Buffett dies at 96
+- [The Hill](https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/): Warren Buffett dies at 96
 
 
-## 2. Senate Democrats vote on Schumer vs. Van Hollen for majority leader
+## 2. Jamaican shoppers turn out for a lively Black Friday
+`US Headlines` `Jamaica` · Covered by 2 outlets
+
+Jamaican retailers reported busy Black Friday sales, a welcome start to the Christmas season even though the economy has shrunk for four quarters in a row and inflation is above 8%. Fontana said its sales were almost 50% higher than last year, when Hurricane Melissa had families focused on basics. Courts Jamaica said it opened more than 1,000 new credit accounts during its promotion.
+
+**Key facts**
+- Fontana's Black Friday sales were almost 50% above 2025 and also beat 2024 levels.
+- The economy shrank 2.7% in July to September, but the planning institute expects 4.5% to 5.5% growth for October to December.
+- Annual inflation was 8.2% in October; the Bank of Jamaica raised its policy rate to 6.50% in November.
+- Courts let customers delay their first payment until January 2027.
+
+**Worth knowing:** After a hard year following the hurricane, busy stores are a hopeful sign for local businesses heading into the holidays, though the wider economy is still under strain.
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/02/black-friday-bounce/): BLACK FRIDAY BOUNCE
+- [Axios](https://www.axios.com/2026/12/01/permitting-bill-historic-black-cemeteries-slavery): The Black history at stake in Congress' energy bill
+
+
+## 3. Supreme Court weighs whether Alaska went too far by taking a pilot's plane over beer
 `US Headlines` · Covered by 3 outlets
 
-After big midterm gains, Senate Democrats are holding a secret-ballot vote Tuesday to pick their leader. Chuck Schumer, who has led them for nearly a decade, faces a challenge from Maryland's Chris Van Hollen. Van Hollen says voters want change and a more populist approach. Schumer's allies point to the nine seats the party just picked up.
+The Supreme Court heard the case of Ken Jouppi, an 83-year-old Alaska bush pilot whose $95,000 plane was seized after he was convicted of trying to fly beer into a 'dry' village. Alaska lets remote villages ban alcohol and requires forfeiture of any plane, car or boat used to break those bans. The justices seemed split on whether taking the plane counts as an 'excessive fine' under the Constitution.
 
 **Key facts**
-- 28 votes are needed to win, a simple majority of the incoming caucus.
-- Public endorsements going in: Schumer 17, Van Hollen 7.
-- Schumer is 76 and Van Hollen is 67.
-- Van Hollen circulated a memo outlining the reforms he'd make.
+- The case is Jouppi v. Alaska, about the Eighth Amendment's ban on excessive fines.
+- The village involved, Beaver, has a population of 48 and sits just below the Arctic Circle.
+- Jouppi has been fighting to get his 1969 Cessna back for 14 years.
+- A decision is expected next spring or summer.
 
-**Worth knowing:** Whoever wins will steer the new Senate majority's agenda starting in January.
+**Worth knowing:** The ruling could shape how courts everywhere decide when a government penalty is too harsh for the offense.
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen): Senate Dems' chaos caucus tests Schumer
-- [NPR](https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen): Senate Democrats to pick between Schumer and Van Hollen for their majority leader
-- [The Hill](https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/): Van Hollen memo lays out reforms he would make as Senate majority leader
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/01/supreme-court-hears-arguments-case-centered-forfeited-plane/): Supreme Court hears arguments in case centered on a forfeited plane
+- [NPR](https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine): Supreme Court justices seem split over fine for a beer-carrying plane in Alaska
+- [The Hill](https://thehill.com/regulation/court-battles/6249829-supreme-court-dry-village-alcohol/): Supreme Court seems divided over whether Alaska can seize pilot’s plane over alcohol violation
 
 
-## 3. Southern California prepares for a very wet, serious storm
-`Jamaica` · Covered by 2 outlets
+## 4. House passes a second Epstein files transparency bill, 419-4
+`US Headlines` · Covered by 3 outlets
 
-Forecasters expect a powerful winter storm to hit Southern California, peaking Tuesday afternoon and evening, with a high risk of flash flooding. LA Mayor Karen Bass declared a state of emergency and asked people to work from home and stay off the roads. Recent wildfire burn areas are under evacuation orders because of mudslide risk.
+The House passed a bill that would let Epstein survivors, state attorneys general and members of Congress sue the Justice Department if it doesn't release files as required by an earlier transparency law. It would also give survivors access to unredacted files about themselves or their families. Supporters, led by Rep. Thomas Massie (R-Ky.), say the department is still holding back millions of documents.
 
 **Key facts**
-- Coastal areas could see up to 4 inches of rain in about 24 hours.
-- Rainfall may top the region's usual total for all of December.
-- Free sandbags are available at LA fire stations.
-- FEMA advises never driving or walking through floodwaters.
+- The bill is called the Epstein Files Transparency Act II.
+- It passed 419-4 after lawmakers used a discharge petition to force a vote.
+- The Justice Department admitted to redaction errors in February.
+- The bill still needs to pass the Senate to become law.
 
-**Worth knowing:** If you or loved ones are in the area, simple preparation and staying off the roads Tuesday can make a real difference.
+**Worth knowing:** With rare near-unanimous support, the House is pushing for more government transparency and for survivors to get access to their own records.
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss): Los Angeles braces for 'life-threatening' storms and flash floods
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/11/30/los-angeles-faces-life-threatening-flooding-potent-storm-brews/): Los Angeles faces ‘life-threatening’ flooding as potent storm brews
+- [Axios](https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote): House passes new bill to release Epstein files
+- [NPR](https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors): Bill allowing Epstein survivors to sue the Justice Department passes in the House
+- [The Hill](https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/): House passes Epstein legislation in overwhelming vote
 
 
-## 4. New lung cancer drug beats Keytruda in a major global trial
-`Health & Medicine` · Covered by 3 outlets
+## 5. Sara Brenner returns as acting head of the FDA
+`Health & Medicine` `US Headlines` · Covered by 3 outlets
 
-Summit Therapeutics says its drug ivonescimab, combined with chemo, delayed cancer progression longer than the standard Keytruda-plus-chemo combination. The trial involved patients with a common type of lung cancer who were starting first-line treatment. The median time before the disease worsened was 10.4 months, compared with 6.4 months. Analysts say the result clears the bar many doctors set for a meaningful improvement.
+Health Secretary Robert F. Kennedy Jr. named Dr. Sara Brenner acting FDA commissioner, replacing Kyle Diamantas, who is leaving federal service by year's end. Brenner held the same acting role briefly in early 2025 and spent nearly seven years at the agency. Cancer doctor Jeff Vacirca will join early next year as deputy commissioner for drugs.
 
 **Key facts**
-- The drug reduced the risk of progression or death by 30%.
-- Results come from the phase 3 Harmoni-3 trial, squamous non-small cell lung cancer cohort.
-- Most of the progression events came from Western patients, and results were consistent with patients in Asia.
+- Brenner is a preventive medicine physician and was serving as a senior counselor at HHS.
+- The FDA said Diamantas' departure was planned.
+- The White House withdrew Heidi Overton's nomination for the job two weeks earlier.
+- Some analysts think the FDA may not have a permanent chief for the rest of Trump's second term.
 
-**Good to know**
-- This is late-stage (phase 3) data. The drug is not FDA-approved for this use.
-- Overall survival, the measure experts say matters most, isn't definitive yet. The company reports only a 'favorable trend' and declined to give details.
-- The FDA recently rejected the drug for a different lung cancer use.
-
-**Worth knowing:** It could become a new go-to option for lung cancer patients if survival data hold up.
+**Worth knowing:** The FDA oversees the safety of drugs and food, so who leads it affects decisions that reach nearly everyone.
 
 **Read it yourself:**
-- [Fierce Pharma](https://www.fiercepharma.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death): Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit
-- [Medical Xpress](https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html): Global lung cancer trial shows potential path to reduce recurrence after surgery
-- [BioPharma Dive](https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/): Summit shares rebound with frontline lung cancer data
+- [Fierce Pharma](https://www.fiercepharma.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner): MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner
+- [The Hill](https://thehill.com/newsletters/healthcare/6252756-maha-ally-sara-brenner-named-acting-fda-chief/): MAHA ally Sara Brenner named acting FDA chief
+- [BioPharma Dive](https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/): Sara Brenner again tapped to lead FDA as ‘acting’ commissioner
 
 
-## 5. Nvidia's Jensen Huang faces a week of questions on Capitol Hill
-`US Headlines` · Covered by 2 outlets
-
-Nvidia CEO Jensen Huang begins House and Senate hearings this week. The central question is how the company's advanced AI chips ended up in China despite export controls. Lawmakers also plan to ask about his relationship with an executive whom US officials link to Chinese intelligence. Huang resigned on Nov. 12 after reports of affairs, then was reinstated 11 days later.
-
-**Key facts**
-- Tuesday: a closed-door House hearing.
-- Wednesday: Nvidia's general counsel testifies.
-- Thursday: a televised hearing before the Senate Banking Committee.
-- An AI safety group is urging lawmakers to press Huang on suspected chip smuggling.
-
-**Good to know**
-- Confirmed: Huang resigned and was reinstated 11 days later.
-- Disputed: Huang denies that President Trump pressured Nvidia's board. Trump told CNBC it was easy to convince board members once the stock dropped.
-- Alleged, not established: any role by Huang or the executive in getting around export controls. That is what lawmakers are asking about.
-
-**Worth knowing:** The hearings could shape how the US handles AI chip exports, and more investigations are expected next year.
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/): AI safety group urges lawmakers to press Huang on Nvidia chip diversions
-- [NPR](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings): Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing
-
-
-## 6. Chuba Hubbard runs wild as Panthers beat the Bucs 38-20
+## 6. Three Mecklenburg commissioners say goodbye with the 'Order of the Hornet'
 `Charlotte` · Covered by 2 outlets
 
-Chuba Hubbard ran for a career-high 198 yards and three touchdowns on Monday night. He did it against the NFL's top-ranked run defense, and Carolina got payback for an earlier 43-13 loss to Tampa Bay. The win gives the Panthers a firm hold on the NFC South.
+Mecklenburg County commissioners Vilma Leake, Laura Meier and Elaine Powell held their last board meeting on Tuesday. Each will receive the Order of the Hornet, the board's highest honor. Leake, who missed the meeting, was honored with a tribute video after nearly three decades in public service.
 
 **Key facts**
-- Bryce Young threw for 304 yards and 2 TDs.
-- Jalen Coker had a career-best 162 receiving yards.
-- The Panthers are 6-5, three games ahead in the division.
-- ESPN Analytics gives Carolina a 79% chance to win the division.
+- Leake has represented southwestern Mecklenburg since 2008 and served on the school board before that.
+- Meier joined the board in 2020.
+- Powell is stepping down after four terms representing the northern county.
+- Powell joked that she has 'all your phone numbers.'
 
-**Worth knowing:** A fun night for Panthers fans, with a repeat division title now looking likely.
+**Worth knowing:** It's a warm send-off for local public servants who spent years working for their neighbors.
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/01/chuba-hubbard-runs-198-yards-3-touchdowns-leading-panthers-38-20-rout-bucs/): Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs
-- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/chuba-hubbard-runs-for-198-yards-and-3-touchdowns-leading-the-panthers-to-a-38-20-rout-of-the-bucs/): Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/politics/three-mecklenburg-county-board-members-set-to-receive-order-of-the-hornet-stepping-down-commissioners/275-bce2f180-395e-413a-9243-566aa3ca9b69): Three Mecklenburg County Board members set to receive 'Order of the Hornet'
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/vilma-leake-misses-last-mecklenburg-county-commissioners-meeting-after-18-years-board-shows-tribute-video/): Vilma Leake misses last Mecklenburg County commissioners meeting after 18 years; board shows tribute video
 
 
-## 7. Jamaica could serve PATH families better by connecting its data
+## 7. Jamaica's Integrity Commission wants deadlines for slow government replies
 `Jamaica` · Covered by 1 outlet
 
-A new assessment found that Jamaica's education, health and social security ministries keep separate systems. As a result, needs can slip through the cracks, such as school absences linked to health problems. Families also end up repeating the same information to different agencies. UNICEF says better integration would help catch needs earlier.
+Jamaica's anti-corruption Integrity Commission told Parliament that some public bodies take too long to answer its questions, or don't answer at all. It named the education ministry, the national security ministry and the St Mary Municipal Corporation. The commission is asking for a law that sets response deadlines and consequences for missing them.
 
 **Key facts**
-- Nearly 290,000 children and families are enrolled in PATH.
-- Jamaica scored 1.8 out of 5 for inter-ministerial coordination.
-- Referrals are often on paper, with no shared way to track them.
-- The assessment ran from July to November 2026.
+- The commission says it sent the education ministry more than 20 letters about school equipment contracts.
+- The national security ministry answered questions from 2021 and 2022 only in May 2025.
+- The commission wrote 13 times to 12 public bodies with overdue responses; two are still unresponsive.
 
-**Worth knowing:** The report points to a clear, fixable path to quicker help for families.
+**Worth knowing:** Clear deadlines could help watchdogs keep tabs on how public money is spent.
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261201/290000-path-beneficiaries-could-benefit-better-coordinated-services): 290,000 PATH beneficiaries could benefit from better-coordinated services
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261202/ic-seeks-law-force-timely-responses-public-bodies): IC seeks law to force timely responses from public bodies
 
 
-## 8. Fans spot a possible tribute to MF DOOM's son in 'Avengers: Doomsday'
-`Hip Hop & Celebrity` · Covered by 2 outlets
+## 8. Shenseea and Spice trade words over the 'Queen of Dancehall' title
+`Jamaica` `Hip Hop & Celebrity` · Covered by 1 outlet
 
-A new TV spot shows a memorial in Latveria reading 'Malachi von Doom.' Fans think it honors rapper MF DOOM, who built his persona around Doctor Doom, and his son Malachi, who died at 14 in 2017. The film opens Dec. 18, the same date as Malachi's passing.
+Dancehall artists Shenseea and Spice are in a public back-and-forth over who deserves the 'Queen of Dancehall' title. Spice posted a video asking Shenseea five questions about her dancehall credentials. Shenseea replied with her own video, saying 'Your crown can't fit my head,' and challenged Spice to settle it in a song.
 
 **Key facts**
-- The spot appeared Nov. 27, with the memorial visible around the 21-second mark.
-- 'Avengers: Doomsday' opens in US theaters Dec. 18, 2026.
-- MF DOOM's 1999 debut album was 'Operation: Doomsday.'
+- Spice posted her challenge on Instagram on November 20.
+- Shenseea's reply was a five-minute Instagram video.
+- Shenseea says she has done one clash, a Red Bull SoundClash.
 
 **Good to know**
-- Confirmed: the name 'Malachi von Doom' appears in the TV spot.
-- Unconfirmed: whether it's an intentional tribute. Marvel hasn't commented, and it's fan speculation for now.
+- Confirmed: both artists posted these videos publicly.
+- Who 'deserves' the title is a matter of opinion. No official crown exists, and no diss record has been released yet.
 
-**Worth knowing:** If it's intentional, it's a touching nod from Marvel to a hip-hop legend and his son.
+**Worth knowing:** If this ends in new music instead of more videos, dancehall fans may come out ahead.
 
 **Read it yourself:**
-- [Billboard](https://www.billboard.com/culture/tv-film/avengers-doomsday-mf-doom-easter-egg-1236391441/): ‘Avengers: Doomsday’ Appears to Have an MF DOOM Easter Egg
-- [AllHipHop](https://allhiphop.com/rumors/did-marvel-honor-mf-doom-his-late-son-in-avengers-doomsday/): Did Marvel Honor MF DOOM & His Late Son In “Avengers: Doomsday”?
+- [AllHipHop](https://allhiphop.com/news/shenseea-spice-dancehall-crown-song-challenge/): Shenseea & Spice At War Over Dancehall Crown
 
 
 ---

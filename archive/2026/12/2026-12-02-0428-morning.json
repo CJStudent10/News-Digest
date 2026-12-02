@@ -1,0 +1,813 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-02T09:28:36.048979+00:00",
+  "local_time": "Wednesday, December 2, 2026 · 4:28 AM EST",
+  "local_date": "Dec 2, 2026",
+  "slug": "2026-12-02-0428-morning",
+  "mode": "ai",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "This edition is dominated by Washington: Nvidia CEO Jensen Huang's marathon closed-door House testimony and a related standoff over Commerce Secretary Howard Lutnick's Senate appearance, final passage of a major permitting bill, a second Epstein files bill, and Chuck Schumer's re-election as Senate Democratic leader. Warren Buffett's death at 96, Kim Jong Un's first state visit to China and new UNESCO heritage listings round out the national and international news, alongside local stories from the Charlotte area.",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Nvidia CEO Jensen Huang questioned for hours by House committees over ties to suspected Chinese spy",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Nvidia CEO Jensen Huang spent about 12 hours in closed-door, transcribed interviews with the House Foreign Affairs Committee and the House Select Committee on China. Lawmakers asked about his romantic relationship with Alice Huang, whom US intelligence reportedly suspects of spying for Beijing, and about whether her former company, Megaspeed, diverted Nvidia chips to China. In prepared remarks, Huang said he does not believe he passed confidential information to her and that he never received a defensive intelligence briefing about her. Republican committee chairs Brian Mast and John Moolenaar said they were dissatisfied, and Mast accused Huang of 'wilful blindness.' Rep. Ro Khanna said Huang told lawmakers that Vice President Vance called Nvidia's board to urge his reinstatement, while President Trump continued to back Huang.",
+      "key_facts": [
+        "Huang appeared before the House Foreign Affairs Committee and the Select Committee on China; a planned House Intelligence Committee session was dropped.",
+        "Mast said Huang repeatedly answered 'I do not recall' and said Huang was unaware his security clearance required disclosing relationships with foreign nationals.",
+        "Moolenaar said Huang's 'national security credibility has taken a serious hit.'",
+        "Trump called Huang's prepared statement 'very truthful' and said 'we have to let him get back to business.'",
+        "Huang was briefly out as CEO and was reinstated after what Fox Business described as an 11-day boardroom reversal."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian and Al Jazeera focused on lawmakers' criticism and on what Huang knew about chip smuggling. The Guardian quoted the Republican chairs at length, set their comments against Trump's support for Huang, and drew on Huang's prepared remarks, which it obtained."
+        },
+        {
+          "lean": "center",
+          "framing": "Axios led with Khanna's account that Vance lobbied Nvidia's board, presenting White House involvement as a central thread of the story. The Hill stressed that lawmakers left with more questions than answers."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business ran a detailed timeline of the scandal, including the reported Rubio intelligence memo and the export-control probe. The Washington Examiner highlighted Republican lawmakers' dissatisfaction and described Huang as eluding questions. This emphasis on GOP criticism closely matches left-leaning coverage."
+        }
+      ],
+      "disputed": [
+        "Khanna's account that Vance called Nvidia's board comes secondhand from a lawmaker and is not independently confirmed in these articles.",
+        "Whether Alice Huang was a Chinese spy is unconfirmed; it is described as the belief of US intelligence, and Trump has said he has received no confirmation.",
+        "Whether Megaspeed diverted Nvidia chips to China remains under investigation.",
+        "The session's length is reported as 11 hours by Al Jazeera and about 12 hours by other outlets.",
+        "It is unclear whether the transcripts will be made public."
+      ],
+      "why": "The case ties the leader of the most important US AI chipmaker to China-related national security concerns and to an unusual White House intervention in a company's leadership.",
+      "coverage": {
+        "left": 2,
+        "center": 9,
+        "right": 2
+      },
+      "n_outlets": 13,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna",
+          "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+          "published": "2026-12-02T03:26:10+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+          "published": "2026-12-02T04:13:24+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "The Jensen Huang and Nvidia controversy: A timeline of the scandal, resignation and congressional probe",
+          "url": "https://www.foxbusiness.com/fox-news-tech/jensen-huang-nvidia-controversy-timeline-scandal-resignation-congressional-probe",
+          "published": "2026-12-01T16:36:45+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House lawmakers leave marathon Huang briefing with more questions",
+          "url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
+          "published": "2026-12-02T03:56:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US lawmakers react to Jensen Huang closed-door testimony",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony",
+          "published": "2026-12-02T04:36:14+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Lawmakers blast Jensen Huang’s 12-hour testimony as CEO eludes questions",
+          "url": "https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/",
+          "published": "2026-12-02T04:55:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "House passes major permitting overhaul, sending it to Trump",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity"
+      ],
+      "summary": "The House voted 249-176 to pass the Bipartisan American Affordability and Jobs Act (BAAJA), which speeds federal permitting for energy and infrastructure projects. The Senate had already passed it 62-33, so the bill now goes to President Trump, who supports it. It limits National Environmental Policy Act (NEPA) reviews, sets deadlines and a 150-day window for legal challenges, and requires large data centers to pay for their own grid costs. Business groups, both fossil fuel and renewable energy industries, some unions and some climate groups backed it. House Democratic leader Hakeem Jeffries and major environmental and tribal advocates opposed it, saying it weakens environmental protections and tribal sovereignty.",
+      "key_facts": [
+        "Final House vote was 249-176, with 46 Democrats voting yes; the Senate passed it 62-33 on Nov. 19.",
+        "A procedural rule vote passed 213-210, with Rep. Jared Golden as the only Democrat in favor.",
+        "The bill sets a 150-day statute of limitations for NEPA claims and bars courts from halting a project outright over NEPA violations.",
+        "Data centers drawing at least 20 megawatts must pay for their own added energy and infrastructure costs."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge and The Guardian centered environmental and tribal objections, quoting the NRDC ('most dramatic rollback of environmental laws in the last 50 years') and Oil Change International, and noted fossil fuel backing. The Verge also quoted the Bipartisan Policy Center's argument that the bill would cut costs and pollution, and stressed its boost to AI data centers."
+        },
+        {
+          "lean": "center",
+          "framing": "Axios and The Hill called it landmark, the most important energy legislation in years. They linked it to rising power costs and AI demand, while noting critics' environmental and tribal concerns."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News framed passage as a major bipartisan win for Trump, quoting Trump, Steven Cheung and White House economic projections. The Daily Caller detailed the broad industry and climate-group support while also quoting Democratic critics such as Jared Huffman and Sean Casten."
+        }
+      ],
+      "disputed": [
+        "White House projections of up to $1.5 trillion in investment, $922 in annual wage gains and $366 in annual savings have not been independently verified.",
+        "Supporters and opponents disagree on whether the bill will lower energy costs and pollution or mainly weaken environmental protections.",
+        "Democrats said they may pursue their own permitting changes when they take the House majority in January."
+      ],
+      "why": "The law could reshape how quickly power plants, transmission lines, pipelines and data centers get built, and how communities can challenge them.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 2
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The House sent a bill to President Trump's desk that would speed up energy permits",
+          "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+          "published": "2026-12-01T22:55:08+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress passed a giant infrastructure bill",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+          "published": "2026-12-01T22:59:01+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "House Sends Major Permitting Reform Legislation To Trump’s Desk",
+          "url": "https://dailycaller.com/2026/12/01/house-passes-permitting-reform-baaja-energy-prices",
+          "published": "2026-12-01T22:56:34+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes landmark permitting reform bill, sending it to Trump’s desk",
+          "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/",
+          "published": "2026-12-01T22:57:42+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House advances Trump-backed energy permitting bill",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+          "published": "2026-12-01T20:09:20+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+          "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
+          "published": "2026-12-02T02:55:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Warren Buffett dies at 96",
+      "topics": [],
+      "summary": "Warren Buffett, the investor who built Berkshire Hathaway from a struggling textile mill into a conglomerate worth more than $1.2 trillion, died peacefully at 96, the company announced. He had stepped down as chairman in September, and his son Howard Buffett succeeded him; Greg Abel is CEO. Business leaders and politicians including Bill Gates, Tim Cook and Barack Obama paid tribute. Buffett had given away at least $66 billion in stock and planned for his children to distribute his remaining Berkshire shares to charity.",
+      "key_facts": [
+        "Buffett took control of Berkshire in 1965; $100 invested then would now be worth more than $4 million, according to The Guardian.",
+        "Berkshire's cash hoard topped $380 billion, according to Axios.",
+        "He had given away at least $66 billion worth of stock.",
+        "Greg Abel called him 'the greatest investor of all time.'"
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian revisited his investing wisdom from shareholder letters. PBS/AP highlighted his modest lifestyle, philanthropy and calls for the super-rich to give more through charity and taxes."
+        },
+        {
+          "lean": "center",
+          "framing": "Axios and The Hill offered straightforward obituaries focused on his track record and his status as 'the last of a breed.'"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business gathered tributes from executives and politicians. The Daily Caller emphasized Abel's statement calling him 'a great American' and noting that Berkshire paid record corporate taxes."
+        }
+      ],
+      "disputed": [
+        "The Daily Caller says Berkshire announced the death on Monday, while other outlets say Tuesday."
+      ],
+      "why": "Buffett shaped how generations of people invest, and his fortune is slated to go almost entirely to charity.",
+      "coverage": {
+        "left": 3,
+        "center": 8,
+        "right": 2
+      },
+      "n_outlets": 13,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Warren Buffett dies at 96",
+          "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+          "published": "2026-12-02T00:06:03+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+          "published": "2026-12-02T01:31:11+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Warren Buffett remembered as 'one of a kind': 'We've lost a legend'",
+          "url": "https://www.foxbusiness.com/economy/warren-buffett-remembered-one-kind-weve-lost-legend",
+          "published": "2026-12-02T06:29:39+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Warren Buffett dies at 96",
+          "url": "https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/",
+          "published": "2026-12-01T23:17:26+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+          "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96",
+          "published": "2026-12-01T23:24:44+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Billionaire Tycoon Warren Buffet Dead At 96",
+          "url": "https://dailycaller.com/2026/12/01/billionaire-tycoon-warren-buffet-has-died",
+          "published": "2026-12-02T00:44:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "House passes second Epstein files bill 419-4",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The House passed the Epstein Files Transparency Act II, which would let Epstein survivors, state prosecutors and members of Congress sue the Justice Department for failing to comply with last year's disclosure law. The bill would also give survivors access to unredacted records about themselves and expose officials to criminal penalties for concealing files. Rep. Thomas Massie led the effort, using a discharge petition to force the vote over GOP leadership, alongside Democrats Ro Khanna and Teresa Leger Fernandez. The Justice Department called the bill 'deeply flawed' and says it has complied with the law. The bill now needs Senate action.",
+      "key_facts": [
+        "The vote was 419-4; the four no votes were Republicans Clay Higgins, Tom McClintock, John Rutherford and Pete Sessions.",
+        "The first Epstein Files Transparency Act was signed by Trump on Nov. 19, 2025.",
+        "Seventeen state attorneys general wrote in support of the new bill.",
+        "Speaker Mike Johnson called the effort 'unnecessary' and a 'political move' but did not whip against it."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR centered survivors, quoting Liz Stein and noting the DOJ's admitted redaction errors. The Guardian detailed Massie's accusations and the DOJ's rebuttal and noted Massie lost his primary to a Trump-backed candidate."
+        },
+        {
+          "lean": "center",
+          "framing": "Axios and The Hill focused on the bill's enforcement mechanism and framed the vote as another win for Massie against GOP leadership."
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller and Washington Examiner focused on the vote breakdown and who voted no. The Daily Caller also recounted Trump's earlier opposition and pressure on Republicans who backed the first petition."
+        }
+      ],
+      "disputed": [
+        "How many files remain withheld: Massie says over 3 million, the Daily Caller reports about 2.5 million pages withheld or unreleased, and the DOJ says it has released everything required.",
+        "The DOJ says the bill would force it to violate court orders and unredact victims' names; supporters dispute that characterization.",
+        "The bill's prospects in the Senate are unclear."
+      ],
+      "why": "The fight tests whether Congress can force the executive branch to comply with a transparency law and gives survivors a legal path to their own records.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes new bill to release Epstein files",
+          "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+          "published": "2026-12-01T23:02:22+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "House passes second Epstein files transparency bill",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
+          "published": "2026-12-01T23:04:05+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "House Passes Another Epstein Files Bill",
+          "url": "https://dailycaller.com/2026/12/01/epstein-files-transparency-act-ii-thomas-massie",
+          "published": "2026-12-01T23:13:32+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes Epstein legislation in overwhelming vote",
+          "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/",
+          "published": "2026-12-01T23:04:47+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+          "published": "2026-12-01T23:14:12+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Who voted against the second Epstein files bill?",
+          "url": "https://www.washingtonexaminer.com/news/house/4819680/who-voted-against-second-epstein-files-bill/",
+          "published": "2026-12-02T02:01:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Senate Democrats re-elect Schumer as leader 38-12 over Van Hollen challenge",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Senate Democrats re-elected Chuck Schumer as their leader, defeating Sen. Chris Van Hollen 38-12 in the caucus's first contested leadership race in more than 30 years. Schumer will lead a 56-44 majority in the new Congress. Supporters credited his recruiting and fundraising for the midterm gains, while Van Hollen and progressive groups argued voters wanted change. The two pledged to work together, and President Trump congratulated Schumer, saying he 'deserves it.'",
+      "key_facts": [
+        "The vote was 38-12; Sen. Jon Ossoff abstained.",
+        "Chris Murphy missed the vote while recovering from a stroke, and Amy Klobuchar did not take part because she will become Minnesota's governor.",
+        "Democrats will hold a 56-44 Senate majority.",
+        "Schumer described Trump as a 'dark cloud' and called for party unity."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian emphasized the progressive challenge and continuing discontent, quoting Indivisible's Ezra Levin and Van Hollen backers such as Adam Hamilton and Jeff Merkley."
+        },
+        {
+          "lean": "center",
+          "framing": "Axios, BBC, DW and The Hill presented the result as a choice of continuity over generational change and noted cracks in Schumer's support. DW laid out both camps' arguments, and The Hill highlighted Ossoff's abstention."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News built its story around Rep. Alexandria Ocasio-Cortez saying voters want 'generational change,' framing the result as exposing Democratic divisions, and contrasted Trump's praise with Schumer's adversarial tone."
+        }
+      ],
+      "disputed": [
+        "Whether the midterm results reflect approval of Schumer's strategy or a demand for change is contested within the party."
+      ],
+      "why": "Schumer will steer the Democratic Senate majority's agenda and its response to Trump for the final two years of his term.",
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer wins another term as Senate Democratic leader",
+          "url": "https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-01T16:43:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+          "published": "2026-12-01T20:55:23+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
+          "url": "https://www.foxnews.com/politics/aoc-acknowledges-voters-want-generational-change-schumer-beats-back-leadership-challenge",
+          "published": "2026-12-02T00:55:19+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer and Van Hollen pledge to 'work together'",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2md5n41lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-01T17:23:07+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer reelected as Senate Dem leader",
+          "url": "https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen",
+          "published": "2026-12-01T16:02:26+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jon Ossoff abstains from Senate leadership vote",
+          "url": "https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/",
+          "published": "2026-12-01T18:48:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Lutnick backs out of, then agrees to, Senate testimony on Nvidia after subpoena threat",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick withdrew from a planned Dec. 10 Senate Banking Committee hearing on Nvidia chip exports, according to Sen. John Kennedy. Chairman Tim Scott called the refusal 'troubling and potentially telling' and said he was prepared to compel testimony. Scott also ordered Commerce to preserve records on Nvidia and Megaspeed and summoned Under Secretary Jeffrey Kessler to testify. A White House official later said Lutnick 'will agree to a rescheduled hearing' and denied that the White House had blocked him from testifying.",
+      "key_facts": [
+        "Lutnick had initially agreed to appear voluntarily on Dec. 10.",
+        "Kennedy said, 'I will vote to subpoena him.'",
+        "Scott sent a letter seeking Kessler's testimony on Dec. 10.",
+        "Fox News reports that House Foreign Affairs disclosures showed Commerce approved sales of more than 850,000 Nvidia and AMD chips to Chinese firms."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "CNBC, Axios and The Hill focused on the procedural standoff and Republican oversight. Axios noted the strain on relations between the Trump administration and GOP lawmakers."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News, the Daily Caller and the Washington Examiner reported Republican senators pressing a Trump Cabinet member. Fox added context on Lutnick's reported closeness to Huang and his suspension of an export-control rule, and the Daily Caller included the White House's denial of blocking his testimony."
+        }
+      ],
+      "disputed": [
+        "When Lutnick will testify is unclear: Fox says he will appear at the hearing, the Washington Examiner says probably not next week, and Scott's office says Lutnick requested a transcribed interview instead.",
+        "Why Lutnick withdrew has not been explained."
+      ],
+      "why": "The dispute puts the Commerce Department's handling of AI chip exports to China under bipartisan congressional scrutiny.",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 3
+      },
+      "n_outlets": 6,
+      "blindspot": "right",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+          "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+          "published": "2026-12-02T04:20:11+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Sen. Kennedy Accuses Lutnick Of Refusing To Testify Before Congress",
+          "url": "https://dailycaller.com/2026/12/01/john-kennedy-howard-lutnick-commerce-secretary-testify-senate-banking-committee",
+          "published": "2026-12-01T22:47:59+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "GOP senator floats Lutnick subpoena after he backs out of testimony",
+          "url": "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify",
+          "published": "2026-12-02T02:23:01+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat",
+          "url": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
+          "published": "2026-12-02T07:53:09+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "GOP senator says Lutnick pulled out of scheduled hearing",
+          "url": "https://thehill.com/homenews/administration/6252218-lutnick-refuses-ai-testimony-kennedy/",
+          "published": "2026-12-01T21:03:12+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Lutnick will testify after Tim Scott’s subpoena threat, White House says",
+          "url": "https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/",
+          "published": "2026-12-02T03:46:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Kim Jong Un makes first state visit to China, pledges closer ties with Xi",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "North Korean leader Kim Jong Un made the first state visit to China by a North Korean leader since 1982 and met President Xi Jinping in Beijing. Kim called developing 'the most special, sincere and durable strategic relations' with China his top foreign policy task, and Xi pledged firm support for Kim's leadership. State media readouts did not mention North Korea's nuclear program. The visit comes as Trump seeks a meeting with Kim and ahead of Xi's planned trip to Florida to meet Trump.",
+      "key_facts": [
+        "This is Kim's seventh trip to China since 2018 and his second meeting with Xi this year, after Xi visited Pyongyang in June.",
+        "China accounted for 98.2% of North Korea's recorded foreign trade in 2025, according to KOTRA.",
+        "Neither side's readout mentioned denuclearization or US-North Korea talks.",
+        "Kim's train left Beijing on Wednesday, reportedly headed for Tianjin."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera relayed the state media readouts and placed the visit in the context of North Korea being courted by Russia, China and the US, noting its troops fighting alongside Russia."
+        },
+        {
+          "lean": "center",
+          "framing": "BBC, CNBC and Yonhap stressed the visit's historic pomp and what it means for Trump's hopes of a Kim summit. CNBC quoted analysts who doubt Beijing will spend capital brokering US-North Korea talks, and BBC described unusually tight security that extended to foreign media."
+        }
+      ],
+      "disputed": [
+        "Whether China will act as a go-between for a Trump-Kim meeting is unclear; China's foreign ministry sidestepped the question.",
+        "The rest of Kim's itinerary has not been disclosed."
+      ],
+      "why": "Closer China-North Korea ties shape prospects for nuclear diplomacy and US relations with both countries.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T05:04:02+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+          "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
+          "published": "2026-12-02T06:22:45+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+          "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+          "published": "2026-12-02T09:18:21+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) N. Korea's Kim vows to develop ties with China into 'most special, durable strategic' relations",
+          "url": "https://en.yna.co.kr/view/AEN20261202001451315",
+          "published": "2026-12-01T23:41:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "UNESCO adds Chinese cuisine and Korean hanji paper to its intangible heritage list",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "Meeting in Xiamen, China, UNESCO's intangible cultural heritage committee inscribed Chinese cuisine on its list after more than a decade of efforts by Beijing. It also added South Korea's traditional hanji paper, made from the inner bark of paper mulberry trees. Other additions include Laotian larb, Japanese calligraphy, Indonesian tempe and Greek Cycladic cheesemaking. South Korean President Lee Jae Myung said he was 'truly proud' of the hanji listing.",
+      "key_facts": [
+        "This is the first time China has hosted the annual committee session, its 21st.",
+        "China has sought the listing for its cuisine since 2011.",
+        "South Korea now has 24 elements on UNESCO's representative list."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BBC focused on China's long campaign and the breadth of its submission. The Korea Herald and Yonhap emphasized national pride in hanji, quoting Korean officials and President Lee."
+        }
+      ],
+      "disputed": [],
+      "why": "UNESCO recognition carries cultural prestige and soft-power value for the countries involved.",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chinese cuisine gains Unesco cultural heritage status",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T08:23:26+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Traditional Korean 'hanji' paper enters UNESCO intangible cultural heritage list",
+          "url": "https://www.koreaherald.com/article/10956689",
+          "published": "2026-12-02T04:28:57+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee hails hanji's inscription in UNESCO intangible cultural heritage list",
+          "url": "https://en.yna.co.kr/view/AEN20261202009400315",
+          "published": "2026-12-02T07:49:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Iredell-Statesville Schools faces parent challenges on special education and orders audit of mold response",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Parents in Iredell-Statesville Schools provided WCNC with emails they say contradict the district's statement that no parents had raised special education concerns with principals. The district reported 5-6 open Exceptional Children positions, while its job portal showed 54 related listings; WCNC has asked it to explain the gap. Separately, the district is commissioning an independent audit of its response to mold at Coddle Creek Elementary in Mooresville, which closed Nov. 6-23. The district will also publish a districtwide air quality plan.",
+      "key_facts": [
+        "The district reported 5-6 open EC positions; its job portal listed 17 certified and 37 classified EC postings.",
+        "Coddle Creek Elementary was closed from Nov. 6 to 23; mold was first noticed in July.",
+        "The district will reimburse teachers up to $200 and other staff $100 for items lost in the cleanup."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE reported the mold audit plainly, noting parent complaints about communication and quoting the district's acknowledgment of frustration."
+        },
+        {
+          "lean": "center",
+          "framing": "WCNC took an accountability angle on special education, setting the district's statements against parents' documents and job-listing data."
+        }
+      ],
+      "disputed": [
+        "Whether parents had raised concerns with principals is disputed: the district says no, while parents provided emails they say show otherwise.",
+        "The actual number of EC vacancies is unclear, since job postings may not all be active openings."
+      ],
+      "why": "Families in the district are raising questions about whether students with disabilities receive required services and how the district communicates problems.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Parents challenge Iredell-Statesville Schools' response raising new questions about special education services.",
+          "url": "https://www.wcnc.com/article/news/education/parents-challenge-iredell-statesville-schools-response-raising-new-questions-about-special-education-services/275-2d6092b5-5530-4437-b007-927b69a4538e",
+          "published": "2026-12-02T04:46:52+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Audit will review Mooresville elementary school mold response",
+          "url": "https://www.wfae.org/education/2026-12-01/audit-will-review-mooresville-elementary-school-mold-response",
+          "published": "2026-12-01T21:03:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Mecklenburg County deputy dies at 27; separately, Warren Sapp arrested in Tampa",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "This item groups two unrelated stories. The Mecklenburg County Sheriff's Office said Deputy Joshua Yellets, 27, was found unresponsive at home Tuesday and later died; his cause of death is unknown, and foul play is not suspected. Separately, in Florida, Hillsborough County deputies arrested Pro Football Hall of Famer Warren Sapp at a public records center. The sheriff's office says Sapp refused to leave and shoved a deputy, and he faces trespassing, battery on a law enforcement officer and resisting with violence charges.",
+      "key_facts": [
+        "Yellets joined the sheriff's office in May 2023.",
+        "Sheriff Garry McFadden called the loss 'heartbreaking.'",
+        "Sapp, 53, was booked into the Orient Road Jail; no bond had been set as of Tuesday evening.",
+        "Sapp is separately suing Tampa over his removal from City Hall in September."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WCNC covered only the deputy's death, relaying the sheriff's office statement and tributes."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News covered only the Sapp arrest, drawing on the sheriff's office account and body camera footage."
+        }
+      ],
+      "disputed": [
+        "Yellets' cause of death is unknown.",
+        "The account of Sapp's arrest comes from the sheriff's office; the articles include no response from Sapp."
+      ],
+      "why": "Local readers may want to know of the death of a county deputy, and the Sapp case involves a well-known public figure's clash with authorities over public records.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "'Heartbreaking': County sheriff's deputy dies, agency says",
+          "url": "https://www.wcnc.com/article/news/local/mecklenburg-county-sheriffs-deputy-dies/275-c08612f9-890f-4bc6-b625-0e017e59aea3",
+          "published": "2026-12-01T17:15:29+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Warren Sapp arrested after allegedly shoving Florida sheriff’s deputy at records center",
+          "url": "https://www.foxnews.com/outkick-sports/warren-sapp-arrested-allegedly-shoving-florida-sheriffs-deputy-records-center",
+          "published": "2026-12-02T01:08:44+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No articles in this edition directly address AI regulation in the US or EU. The closest items are the permitting law's data center provisions and congressional scrutiny of Nvidia chip export controls.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 23,
+    "right": 13
+  },
+  "stats": {
+    "articles": 641,
+    "stories_found": 420,
+    "sources_ok": 38,
+    "sources_total": 39,
+    "failed": [
+      "Newsweek"
+    ]
+  }
+}
