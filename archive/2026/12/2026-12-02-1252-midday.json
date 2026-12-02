@@ -1,0 +1,793 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-02T17:52:48.095939+00:00",
+  "local_time": "Wednesday, December 2, 2026 · 12:52 PM EST",
+  "local_date": "Dec 2, 2026",
+  "slug": "2026-12-02-1252-midday",
+  "mode": "ai",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "Nvidia CEO Jensen Huang's closed-door congressional questioning dominates this edition, with lawmakers saying he acknowledged that some chips were diverted to China, while his general counsel faced questions the next day. Congress sent a second Epstein files bill to President Trump, the Pentagon confirmed a Chinese space weapon test, and Warren Buffett died at 96. Also covered: Kim Jong Un's state visit to Beijing, an Orange County vote to drop John Wayne's name from its airport, new UNESCO heritage listings, and two Charlotte-area local stories.",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "House Republicans criticize Nvidia CEO Jensen Huang after 12-hour closed-door interview",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Nvidia CEO Jensen Huang was questioned for nearly 12 hours on Tuesday by House committees about chip exports to China and his relationship with Alice Huang, whom lawmakers describe as a suspected Chinese intelligence asset. Afterward, Foreign Affairs Chair Brian Mast said Huang showed 'willful blindness' on national security. Lawmakers from both parties said Huang acknowledged that some Nvidia chips had been diverted to China. Democratic Ranking Member Gregory Meeks also said Huang likely deleted texts with President Trump. Huang appeared at Nvidia's Washington developer conference on Wednesday and is scheduled to testify publicly before the Senate Banking Committee on Thursday.",
+      "key_facts": [
+        "The closed-door interview lasted nearly 12 hours on Tuesday.",
+        "Huang resigned on Nov. 12 and was reinstated by Nvidia's board on Nov. 23; President Trump publicly backed his return.",
+        "In prepared remarks, Huang said he did not believe Alice Huang was a spy and that Nvidia complied with export controls.",
+        "Fox Business reported that the turmoil erased roughly $2.2 trillion in Nvidia market value from its October peak and that S&P placed the company on downgrade watch.",
+        "Huang is due at a public Senate Banking Committee hearing on Thursday at 10 a.m. ET."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS and The Guardian centered on Republican criticism, especially Mast's 'willful blindness' remark. They placed the hearing within Congress's broader look at how chips reached China and at export-control proposals that could go into a year-end defense package. PBS also noted Trump's link between AI and economic growth and voters' mixed views on AI."
+        },
+        {
+          "lean": "center",
+          "framing": "Axios and The Hill emphasized that the two Republican committee chairs left unsatisfied. Axios reported that Huang recanted his earlier position that there had been little to no smuggling and repeatedly said he could not recall details."
+        },
+        {
+          "lean": "right",
+          "framing": "The coverage split. The Daily Caller led with Huang's admissions as relayed by Democrat Gregory Meeks: chip diversion, likely deleted texts with Trump, and a White House ballroom donation made shortly before H200 sales to China were allowed. Fox Business focused on Huang's upbeat return to the GTC conference, new product announcements, and the CFO's reassurance to investors."
+        }
+      ],
+      "disputed": [
+        "What exactly Huang said under oath is known only through lawmakers' accounts; a transcript has not yet been released.",
+        "Meeks's claim that the administration solicited a ballroom donation from Nvidia before H200 sales to China were approved has not been independently confirmed in these articles.",
+        "Whether Huang's earlier denials and his new acknowledgment of diversion can be reconciled remains unclear."
+      ],
+      "why": "The probe could shape US export controls on advanced AI chips and raises questions about how the White House and the world's most valuable chipmaker interact.",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+          "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+          "published": "2026-12-02T03:32:29+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang",
+          "url": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang",
+          "published": "2026-12-02T16:08:45+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Jensen Huang makes surprise appearance at Nvidia developer conference: 'Great to be back'",
+          "url": "https://www.foxbusiness.com/business-leaders/jensen-huang-makes-surprise-return-nvidia-developer-conference-great-back",
+          "published": "2026-12-02T15:44:33+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House lawmakers leave marathon Huang briefing with more questions",
+          "url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
+          "published": "2026-12-02T03:56:28+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' – video",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+          "published": "2026-12-02T17:10:08+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Jensen Huang Admits Top Chip Models Were Diverted To China, Likely Deleted Texts With Trump",
+          "url": "https://dailycaller.com/2026/12/02/nvidia-jensen-huang-chips-china-trump",
+          "published": "2026-12-02T15:20:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Congress sends second Epstein files bill to Trump",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Senate passed the Epstein Files Transparency Act II without objection on Wednesday, a day after the House approved it 419-4. The bill would let members of Congress, state attorneys general, local prosecutors and survivors sue the Justice Department over withheld or redacted Epstein records. Fox News reported it would also require the department to justify each redaction and would expose officials to criminal penalties for concealing or destroying records. The Justice Department called the bill 'deeply flawed,' and the White House did not say whether Trump will sign it.",
+      "key_facts": [
+        "The House passed the bill 419-4 on Tuesday.",
+        "The Senate cleared it on Wednesday with no objection, described as unanimous consent (CNBC) or a voice vote (AP/PBS).",
+        "The DOJ has released about 3 million pages and withheld roughly another 3 million, according to CNBC.",
+        "The bill builds on the Epstein Files Transparency Act passed in November 2025, led by Reps. Thomas Massie and Ro Khanna."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS (AP) stressed that this was the second time the House had acted over the objections of Republican leadership. It noted that the Senate again cleared Epstein legislation without objection and that it is unclear whether Trump will sign."
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC laid out the bill's mechanics alongside both responses. It quoted the White House statement praising Trump's record and criticizing Democrats Hakeem Jeffries and Stacey Plaskett, and the DOJ's objection that the bill would require it to violate court orders and unredact victims' names. The Hill and Queen City News focused on the House vote and on Massie."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News highlighted the bill's provision for possible criminal prosecution of federal officials. It quoted both Democrat Jeff Merkley, who said the administration 'broke that law,' and Republican Bernie Moreno, who asked why Democrats had not pushed for release earlier. It also quoted survivor Dani Benski on redaction errors. The Washington Examiner gave a brief factual account crediting Massie."
+        }
+      ],
+      "disputed": [
+        "Whether Trump will sign the bill.",
+        "The DOJ says it complied with the original law and that lawmakers have had full access to the unredacted files. Supporters, including Merkley, say only half the files were released and that survivors' information was exposed."
+      ],
+      "why": "If enacted, the bill would let outside parties take the Justice Department to court to force the release of the remaining Epstein records.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 3
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+          "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+          "published": "2026-12-02T17:35:12+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump",
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump",
+          "published": "2026-12-02T17:10:24+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution",
+          "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution",
+          "published": "2026-12-02T17:10:50+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Massie gives remarks after House passes second Epstein files bill",
+          "url": "https://thehill.com/homenews/house/6253350-watch-live-thomas-massie-ro-khanna-epstein-files-transparency-act-2/",
+          "published": "2026-12-02T14:15:26+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Senate unanimously passes new Epstein files disclosure bill",
+          "url": "https://www.washingtonexaminer.com/news/senate/4820244/senate-unanimously-pass-epstein-file-disclosure-bill/",
+          "published": "2026-12-02T17:04:24+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jeffrey Epstein Files Fight: Legal analyst breaks down new House bill",
+          "url": "https://www.qcnews.com/queen-city-news-now/jeffrey-epstein-files-fight-legal-analyst-breaks-down-new-house-bill/",
+          "published": "2026-12-02T14:21:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Pentagon confirms China tested a space-based weapon",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "The Pentagon said it was aware of a recent Chinese space weapon test, first reported by Reuters citing four anonymous sources. Reuters described a kinetic system in low Earth orbit, tested in late October, that is capable of attacking satellites with a missile or projectile. China's foreign ministry neither confirmed nor denied the test and said China opposes the weaponization of space. President Trump said the US was 'looking' into it and that the US is 'testing a lot of things in space, also.' Separately, Nvidia announced a partnership with SpaceX on an orbital computing platform called Kyber Galaxy, targeted for 2027.",
+      "key_facts": [
+        "The Pentagon said the test 'demonstrates that space is broadly recognized and treated as a warfighting domain.'",
+        "In September, US Air Force Secretary Troy Meink confirmed that the US has 'on-orbit space control weapons.'",
+        "The 1967 Outer Space Treaty bans weapons of mass destruction in orbit.",
+        "Chinese foreign ministry spokeswoman Mao Ning said China 'has always upheld the peaceful use of outer space.'"
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera framed the news as a broader arms race involving the US, China and Russia. It gave equal weight to the US acknowledgment of its own space weapons and cited German media reports, unconfirmed by Moscow, of a Russian nuclear-armed satellite."
+        },
+        {
+          "lean": "center",
+          "framing": "BBC, Deutsche Welle and Newsweek centered on the Pentagon statement and China's response, while noting that the US has also tested space weapons. Newsweek added detail on how satellite attacks could threaten the US and cited a Defense Intelligence Agency report. DW highlighted Trump's credit to the Space Force."
+        },
+        {
+          "lean": "right",
+          "framing": "The one right-leaning article, from the Daily Caller, did not address the weapon test. It covered the Nvidia–SpaceX orbital computing partnership, quoting Elon Musk and Nvidia, and noted Musk's support for Huang's reinstatement."
+        }
+      ],
+      "disputed": [
+        "Details of the Chinese test come from anonymous sources; the Pentagon gave no specifics and China did not confirm it.",
+        "The type of weapons the US has deployed in orbit has not been disclosed; experts cited by Al Jazeera think they are most likely jammers.",
+        "The reported Russian nuclear-armed satellite is unconfirmed."
+      ],
+      "why": "Satellites underpin navigation, communications and military operations, so weapons in orbit carry risks for both civilian and military systems.",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "When everyday spaces become crime scenes",
+          "url": "https://www.koreaherald.com/article/10956942",
+          "published": "2026-12-02T06:32:18+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+          "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon",
+          "published": "2026-12-02T16:01:06+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Nvidia Teams Up With SpaceX To Shoot AI Supercomputers Into Space",
+          "url": "https://dailycaller.com/2026/12/02/nvidia-spacex-ai-computers-space",
+          "published": "2026-12-02T15:44:32+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How China’s Space Weapons Could Threaten America",
+          "url": "https://www.newsweek.com/how-chinas-space-weapons-could-threaten-america-12785102",
+          "published": "2026-12-02T17:35:23+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China tested a new space-based weapon, Pentagon says",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T11:10:28+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pentagon says China tested a space weapon",
+          "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-02T12:13:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Nvidia's general counsel questioned by House panels as Huang meets top Intelligence Democrat",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Nvidia general counsel Tim Teter was questioned behind closed doors on Wednesday by leaders of the House Foreign Affairs and China Select committees. Lawmakers said Huang had repeatedly pointed to Teter as the person responsible for export-control compliance. Huang returned to the Capitol the same day for a private meeting with Rep. Jim Himes, the top Democrat on the House Intelligence Committee, whose panel had been dropped from Tuesday's session. Democrats, who are set to take control of Congress, said the investigation could extend to senior Trump administration officials.",
+      "key_facts": [
+        "Mast said it was 'stated very frequently' that Teter would have been the decision maker on export compliance.",
+        "Teter was reported in November to have contacted Commerce Department investigators probing Megaspeed and to have invoked BIS head Jeffrey Kessler.",
+        "House Intelligence Chair Rick Crawford withdrew his committee from Tuesday's session in favor of a classified setting.",
+        "Rep. Ro Khanna said Huang confirmed under oath that Vice President JD Vance offered to vouch for him to Nvidia's board."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS presented Huang's prepared denials and Trump's defense of him ('a very truthful statement'). It noted bipartisan alarm, quoting Mast and Khanna, and placed the story alongside other Capitol Hill news."
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC focused on Teter's role and the reported contacts with Commerce investigators that raised concerns about influencing a probe. It framed the week as the start of a months-long congressional investigation."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News emphasized Democrats' plans to widen the probe to Trump officials and the president. It quoted Meeks naming Rubio and Lutnick, Mast's dismissive 'When have they not?', and noted that no wrongdoing has been established. The New York Post used colorful language ('slinks back,' 'mystery powwow') and highlighted Khanna's claim about Vance."
+        }
+      ],
+      "disputed": [
+        "It is unclear who requested the Huang–Himes meeting; Himes said Huang asked for it.",
+        "Whether Teter or anyone at Nvidia tried to influence the Commerce investigation is alleged in media reports but not established.",
+        "Lawmakers have not shown whether Nvidia violated export controls or whether administration officials acted improperly."
+      ],
+      "why": "The investigation is set to widen once Democrats take control of Congress and could reach into the administration.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+          "published": "2026-12-02T16:56:56+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia chief Huang tells Congress he didn't know Alice Huang was a spy",
+          "url": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy",
+          "published": "2026-12-01T23:55:57+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
+          "url": "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle",
+          "published": "2026-12-02T17:44:37+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nvidia boss Jensen Huang slinks back onto Capitol Hill for mystery powwow with top Intel Dem",
+          "url": "https://nypost.com/2026/12/02/us-news/nvidia-boss-jensen-huang-slinks-back-onto-capitol-hill-for-mystery-powwow-with-incoming-intel-chair-jim-himes/",
+          "published": "2026-12-02T17:46:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Warren Buffett dies at 96",
+      "topics": [],
+      "summary": "Warren Buffett, the longtime head of Berkshire Hathaway, died at 96, the company announced. He turned a struggling textile company into one of the largest US corporations, stepped down as CEO at the end of 2025 in favor of Greg Abel, and later left the chairman role. Obituaries highlighted his long-term value-investing approach, his modest lifestyle, and his pledge to give away nearly all of his fortune.",
+      "key_facts": [
+        "Buffett was born August 30, 1930, in Omaha; Fox Business gives his date of death as December 1, 2026.",
+        "According to Fox Business, Berkshire's per-share market value compounded at 19.7% a year from 1965 to 2025, versus 10.5% for the S&P 500.",
+        "Bloomberg estimated his fortune at $158 billion, according to The Guardian.",
+        "He co-launched the Giving Pledge with Bill Gates in 2010."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian highlighted his frugal personal habits, his philanthropy, and his socially liberal views, including his criticism that the tax system favors the rich. NPR stressed his humility and his advice that happiness is not solely about money."
+        },
+        {
+          "lean": "center",
+          "framing": "DW, BBC and Axios offered biographical overviews centered on his investing style, the annual meeting, and his stature as 'the last of a breed.'"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business framed his legacy around practical investing lessons, laying out six rules drawn from his shareholder letters, alongside his performance record."
+        }
+      ],
+      "disputed": [],
+      "why": "Buffett shaped how generations of investors think about markets, and the plans for his fortune have major philanthropic implications.",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Warren Buffett: Oracle of Omaha dies",
+          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-02T00:26:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Warren Buffett obituary",
+          "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-obituary",
+          "published": "2026-12-02T14:50:02+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Warren Buffett's 6 timeless investing rules that built Berkshire Hathaway's trillion-dollar empire",
+          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-6-timeless-investing-rules-built-berkshire-hathaway-trillion-dollar-empire",
+          "published": "2026-12-02T12:47:58+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Warren Buffett: Not your average billionaire",
+          "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T05:40:18+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "published": "2026-12-02T12:06:30+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Warren Buffett dies at 96",
+          "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+          "published": "2026-12-02T00:06:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Kim Jong Un and Xi Jinping pledge closer ties during first North Korean state visit since 1982",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "North Korean leader Kim Jong Un made a state visit to Beijing, the first by a North Korean leader since 1982. He and Chinese President Xi Jinping agreed to deepen political and economic cooperation. Kim called developing 'the most special, sincere and durable strategic relations' with China his top foreign policy priority, while Xi pledged support for Kim's leadership. Analysts see the visit as relevant to possible US–North Korea diplomacy ahead of Xi's upcoming trip to the US to meet Trump.",
+      "key_facts": [
+        "Kim arrived by train on Tuesday to a formal welcome including a 21-gun salute.",
+        "Readouts from both sides did not mention North Korea's nuclear program.",
+        "Xi made a state visit to Pyongyang in June.",
+        "Kim left Beijing on Wednesday, reportedly heading toward Tianjin."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR focused on the warming relationship after a period when Kim prioritized ties with Russia. It quoted Brookings' Andrew Yeo, who called the China tie 'the more consequential' and raised the question of how Beijing will handle South Korea."
+        },
+        {
+          "lean": "center",
+          "framing": "BBC, CNBC and DW emphasized the diplomatic context with Washington, including Trump's desire to meet Kim and China's possible role as an intermediary. Analysts quoted said Beijing is unlikely to spend much capital brokering talks and that the visit amounts to de facto recognition of North Korea as a nuclear state. BBC also noted unusual security restrictions on foreign media."
+        }
+      ],
+      "disputed": [
+        "Whether China will act as a go-between for a Trump–Kim meeting; China sidestepped the question.",
+        "Outlets differ on the location of Xi's upcoming US trip, with BBC saying Florida and CNBC saying Miami for the G20."
+      ],
+      "why": "Closer China–North Korea ties could affect sanctions, nuclear diplomacy and any future Trump–Kim talks.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T05:04:02+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "published": "2026-12-02T10:22:26+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+          "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+          "published": "2026-12-02T09:18:21+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea's Kim Jong Un seeks stronger strategic ties with China",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-02T09:53:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Orange County votes to remove John Wayne's name from airport; Trump vows federal response",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Orange County's Board of Supervisors voted 3-2 along party lines on Tuesday to restore the name Orange County Airport, removing John Wayne's name over racist remarks he made in a 1971 Playboy interview. Democratic supporters said the change would strengthen the region's identity and promote business and tourism, while Republican opponents called it cancel culture. President Trump said the federal government is '100% against' the move and will 'act accordingly,' and Rep. Ken Calvert introduced a bill to keep the John Wayne name for federal purposes. The Federal Aviation Administration must approve the change.",
+      "key_facts": [
+        "The vote was 3-2, reflecting the board's Democratic–Republican split.",
+        "The airport was named for Wayne in 1979, the year he died.",
+        "The airport serves about 11.7 million passengers a year.",
+        "Rep. Ken Calvert introduced the John Wayne Airport Preservation Act (H.R. 11171)."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BBC presented both sides, quoting Chaffee's branding rationale and Wagner's 'cancel culture' objection. It noted that a post by Transportation Secretary Sean Duffy hinted FAA approval could face challenges. The Hill led with Trump's threat."
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News, the Daily Caller and the Washington Examiner emphasized opposition, the reactions of Wayne's family, Trump's post, and Calvert's 'woke radicals' remark. Fox questioned Democrats' economic justification against their stated focus on affordability. The Daily Caller quoted residents and a petition organizer on both sides."
+        }
+      ],
+      "disputed": [
+        "Whether the FAA will approve the change and what action the federal government might take.",
+        "Whether the Wayne statue will stay; Chaffee indicated he was not opposed to leaving it."
+      ],
+      "why": "The fight puts a local naming decision at the center of a national culture-war dispute, with possible federal intervention.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 3
+      },
+      "n_outlets": 5,
+      "blindspot": "right",
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "California officials vote to strip John Wayne's name from airport",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T12:26:33+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move",
+          "url": "https://www.foxnews.com/politics/california-dems-claim-axing-john-wayne-airport-helps-economy-outrage-mounts-woke-move",
+          "published": "2026-12-02T16:03:14+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump threatens action over bid to strip John Wayne’s name from California airport",
+          "url": "https://thehill.com/homenews/administration/6254284-trump-opposes-john-wayne-airport-renaming/",
+          "published": "2026-12-02T17:26:17+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "California Officials Vote To Strip Legendary Actor John Wayne’s Name From Airport",
+          "url": "https://dailycaller.com/2026/12/01/john-wayne-airport-name-changed-orange-county-democrat-board-chairman-doug-chaffee-racist-comments",
+          "published": "2026-12-02T00:53:09+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump ‘100% against’ stripping John Wayne’s name from California airport",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4820134/trump-against-renaming-john-wayne-airport-orange-county/",
+          "published": "2026-12-02T17:07:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Three departing Mecklenburg County commissioners honored at final meeting",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Mecklenburg County commissioners Vilma Leake, Laura Meier and Elaine Powell attended or were recognized at their last board meeting on Tuesday before newly elected members take office. Leake, who has served since 2008, did not attend; the board showed a tribute video. Their replacements are scheduled to be sworn in Monday.",
+      "key_facts": [
+        "Leake represented southwestern Mecklenburg since 2008 after serving on the school board.",
+        "Meier joined the board in 2020; Powell is leaving after four terms.",
+        "The Order of the Hornet is the board's highest honor."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE focused on Leake receiving the Order of the Hornet and on the transition to new members."
+        },
+        {
+          "lean": "center",
+          "framing": "WCNC quoted farewell remarks from Meier and Powell. Queen City News focused on Leake's absence and the tribute video."
+        }
+      ],
+      "disputed": [
+        "Reports differ on whether all three commissioners are receiving the Order of the Hornet (WCNC) or only Leake was named as a recipient (WFAE)."
+      ],
+      "why": "The county commission is turning over members, which could shift local priorities.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Three Mecklenburg County Board members set to receive 'Order of the Hornet'",
+          "url": "https://www.wcnc.com/article/news/politics/three-mecklenburg-county-board-members-set-to-receive-order-of-the-hornet-stepping-down-commissioners/275-bce2f180-395e-413a-9243-566aa3ca9b69",
+          "published": "2026-12-02T04:46:32+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Mecklenburg commissioners honor Vilma Leake in final meeting before transition",
+          "url": "https://www.wfae.org/politics/2026-12-02/mecklenburg-commissioners-honor-vilma-leake-in-final-meeting-before-transition",
+          "published": "2026-12-02T12:54:29+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Vilma Leake misses last Mecklenburg County commissioners meeting after 18 years; board shows tribute video",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/vilma-leake-misses-last-mecklenburg-county-commissioners-meeting-after-18-years-board-shows-tribute-video/",
+          "published": "2026-12-02T04:03:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "UNESCO adds Korean hanji paper and Jerusalem's ka'ak bread to intangible heritage list",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "At a meeting in Xiamen, China, UNESCO's intangible heritage committee inscribed the craft of making Korean hanji paper and Ka'ak al-Quds, a sesame bread nominated by the State of Palestine. South Korean President Lee Jae Myung said he was 'truly proud' and pledged support for preserving hanji-making. The Palestinian foreign ministry welcomed the bread listing, while a former Israeli government spokesperson objected that the bread is 'in Israel.'",
+      "key_facts": [
+        "Both decisions were made at the committee session in Xiamen on Wednesday.",
+        "Israel withdrew from UNESCO in late 2017 and had no vote.",
+        "The Palestinian ministry said the decision affirms Palestinian heritage in Jerusalem amid what it called Israeli attempts to erase it."
+      ],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera covered the Ka'ak al-Quds listing, quoting a Palestinian baker and the Palestinian ministry, and included the Israeli objection."
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap reported President Lee's celebration of the hanji listing."
+        }
+      ],
+      "disputed": [
+        "Attributing Ka'ak al-Quds to Palestine is contested by Israeli voices."
+      ],
+      "why": "Heritage listings carry cultural and, in Jerusalem's case, political weight.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee hails hanji's inscription in UNESCO intangible cultural heritage list",
+          "url": "https://en.yna.co.kr/view/AEN20261202009400315",
+          "published": "2026-12-02T07:49:50+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
+          "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage",
+          "published": "2026-12-02T13:04:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "NC State Board of Education reviews plan to merge three Catawba County school districts",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "North Carolina's State Board of Education was set to discuss on Wednesday Catawba County's plan to merge Catawba County Schools, Hickory City Schools and Newton-Conover City Schools into one district. The county argues the merger would address shrinking enrollment in the two city districts, avoid at least $145 million in new construction, and widen access to programs. Hickory City Schools has raised concerns about integration costs. If approved, the merger would take effect July 1, 2028.",
+      "key_facts": [
+        "About 22,000 students would be affected.",
+        "Since 2020, Hickory enrollment fell about 12% and Newton-Conover about 13%, while the county district stayed flat at about 15,750.",
+        "The county says the merger may not lower overall school spending and would not itself change attendance zones.",
+        "County commissioners approved the plan in April."
+      ],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WCNC detailed the county's brief, including enrollment and performance data and legal questions about a 1973 desegregation order and district boundaries. WSOC noted Hickory's cost concerns, and Queen City News called the plan controversial."
+        }
+      ],
+      "disputed": [
+        "Whether Hickory's district extends into Burke County, which would affect the county's legal authority to merge.",
+        "The financial impact, given that Hickory cites millions in integration costs."
+      ],
+      "why": "The decision would reshape schooling for about 22,000 students in the Charlotte region.",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Catawba County asks State Board of Education to approve merging 3 school districts",
+          "url": "https://www.wcnc.com/article/news/education/nc-state-board-of-education-to-discuss-catawba-county-districts-merger-plan/275-455e05e3-5fde-44ec-91c1-a9f76875cf2a",
+          "published": "2026-12-02T11:59:30+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State reviews plan to merge three Catawba County school districts",
+          "url": "https://www.wsoctv.com/news/local/state-reviews-plan-merge-three-catawba-county-school-districts/6UDFET2FBNG6RJCLLHMBBWPJ5U/",
+          "published": "2026-12-02T17:10:42+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State board weighs controversial Catawba County school merger",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/catawba-county/state-board-weighs-controversial-catawba-county-school-merger/",
+          "published": "2026-12-02T16:04:03+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No articles directly address AI regulation in the US or EU. Related coverage notes that Congress is weighing several bipartisan bills to tighten exports of AI chips and chipmaking equipment to China, possibly as part of a year-end defense package.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 24,
+    "right": 11
+  },
+  "stats": {
+    "articles": 598,
+    "stories_found": 414,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

@@ -1,300 +1,296 @@
-# My Daily Brief: Morning edition
-_Wednesday, December 2, 2026 · 4:28 AM EST · 641 articles from 38 outlets · summaries by Claude_
+# My Daily Brief: Midday edition
+_Wednesday, December 2, 2026 · 12:52 PM EST · 598 articles from 39 outlets · summaries by Claude_
 
-> This edition is dominated by Washington: Nvidia CEO Jensen Huang's marathon closed-door House testimony and a related standoff over Commerce Secretary Howard Lutnick's Senate appearance, final passage of a major permitting bill, a second Epstein files bill, and Chuck Schumer's re-election as Senate Democratic leader. Warren Buffett's death at 96, Kim Jong Un's first state visit to China and new UNESCO heritage listings round out the national and international news, alongside local stories from the Charlotte area.
+> Nvidia CEO Jensen Huang's closed-door congressional questioning dominates this edition, with lawmakers saying he acknowledged that some chips were diverted to China, while his general counsel faced questions the next day. Congress sent a second Epstein files bill to President Trump, the Pentagon confirmed a Chinese space weapon test, and Warren Buffett died at 96. Also covered: Kim Jong Un's state visit to Beijing, an Orange County vote to drop John Wayne's name from its airport, new UNESCO heritage listings, and two Charlotte-area local stories.
 
 
-**Sources linked in this edition:** 11 left · 23 center · 13 right
+**Sources linked in this edition:** 10 left · 24 center · 11 right
 
 ---
 
-## 1. Nvidia CEO Jensen Huang questioned for hours by House committees over ties to suspected Chinese spy
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 13 outlets (L 2 · C 9 · R 2)
+## 1. House Republicans criticize Nvidia CEO Jensen Huang after 12-hour closed-door interview
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 9 outlets (L 2 · C 5 · R 2)
 
-Nvidia CEO Jensen Huang spent about 12 hours in closed-door, transcribed interviews with the House Foreign Affairs Committee and the House Select Committee on China. Lawmakers asked about his romantic relationship with Alice Huang, whom US intelligence reportedly suspects of spying for Beijing, and about whether her former company, Megaspeed, diverted Nvidia chips to China. In prepared remarks, Huang said he does not believe he passed confidential information to her and that he never received a defensive intelligence briefing about her. Republican committee chairs Brian Mast and John Moolenaar said they were dissatisfied, and Mast accused Huang of 'wilful blindness.' Rep. Ro Khanna said Huang told lawmakers that Vice President Vance called Nvidia's board to urge his reinstatement, while President Trump continued to back Huang.
+Nvidia CEO Jensen Huang was questioned for nearly 12 hours on Tuesday by House committees about chip exports to China and his relationship with Alice Huang, whom lawmakers describe as a suspected Chinese intelligence asset. Afterward, Foreign Affairs Chair Brian Mast said Huang showed 'willful blindness' on national security. Lawmakers from both parties said Huang acknowledged that some Nvidia chips had been diverted to China. Democratic Ranking Member Gregory Meeks also said Huang likely deleted texts with President Trump. Huang appeared at Nvidia's Washington developer conference on Wednesday and is scheduled to testify publicly before the Senate Banking Committee on Thursday.
 
 **Key facts**
-- Huang appeared before the House Foreign Affairs Committee and the Select Committee on China; a planned House Intelligence Committee session was dropped.
-- Mast said Huang repeatedly answered 'I do not recall' and said Huang was unaware his security clearance required disclosing relationships with foreign nationals.
-- Moolenaar said Huang's 'national security credibility has taken a serious hit.'
-- Trump called Huang's prepared statement 'very truthful' and said 'we have to let him get back to business.'
-- Huang was briefly out as CEO and was reinstated after what Fox Business described as an 11-day boardroom reversal.
+- The closed-door interview lasted nearly 12 hours on Tuesday.
+- Huang resigned on Nov. 12 and was reinstated by Nvidia's board on Nov. 23; President Trump publicly backed his return.
+- In prepared remarks, Huang said he did not believe Alice Huang was a spy and that Nvidia complied with export controls.
+- Fox Business reported that the turmoil erased roughly $2.2 trillion in Nvidia market value from its October peak and that S&P placed the company on downgrade watch.
+- Huang is due at a public Senate Banking Committee hearing on Thursday at 10 a.m. ET.
 
 **How it's being framed**
-- **Left:** The Guardian and Al Jazeera focused on lawmakers' criticism and on what Huang knew about chip smuggling. The Guardian quoted the Republican chairs at length, set their comments against Trump's support for Huang, and drew on Huang's prepared remarks, which it obtained.
-- **Center:** Axios led with Khanna's account that Vance lobbied Nvidia's board, presenting White House involvement as a central thread of the story. The Hill stressed that lawmakers left with more questions than answers.
-- **Right:** Fox Business ran a detailed timeline of the scandal, including the reported Rubio intelligence memo and the export-control probe. The Washington Examiner highlighted Republican lawmakers' dissatisfaction and described Huang as eluding questions. This emphasis on GOP criticism closely matches left-leaning coverage.
+- **Left:** PBS and The Guardian centered on Republican criticism, especially Mast's 'willful blindness' remark. They placed the hearing within Congress's broader look at how chips reached China and at export-control proposals that could go into a year-end defense package. PBS also noted Trump's link between AI and economic growth and voters' mixed views on AI.
+- **Center:** Axios and The Hill emphasized that the two Republican committee chairs left unsatisfied. Axios reported that Huang recanted his earlier position that there had been little to no smuggling and repeatedly said he could not recall details.
+- **Right:** The coverage split. The Daily Caller led with Huang's admissions as relayed by Democrat Gregory Meeks: chip diversion, likely deleted texts with Trump, and a White House ballroom donation made shortly before H200 sales to China were allowed. Fox Business focused on Huang's upbeat return to the GTC conference, new product announcements, and the CFO's reassurance to investors.
 
 **Disputed or unclear**
-- Khanna's account that Vance called Nvidia's board comes secondhand from a lawmaker and is not independently confirmed in these articles.
-- Whether Alice Huang was a Chinese spy is unconfirmed; it is described as the belief of US intelligence, and Trump has said he has received no confirmation.
-- Whether Megaspeed diverted Nvidia chips to China remains under investigation.
-- The session's length is reported as 11 hours by Al Jazeera and about 12 hours by other outlets.
-- It is unclear whether the transcripts will be made public.
+- What exactly Huang said under oath is known only through lawmakers' accounts; a transcript has not yet been released.
+- Meeks's claim that the administration solicited a ballroom donation from Nvidia before H200 sales to China were approved has not been independently confirmed in these articles.
+- Whether Huang's earlier denials and his new acknowledgment of diversion can be reconciled remains unclear.
 
-**Why it matters:** The case ties the leader of the most important US AI chipmaker to China-related national security concerns and to an unusual White House intervention in a company's leadership.
+**Why it matters:** The probe could shape US export controls on advanced AI chips and raises questions about how the White House and the world's most valuable chipmaker interact.
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna) (center): Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna
-- [The Guardian (US)](https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair) (lean-left): Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members
-- [Fox Business](https://www.foxbusiness.com/fox-news-tech/jensen-huang-nvidia-controversy-timeline-scandal-resignation-congressional-probe) (lean-right): The Jensen Huang and Nvidia controversy: A timeline of the scandal, resignation and congressional probe
+- [Axios](https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling) (center): "Willful blindness": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang) (lean-left): Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang
+- [Fox Business](https://www.foxbusiness.com/business-leaders/jensen-huang-makes-surprise-return-nvidia-developer-conference-great-back) (lean-right): Jensen Huang makes surprise appearance at Nvidia developer conference: 'Great to be back'
 - [The Hill](https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/) (center): House lawmakers leave marathon Huang briefing with more questions
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony) (lean-left): US lawmakers react to Jensen Huang closed-door testimony
-- [Washington Examiner](https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/) (lean-right): Lawmakers blast Jensen Huang’s 12-hour testimony as CEO eludes questions
+- [The Guardian (US)](https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video) (lean-left): US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' – video
+- [The Daily Caller](https://dailycaller.com/2026/12/02/nvidia-jensen-huang-chips-china-trump) (right): Jensen Huang Admits Top Chip Models Were Diverted To China, Likely Deleted Texts With Trump
 
 
-## 2. House passes major permitting overhaul, sending it to Trump
-`US Headlines` `AI & Cybersecurity` · Covered by 9 outlets (L 4 · C 3 · R 2)
+## 2. Congress sends second Epstein files bill to Trump
+`US Headlines` · Covered by 7 outlets (L 1 · C 3 · R 3)
 
-The House voted 249-176 to pass the Bipartisan American Affordability and Jobs Act (BAAJA), which speeds federal permitting for energy and infrastructure projects. The Senate had already passed it 62-33, so the bill now goes to President Trump, who supports it. It limits National Environmental Policy Act (NEPA) reviews, sets deadlines and a 150-day window for legal challenges, and requires large data centers to pay for their own grid costs. Business groups, both fossil fuel and renewable energy industries, some unions and some climate groups backed it. House Democratic leader Hakeem Jeffries and major environmental and tribal advocates opposed it, saying it weakens environmental protections and tribal sovereignty.
-
-**Key facts**
-- Final House vote was 249-176, with 46 Democrats voting yes; the Senate passed it 62-33 on Nov. 19.
-- A procedural rule vote passed 213-210, with Rep. Jared Golden as the only Democrat in favor.
-- The bill sets a 150-day statute of limitations for NEPA claims and bars courts from halting a project outright over NEPA violations.
-- Data centers drawing at least 20 megawatts must pay for their own added energy and infrastructure costs.
-
-**How it's being framed**
-- **Left:** The Verge and The Guardian centered environmental and tribal objections, quoting the NRDC ('most dramatic rollback of environmental laws in the last 50 years') and Oil Change International, and noted fossil fuel backing. The Verge also quoted the Bipartisan Policy Center's argument that the bill would cut costs and pollution, and stressed its boost to AI data centers.
-- **Center:** Axios and The Hill called it landmark, the most important energy legislation in years. They linked it to rising power costs and AI demand, while noting critics' environmental and tribal concerns.
-- **Right:** Fox News framed passage as a major bipartisan win for Trump, quoting Trump, Steven Cheung and White House economic projections. The Daily Caller detailed the broad industry and climate-group support while also quoting Democratic critics such as Jared Huffman and Sean Casten.
-
-**Disputed or unclear**
-- White House projections of up to $1.5 trillion in investment, $922 in annual wage gains and $366 in annual savings have not been independently verified.
-- Supporters and opponents disagree on whether the bill will lower energy costs and pollution or mainly weaken environmental protections.
-- Democrats said they may pursue their own permitting changes when they take the House majority in January.
-
-**Why it matters:** The law could reshape how quickly power plants, transmission lines, pipelines and data centers get built, and how communities can challenge them.
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy) (center): The House sent a bill to President Trump's desk that would speed up energy permits
-- [The Verge](https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers) (lean-left): Congress passed a giant infrastructure bill
-- [The Daily Caller](https://dailycaller.com/2026/12/01/house-passes-permitting-reform-baaja-energy-prices) (right): House Sends Major Permitting Reform Legislation To Trump’s Desk
-- [The Hill](https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/) (center): House passes landmark permitting reform bill, sending it to Trump’s desk
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries) (lean-left): US House advances Trump-backed energy permitting bill
-- [Fox News](https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill) (right): Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill
-
-
-## 3. Warren Buffett dies at 96
-· Covered by 13 outlets (L 3 · C 8 · R 2)
-
-Warren Buffett, the investor who built Berkshire Hathaway from a struggling textile mill into a conglomerate worth more than $1.2 trillion, died peacefully at 96, the company announced. He had stepped down as chairman in September, and his son Howard Buffett succeeded him; Greg Abel is CEO. Business leaders and politicians including Bill Gates, Tim Cook and Barack Obama paid tribute. Buffett had given away at least $66 billion in stock and planned for his children to distribute his remaining Berkshire shares to charity.
+The Senate passed the Epstein Files Transparency Act II without objection on Wednesday, a day after the House approved it 419-4. The bill would let members of Congress, state attorneys general, local prosecutors and survivors sue the Justice Department over withheld or redacted Epstein records. Fox News reported it would also require the department to justify each redaction and would expose officials to criminal penalties for concealing or destroying records. The Justice Department called the bill 'deeply flawed,' and the White House did not say whether Trump will sign it.
 
 **Key facts**
-- Buffett took control of Berkshire in 1965; $100 invested then would now be worth more than $4 million, according to The Guardian.
-- Berkshire's cash hoard topped $380 billion, according to Axios.
-- He had given away at least $66 billion worth of stock.
-- Greg Abel called him 'the greatest investor of all time.'
+- The House passed the bill 419-4 on Tuesday.
+- The Senate cleared it on Wednesday with no objection, described as unanimous consent (CNBC) or a voice vote (AP/PBS).
+- The DOJ has released about 3 million pages and withheld roughly another 3 million, according to CNBC.
+- The bill builds on the Epstein Files Transparency Act passed in November 2025, led by Reps. Thomas Massie and Ro Khanna.
 
 **How it's being framed**
-- **Left:** The Guardian revisited his investing wisdom from shareholder letters. PBS/AP highlighted his modest lifestyle, philanthropy and calls for the super-rich to give more through charity and taxes.
-- **Center:** Axios and The Hill offered straightforward obituaries focused on his track record and his status as 'the last of a breed.'
-- **Right:** Fox Business gathered tributes from executives and politicians. The Daily Caller emphasized Abel's statement calling him 'a great American' and noting that Berkshire paid record corporate taxes.
+- **Left:** PBS (AP) stressed that this was the second time the House had acted over the objections of Republican leadership. It noted that the Senate again cleared Epstein legislation without objection and that it is unclear whether Trump will sign.
+- **Center:** CNBC laid out the bill's mechanics alongside both responses. It quoted the White House statement praising Trump's record and criticizing Democrats Hakeem Jeffries and Stacey Plaskett, and the DOJ's objection that the bill would require it to violate court orders and unredact victims' names. The Hill and Queen City News focused on the House vote and on Massie.
+- **Right:** Fox News highlighted the bill's provision for possible criminal prosecution of federal officials. It quoted both Democrat Jeff Merkley, who said the administration 'broke that law,' and Republican Bernie Moreno, who asked why Democrats had not pushed for release earlier. It also quoted survivor Dani Benski on redaction errors. The Washington Examiner gave a brief factual account crediting Massie.
 
 **Disputed or unclear**
-- The Daily Caller says Berkshire announced the death on Monday, while other outlets say Tuesday.
+- Whether Trump will sign the bill.
+- The DOJ says it complied with the original law and that lawmakers have had full access to the unredacted files. Supporters, including Merkley, say only half the files were released and that survivors' information was exposed.
 
-**Why it matters:** Buffett shaped how generations of people invest, and his fortune is slated to go almost entirely to charity.
+**Why it matters:** If enacted, the bill would let outside parties take the Justice Department to court to force the release of the remaining Epstein records.
 
 **Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html) (center): Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump) (lean-left): Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump
+- [Fox News](https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution) (right): Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution
+- [The Hill](https://thehill.com/homenews/house/6253350-watch-live-thomas-massie-ro-khanna-epstein-files-transparency-act-2/) (center): Watch: Massie gives remarks after House passes second Epstein files bill
+- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4820244/senate-unanimously-pass-epstein-file-disclosure-bill/) (lean-right): Senate unanimously passes new Epstein files disclosure bill
+- [Queen City News (FOX 46)](https://www.qcnews.com/queen-city-news-now/jeffrey-epstein-files-fight-legal-analyst-breaks-down-new-house-bill/) (center): Jeffrey Epstein Files Fight: Legal analyst breaks down new House bill
+
+
+## 3. Pentagon confirms China tested a space-based weapon
+`Asia Business & Politics` · Covered by 6 outlets (L 1 · C 4 · R 1)
+
+The Pentagon said it was aware of a recent Chinese space weapon test, first reported by Reuters citing four anonymous sources. Reuters described a kinetic system in low Earth orbit, tested in late October, that is capable of attacking satellites with a missile or projectile. China's foreign ministry neither confirmed nor denied the test and said China opposes the weaponization of space. President Trump said the US was 'looking' into it and that the US is 'testing a lot of things in space, also.' Separately, Nvidia announced a partnership with SpaceX on an orbital computing platform called Kyber Galaxy, targeted for 2027.
+
+**Key facts**
+- The Pentagon said the test 'demonstrates that space is broadly recognized and treated as a warfighting domain.'
+- In September, US Air Force Secretary Troy Meink confirmed that the US has 'on-orbit space control weapons.'
+- The 1967 Outer Space Treaty bans weapons of mass destruction in orbit.
+- Chinese foreign ministry spokeswoman Mao Ning said China 'has always upheld the peaceful use of outer space.'
+
+**How it's being framed**
+- **Left:** Al Jazeera framed the news as a broader arms race involving the US, China and Russia. It gave equal weight to the US acknowledgment of its own space weapons and cited German media reports, unconfirmed by Moscow, of a Russian nuclear-armed satellite.
+- **Center:** BBC, Deutsche Welle and Newsweek centered on the Pentagon statement and China's response, while noting that the US has also tested space weapons. Newsweek added detail on how satellite attacks could threaten the US and cited a Defense Intelligence Agency report. DW highlighted Trump's credit to the Space Force.
+- **Right:** The one right-leaning article, from the Daily Caller, did not address the weapon test. It covered the Nvidia–SpaceX orbital computing partnership, quoting Elon Musk and Nvidia, and noted Musk's support for Huang's reinstatement.
+
+**Disputed or unclear**
+- Details of the Chinese test come from anonymous sources; the Pentagon gave no specifics and China did not confirm it.
+- The type of weapons the US has deployed in orbit has not been disclosed; experts cited by Al Jazeera think they are most likely jammers.
+- The reported Russian nuclear-armed satellite is unconfirmed.
+
+**Why it matters:** Satellites underpin navigation, communications and military operations, so weapons in orbit carry risks for both civilian and military systems.
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10956942) (center): When everyday spaces become crime scenes
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon) (lean-left): As US, China deploy weapons into orbit, Is a space war on the horizon?
+- [The Daily Caller](https://dailycaller.com/2026/12/02/nvidia-spacex-ai-computers-space) (right): Nvidia Teams Up With SpaceX To Shoot AI Supercomputers Into Space
+- [Newsweek](https://www.newsweek.com/how-chinas-space-weapons-could-threaten-america-12785102) (center): How China’s Space Weapons Could Threaten America
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss) (center): China tested a new space-based weapon, Pentagon says
+- [Deutsche Welle](https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-rdf) (center): Pentagon says China tested a space weapon
+
+
+## 4. Nvidia's general counsel questioned by House panels as Huang meets top Intelligence Democrat
+`AI & Cybersecurity` `US Headlines` · Covered by 4 outlets (L 1 · C 1 · R 2)
+
+Nvidia general counsel Tim Teter was questioned behind closed doors on Wednesday by leaders of the House Foreign Affairs and China Select committees. Lawmakers said Huang had repeatedly pointed to Teter as the person responsible for export-control compliance. Huang returned to the Capitol the same day for a private meeting with Rep. Jim Himes, the top Democrat on the House Intelligence Committee, whose panel had been dropped from Tuesday's session. Democrats, who are set to take control of Congress, said the investigation could extend to senior Trump administration officials.
+
+**Key facts**
+- Mast said it was 'stated very frequently' that Teter would have been the decision maker on export compliance.
+- Teter was reported in November to have contacted Commerce Department investigators probing Megaspeed and to have invoked BIS head Jeffrey Kessler.
+- House Intelligence Chair Rick Crawford withdrew his committee from Tuesday's session in favor of a classified setting.
+- Rep. Ro Khanna said Huang confirmed under oath that Vice President JD Vance offered to vouch for him to Nvidia's board.
+
+**How it's being framed**
+- **Left:** PBS presented Huang's prepared denials and Trump's defense of him ('a very truthful statement'). It noted bipartisan alarm, quoting Mast and Khanna, and placed the story alongside other Capitol Hill news.
+- **Center:** CNBC focused on Teter's role and the reported contacts with Commerce investigators that raised concerns about influencing a probe. It framed the week as the start of a months-long congressional investigation.
+- **Right:** Fox News emphasized Democrats' plans to widen the probe to Trump officials and the president. It quoted Meeks naming Rubio and Lutnick, Mast's dismissive 'When have they not?', and noted that no wrongdoing has been established. The New York Post used colorful language ('slinks back,' 'mystery powwow') and highlighted Khanna's claim about Vance.
+
+**Disputed or unclear**
+- It is unclear who requested the Huang–Himes meeting; Himes said Huang asked for it.
+- Whether Teter or anyone at Nvidia tried to influence the Commerce investigation is alleged in media reports but not established.
+- Lawmakers have not shown whether Nvidia violated export controls or whether administration officials acted improperly.
+
+**Why it matters:** The investigation is set to widen once Democrats take control of Congress and could reach into the administration.
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html) (center): Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal
+- [PBS NewsHour](https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy) (lean-left): Nvidia chief Huang tells Congress he didn't know Alice Huang was a spy
+- [Fox News](https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle) (right): Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle
+- [New York Post](https://nypost.com/2026/12/02/us-news/nvidia-boss-jensen-huang-slinks-back-onto-capitol-hill-for-mystery-powwow-with-incoming-intel-chair-jim-himes/) (lean-right): Nvidia boss Jensen Huang slinks back onto Capitol Hill for mystery powwow with top Intel Dem
+
+
+## 5. Warren Buffett dies at 96
+· Covered by 8 outlets (L 2 · C 5 · R 1)
+
+Warren Buffett, the longtime head of Berkshire Hathaway, died at 96, the company announced. He turned a struggling textile company into one of the largest US corporations, stepped down as CEO at the end of 2025 in favor of Greg Abel, and later left the chairman role. Obituaries highlighted his long-term value-investing approach, his modest lifestyle, and his pledge to give away nearly all of his fortune.
+
+**Key facts**
+- Buffett was born August 30, 1930, in Omaha; Fox Business gives his date of death as December 1, 2026.
+- According to Fox Business, Berkshire's per-share market value compounded at 19.7% a year from 1965 to 2025, versus 10.5% for the S&P 500.
+- Bloomberg estimated his fortune at $158 billion, according to The Guardian.
+- He co-launched the Giving Pledge with Bill Gates in 2010.
+
+**How it's being framed**
+- **Left:** The Guardian highlighted his frugal personal habits, his philanthropy, and his socially liberal views, including his criticism that the tax system favors the rich. NPR stressed his humility and his advice that happiness is not solely about money.
+- **Center:** DW, BBC and Axios offered biographical overviews centered on his investing style, the annual meeting, and his stature as 'the last of a breed.'
+- **Right:** Fox Business framed his legacy around practical investing lessons, laying out six rules drawn from his shareholder letters, alongside his performance record.
+
+**Why it matters:** Buffett shaped how generations of investors think about markets, and the plans for his fortune have major philanthropic implications.
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf) (center): Warren Buffett: Oracle of Omaha dies
+- [The Guardian (US)](https://www.theguardian.com/business/2026/dec/02/warren-buffett-obituary) (lean-left): Warren Buffett obituary
+- [Fox Business](https://www.foxbusiness.com/business-leaders/warren-buffett-6-timeless-investing-rules-built-berkshire-hathaway-trillion-dollar-empire) (lean-right): Warren Buffett's 6 timeless investing rules that built Berkshire Hathaway's trillion-dollar empire
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss) (center): Warren Buffett: Not your average billionaire
+- [NPR](https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader) (lean-left): Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett
 - [Axios](https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary) (center): Warren Buffett dies at 96
-- [The Guardian (US)](https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice) (lean-left): Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom
-- [Fox Business](https://www.foxbusiness.com/economy/warren-buffett-remembered-one-kind-weve-lost-legend) (lean-right): Warren Buffett remembered as 'one of a kind': 'We've lost a legend'
-- [The Hill](https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/) (center): Warren Buffett dies at 96
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96) (lean-left): Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96
-- [The Daily Caller](https://dailycaller.com/2026/12/01/billionaire-tycoon-warren-buffet-has-died) (right): Billionaire Tycoon Warren Buffet Dead At 96
 
 
-## 4. House passes second Epstein files bill 419-4
-`US Headlines` · Covered by 8 outlets (L 4 · C 2 · R 2)
+## 6. Kim Jong Un and Xi Jinping pledge closer ties during first North Korean state visit since 1982
+`Korea` `Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-The House passed the Epstein Files Transparency Act II, which would let Epstein survivors, state prosecutors and members of Congress sue the Justice Department for failing to comply with last year's disclosure law. The bill would also give survivors access to unredacted records about themselves and expose officials to criminal penalties for concealing files. Rep. Thomas Massie led the effort, using a discharge petition to force the vote over GOP leadership, alongside Democrats Ro Khanna and Teresa Leger Fernandez. The Justice Department called the bill 'deeply flawed' and says it has complied with the law. The bill now needs Senate action.
+North Korean leader Kim Jong Un made a state visit to Beijing, the first by a North Korean leader since 1982. He and Chinese President Xi Jinping agreed to deepen political and economic cooperation. Kim called developing 'the most special, sincere and durable strategic relations' with China his top foreign policy priority, while Xi pledged support for Kim's leadership. Analysts see the visit as relevant to possible US–North Korea diplomacy ahead of Xi's upcoming trip to the US to meet Trump.
 
 **Key facts**
-- The vote was 419-4; the four no votes were Republicans Clay Higgins, Tom McClintock, John Rutherford and Pete Sessions.
-- The first Epstein Files Transparency Act was signed by Trump on Nov. 19, 2025.
-- Seventeen state attorneys general wrote in support of the new bill.
-- Speaker Mike Johnson called the effort 'unnecessary' and a 'political move' but did not whip against it.
+- Kim arrived by train on Tuesday to a formal welcome including a 21-gun salute.
+- Readouts from both sides did not mention North Korea's nuclear program.
+- Xi made a state visit to Pyongyang in June.
+- Kim left Beijing on Wednesday, reportedly heading toward Tianjin.
 
 **How it's being framed**
-- **Left:** NPR centered survivors, quoting Liz Stein and noting the DOJ's admitted redaction errors. The Guardian detailed Massie's accusations and the DOJ's rebuttal and noted Massie lost his primary to a Trump-backed candidate.
-- **Center:** Axios and The Hill focused on the bill's enforcement mechanism and framed the vote as another win for Massie against GOP leadership.
-- **Right:** The Daily Caller and Washington Examiner focused on the vote breakdown and who voted no. The Daily Caller also recounted Trump's earlier opposition and pressure on Republicans who backed the first petition.
+- **Left:** NPR focused on the warming relationship after a period when Kim prioritized ties with Russia. It quoted Brookings' Andrew Yeo, who called the China tie 'the more consequential' and raised the question of how Beijing will handle South Korea.
+- **Center:** BBC, CNBC and DW emphasized the diplomatic context with Washington, including Trump's desire to meet Kim and China's possible role as an intermediary. Analysts quoted said Beijing is unlikely to spend much capital brokering talks and that the visit amounts to de facto recognition of North Korea as a nuclear state. BBC also noted unusual security restrictions on foreign media.
 
 **Disputed or unclear**
-- How many files remain withheld: Massie says over 3 million, the Daily Caller reports about 2.5 million pages withheld or unreleased, and the DOJ says it has released everything required.
-- The DOJ says the bill would force it to violate court orders and unredact victims' names; supporters dispute that characterization.
-- The bill's prospects in the Senate are unclear.
+- Whether China will act as a go-between for a Trump–Kim meeting; China sidestepped the question.
+- Outlets differ on the location of Xi's upcoming US trip, with BBC saying Florida and CNBC saying Miami for the G20.
 
-**Why it matters:** The fight tests whether Congress can force the executive branch to comply with a transparency law and gives survivors a legal path to their own records.
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote) (center): House passes new bill to release Epstein files
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii) (lean-left): House passes second Epstein files transparency bill
-- [The Daily Caller](https://dailycaller.com/2026/12/01/epstein-files-transparency-act-ii-thomas-massie) (right): House Passes Another Epstein Files Bill
-- [The Hill](https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/) (center): House passes Epstein legislation in overwhelming vote
-- [NPR](https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors) (lean-left): Bill allowing Epstein survivors to sue the Justice Department passes in the House
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4819680/who-voted-against-second-epstein-files-bill/) (lean-right): Who voted against the second Epstein files bill?
-
-
-## 5. Senate Democrats re-elect Schumer as leader 38-12 over Van Hollen challenge
-`US Headlines` · Covered by 7 outlets (L 1 · C 5 · R 1)
-
-Senate Democrats re-elected Chuck Schumer as their leader, defeating Sen. Chris Van Hollen 38-12 in the caucus's first contested leadership race in more than 30 years. Schumer will lead a 56-44 majority in the new Congress. Supporters credited his recruiting and fundraising for the midterm gains, while Van Hollen and progressive groups argued voters wanted change. The two pledged to work together, and President Trump congratulated Schumer, saying he 'deserves it.'
-
-**Key facts**
-- The vote was 38-12; Sen. Jon Ossoff abstained.
-- Chris Murphy missed the vote while recovering from a stroke, and Amy Klobuchar did not take part because she will become Minnesota's governor.
-- Democrats will hold a 56-44 Senate majority.
-- Schumer described Trump as a 'dark cloud' and called for party unity.
-
-**How it's being framed**
-- **Left:** The Guardian emphasized the progressive challenge and continuing discontent, quoting Indivisible's Ezra Levin and Van Hollen backers such as Adam Hamilton and Jeff Merkley.
-- **Center:** Axios, BBC, DW and The Hill presented the result as a choice of continuity over generational change and noted cracks in Schumer's support. DW laid out both camps' arguments, and The Hill highlighted Ossoff's abstention.
-- **Right:** Fox News built its story around Rep. Alexandria Ocasio-Cortez saying voters want 'generational change,' framing the result as exposing Democratic divisions, and contrasted Trump's praise with Schumer's adversarial tone.
-
-**Disputed or unclear**
-- Whether the midterm results reflect approval of Schumer's strategy or a demand for change is contested within the party.
-
-**Why it matters:** Schumer will steer the Democratic Senate majority's agenda and its response to Trump for the final two years of his term.
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-all-1573-rdf) (center): Schumer wins another term as Senate Democratic leader
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer) (lean-left): Democrats pick Chuck Schumer for Senate leader despite progressive challenge
-- [Fox News](https://www.foxnews.com/politics/aoc-acknowledges-voters-want-generational-change-schumer-beats-back-leadership-challenge) (right): AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/ck7v2md5n41lo?at_medium=RSS&at_campaign=rss) (center): Schumer and Van Hollen pledge to 'work together'
-- [Axios](https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen) (center): Schumer reelected as Senate Dem leader
-- [The Hill](https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/) (center): Jon Ossoff abstains from Senate leadership vote
-
-
-## 6. Lutnick backs out of, then agrees to, Senate testimony on Nvidia after subpoena threat
-`US Headlines` `AI & Cybersecurity` · Covered by 6 outlets (L 0 · C 3 · R 3) · ⚠️ Mostly covered by right-leaning outlets
-
-Commerce Secretary Howard Lutnick withdrew from a planned Dec. 10 Senate Banking Committee hearing on Nvidia chip exports, according to Sen. John Kennedy. Chairman Tim Scott called the refusal 'troubling and potentially telling' and said he was prepared to compel testimony. Scott also ordered Commerce to preserve records on Nvidia and Megaspeed and summoned Under Secretary Jeffrey Kessler to testify. A White House official later said Lutnick 'will agree to a rescheduled hearing' and denied that the White House had blocked him from testifying.
-
-**Key facts**
-- Lutnick had initially agreed to appear voluntarily on Dec. 10.
-- Kennedy said, 'I will vote to subpoena him.'
-- Scott sent a letter seeking Kessler's testimony on Dec. 10.
-- Fox News reports that House Foreign Affairs disclosures showed Commerce approved sales of more than 850,000 Nvidia and AMD chips to Chinese firms.
-
-**How it's being framed**
-- **Center:** CNBC, Axios and The Hill focused on the procedural standoff and Republican oversight. Axios noted the strain on relations between the Trump administration and GOP lawmakers.
-- **Right:** Fox News, the Daily Caller and the Washington Examiner reported Republican senators pressing a Trump Cabinet member. Fox added context on Lutnick's reported closeness to Huang and his suspension of an export-control rule, and the Daily Caller included the White House's denial of blocking his testimony.
-
-**Disputed or unclear**
-- When Lutnick will testify is unclear: Fox says he will appear at the hearing, the Washington Examiner says probably not next week, and Scott's office says Lutnick requested a transcribed interview instead.
-- Why Lutnick withdrew has not been explained.
-
-**Why it matters:** The dispute puts the Commerce Department's handling of AI chip exports to China under bipartisan congressional scrutiny.
-
-**Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html) (center): Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out
-- [The Daily Caller](https://dailycaller.com/2026/12/01/john-kennedy-howard-lutnick-commerce-secretary-testify-senate-banking-committee) (right): Sen. Kennedy Accuses Lutnick Of Refusing To Testify Before Congress
-- [Axios](https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify) (center): GOP senator floats Lutnick subpoena after he backs out of testimony
-- [Fox News](https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat) (right): Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat
-- [The Hill](https://thehill.com/homenews/administration/6252218-lutnick-refuses-ai-testimony-kennedy/) (center): GOP senator says Lutnick pulled out of scheduled hearing
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/) (lean-right): Lutnick will testify after Tim Scott’s subpoena threat, White House says
-
-
-## 7. Kim Jong Un makes first state visit to China, pledges closer ties with Xi
-`Korea` `Asia Business & Politics` · Covered by 4 outlets (L 1 · C 3 · R 0)
-
-North Korean leader Kim Jong Un made the first state visit to China by a North Korean leader since 1982 and met President Xi Jinping in Beijing. Kim called developing 'the most special, sincere and durable strategic relations' with China his top foreign policy task, and Xi pledged firm support for Kim's leadership. State media readouts did not mention North Korea's nuclear program. The visit comes as Trump seeks a meeting with Kim and ahead of Xi's planned trip to Florida to meet Trump.
-
-**Key facts**
-- This is Kim's seventh trip to China since 2018 and his second meeting with Xi this year, after Xi visited Pyongyang in June.
-- China accounted for 98.2% of North Korea's recorded foreign trade in 2025, according to KOTRA.
-- Neither side's readout mentioned denuclearization or US-North Korea talks.
-- Kim's train left Beijing on Wednesday, reportedly headed for Tianjin.
-
-**How it's being framed**
-- **Left:** Al Jazeera relayed the state media readouts and placed the visit in the context of North Korea being courted by Russia, China and the US, noting its troops fighting alongside Russia.
-- **Center:** BBC, CNBC and Yonhap stressed the visit's historic pomp and what it means for Trump's hopes of a Kim summit. CNBC quoted analysts who doubt Beijing will spend capital brokering US-North Korea talks, and BBC described unusually tight security that extended to foreign media.
-
-**Disputed or unclear**
-- Whether China will act as a go-between for a Trump-Kim meeting is unclear; China's foreign ministry sidestepped the question.
-- The rest of Kim's itinerary has not been disclosed.
-
-**Why it matters:** Closer China-North Korea ties shape prospects for nuclear diplomacy and US relations with both countries.
+**Why it matters:** Closer China–North Korea ties could affect sanctions, nuclear diplomacy and any future Trump–Kim talks.
 
 **Read it yourself:**
 - [BBC News (World)](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss) (center): North Korea and China pledged closer ties in Kim's first state visit
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi) (lean-left): N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi
+- [NPR](https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea) (lean-left): China and North Korea draw closer as Xi and Kim agree to deepen cooperation
 - [CNBC](https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html) (center): North Korea vows to make China ties top foreign policy priority in historic meeting
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261202001451315) (center): (2nd LD) N. Korea's Kim vows to develop ties with China into 'most special, durable strategic' relations
+- [Deutsche Welle](https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf) (center): North Korea's Kim Jong Un seeks stronger strategic ties with China
 
 
-## 8. UNESCO adds Chinese cuisine and Korean hanji paper to its intangible heritage list
-`Korea` `Asia Business & Politics` · Covered by 3 outlets (L 0 · C 3 · R 0)
+## 7. Orange County votes to remove John Wayne's name from airport; Trump vows federal response
+`US Headlines` · Covered by 5 outlets (L 0 · C 2 · R 3) · ⚠️ Mostly covered by right-leaning outlets
 
-Meeting in Xiamen, China, UNESCO's intangible cultural heritage committee inscribed Chinese cuisine on its list after more than a decade of efforts by Beijing. It also added South Korea's traditional hanji paper, made from the inner bark of paper mulberry trees. Other additions include Laotian larb, Japanese calligraphy, Indonesian tempe and Greek Cycladic cheesemaking. South Korean President Lee Jae Myung said he was 'truly proud' of the hanji listing.
+Orange County's Board of Supervisors voted 3-2 along party lines on Tuesday to restore the name Orange County Airport, removing John Wayne's name over racist remarks he made in a 1971 Playboy interview. Democratic supporters said the change would strengthen the region's identity and promote business and tourism, while Republican opponents called it cancel culture. President Trump said the federal government is '100% against' the move and will 'act accordingly,' and Rep. Ken Calvert introduced a bill to keep the John Wayne name for federal purposes. The Federal Aviation Administration must approve the change.
 
 **Key facts**
-- This is the first time China has hosted the annual committee session, its 21st.
-- China has sought the listing for its cuisine since 2011.
-- South Korea now has 24 elements on UNESCO's representative list.
+- The vote was 3-2, reflecting the board's Democratic–Republican split.
+- The airport was named for Wayne in 1979, the year he died.
+- The airport serves about 11.7 million passengers a year.
+- Rep. Ken Calvert introduced the John Wayne Airport Preservation Act (H.R. 11171).
 
 **How it's being framed**
-- **Center:** BBC focused on China's long campaign and the breadth of its submission. The Korea Herald and Yonhap emphasized national pride in hanji, quoting Korean officials and President Lee.
+- **Center:** BBC presented both sides, quoting Chaffee's branding rationale and Wagner's 'cancel culture' objection. It noted that a post by Transportation Secretary Sean Duffy hinted FAA approval could face challenges. The Hill led with Trump's threat.
+- **Right:** Fox News, the Daily Caller and the Washington Examiner emphasized opposition, the reactions of Wayne's family, Trump's post, and Calvert's 'woke radicals' remark. Fox questioned Democrats' economic justification against their stated focus on affordability. The Daily Caller quoted residents and a petition organizer on both sides.
 
-**Why it matters:** UNESCO recognition carries cultural prestige and soft-power value for the countries involved.
+**Disputed or unclear**
+- Whether the FAA will approve the change and what action the federal government might take.
+- Whether the Wayne statue will stay; Chaffee indicated he was not opposed to leaving it.
+
+**Why it matters:** The fight puts a local naming decision at the center of a national culture-war dispute, with possible federal intervention.
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss) (center): Chinese cuisine gains Unesco cultural heritage status
-- [The Korea Herald](https://www.koreaherald.com/article/10956689) (center): Traditional Korean 'hanji' paper enters UNESCO intangible cultural heritage list
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss) (center): California officials vote to strip John Wayne's name from airport
+- [Fox News](https://www.foxnews.com/politics/california-dems-claim-axing-john-wayne-airport-helps-economy-outrage-mounts-woke-move) (right): California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move
+- [The Hill](https://thehill.com/homenews/administration/6254284-trump-opposes-john-wayne-airport-renaming/) (center): Trump threatens action over bid to strip John Wayne’s name from California airport
+- [The Daily Caller](https://dailycaller.com/2026/12/01/john-wayne-airport-name-changed-orange-county-democrat-board-chairman-doug-chaffee-racist-comments) (right): California Officials Vote To Strip Legendary Actor John Wayne’s Name From Airport
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4820134/trump-against-renaming-john-wayne-airport-orange-county/) (lean-right): Trump ‘100% against’ stripping John Wayne’s name from California airport
+
+
+## 8. Three departing Mecklenburg County commissioners honored at final meeting
+`Charlotte Local` · Covered by 3 outlets (L 1 · C 2 · R 0)
+
+Mecklenburg County commissioners Vilma Leake, Laura Meier and Elaine Powell attended or were recognized at their last board meeting on Tuesday before newly elected members take office. Leake, who has served since 2008, did not attend; the board showed a tribute video. Their replacements are scheduled to be sworn in Monday.
+
+**Key facts**
+- Leake represented southwestern Mecklenburg since 2008 after serving on the school board.
+- Meier joined the board in 2020; Powell is leaving after four terms.
+- The Order of the Hornet is the board's highest honor.
+
+**How it's being framed**
+- **Left:** WFAE focused on Leake receiving the Order of the Hornet and on the transition to new members.
+- **Center:** WCNC quoted farewell remarks from Meier and Powell. Queen City News focused on Leake's absence and the tribute video.
+
+**Disputed or unclear**
+- Reports differ on whether all three commissioners are receiving the Order of the Hornet (WCNC) or only Leake was named as a recipient (WFAE).
+
+**Why it matters:** The county commission is turning over members, which could shift local priorities.
+
+**Read it yourself:**
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/politics/three-mecklenburg-county-board-members-set-to-receive-order-of-the-hornet-stepping-down-commissioners/275-bce2f180-395e-413a-9243-566aa3ca9b69) (center): Three Mecklenburg County Board members set to receive 'Order of the Hornet'
+- [WFAE (Charlotte NPR)](https://www.wfae.org/politics/2026-12-02/mecklenburg-commissioners-honor-vilma-leake-in-final-meeting-before-transition) (lean-left): Mecklenburg commissioners honor Vilma Leake in final meeting before transition
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/vilma-leake-misses-last-mecklenburg-county-commissioners-meeting-after-18-years-board-shows-tribute-video/) (center): Vilma Leake misses last Mecklenburg County commissioners meeting after 18 years; board shows tribute video
+
+
+## 9. UNESCO adds Korean hanji paper and Jerusalem's ka'ak bread to intangible heritage list
+`Korea` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+At a meeting in Xiamen, China, UNESCO's intangible heritage committee inscribed the craft of making Korean hanji paper and Ka'ak al-Quds, a sesame bread nominated by the State of Palestine. South Korean President Lee Jae Myung said he was 'truly proud' and pledged support for preserving hanji-making. The Palestinian foreign ministry welcomed the bread listing, while a former Israeli government spokesperson objected that the bread is 'in Israel.'
+
+**Key facts**
+- Both decisions were made at the committee session in Xiamen on Wednesday.
+- Israel withdrew from UNESCO in late 2017 and had no vote.
+- The Palestinian ministry said the decision affirms Palestinian heritage in Jerusalem amid what it called Israeli attempts to erase it.
+
+**How it's being framed**
+- **Left:** Al Jazeera covered the Ka'ak al-Quds listing, quoting a Palestinian baker and the Palestinian ministry, and included the Israeli objection.
+- **Center:** Yonhap reported President Lee's celebration of the hanji listing.
+
+**Disputed or unclear**
+- Attributing Ka'ak al-Quds to Palestine is contested by Israeli voices.
+
+**Why it matters:** Heritage listings carry cultural and, in Jerusalem's case, political weight.
+
+**Read it yourself:**
 - [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261202009400315) (center): Lee hails hanji's inscription in UNESCO intangible cultural heritage list
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage) (lean-left): UNESCO recognises Jerusalem bagel as Palestinian cultural heritage
 
 
-## 9. Iredell-Statesville Schools faces parent challenges on special education and orders audit of mold response
-`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 10. NC State Board of Education reviews plan to merge three Catawba County school districts
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Parents in Iredell-Statesville Schools provided WCNC with emails they say contradict the district's statement that no parents had raised special education concerns with principals. The district reported 5-6 open Exceptional Children positions, while its job portal showed 54 related listings; WCNC has asked it to explain the gap. Separately, the district is commissioning an independent audit of its response to mold at Coddle Creek Elementary in Mooresville, which closed Nov. 6-23. The district will also publish a districtwide air quality plan.
-
-**Key facts**
-- The district reported 5-6 open EC positions; its job portal listed 17 certified and 37 classified EC postings.
-- Coddle Creek Elementary was closed from Nov. 6 to 23; mold was first noticed in July.
-- The district will reimburse teachers up to $200 and other staff $100 for items lost in the cleanup.
-
-**How it's being framed**
-- **Left:** WFAE reported the mold audit plainly, noting parent complaints about communication and quoting the district's acknowledgment of frustration.
-- **Center:** WCNC took an accountability angle on special education, setting the district's statements against parents' documents and job-listing data.
-
-**Disputed or unclear**
-- Whether parents had raised concerns with principals is disputed: the district says no, while parents provided emails they say show otherwise.
-- The actual number of EC vacancies is unclear, since job postings may not all be active openings.
-
-**Why it matters:** Families in the district are raising questions about whether students with disabilities receive required services and how the district communicates problems.
-
-**Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/parents-challenge-iredell-statesville-schools-response-raising-new-questions-about-special-education-services/275-2d6092b5-5530-4437-b007-927b69a4538e) (center): Parents challenge Iredell-Statesville Schools' response raising new questions about special education services.
-- [WFAE (Charlotte NPR)](https://www.wfae.org/education/2026-12-01/audit-will-review-mooresville-elementary-school-mold-response) (lean-left): Audit will review Mooresville elementary school mold response
-
-
-## 10. Mecklenburg County deputy dies at 27; separately, Warren Sapp arrested in Tampa
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 1 · R 1)
-
-This item groups two unrelated stories. The Mecklenburg County Sheriff's Office said Deputy Joshua Yellets, 27, was found unresponsive at home Tuesday and later died; his cause of death is unknown, and foul play is not suspected. Separately, in Florida, Hillsborough County deputies arrested Pro Football Hall of Famer Warren Sapp at a public records center. The sheriff's office says Sapp refused to leave and shoved a deputy, and he faces trespassing, battery on a law enforcement officer and resisting with violence charges.
+North Carolina's State Board of Education was set to discuss on Wednesday Catawba County's plan to merge Catawba County Schools, Hickory City Schools and Newton-Conover City Schools into one district. The county argues the merger would address shrinking enrollment in the two city districts, avoid at least $145 million in new construction, and widen access to programs. Hickory City Schools has raised concerns about integration costs. If approved, the merger would take effect July 1, 2028.
 
 **Key facts**
-- Yellets joined the sheriff's office in May 2023.
-- Sheriff Garry McFadden called the loss 'heartbreaking.'
-- Sapp, 53, was booked into the Orient Road Jail; no bond had been set as of Tuesday evening.
-- Sapp is separately suing Tampa over his removal from City Hall in September.
+- About 22,000 students would be affected.
+- Since 2020, Hickory enrollment fell about 12% and Newton-Conover about 13%, while the county district stayed flat at about 15,750.
+- The county says the merger may not lower overall school spending and would not itself change attendance zones.
+- County commissioners approved the plan in April.
 
 **How it's being framed**
-- **Center:** WCNC covered only the deputy's death, relaying the sheriff's office statement and tributes.
-- **Right:** Fox News covered only the Sapp arrest, drawing on the sheriff's office account and body camera footage.
+- **Center:** WCNC detailed the county's brief, including enrollment and performance data and legal questions about a 1973 desegregation order and district boundaries. WSOC noted Hickory's cost concerns, and Queen City News called the plan controversial.
 
 **Disputed or unclear**
-- Yellets' cause of death is unknown.
-- The account of Sapp's arrest comes from the sheriff's office; the articles include no response from Sapp.
+- Whether Hickory's district extends into Burke County, which would affect the county's legal authority to merge.
+- The financial impact, given that Hickory cites millions in integration costs.
 
-**Why it matters:** Local readers may want to know of the death of a county deputy, and the Sapp case involves a well-known public figure's clash with authorities over public records.
+**Why it matters:** The decision would reshape schooling for about 22,000 students in the Charlotte region.
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/mecklenburg-county-sheriffs-deputy-dies/275-c08612f9-890f-4bc6-b625-0e017e59aea3) (center): 'Heartbreaking': County sheriff's deputy dies, agency says
-- [Fox News](https://www.foxnews.com/outkick-sports/warren-sapp-arrested-allegedly-shoving-florida-sheriffs-deputy-records-center) (right): Warren Sapp arrested after allegedly shoving Florida sheriff’s deputy at records center
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/nc-state-board-of-education-to-discuss-catawba-county-districts-merger-plan/275-455e05e3-5fde-44ec-91c1-a9f76875cf2a) (center): Catawba County asks State Board of Education to approve merging 3 school districts
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/state-reviews-plan-merge-three-catawba-county-school-districts/6UDFET2FBNG6RJCLLHMBBWPJ5U/) (center): State reviews plan to merge three Catawba County school districts
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/catawba-county/state-board-weighs-controversial-catawba-county-school-merger/) (center): State board weighs controversial Catawba County school merger
 
 
 ---
@@ -303,7 +299,4 @@ This item groups two unrelated stories. The Mecklenburg County Sheriff's Office 
 
 ### What is happening with AI regulation in the US and EU?
 
-No articles in this edition directly address AI regulation in the US or EU. The closest items are the permitting law's data center provisions and congressional scrutiny of Nvidia chip export controls.
-
----
-_Feeds that failed this run: Newsweek_
+No articles directly address AI regulation in the US or EU. Related coverage notes that Congress is weighing several bipartisan bills to tighten exports of AI chips and chipmaking equipment to China, possibly as part of a year-end defense package.
