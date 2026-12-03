@@ -1,0 +1,311 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-03T13:52:56.360136+00:00",
+  "local_time": "Thursday, December 3, 2026 · 8:52 AM EST",
+  "local_date": "Dec 3, 2026",
+  "slug": "2026-12-03-0852-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+      "topics": [
+        "Cute Animals"
+      ],
+      "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online. Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier AI assault on mathematics has moved into encryption standards that protect private messages, bank transactions and secure communications. \"Do not ignore this. Do not underestimate it. Yes, we were… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cloudflare CEO Issues Urgent Warning Over Internet Encryption",
+          "url": "https://www.newsweek.com/cloudflare-ceo-warning-internet-encryption-12789238",
+          "published": "2026-12-03T10:38:56+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "published": "2026-12-03T06:48:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tech giants press for advanced encryption adoption: ‘Do not ignore this’",
+          "url": "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/",
+          "published": "2026-12-03T13:29:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Mooresville pulls out of Red Line commuter rail project",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The Town of Mooresville has pulled out of the proposed 25-mile Red Line commuter rail project, leaving Davidson as the tentative northern terminus for the line running from uptown Charlotte. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville pulls out of Red Line commuter rail project",
+          "url": "https://www.wsoctv.com/news/local/mooresville-pulls-out-red-line-commuter-rail-project/Y77RZVSWNJCY7GVYPTYHYA4VKQ/",
+          "published": "2026-12-03T03:34:01+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Plan for commuter train service to Mooresville derailed",
+          "url": "https://www.wbtv.com/2026/12/03/plan-commuter-train-service-mooresville-derailed/",
+          "published": "2026-12-03T13:33:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Bad Bunny Sets Spotify Record With Fifth Year As Most-Streamed Artist Worldwide",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Bad Bunny leads Spotify worldwide for a fifth time with over 19.5 billion streams, while Drake claims the top U.S. spot. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bad Bunny Sets Spotify Record With Fifth Year As Most-Streamed Artist Worldwide",
+          "url": "https://allhiphop.com/news/bad-bunny-sets-spotify-record-with-fifth-year-as-most-streamed-artist-worldwide/",
+          "published": "2026-12-03T01:00:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bad Bunny was Spotify’s most-streamed artist for record 5th year",
+          "url": "https://thehill.com/blogs/in-the-know/6255207-bad-bunny-spotify-top-artist-2026/",
+          "published": "2026-12-03T13:19:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Huang to tell senators he ‘did not see clearly’ Nvidia’s role in geopolitics",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Nvidia CEO Jensen Huang plans to tell senators that he underestimated his company’s role in geopolitics during his public hearing Thursday. “I have been devoted to engineering and building a world-leading technology business and did not see clearly enough, until recently, Nvidia’s place in geopolitics,” Huang said in his prepared remarks to the Senate Banking… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang to tell senators he ‘did not see clearly’ Nvidia’s role in geopolitics",
+          "url": "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/",
+          "published": "2026-12-03T13:05:41+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "published": "2026-12-03T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Unsettled weather pattern brings rain and thunder to the Carolinas by Friday and at the end of the weekend",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Prepare for a weather shift in the Carolinas, as a calm evening gives way to an active weekend with rain starting Friday, peaking Sunday night. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Unsettled weather pattern brings rain and thunder to the Carolinas by Friday and at the end of the weekend",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-03T10:41:43+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rain coming as temperatures challenge records in Carolinas: Here’s when",
+          "url": "https://www.wbtv.com/2026/12/03/rain-coming-temperatures-challenge-records-carolinas-heres-when/",
+          "published": "2026-12-03T11:49:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Cousins: Montego Bay Perimeter Road should honour late engineer, not Chang",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cousins: Montego Bay Perimeter Road should honour late engineer, not Chang",
+          "url": "https://www.jamaicaobserver.com/2026/12/03/cousins-montego-bay-perimeter-road-honour-late-engineer-not-chang/",
+          "published": "2026-12-03T13:31:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Catholic sex abuse still hushed up, says Vatican report",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Catholic sex abuse still hushed up, says Vatican report",
+          "url": "https://www.jamaicaobserver.com/2026/12/03/catholic-sex-abuse-still-hushed-says-vatican-report/",
+          "published": "2026-12-03T13:26:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "El Nino warming spell strongest ever recorded, says UN",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "El Nino warming spell strongest ever recorded, says UN",
+          "url": "https://www.jamaicaobserver.com/2026/12/03/el-nino-warming-spell-strongest-ever-recorded-says-un/",
+          "published": "2026-12-03T12:54:06+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 270,
+    "stories_found": 230,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}
