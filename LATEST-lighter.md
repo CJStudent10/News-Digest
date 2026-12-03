@@ -1,86 +1,90 @@
-# The Lighter Brief: Morning edition
-_Thursday, December 3, 2026 · 8:52 AM EST · 270 articles from 23 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Thursday, December 3, 2026 · 4:50 PM EST · 321 articles from 23 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. "Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning
+## 1. Jensen Huang testimony: "Possible" chips were diverted to China
+`US Headlines` · Covered by 4 outlets
+
+Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia. Why it matters: The global AI titan is facing a credibility crisis over his shifting account of… (Axios)
+
+**Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss): Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
+- [NPR](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing): Nvidia CEO Jensen Huang testifies to Senate committee
+- [Axios](https://www.axios.com/2026/12/03/jensen-huang-hearing): Jensen Huang testimony: "Possible" chips were diverted to China
+- [The Hill](https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/): Huang denies chip diversion to China ahead of Senate Banking hearing
+
+
+## 2. 2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County
+`Charlotte` · Covered by 3 outlets
+
+The North Carolina State Highway Patrol is investigating what caused the crash. (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/school-bus-carrying-16-students-overturns-along-burke-county-road/Y3BMEZK7ZNDDDCDWV2HGDGXSSI/): School bus carrying 15 students overturns along Burke County road
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/school-bus-crash-burke-county/275-5fa60ef9-1bc2-4ee4-b8cd-42d77ae26f1e): Principal cited after overturning school bus in Burke County, 2 students injured
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/burke-county/principal-was-driving-bus-that-overturned-with-15-students-aboard-in-burke-county/): 2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County
+
+
+## 3. "Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning
 `Cute Animals` · Covered by 3 outlets
 
 Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online. Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier AI assault on mathematics has moved into encryption standards that protect private messages, bank transactions and secure communications. "Do not ignore this. Do not underestimate it. Yes, we were… (Axios)
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/cloudflare-ceo-warning-internet-encryption-12789238): Cloudflare CEO Issues Urgent Warning Over Internet Encryption
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss): Why are tech firms worried about our online security?
 - [Axios](https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning): "Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning
 - [The Hill](https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/): Tech giants press for advanced encryption adoption: ‘Do not ignore this’
 
 
-## 2. Mooresville pulls out of Red Line commuter rail project
-`Charlotte` · Covered by 2 outlets
-
-The Town of Mooresville has pulled out of the proposed 25-mile Red Line commuter rail project, leaving Davidson as the tentative northern terminus for the line running from uptown Charlotte. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/mooresville-pulls-out-red-line-commuter-rail-project/Y77RZVSWNJCY7GVYPTYHYA4VKQ/): Mooresville pulls out of Red Line commuter rail project
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/03/plan-commuter-train-service-mooresville-derailed/): Plan for commuter train service to Mooresville derailed
-
-
-## 3. Bad Bunny Sets Spotify Record With Fifth Year As Most-Streamed Artist Worldwide
+## 4. Sauce Walka Charged With Human Trafficking, FBI Says
 `Hip Hop & Celebrity` · Covered by 2 outlets
 
-Bad Bunny leads Spotify worldwide for a fifth time with over 19.5 billion streams, while Drake claims the top U.S. spot. (AllHipHop)
+The FBI identifies the charges against Sauce Walka after Texas troopers arrest the Houston rapper in Wichita Falls. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/bad-bunny-sets-spotify-record-with-fifth-year-as-most-streamed-artist-worldwide/): Bad Bunny Sets Spotify Record With Fifth Year As Most-Streamed Artist Worldwide
-- [The Hill](https://thehill.com/blogs/in-the-know/6255207-bad-bunny-spotify-top-artist-2026/): Bad Bunny was Spotify’s most-streamed artist for record 5th year
+- [AllHipHop](https://allhiphop.com/news/sauce-walka-charged-with-human-trafficking-fbi-says/): Sauce Walka Charged With Human Trafficking, FBI Says
+- [XXL](https://www.xxlmag.com/sauce-walka-arrested-federal-warrant/): Sauce Walka Arrested on Federal Warrant in Texas
 
 
-## 4. Huang to tell senators he ‘did not see clearly’ Nvidia’s role in geopolitics
-`US Headlines` · Covered by 2 outlets
+## 5. Chrisean Rock Describes Alleged Assault By Blueface & Deep Fear For Unborn Baby
+`Hip Hop & Celebrity` · Covered by 2 outlets
 
-Nvidia CEO Jensen Huang plans to tell senators that he underestimated his company’s role in geopolitics during his public hearing Thursday. “I have been devoted to engineering and building a world-leading technology business and did not see clearly enough, until recently, Nvidia’s place in geopolitics,” Huang said in his prepared remarks to the Senate Banking… (The Hill)
+Chrisean Rock said she feared for her unborn baby during an alleged assault, while Beverly Hills police. (AllHipHop)
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/): Huang to tell senators he ‘did not see clearly’ Nvidia’s role in geopolitics
-- [NPR](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing): Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks
+- [XXL](https://www.xxlmag.com/chrisean-rock-hospitalized-neck-brace/): Chrisean Rock Hospitalized on Same Day Blueface Arrested
+- [AllHipHop](https://allhiphop.com/rumors/chrisean-rock-describes-alleged-assault-by-blueface-deep-fear-for-unborn-baby/): Chrisean Rock Describes Alleged Assault By Blueface & Deep Fear For Unborn Baby
 
 
-## 5. Unsettled weather pattern brings rain and thunder to the Carolinas by Friday and at the end of the weekend
+## 6. Mooresville Fire-Rescue station temporarily evacuated after HVAC issues
 `Charlotte` · Covered by 2 outlets
 
-Prepare for a weather shift in the Carolinas, as a calm evening gives way to an active weekend with rain starting Friday, peaking Sunday night. (WCNC (NBC Charlotte))
+(QUEEN CITY NEWS) -- Personnel at a Mooresville fire station have been temporarily relocated after multiple HVAC failures led to water intrusion and microbial growth inside the building. According to the Town of Mooresville, crews assigned to Station 5 have been moved to other local fire stations while officials assess the building and determine what [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Unsettled weather pattern brings rain and thunder to the Carolinas by Friday and at the end of the weekend
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/03/rain-coming-temperatures-challenge-records-carolinas-heres-when/): Rain coming as temperatures challenge records in Carolinas: Here’s when
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/health/morresville-fire-rescue-personnel-move-out-of-station-5-due-to-hvac-microbial-growth-issues/275-84275c9b-d2cf-4df2-b670-b3f8d2057041): Mooresville Fire-Rescue personnel move out of station 5 due to HVAC, microbial growth issues
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-fire-rescue-station-temporarily-evacuated-after-hvac-issues/): Mooresville Fire-Rescue station temporarily evacuated after HVAC issues
 
 
-## 6. Cousins: Montego Bay Perimeter Road should honour late engineer, not Chang
+## 7. Four Reggae Girlz named in Concacaf W Championship Semi-final Best XI
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/03/cousins-montego-bay-perimeter-road-honour-late-engineer-not-chang/): Cousins: Montego Bay Perimeter Road should honour late engineer, not Chang
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/03/four-reggae-girlz-named-concacaf-w-championship-semi-final-best-xi/): Four Reggae Girlz named in Concacaf W Championship Semi-final Best XI
 
 
-## 7. Catholic sex abuse still hushed up, says Vatican report
+## 8. CACCI to honour Mighty Sparrow at awards gala
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/03/catholic-sex-abuse-still-hushed-says-vatican-report/): Catholic sex abuse still hushed up, says Vatican report
-
-
-## 8. El Nino warming spell strongest ever recorded, says UN
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/03/el-nino-warming-spell-strongest-ever-recorded-says-un/): El Nino warming spell strongest ever recorded, says UN
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/03/cacci-honour-mighty-sparrow-awards-gala/): CACCI to honour Mighty Sparrow at awards gala
 
 
 ---

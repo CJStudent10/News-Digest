@@ -1,0 +1,343 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-03T21:50:36.896046+00:00",
+  "local_time": "Thursday, December 3, 2026 · 4:50 PM EST",
+  "local_date": "Dec 3, 2026",
+  "slug": "2026-12-03-1650-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia. Why it matters: The global AI titan is facing a credibility crisis over his shifting account of… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T21:35:35+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "published": "2026-12-03T10:00:00+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+          "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+          "published": "2026-12-03T17:40:15+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang denies chip diversion to China ahead of Senate Banking hearing",
+          "url": "https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/",
+          "published": "2026-12-03T03:59:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The North Carolina State Highway Patrol is investigating what caused the crash. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "School bus carrying 15 students overturns along Burke County road",
+          "url": "https://www.wsoctv.com/news/local/school-bus-carrying-16-students-overturns-along-burke-county-road/Y3BMEZK7ZNDDDCDWV2HGDGXSSI/",
+          "published": "2026-12-03T17:31:58+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Principal cited after overturning school bus in Burke County, 2 students injured",
+          "url": "https://www.wcnc.com/article/news/local/school-bus-crash-burke-county/275-5fa60ef9-1bc2-4ee4-b8cd-42d77ae26f1e",
+          "published": "2026-12-03T20:52:48+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/burke-county/principal-was-driving-bus-that-overturned-with-15-students-aboard-in-burke-county/",
+          "published": "2026-12-03T18:00:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+      "topics": [
+        "Cute Animals"
+      ],
+      "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online. Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier AI assault on mathematics has moved into encryption standards that protect private messages, bank transactions and secure communications. \"Do not ignore this. Do not underestimate it. Yes, we were… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why are tech firms worried about our online security?",
+          "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T15:30:34+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "published": "2026-12-03T06:48:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tech giants press for advanced encryption adoption: ‘Do not ignore this’",
+          "url": "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/",
+          "published": "2026-12-03T13:29:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Sauce Walka Charged With Human Trafficking, FBI Says",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "The FBI identifies the charges against Sauce Walka after Texas troopers arrest the Houston rapper in Wichita Falls. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sauce Walka Charged With Human Trafficking, FBI Says",
+          "url": "https://allhiphop.com/news/sauce-walka-charged-with-human-trafficking-fbi-says/",
+          "published": "2026-12-03T21:10:37+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sauce Walka Arrested on Federal Warrant in Texas",
+          "url": "https://www.xxlmag.com/sauce-walka-arrested-federal-warrant/",
+          "published": "2026-12-03T19:26:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Chrisean Rock Describes Alleged Assault By Blueface & Deep Fear For Unborn Baby",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Chrisean Rock said she feared for her unborn baby during an alleged assault, while Beverly Hills police. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chrisean Rock Hospitalized on Same Day Blueface Arrested",
+          "url": "https://www.xxlmag.com/chrisean-rock-hospitalized-neck-brace/",
+          "published": "2026-12-03T17:02:20+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chrisean Rock Describes Alleged Assault By Blueface & Deep Fear For Unborn Baby",
+          "url": "https://allhiphop.com/rumors/chrisean-rock-describes-alleged-assault-by-blueface-deep-fear-for-unborn-baby/",
+          "published": "2026-12-03T20:42:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Mooresville Fire-Rescue station temporarily evacuated after HVAC issues",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "(QUEEN CITY NEWS) -- Personnel at a Mooresville fire station have been temporarily relocated after multiple HVAC failures led to water intrusion and microbial growth inside the building. According to the Town of Mooresville, crews assigned to Station 5 have been moved to other local fire stations while officials assess the building and determine what [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville Fire-Rescue personnel move out of station 5 due to HVAC, microbial growth issues",
+          "url": "https://www.wcnc.com/article/news/health/morresville-fire-rescue-personnel-move-out-of-station-5-due-to-hvac-microbial-growth-issues/275-84275c9b-d2cf-4df2-b670-b3f8d2057041",
+          "published": "2026-12-03T04:49:33+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville Fire-Rescue station temporarily evacuated after HVAC issues",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-fire-rescue-station-temporarily-evacuated-after-hvac-issues/",
+          "published": "2026-12-03T19:07:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Four Reggae Girlz named in Concacaf W Championship Semi-final Best XI",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Four Reggae Girlz named in Concacaf W Championship Semi-final Best XI",
+          "url": "https://www.jamaicaobserver.com/2026/12/03/four-reggae-girlz-named-concacaf-w-championship-semi-final-best-xi/",
+          "published": "2026-12-03T21:36:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "CACCI to honour Mighty Sparrow at awards gala",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CACCI to honour Mighty Sparrow at awards gala",
+          "url": "https://www.jamaicaobserver.com/2026/12/03/cacci-honour-mighty-sparrow-awards-gala/",
+          "published": "2026-12-03T21:11:51+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 321,
+    "stories_found": 277,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}

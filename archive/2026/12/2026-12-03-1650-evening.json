@@ -1,0 +1,674 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-03T21:50:27.368543+00:00",
+  "local_time": "Thursday, December 3, 2026 · 4:50 PM EST",
+  "local_date": "Dec 3, 2026",
+  "slug": "2026-12-03-1650-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "The Nvidia scandal is Elizabeth Warren's moment",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "The Nvidia scandal is bringing much of Elizabeth Warren's life's work to a head at an opportune moment as she gears up to take the reins of the Senate Banking Committee next year. Why it matters: Nvidia CEO Jensen Huang's affair with a suspected Chinese spy hits the sweet spot of Warren's longtime policy priorities and political strengths: navigating complex policy and holding powerful corporations to account. And she gets to do it while leading on an issue with broad bipartisan support . Driving the news: At Thursday's Banking Committee hearing , Warren zeroed in on whether Huang lied to the… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live” · NPR: “Nvidia CEO Jensen Huang testifies to Senate committee”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “The Nvidia scandal is Elizabeth Warren's moment” · The Hill: “Huang denies chip diversion to China ahead of Senate Banking hearing”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Huang believes computers with Nvidia chips are being smuggled into China” · Fox News: “Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 8,
+        "right": 4
+      },
+      "n_outlets": 16,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The Nvidia scandal is Elizabeth Warren's moment",
+          "url": "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking",
+          "published": "2026-12-03T17:36:59+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "published": "2026-12-03T21:22:59+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Huang believes computers with Nvidia chips are being smuggled into China",
+          "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china",
+          "published": "2026-12-03T18:57:11+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang denies chip diversion to China ahead of Senate Banking hearing",
+          "url": "https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/",
+          "published": "2026-12-03T03:59:33+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "published": "2026-12-03T10:00:00+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
+          "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
+          "published": "2026-12-03T21:02:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online. Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier AI assault on mathematics has moved into encryption standards that protect private messages, bank transactions and secure communications. \"Do not ignore this. Do not underestimate it. Yes, we were… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened” · PBS NewsHour: “Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount” · Al Jazeera English: “Bitcoin plunges on encryption warnings”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Bitcoin, crypto shares tumble after AI giants' encryption warning” · Axios: “\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning” · The Hill: “Tech giants press for advanced encryption adoption: ‘Do not ignore this’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 6,
+        "right": 0
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+          "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-03T13:45:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
+          "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+          "published": "2026-12-03T15:11:44+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "published": "2026-12-03T06:48:42+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+          "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+          "published": "2026-12-03T17:26:50+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tech giants press for advanced encryption adoption: ‘Do not ignore this’",
+          "url": "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/",
+          "published": "2026-12-03T13:29:42+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Bitcoin plunges on encryption warnings",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings",
+          "published": "2026-12-03T20:29:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Thousands missing since Nepal flood disaster declared dead",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris swept down a valley in Nepal, caused by the collapse of a high-altitude glacier on the Nepal-China border. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Thousands missing since Nepal flood disaster declared dead”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “Nepal death toll jumps to 3,915 from August flood: Disaster authority” · BBC News (World): “Nepal confirms thousands more deaths from August floods”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nepal death toll jumps to 3,915 from August flood: Disaster authority",
+          "url": "https://www.channelnewsasia.com/asia/nepal-tibet-floods-death-toll-jumps-thousands-missing-6601231",
+          "published": "2026-12-03T04:55:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Thousands missing since Nepal flood disaster declared dead",
+          "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "published": "2026-12-03T10:29:57+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
+          "url": "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter",
+          "published": "2026-12-03T21:27:44+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T09:28:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "The leader’s state visit to Beijing highlights the remarkable transformation in his country’s international relations Kim Jong-un is a lucky man. This week he met Xi Jinping in Beijing for the first state visit by a North Korean leader since 1982, when his grandfather was similarly honoured. But he has two other world leaders to thank for his 21-gun salute and red carpet welcome in China. The first is Donald Trump. The second is Vladimir Putin. Less than a decade ago, North Korea was under immense pressure over its nuclear programme, with Beijing and Moscow backing UN sanctions . Mr Xi… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “What did North Korea's Kim get out of China state visit with Xi?” · Yonhap News (English): “(3rd LD) N. Korea's Kim wraps up state visit to China: Beijing” · The Korea Herald: “Kim Jong-un takes in Tianjin sights during China visit”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What did North Korea's Kim get out of China state visit with Xi?",
+          "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-03T14:39:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un",
+          "published": "2026-12-03T18:54:11+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(3rd LD) N. Korea's Kim wraps up state visit to China: Beijing",
+          "url": "https://en.yna.co.kr/view/AEN20261203000353315",
+          "published": "2026-12-03T07:46:21+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kim Jong-un takes in Tianjin sights during China visit",
+          "url": "https://www.koreaherald.com/article/10958325",
+          "published": "2026-12-03T06:13:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Trump grants pardons and commutations to more than 60 people",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Move represents president’s largest single-day act of clemency since sweeping pardons for January 6 rioters Donald Trump issued dozens of pardons and commutations on Thursday, his largest act of single-day clemency since issuing sweeping pardons for January 6 rioters on the first day of his second term. The US president granted clemency to 63 individuals, including for people who were convicted on drug charges and Clean Air Act violations, a White House official confirmed to the Guardian. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump grants pardons and commutations to more than 60 people”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Heavyweight great Louis given posthumous pardon by Trump” · The Hill: “Trump gives posthumous pardon to boxing legend Joe Louis”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump grants 63 pardons and commutations”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Heavyweight great Louis given posthumous pardon by Trump",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T07:57:17+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump grants pardons and commutations to more than 60 people",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
+          "published": "2026-12-03T21:34:24+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump grants 63 pardons and commutations",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4822402/trump-grants-63-pardons-commutations/",
+          "published": "2026-12-03T21:33:57+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump gives posthumous pardon to boxing legend Joe Louis",
+          "url": "https://thehill.com/homenews/administration/6257092-trump-pardons-joe-louis/",
+          "published": "2026-12-03T16:56:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Senate panel authorizes Lutnick subpoena if he skips hearing",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity"
+      ],
+      "summary": "The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the scandal — one of the few issues on which they've broadly defied Trump. Driving the news: Sen. Thom Tillis (R-N.C.) pushed for the subpoena during Thursday's public hearing with Nvidia CEO Jensen Huang and cited Lutnick's rescheduled… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Axios: “Senate panel authorizes Lutnick subpoena if he skips hearing” · The Hill: “Tillis asks to subpoena Lutnick for Senate hearing”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Senate banking committee subpoenas Lutnick after back-and-forth on public hearing” · The Daily Caller: “Senate Committee To Subpoena Howard Lutnick If He’s No-Show At Planned Hearing”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": "right",
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate panel authorizes Lutnick subpoena if he skips hearing",
+          "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
+          "published": "2026-12-03T18:36:58+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Senate banking committee subpoenas Lutnick after back-and-forth on public hearing",
+          "url": "https://www.washingtonexaminer.com/news/senate/4822131/senate-banking-committee-subpoenas-howard-lutnick-public-hearing/",
+          "published": "2026-12-03T21:14:20+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tillis asks to subpoena Lutnick for Senate hearing",
+          "url": "https://thehill.com/homenews/senate/6256938-tillis-asks-to-subpoena-lutnick-for-senate-hearing/",
+          "published": "2026-12-03T16:29:20+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Senate Committee To Subpoena Howard Lutnick If He’s No-Show At Planned Hearing",
+          "url": "https://dailycaller.com/2026/12/03/howard-lutnick-senate-banking-committee-subpoena",
+          "published": "2026-12-03T19:38:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "KYIV, Ukraine (AP) — Russian attacks in the cities of Kyiv and Kharkiv on Wednesday killed 14 people, Ukrainian officials said, as Moscow intensified its strikes on urban centers with the war approaching the five-year mark. A missile attack on a bus station in Ukraine's second-largest city of Kharkiv in the northeast killed six people and wounded 12. President Volodymyr Zelenskyy said strikes throughout the day in the capital, Kyiv, killed eight people and wounded dozens. “This is a completely d (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “‘Shchedryk’ echoes through Kyiv opera house after Russian attack”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say” · BBC News (World): “Watch: Moment drone strike hits near Kyiv Opera House”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say",
+          "url": "https://www.koreaherald.com/article/10958108",
+          "published": "2026-12-03T03:57:55+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226",
+          "published": "2026-12-03T18:33:18+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T05:11:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack. The US president, Donald Trump, is pushing for progress on his stalled “peace plan” for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians,… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “US plans to send 500 international troops to Gaza – with no winter relief for Palestinians” · PBS NewsHour: “U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news” · Al Jazeera English: “ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 0,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+          "published": "2026-12-03T20:06:58+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+          "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+          "published": "2026-12-03T21:28:59+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+          "published": "2026-12-03T20:55:17+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas",
+          "published": "2026-12-03T17:02:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "The North Carolina State Highway Patrol is investigating what caused the crash. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “School bus carrying 15 students overturns along Burke County road” · WCNC (NBC Charlotte): “Principal cited after overturning school bus in Burke County, 2 students injured” · Queen City News (FOX 46): “2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "School bus carrying 15 students overturns along Burke County road",
+          "url": "https://www.wsoctv.com/news/local/school-bus-carrying-16-students-overturns-along-burke-county-road/Y3BMEZK7ZNDDDCDWV2HGDGXSSI/",
+          "published": "2026-12-03T17:31:58+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Principal cited after overturning school bus in Burke County, 2 students injured",
+          "url": "https://www.wcnc.com/article/news/local/school-bus-crash-burke-county/275-5fa60ef9-1bc2-4ee4-b8cd-42d77ae26f1e",
+          "published": "2026-12-03T20:52:48+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/burke-county/principal-was-driving-bus-that-overturned-with-15-students-aboard-in-burke-county/",
+          "published": "2026-12-03T18:00:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Mooresville Fire-Rescue station temporarily evacuated after HVAC issues",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "(QUEEN CITY NEWS) -- Personnel at a Mooresville fire station have been temporarily relocated after multiple HVAC failures led to water intrusion and microbial growth inside the building. According to the Town of Mooresville, crews assigned to Station 5 have been moved to other local fire stations while officials assess the building and determine what [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “Mooresville Fire-Rescue personnel move out of station 5 due to HVAC, microbial growth issues” · Queen City News (FOX 46): “Mooresville Fire-Rescue station temporarily evacuated after HVAC issues”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville Fire-Rescue personnel move out of station 5 due to HVAC, microbial growth issues",
+          "url": "https://www.wcnc.com/article/news/health/morresville-fire-rescue-personnel-move-out-of-station-5-due-to-hvac-microbial-growth-issues/275-84275c9b-d2cf-4df2-b670-b3f8d2057041",
+          "published": "2026-12-03T04:49:33+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville Fire-Rescue station temporarily evacuated after HVAC issues",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-fire-rescue-station-temporarily-evacuated-after-hvac-issues/",
+          "published": "2026-12-03T19:07:43+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “AI safety researcher calls for ‘speed limit’ on development” (The Hill)",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "AI safety researcher calls for ‘speed limit’ on development",
+          "url": "https://thehill.com/policy/technology/6257333-nikola-jurkovic-ai-safety-researcher-development-slowdown/",
+          "published": "2026-12-03T18:46:44+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 12,
+    "center": 21,
+    "right": 7
+  },
+  "stats": {
+    "articles": 637,
+    "stories_found": 470,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
