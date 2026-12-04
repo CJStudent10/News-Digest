@@ -1,89 +1,90 @@
-# The Lighter Brief: Morning edition
-_Friday, December 4, 2026 · 6:18 AM EST · 276 articles from 23 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Friday, December 4, 2026 · 2:55 PM EST · 288 articles from 23 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Jensen Huang testimony: "Possible" chips were diverted to China
-`US Headlines` · Covered by 4 outlets
+## 1. Trump critic John Bolton gets six months behind bars
+`US Headlines` · Covered by 5 outlets
 
-Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia. Why it matters: The global AI titan is facing a credibility crisis over his shifting account of… (Axios)
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss): What we learned from Jensen Huang's tense Senate hearing
-- [NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony): What we learned from Nvidia CEO Jensen Huang's Senate testimony
-- [Axios](https://www.axios.com/2026/12/03/jensen-huang-hearing): Jensen Huang testimony: "Possible" chips were diverted to China
-- [The Hill](https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/): Who were the 8 advisers seated behind Huang in Senate hearing?
-
-
-## 2. Tupac’s Comrade E.D.I. Mean Explains Why He Wanted Angie Martinez’s Tapes to Stay in the Vault
-`Hip Hop & Celebrity` · Covered by 3 outlets
-
-E.D.I. Mean tells AllHipHop why he opposed releasing Angie Martinez’s Tupac tapes, what he saw in the room in 1996 and why he wishes more people would listen to Pac’s plans for Hip-Hop. (AllHipHop)
+President Trump's former national security adviser John Bolton was sentenced to six months in prison Friday for mishandling classified information, according to multiple reports . Why it matters: Bolton became a top critic of the president after leaving the administration — and his prosecution is one of the Trump administration's only wins in prosecuting perceived political foes. According to the Associated Press, Bolton had requested probation instead of serving time, but U.S. District Judge Theodore Chuang called it "insufficient." Bolton also apologized for his actions during Friday's… (Axios)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/exclusives/tupacs-comrade-e-d-i-mean-explains-why-he-wanted-angie-martinezs-tapes-to-stay-in-the-vault/): Tupac’s Comrade E.D.I. Mean Explains Why He Wanted Angie Martinez’s Tapes to Stay in the Vault
-- [Billboard](https://www.billboard.com/lists/2pac-angie-martinez-full-interview-tupac-tapes-revelations/): The 15 Biggest Revelations From Angie Martinez’s Full ‘Tupac Tapes’ Interview
-- [XXL](https://www.xxlmag.com/tupac-shakur-angie-martinez-full-interview/): Full Two Hours of Tupac Shakur’s Interview With Angie Martinez
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss): Ex-Trump adviser John Bolton jailed for mishandling classified material
+- [NPR](https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material): John Bolton sentenced to 6 months in prison over sharing classified materials
+- [Axios](https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information): Trump critic John Bolton gets six months behind bars
+- [The Hill](https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/): Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls
 
 
-## 3. Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?
-`Charlotte` · Covered by 3 outlets
+## 2. GOP "hunger" to remove Lutnick rises in the Senate
+`US Headlines` · Covered by 3 outlets
 
-MOUNT MOURNE, N.C. (QUEEN CITY NEWS) -- Plans for a major Charlotte-area transportation project are changing. The Red Line commuter rail will not be making a stop in Iredell County. Town of Mooresville commissioners shared a statement Thursday that said the board "does not support the proposed location of the terminus station in Mooresville." The [...] (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/community/transportation/mooresville-pulls-out-of-proposed-red-line-rail-station/275-0b5ef093-5015-427e-96de-6b458664dc05): Mooresville pulls out of proposed Red Line commuter rail station
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/davidson-becomes-potential-final-stop-red-line-commuter-rail-after-mooresville-drops-out/): Davidson becomes potential final stop for Red Line commuter rail after Mooresville drops out
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/cats/mount-mourne-wont-be-final-stop-on-red-line-anymore-what-does-it-mean-for-davidson/): Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?
-
-
-## 4. Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure
-`US Headlines` · Covered by 2 outlets
-
-President Trump on Thursday again argued that he should have been awarded the Nobel Peace Prize after the head of the Nobel Peace Prize Committee, Jørgen Watne Frydnes, failed to receive a nomination for a second term. “The Nobel Prize ‘Head’ Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving conclusively that, despite long-time… (The Hill)
+There's a new Cabinet head on the congressional chopping block: Commerce Secretary Howard Lutnick . Why it matters: Lutnick's handling of the Nvidia scandal is feeding a GOP willingness to help Democrats impeach him, and even make him the first Cabinet secretary ever removed from office by the Senate. And he didn't have many friends on Capitol Hill to begin with. At issue are accusations that Lutnick's department impeded criminal investigations into alleged export control violations of Nvidia computer chips to China , creating what lawmakers in both parties call a threat to national security.… (Axios)
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/): Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure
-- [NPR](https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted): Head of Nobel Peace Prize committee won't get second term in rare move
+- [Axios](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove): GOP "hunger" to remove Lutnick rises in the Senate
+- [NPR](https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick): Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'
+- [The Hill](https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/): Senate Commerce members push to join Lutnick hearing
 
 
-## 5. Lake under water - Former US envoys say Trump pick’s ambassadorial bid all but dead after another Senate setback
-`Jamaica` `US Headlines` · Covered by 1 outlet
+## 3. AI MONEY TRAIN - Amazon VP urges Jamaica to clear path for AI infrastructure, saying benefits outweigh downsides
+`Jamaica` · Covered by 2 outlets
 
-Kari Lake’s nomination as the next United States ambassador to Jamaica is as good as “dead”, according to two former holders of the post, after outgoing Senator Thom Tillis renewed his block late Wednesday. According to former US ambassadors to Jamaica Luis Moreno and Donald Tapia, Lake is facing an insurmountable hurdle, with her Senate confirmation being stalled yet again. Her nomination will expire at the end of the current congressional session as Democrats take control of the Senate next month. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261204/lake-under-water-former-us-envoys-say-trump-picks-ambassadorial-bid-all-dead): Lake under water - Former US envoys say Trump pick’s ambassadorial bid all but dead after another Senate setback
-
-
-## 6. ‘Wounded healers’ - Hanover to host 34th National Prayer Vigil
-`Jamaica` · Covered by 1 outlet
-
-WESTERN BUREAU: The 34th staging of the National Prayer Vigil will focus on post-hurricane healing and restoration as religious, political, and civic leaders converge at the Lucea New Testament Church of God in Hanover on Sunday, December 13. Evangelist Errol Rattray, chairman of the National Prayer Vigil, noted that Hanover was originally scheduled to host last year’s event but was forced to relinquish those duties after Hurricane Melissa ravaged western Jamaica. (The Jamaica Gleaner)
+A Jamaica-born international technology expert has challenged the Government to show leadership and “clear the way” for the build-out of artificial intelligence (AI) infrastructure locally, insisting that the benefits would far outweigh the downsides and are “just too great to be ignored”. Wayne Purboo, a vice-president of global chain Amazon and founder of several technology firms, suggested, too, that the country’s main parliamentary Opposition get on board with what he described as a “transformative” project. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261204/wounded-healers-hanover-host-34th-national-prayer-vigil): ‘Wounded healers’ - Hanover to host 34th National Prayer Vigil
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261204/ai-money-train-amazon-vp-urges-jamaica-clear-path-ai-infrastructure-saying): AI MONEY TRAIN - Amazon VP urges Jamaica to clear path for AI infrastructure, saying benefits outweigh downsides
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/amazon-vp-urges-jamaica-embrace-ai-drive-economic-growth/): Amazon VP urges Jamaica to embrace AI to drive economic growth
 
 
-## 7. Calls for wider recognition of Jamaicans in public road naming
-`Jamaica` · Covered by 1 outlet
-
-WESTERN BUREAU: A proposal by the Jamaica Labour Party (JLP) to name the Montego Bay Perimeter Road in honour of Deputy Prime Minister Dr Horace Chang has sparked debate over the naming of public infrastructure after politicians, with questions being raised about the timing of such honours, the criteria for recognition, and the contributions of distinguished citizens outside of the political arena. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261204/calls-wider-recognition-jamaicans-public-road-naming): Calls for wider recognition of Jamaicans in public road naming
-
-
-## 8. Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges
+## 4. Angie Martinez’s Tupac Interview Hits Netflix As A Fifth Episode
 `Hip Hop & Celebrity` · Covered by 2 outlets
 
-The FBI announced the charges on social media. Details have not yet been revealed. (Billboard)
+Angie Martinez's long-held Tupac recording gets its own episode on Netflix following the original four-part series. (AllHipHop)
 
 **Read it yourself:**
-- [Billboard](https://www.billboard.com/pro/rapper-sauce-walka-arrested-human-trafficking-charges/): Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges
-- [XXL](https://www.xxlmag.com/sauce-walka-federal-human-trafficking-charges/): Sauce Walka Faces Federal Human Trafficking Charges
+- [VIBE](https://www.vibe.com/lists/full-tupac-tapes-with-angie-martinez-things-we-learned/): 11 More Things We Learned From Angie Martinez’s Full ‘Tupac Tapes ‘Interview
+- [AllHipHop](https://allhiphop.com/news/angie-martinezs-tupac-interview-hits-netflix-as-a-fifth-episode/): Angie Martinez’s Tupac Interview Hits Netflix As A Fifth Episode
+
+
+## 5. Health ministry lifts restrictions on Pan Caribbean Sugar Company products
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/health-ministry-lifts-restrictions-pan-caribbean-sugar-company-products/): Health ministry lifts restrictions on Pan Caribbean Sugar Company products
+
+
+## 6. Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit
+`Hip Hop & Celebrity` · Covered by 2 outlets
+
+A Bronx judge signed the ruling five months after the hip-hop pioneer's death (VIBE)
+
+**Read it yourself:**
+- [VIBE](https://www.vibe.com/news/national/afrika-bambaataa-child-sex-abuse-lawsuit-ten-million-1235205847/): Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit
+- [XXL](https://www.xxlmag.com/afrika-bambaataa-accuser-awarded-10-million-sexual-abuse/): Man Awarded $10 Million After Suing Afrika Bambaataa for Abuse
+
+
+## 7. Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office
+`Charlotte` `Cute Animals` · Covered by 2 outlets
+
+Brent Cagle will leave his role as CATS interim CEO on Dec. 31 and return to the Charlotte City Manager's Office as the agency becomes independent. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/brent-cagle-to-step-down-as-interim-ceo-of-cats/275-a2c4fce2-8c31-40c8-9dfa-82f90d6ad3c6): Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/interim-ceo-cats-leaving-transit-agency-return-city-job/): Interim CEO of Charlotte’s transit system leaving agency to return to city job
+
+
+## 8. Inmate dies at Rowan County Detention Center
+`Charlotte` · Covered by 2 outlets
+
+ROWAN COUNTY, N.C. (QUEEN CITY NEWS) -- An investigation is underway into the death of an inmate at the Rowan County Detention Center. It happened Friday, December 4. Sheriff's office officials say they found Mark Dancy, 64, unresponsive at approximately 5:33 am. Despite life-saving attempts from nursing staff and medical workers, Dancy was pronounced dead [...] (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/inmate-found-unresponsive-dies-rowan-county-detention-center/ESLMDMZQQRGXBABZC3NVEWWLH4/): Inmate found unresponsive, dies at Rowan County Detention Center
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/rowan-county/inmate-dies-at-rowan-county-detention-center/): Inmate dies at Rowan County Detention Center
 
 
 ---

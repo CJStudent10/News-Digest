@@ -1,0 +1,344 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-04T19:55:01.872216+00:00",
+  "local_time": "Friday, December 4, 2026 · 2:55 PM EST",
+  "local_date": "Dec 4, 2026",
+  "slug": "2026-12-04-1455-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump critic John Bolton gets six months behind bars",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump's former national security adviser John Bolton was sentenced to six months in prison Friday for mishandling classified information, according to multiple reports . Why it matters: Bolton became a top critic of the president after leaving the administration — and his prosecution is one of the Trump administration's only wins in prosecuting perceived political foes. According to the Associated Press, Bolton had requested probation instead of serving time, but U.S. District Judge Theodore Chuang called it \"insufficient.\" Bolton also apologized for his actions during Friday's… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T19:52:30+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "published": "2026-12-04T19:33:51+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump critic John Bolton gets six months behind bars",
+          "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+          "published": "2026-12-04T18:59:21+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls",
+          "url": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
+          "published": "2026-12-04T18:32:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "GOP \"hunger\" to remove Lutnick rises in the Senate",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "There's a new Cabinet head on the congressional chopping block: Commerce Secretary Howard Lutnick . Why it matters: Lutnick's handling of the Nvidia scandal is feeding a GOP willingness to help Democrats impeach him, and even make him the first Cabinet secretary ever removed from office by the Senate. And he didn't have many friends on Capitol Hill to begin with. At issue are accusations that Lutnick's department impeded criminal investigations into alleged export control violations of Nvidia computer chips to China , creating what lawmakers in both parties call a threat to national security.… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "GOP \"hunger\" to remove Lutnick rises in the Senate",
+          "url": "https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove",
+          "published": "2026-12-04T10:00:04+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+          "published": "2026-12-04T11:42:37+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate Commerce members push to join Lutnick hearing",
+          "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+          "published": "2026-12-04T19:45:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "AI MONEY TRAIN - Amazon VP urges Jamaica to clear path for AI infrastructure, saying benefits outweigh downsides",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "A Jamaica-born international technology expert has challenged the Government to show leadership and “clear the way” for the build-out of artificial intelligence (AI) infrastructure locally, insisting that the benefits would far outweigh the downsides and are “just too great to be ignored”. Wayne Purboo, a vice-president of global chain Amazon and founder of several technology firms, suggested, too, that the country’s main parliamentary Opposition get on board with what he described as a “transformative” project. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "AI MONEY TRAIN - Amazon VP urges Jamaica to clear path for AI infrastructure, saying benefits outweigh downsides",
+          "url": "http://jamaica-gleaner.com/article/news/20261204/ai-money-train-amazon-vp-urges-jamaica-clear-path-ai-infrastructure-saying",
+          "published": "2026-12-04T06:07:12+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Amazon VP urges Jamaica to embrace AI to drive economic growth",
+          "url": "https://www.jamaicaobserver.com/2026/12/04/amazon-vp-urges-jamaica-embrace-ai-drive-economic-growth/",
+          "published": "2026-12-04T17:28:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Angie Martinez’s Tupac Interview Hits Netflix As A Fifth Episode",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Angie Martinez's long-held Tupac recording gets its own episode on Netflix following the original four-part series. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "11 More Things We Learned From Angie Martinez’s Full ‘Tupac Tapes ‘Interview",
+          "url": "https://www.vibe.com/lists/full-tupac-tapes-with-angie-martinez-things-we-learned/",
+          "published": "2026-12-04T12:00:00+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Angie Martinez’s Tupac Interview Hits Netflix As A Fifth Episode",
+          "url": "https://allhiphop.com/news/angie-martinezs-tupac-interview-hits-netflix-as-a-fifth-episode/",
+          "published": "2026-12-04T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Health ministry lifts restrictions on Pan Caribbean Sugar Company products",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Health ministry lifts restrictions on Pan Caribbean Sugar Company products",
+          "url": "https://www.jamaicaobserver.com/2026/12/04/health-ministry-lifts-restrictions-pan-caribbean-sugar-company-products/",
+          "published": "2026-12-04T19:50:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "A Bronx judge signed the ruling five months after the hip-hop pioneer's death (VIBE)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
+          "url": "https://www.vibe.com/news/national/afrika-bambaataa-child-sex-abuse-lawsuit-ten-million-1235205847/",
+          "published": "2026-12-04T15:45:00+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man Awarded $10 Million After Suing Afrika Bambaataa for Abuse",
+          "url": "https://www.xxlmag.com/afrika-bambaataa-accuser-awarded-10-million-sexual-abuse/",
+          "published": "2026-12-04T17:51:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office",
+      "topics": [
+        "Charlotte",
+        "Cute Animals"
+      ],
+      "summary": "Brent Cagle will leave his role as CATS interim CEO on Dec. 31 and return to the Charlotte City Manager's Office as the agency becomes independent. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office",
+          "url": "https://www.wcnc.com/article/news/local/brent-cagle-to-step-down-as-interim-ceo-of-cats/275-a2c4fce2-8c31-40c8-9dfa-82f90d6ad3c6",
+          "published": "2026-12-04T17:41:36+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Interim CEO of Charlotte’s transit system leaving agency to return to city job",
+          "url": "https://www.wbtv.com/2026/12/04/interim-ceo-cats-leaving-transit-agency-return-city-job/",
+          "published": "2026-12-04T16:38:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Inmate dies at Rowan County Detention Center",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "ROWAN COUNTY, N.C. (QUEEN CITY NEWS) -- An investigation is underway into the death of an inmate at the Rowan County Detention Center. It happened Friday, December 4. Sheriff's office officials say they found Mark Dancy, 64, unresponsive at approximately 5:33 am. Despite life-saving attempts from nursing staff and medical workers, Dancy was pronounced dead [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Inmate found unresponsive, dies at Rowan County Detention Center",
+          "url": "https://www.wsoctv.com/news/local/inmate-found-unresponsive-dies-rowan-county-detention-center/ESLMDMZQQRGXBABZC3NVEWWLH4/",
+          "published": "2026-12-04T17:01:30+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Inmate dies at Rowan County Detention Center",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/rowan-county/inmate-dies-at-rowan-county-detention-center/",
+          "published": "2026-12-04T17:31:45+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 16,
+    "right": 0
+  },
+  "stats": {
+    "articles": 288,
+    "stories_found": 247,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}
