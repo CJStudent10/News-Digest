@@ -1,170 +1,169 @@
-# My Daily Brief: Evening edition
-_Thursday, December 3, 2026 · 4:50 PM EST · 637 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Morning edition
+_Friday, December 4, 2026 · 6:17 AM EST · 609 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 12 left · 21 center · 7 right
+**Sources linked in this edition:** 12 left · 20 center · 6 right
 
 ---
 
 ## 1. The Nvidia scandal is Elizabeth Warren's moment
-`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 16 outlets (L 4 · C 8 · R 4)
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 15 outlets (L 5 · C 6 · R 4)
 
 The Nvidia scandal is bringing much of Elizabeth Warren's life's work to a head at an opportune moment as she gears up to take the reins of the Senate Banking Committee next year. Why it matters: Nvidia CEO Jensen Huang's affair with a suspected Chinese spy hits the sweet spot of Warren's longtime policy priorities and political strengths: navigating complex policy and holding powerful corporations to account. And she gets to do it while leading on an issue with broad bipartisan support . Driving the news: At Thursday's Banking Committee hearing , Warren zeroed in on whether Huang lied to the… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live” · NPR: “Nvidia CEO Jensen Huang testifies to Senate committee”
-- **Center:** Axios: “The Nvidia scandal is Elizabeth Warren's moment” · The Hill: “Huang denies chip diversion to China ahead of Senate Banking hearing”
-- **Right:** Fox Business: “Huang believes computers with Nvidia chips are being smuggled into China” · Fox News: “Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties”
+- **Left:** The Guardian (World): “Trump seems more than willing to hand control to the Huang gang” · The Guardian (US): “Jensen Huang accused of having ‘sold out’ US during tense Senate hearing”
+- **Center:** Axios: “The Nvidia scandal is Elizabeth Warren's moment” · The Hill: “Who were the 8 advisers seated behind Huang in Senate hearing?”
+- **Right:** Fox Business: “Huang believes computers with Nvidia chips are being smuggled into China” · Fox News: “Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties”
 
 **Read it yourself:**
 - [Axios](https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking) (center): The Nvidia scandal is Elizabeth Warren's moment
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates) (lean-left): Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live
+- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power) (lean-left): Trump seems more than willing to hand control to the Huang gang
 - [Fox Business](https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china) (lean-right): Huang believes computers with Nvidia chips are being smuggled into China
-- [The Hill](https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/) (center): Huang denies chip diversion to China ahead of Senate Banking hearing
-- [NPR](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing) (lean-left): Nvidia CEO Jensen Huang testifies to Senate committee
-- [Fox News](https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties) (right): Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties
+- [The Hill](https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/) (center): Who were the 8 advisers seated behind Huang in Senate hearing?
+- [The Guardian (US)](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china) (lean-left): Jensen Huang accused of having ‘sold out’ US during tense Senate hearing
+- [Fox News](https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties) (right): Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties
 
 
-## 2. "Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning
-`AI & Cybersecurity` · Covered by 9 outlets (L 3 · C 6 · R 0)
+## 2. Venezuela opposition leader Urrutia returns after 27 months in exile
+`US Headlines` · Covered by 5 outlets (L 2 · C 2 · R 1)
 
-Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online. Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier AI assault on mathematics has moved into encryption standards that protect private messages, bank transactions and secure communications. "Do not ignore this. Do not underestimate it. Yes, we were… (Axios)
-
-**How it's being framed**
-- **Left:** The Guardian (US): “No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened” · PBS NewsHour: “Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount” · Al Jazeera English: “Bitcoin plunges on encryption warnings”
-- **Center:** Deutsche Welle: “Bitcoin, crypto shares tumble after AI giants' encryption warning” · Axios: “"Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning” · The Hill: “Tech giants press for advanced encryption adoption: ‘Do not ignore this’”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf) (center): Bitcoin, crypto shares tumble after AI giants' encryption warning
-- [The Guardian (US)](https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates) (lean-left): No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened
-- [Axios](https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning) (center): "Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount) (lean-left): Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount
-- [The Hill](https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/) (center): Tech giants press for advanced encryption adoption: ‘Do not ignore this’
-- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings) (lean-left): Bitcoin plunges on encryption warnings
-
-
-## 3. Thousands missing since Nepal flood disaster declared dead
-`Asia Business & Politics` · Covered by 4 outlets (L 1 · C 2 · R 1)
-
-Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris swept down a valley in Nepal, caused by the collapse of a high-altitude glacier on the Nepal-China border. Continue reading... (The Guardian (World))
+Supporters chanting "Elections now!" have welcomed Edmundo Gonzalez Urrutia back to Venezuela. The former presidential candidate returns to a country where Nicolas Maduro is gone and no election date has been set. (Deutsche Welle)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Thousands missing since Nepal flood disaster declared dead”
-- **Center:** CNA (Channel NewsAsia): “Nepal death toll jumps to 3,915 from August flood: Disaster authority” · BBC News (World): “Nepal confirms thousands more deaths from August floods”
-- **Right:** Fox News: “Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter”
+- **Left:** NPR: “Edmundo González, Venezuela's election winner, returns from exile in Spain” · Al Jazeera English: “Venezuela’s Rodriguez asks for unity as Edmundo returns from exile”
+- **Center:** BBC News (World): “Exiled opposition leader Edmundo González returns to Venezuela” · Deutsche Welle: “Venezuela opposition leader Urrutia returns after 27 months in exile”
+- **Right:** New York Post: “Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile”
 
 **Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/nepal-tibet-floods-death-toll-jumps-thousands-missing-6601231) (center): Nepal death toll jumps to 3,915 from August flood: Disaster authority
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead) (lean-left): Thousands missing since Nepal flood disaster declared dead
-- [Fox News](https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter) (right): Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss) (center): Nepal confirms thousands more deaths from August floods
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss) (center): Exiled opposition leader Edmundo González returns to Venezuela
+- [NPR](https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return) (lean-left): Edmundo González, Venezuela's election winner, returns from exile in Spain
+- [New York Post](https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/) (lean-right): Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile
+- [Deutsche Welle](https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf) (center): Venezuela opposition leader Urrutia returns after 27 months in exile
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile) (lean-left): Venezuela’s Rodriguez asks for unity as Edmundo returns from exile
 
 
-## 4. The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial
-`Korea` `Asia Business & Politics` · Covered by 4 outlets (L 1 · C 3 · R 0)
+## 3. Watch: Trump to sign sweeping bipartisan energy permitting bill
+`US Headlines` `AI & Cybersecurity` `Asia Business & Politics` · Covered by 3 outlets (L 1 · C 1 · R 1)
+
+President Trump will give remarks at the Interior Department on Thursday afternoon and sign the sweeping bipartisan permitting reform bill into law. The legislation, dubbed the Bipartisan American Affordability and Jobs Act, cleared the House on Tuesday after advancing in the Senate last month, capping years of negotiations on Capitol Hill. The measure aims to… (The Hill)
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department”
+- **Center:** The Hill: “Watch: Trump to sign sweeping bipartisan energy permitting bill”
+- **Right:** Reason: “Congress' Permitting Bill Adds to a General Rollback of Federal Housing Regulations”
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/) (center): Watch: Trump to sign sweeping bipartisan energy permitting bill
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department) (lean-left): WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department
+- [Reason](https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/) (lean-right): Congress' Permitting Bill Adds to a General Rollback of Federal Housing Regulations
+
+
+## 4. Riots linked to Papua independence movement kill at least 62 in Indonesia
+`Asia Business & Politics` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+
+Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people died, and then 69 people were injured – 54 civilians, two military personnel and 13 police personnel,” police spokesperson Johnny Isir said at a news conference in Jayapura on Friday. Continue reading... (The Guardian (World))
+
+**How it's being framed**
+- **Left:** The Guardian (World): “Riots linked to Papua independence movement kill at least 62 in Indonesia” · Al Jazeera English: “Indonesian police report at least 62 people killed in Papua unrest”
+- **Center:** CNA (Channel NewsAsia): “Heightened security in Indonesia’s Papua region as death toll from riots rises to 62” · Deutsche Welle: “Indonesia: Over 60 killed in Papua region riots”
+
+**Read it yourself:**
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/indonesia-papua-violence-deaths-6604151) (center): Heightened security in Indonesia’s Papua region as death toll from riots rises to 62
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia) (lean-left): Riots linked to Papua independence movement kill at least 62 in Indonesia
+- [Deutsche Welle](https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf) (center): Indonesia: Over 60 killed in Papua region riots
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest) (lean-left): Indonesian police report at least 62 people killed in Papua unrest
+
+
+## 5. Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder
+`Asia Business & Politics` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+
+The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city. Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023. Continue reading... (The Guardian (World))
+
+**How it's being framed**
+- **Left:** Al Jazeera English: “Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder” · The Guardian (World): “Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder”
+- **Center:** CNA (Channel NewsAsia): “Guilty of ‘butchery’: Ex-husband, 2 former in-laws convicted of murdering Hong Kong socialite Abby Choi” · BBC News (World): “Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder”
+
+**Read it yourself:**
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/hong-kong-abby-choi-murder-ex-husband-former-in-laws-found-guilty-6604241) (center): Guilty of ‘butchery’: Ex-husband, 2 former in-laws convicted of murdering Hong Kong socialite Abby Choi
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder) (lean-left): Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss) (center): Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois) (lean-left): Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder
+
+
+## 6. Five killed in fire at Russian nuclear research centre
+· Covered by 6 outlets (L 2 · C 3 · R 1)
+
+Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident, reportedly at an industrial site housing non-nuclear production facilities, had been contained. Continue reading... (The Guardian (World))
+
+**How it's being framed**
+- **Left:** Al Jazeera English: “Fire at Russian nuclear research centre kills five, no wider risk reported” · The Guardian (World): “Five killed in fire at Russian nuclear research centre”
+- **Center:** Newsweek: “Russia Reports Emergency At Nuclear Research Facility” · BBC News (World): “Five dead in serious incident at Russian nuclear centre, officials say” · Deutsche Welle: “Fire at Russian nuclear research center kills 5 employees”
+- **Right:** New York Post: “Five killed in emergency at Russia’s main nuclear research center”
+
+**Read it yourself:**
+- [Newsweek](https://www.newsweek.com/russia-nuclear-research-facility-emergency-rfnc-vniief-12793042) (center): Russia Reports Emergency At Nuclear Research Facility
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre) (lean-left): Fire at Russian nuclear research centre kills five, no wider risk reported
+- [New York Post](https://nypost.com/2026/12/04/world-news/russia-nuclear-research-center-emergency-kills-five-in-sarov/) (lean-right): Five killed in emergency at Russia’s main nuclear research center
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss) (center): Five dead in serious incident at Russian nuclear centre, officials say
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident) (lean-left): Five killed in fire at Russian nuclear research centre
+- [Deutsche Welle](https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf) (center): Fire at Russian nuclear research center kills 5 employees
+
+
+## 7. The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial
+`Korea` `Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
 
 The leader’s state visit to Beijing highlights the remarkable transformation in his country’s international relations Kim Jong-un is a lucky man. This week he met Xi Jinping in Beijing for the first state visit by a North Korean leader since 1982, when his grandfather was similarly honoured. But he has two other world leaders to thank for his 21-gun salute and red carpet welcome in China. The first is Donald Trump. The second is Vladimir Putin. Less than a decade ago, North Korea was under immense pressure over its nuclear programme, with Beijing and Moscow backing UN sanctions . Mr Xi… (The Guardian (US))
 
 **How it's being framed**
 - **Left:** The Guardian (US): “The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial”
-- **Center:** Deutsche Welle: “What did North Korea's Kim get out of China state visit with Xi?” · Yonhap News (English): “(3rd LD) N. Korea's Kim wraps up state visit to China: Beijing” · The Korea Herald: “Kim Jong-un takes in Tianjin sights during China visit”
+- **Center:** CNA (Channel NewsAsia): “What Kim’s state visit reveals about China’s evolving priorities on North Korea” · Yonhap News (English): “(LEAD) N. Korean leader returns home after state visit to China: KCNA”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-all-1573-rdf) (center): What did North Korea's Kim get out of China state visit with Xi?
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/kim-jong-un-china-state-visit-denuclearisation-6602256) (center): What Kim’s state visit reveals about China’s evolving priorities on North Korea
 - [The Guardian (US)](https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un) (lean-left): The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261203000353315) (center): (3rd LD) N. Korea's Kim wraps up state visit to China: Beijing
-- [The Korea Herald](https://www.koreaherald.com/article/10958325) (center): Kim Jong-un takes in Tianjin sights during China visit
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261204000453315) (center): (LEAD) N. Korean leader returns home after state visit to China: KCNA
 
 
-## 5. Trump grants pardons and commutations to more than 60 people
-`US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 8. ‘In their crosshairs’: Homeowner fighting HOA over Christmas display
+`Charlotte Local` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
-Move represents president’s largest single-day act of clemency since sweeping pardons for January 6 rioters Donald Trump issued dozens of pardons and commutations on Thursday, his largest act of single-day clemency since issuing sweeping pardons for January 6 rioters on the first day of his second term. The US president granted clemency to 63 individuals, including for people who were convicted on drug charges and Clean Air Act violations, a White House official confirmed to the Guardian. Continue reading... (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Trump grants pardons and commutations to more than 60 people”
-- **Center:** BBC News (US & Canada): “Heavyweight great Louis given posthumous pardon by Trump” · The Hill: “Trump gives posthumous pardon to boxing legend Joe Louis”
-- **Right:** Washington Examiner: “Trump grants 63 pardons and commutations”
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss) (center): Heavyweight great Louis given posthumous pardon by Trump
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations) (lean-left): Trump grants pardons and commutations to more than 60 people
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4822402/trump-grants-63-pardons-commutations/) (lean-right): Trump grants 63 pardons and commutations
-- [The Hill](https://thehill.com/homenews/administration/6257092-trump-pardons-joe-louis/) (center): Trump gives posthumous pardon to boxing legend Joe Louis
-
-
-## 6. Senate panel authorizes Lutnick subpoena if he skips hearing
-`US Headlines` `AI & Cybersecurity` · Covered by 4 outlets (L 0 · C 2 · R 2) · ⚠️ Mostly covered by right-leaning outlets
-
-The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the scandal — one of the few issues on which they've broadly defied Trump. Driving the news: Sen. Thom Tillis (R-N.C.) pushed for the subpoena during Thursday's public hearing with Nvidia CEO Jensen Huang and cited Lutnick's rescheduled… (Axios)
+A Waxhaw homeowner is taking his HOA to court over his massive Christmas light display, saying new neighborhood rules are targeting him and could put other homeowners in the crosshairs. (WSOC-TV (ABC Charlotte))
 
 **How it's being framed**
-- **Center:** Axios: “Senate panel authorizes Lutnick subpoena if he skips hearing” · The Hill: “Tillis asks to subpoena Lutnick for Senate hearing”
-- **Right:** Washington Examiner: “Senate banking committee subpoenas Lutnick after back-and-forth on public hearing” · The Daily Caller: “Senate Committee To Subpoena Howard Lutnick If He’s No-Show At Planned Hearing”
+- **Center:** WSOC-TV (ABC Charlotte): “‘In their crosshairs’: Homeowner fighting HOA over Christmas display”
+- **Right:** Fox News: “North Carolina homeowner fights back against HOA's efforts to rein in massive 100,000-light Christmas display”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang) (center): Senate panel authorizes Lutnick subpoena if he skips hearing
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4822131/senate-banking-committee-subpoenas-howard-lutnick-public-hearing/) (lean-right): Senate banking committee subpoenas Lutnick after back-and-forth on public hearing
-- [The Hill](https://thehill.com/homenews/senate/6256938-tillis-asks-to-subpoena-lutnick-for-senate-hearing/) (center): Tillis asks to subpoena Lutnick for Senate hearing
-- [The Daily Caller](https://dailycaller.com/2026/12/03/howard-lutnick-senate-banking-committee-subpoena) (right): Senate Committee To Subpoena Howard Lutnick If He’s No-Show At Planned Hearing
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/their-crosshairs-homeowner-fighting-hoa-over-christmas-display/C6QBDJZ2YZATXHSEURVE2G2UHE/) (center): ‘In their crosshairs’: Homeowner fighting HOA over Christmas display
+- [Fox News](https://www.foxnews.com/us/north-carolina-homeowner-fights-back-against-hoas-efforts-rein-massive-100000-light-christmas-display) (right): North Carolina homeowner fights back against HOA's efforts to rein in massive 100,000-light Christmas display
 
 
-## 7. Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say
-`Korea` `US Headlines` · Covered by 3 outlets (L 1 · C 2 · R 0)
-
-KYIV, Ukraine (AP) — Russian attacks in the cities of Kyiv and Kharkiv on Wednesday killed 14 people, Ukrainian officials said, as Moscow intensified its strikes on urban centers with the war approaching the five-year mark. A missile attack on a bus station in Ukraine's second-largest city of Kharkiv in the northeast killed six people and wounded 12. President Volodymyr Zelenskyy said strikes throughout the day in the capital, Kyiv, killed eight people and wounded dozens. “This is a completely d (The Korea Herald)
-
-**How it's being framed**
-- **Left:** Al Jazeera English: “‘Shchedryk’ echoes through Kyiv opera house after Russian attack”
-- **Center:** The Korea Herald: “Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say” · BBC News (World): “Watch: Moment drone strike hits near Kyiv Opera House”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10958108) (center): Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226) (lean-left): ‘Shchedryk’ echoes through Kyiv opera house after Russian attack
-- [BBC News (World)](https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss) (center): Watch: Moment drone strike hits near Kyiv Opera House
-
-
-## 8. US plans to send 500 international troops to Gaza – with no winter relief for Palestinians
-`US Headlines` · Covered by 4 outlets (L 3 · C 0 · R 1)
-
-Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack. The US president, Donald Trump, is pushing for progress on his stalled “peace plan” for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians,… (The Guardian (World))
-
-**How it's being framed**
-- **Left:** The Guardian (World): “US plans to send 500 international troops to Gaza – with no winter relief for Palestinians” · PBS NewsHour: “U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news” · Al Jazeera English: “ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’”
-- **Right:** Fox News: “US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission”
-
-**Read it yourself:**
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers) (lean-left): US plans to send 500 international troops to Gaza – with no winter relief for Palestinians
-- [Fox News](https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission) (right): US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission
-- [PBS NewsHour](https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news) (lean-left): U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas) (lean-left): ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’
-
-
-## 9. 2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County
+## 9. Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?
 `Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-The North Carolina State Highway Patrol is investigating what caused the crash. (Queen City News (FOX 46))
+MOUNT MOURNE, N.C. (QUEEN CITY NEWS) -- Plans for a major Charlotte-area transportation project are changing. The Red Line commuter rail will not be making a stop in Iredell County. Town of Mooresville commissioners shared a statement Thursday that said the board "does not support the proposed location of the terminus station in Mooresville." The [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “School bus carrying 15 students overturns along Burke County road” · WCNC (NBC Charlotte): “Principal cited after overturning school bus in Burke County, 2 students injured” · Queen City News (FOX 46): “2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County”
+- **Center:** WCNC (NBC Charlotte): “Mooresville pulls out of proposed Red Line commuter rail station” · WBTV (CBS Charlotte): “Davidson becomes potential final stop for Red Line commuter rail after Mooresville drops out” · Queen City News (FOX 46): “Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/school-bus-carrying-16-students-overturns-along-burke-county-road/Y3BMEZK7ZNDDDCDWV2HGDGXSSI/) (center): School bus carrying 15 students overturns along Burke County road
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/school-bus-crash-burke-county/275-5fa60ef9-1bc2-4ee4-b8cd-42d77ae26f1e) (center): Principal cited after overturning school bus in Burke County, 2 students injured
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/burke-county/principal-was-driving-bus-that-overturned-with-15-students-aboard-in-burke-county/) (center): 2 hospitalized, principal cited after school bus carrying 15 students overturns in Burke County
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/community/transportation/mooresville-pulls-out-of-proposed-red-line-rail-station/275-0b5ef093-5015-427e-96de-6b458664dc05) (center): Mooresville pulls out of proposed Red Line commuter rail station
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/davidson-becomes-potential-final-stop-red-line-commuter-rail-after-mooresville-drops-out/) (center): Davidson becomes potential final stop for Red Line commuter rail after Mooresville drops out
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/cats/mount-mourne-wont-be-final-stop-on-red-line-anymore-what-does-it-mean-for-davidson/) (center): Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?
 
 
-## 10. Mooresville Fire-Rescue station temporarily evacuated after HVAC issues
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
+## 10. Lee vows to seek joint taekwondo listing after North's UNESCO win
+`Korea` `US Headlines` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-(QUEEN CITY NEWS) -- Personnel at a Mooresville fire station have been temporarily relocated after multiple HVAC failures led to water intrusion and microbial growth inside the building. According to the Town of Mooresville, crews assigned to Station 5 have been moved to other local fire stations while officials assess the building and determine what [...] (Queen City News (FOX 46))
+South Korean President Lee Jae Myung said Friday that he will seek to have the United Nations Educational, Scientific and Cultural Organization recognize taekwondo as the cultural heritage of both Koreas, after the UN agency listed the martial art under North Korea's name alone. Lee's post on X came a day after a UNESCO committee approved North Korea's application at its annual meeting in Xiamen, China. Pyongyang had submitted the nomination in March 2024, more than a year ahead of Seoul. "It's (The Korea Herald)
 
 **How it's being framed**
-- **Center:** WCNC (NBC Charlotte): “Mooresville Fire-Rescue personnel move out of station 5 due to HVAC, microbial growth issues” · Queen City News (FOX 46): “Mooresville Fire-Rescue station temporarily evacuated after HVAC issues”
+- **Center:** Yonhap News (English): “Lee says to find ways to list taekwondo as joint Korean heritage at UNESCO” · The Korea Herald: “Lee vows to seek joint taekwondo listing after North's UNESCO win”
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/health/morresville-fire-rescue-personnel-move-out-of-station-5-due-to-hvac-microbial-growth-issues/275-84275c9b-d2cf-4df2-b670-b3f8d2057041) (center): Mooresville Fire-Rescue personnel move out of station 5 due to HVAC, microbial growth issues
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-fire-rescue-station-temporarily-evacuated-after-hvac-issues/) (center): Mooresville Fire-Rescue station temporarily evacuated after HVAC issues
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261204009300320) (center): Lee says to find ways to list taekwondo as joint Korean heritage at UNESCO
+- [The Korea Herald](https://www.koreaherald.com/article/10959795) (center): Lee vows to seek joint taekwondo listing after North's UNESCO win
 
 
 ---

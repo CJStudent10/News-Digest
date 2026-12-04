@@ -1,0 +1,336 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-04T11:18:07.791130+00:00",
+  "local_time": "Friday, December 4, 2026 · 6:18 AM EST",
+  "local_date": "Dec 4, 2026",
+  "slug": "2026-12-04-0618-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia. Why it matters: The global AI titan is facing a credibility crisis over his shifting account of… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:57:43+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+          "published": "2026-12-03T19:17:02+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+          "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+          "published": "2026-12-03T17:40:15+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+          "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
+          "published": "2026-12-04T01:09:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Tupac’s Comrade E.D.I. Mean Explains Why He Wanted Angie Martinez’s Tapes to Stay in the Vault",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "E.D.I. Mean tells AllHipHop why he opposed releasing Angie Martinez’s Tupac tapes, what he saw in the room in 1996 and why he wishes more people would listen to Pac’s plans for Hip-Hop. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tupac’s Comrade E.D.I. Mean Explains Why He Wanted Angie Martinez’s Tapes to Stay in the Vault",
+          "url": "https://allhiphop.com/exclusives/tupacs-comrade-e-d-i-mean-explains-why-he-wanted-angie-martinezs-tapes-to-stay-in-the-vault/",
+          "published": "2026-12-04T04:24:43+00:00"
+        },
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The 15 Biggest Revelations From Angie Martinez’s Full ‘Tupac Tapes’ Interview",
+          "url": "https://www.billboard.com/lists/2pac-angie-martinez-full-interview-tupac-tapes-revelations/",
+          "published": "2026-12-04T02:38:28+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Full Two Hours of Tupac Shakur’s Interview With Angie Martinez",
+          "url": "https://www.xxlmag.com/tupac-shakur-angie-martinez-full-interview/",
+          "published": "2026-12-03T18:36:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "MOUNT MOURNE, N.C. (QUEEN CITY NEWS) -- Plans for a major Charlotte-area transportation project are changing. The Red Line commuter rail will not be making a stop in Iredell County. Town of Mooresville commissioners shared a statement Thursday that said the board \"does not support the proposed location of the terminus station in Mooresville.\" The [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville pulls out of proposed Red Line commuter rail station",
+          "url": "https://www.wcnc.com/article/news/community/transportation/mooresville-pulls-out-of-proposed-red-line-rail-station/275-0b5ef093-5015-427e-96de-6b458664dc05",
+          "published": "2026-12-04T02:00:17+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Davidson becomes potential final stop for Red Line commuter rail after Mooresville drops out",
+          "url": "https://www.wbtv.com/2026/12/04/davidson-becomes-potential-final-stop-red-line-commuter-rail-after-mooresville-drops-out/",
+          "published": "2026-12-04T00:47:26+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mount Mourne won't be final stop on Red Line anymore. What does it mean for Davidson?",
+          "url": "https://www.qcnews.com/news/cats/mount-mourne-wont-be-final-stop-on-red-line-anymore-what-does-it-mean-for-davidson/",
+          "published": "2026-12-04T03:59:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump on Thursday again argued that he should have been awarded the Nobel Peace Prize after the head of the Nobel Peace Prize Committee, Jørgen Watne Frydnes, failed to receive a nomination for a second term. “The Nobel Prize ‘Head’ Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving conclusively that, despite long-time… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure",
+          "url": "https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/",
+          "published": "2026-12-03T17:35:22+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+          "published": "2026-12-04T07:12:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Lake under water - Former US envoys say Trump pick’s ambassadorial bid all but dead after another Senate setback",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Kari Lake’s nomination as the next United States ambassador to Jamaica is as good as “dead”, according to two former holders of the post, after outgoing Senator Thom Tillis renewed his block late Wednesday. According to former US ambassadors to Jamaica Luis Moreno and Donald Tapia, Lake is facing an insurmountable hurdle, with her Senate confirmation being stalled yet again. Her nomination will expire at the end of the current congressional session as Democrats take control of the Senate next month. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lake under water - Former US envoys say Trump pick’s ambassadorial bid all but dead after another Senate setback",
+          "url": "http://jamaica-gleaner.com/article/news/20261204/lake-under-water-former-us-envoys-say-trump-picks-ambassadorial-bid-all-dead",
+          "published": "2026-12-04T06:10:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "‘Wounded healers’ - Hanover to host 34th National Prayer Vigil",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "WESTERN BUREAU: The 34th staging of the National Prayer Vigil will focus on post-hurricane healing and restoration as religious, political, and civic leaders converge at the Lucea New Testament Church of God in Hanover on Sunday, December 13. Evangelist Errol Rattray, chairman of the National Prayer Vigil, noted that Hanover was originally scheduled to host last year’s event but was forced to relinquish those duties after Hurricane Melissa ravaged western Jamaica. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Wounded healers’ - Hanover to host 34th National Prayer Vigil",
+          "url": "http://jamaica-gleaner.com/article/news/20261204/wounded-healers-hanover-host-34th-national-prayer-vigil",
+          "published": "2026-12-04T06:09:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Calls for wider recognition of Jamaicans in public road naming",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "WESTERN BUREAU: A proposal by the Jamaica Labour Party (JLP) to name the Montego Bay Perimeter Road in honour of Deputy Prime Minister Dr Horace Chang has sparked debate over the naming of public infrastructure after politicians, with questions being raised about the timing of such honours, the criteria for recognition, and the contributions of distinguished citizens outside of the political arena. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Calls for wider recognition of Jamaicans in public road naming",
+          "url": "http://jamaica-gleaner.com/article/news/20261204/calls-wider-recognition-jamaicans-public-road-naming",
+          "published": "2026-12-04T06:09:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "The FBI announced the charges on social media. Details have not yet been revealed. (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+          "url": "https://www.billboard.com/pro/rapper-sauce-walka-arrested-human-trafficking-charges/",
+          "published": "2026-12-04T01:50:33+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sauce Walka Faces Federal Human Trafficking Charges",
+          "url": "https://www.xxlmag.com/sauce-walka-federal-human-trafficking-charges/",
+          "published": "2026-12-03T22:54:25+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 15,
+    "right": 0
+  },
+  "stats": {
+    "articles": 276,
+    "stories_found": 248,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}
