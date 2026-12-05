@@ -1,0 +1,696 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-05T19:31:05.209692+00:00",
+  "local_time": "Saturday, December 5, 2026 · 2:31 PM EST",
+  "local_date": "Dec 5, 2026",
+  "slug": "2026-12-05-1431-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Mike Waltz's appointment as White House press secretary marks a major comeback for the former national security adviser into Trump's inner circle. Why it matters: For Trump, there are few positions more influential — or personal — than press secretary. Waltz's current job as ambassador to the UN is not one of them, a close Trump adviser said. Waltz, 52, has demonstrated the qualities Trump prizes most for the job: the ability to deliver a cogent message and a \"central casting\" look made for TV. The appointment of Waltz — a former Green Beret with hawkish foreign policy views — signals a White… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump picks Mike Waltz as next White House press secretary” · NPR: “Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Why Waltz's move from the U.N. to press secretary is actually a promotion” · The Hill: “Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Trump’s new press secretary Mike Waltz brings military and diplomatic experience to White House briefing room” · The Daily Caller: “Trump Announces Former National Security Adviser, UN Ambassador Mike Waltz As New White House Press Secretary”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 7,
+        "right": 2
+      },
+      "n_outlets": 12,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+          "url": "https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion",
+          "published": "2026-12-05T18:35:13+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump picks Mike Waltz as next White House press secretary",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "published": "2026-12-05T06:57:50+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump’s new press secretary Mike Waltz brings military and diplomatic experience to White House briefing room",
+          "url": "https://nypost.com/2026/12/05/world-news/mike-waltz-brings-military-and-diplomatic-experience-to-role-as-trumps-white-house-press-secretary/",
+          "published": "2026-12-05T18:36:07+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’",
+          "url": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/",
+          "published": "2026-12-05T15:07:10+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+          "published": "2026-12-05T05:33:26+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump Announces Former National Security Adviser, UN Ambassador Mike Waltz As New White House Press Secretary",
+          "url": "https://dailycaller.com/2026/12/05/donald-trump-announces-mike-waltz-new-white-house-press-secretary",
+          "published": "2026-12-05T13:49:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Supreme Court again denies Hasan’s motion to delay execution",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Convicted mass shooter Nidal Hasan’s last-minute push to the Supreme Court to delay his execution scheduled for Saturday 2 p.m. EST was denied. Hasan, represented by his lawyers from the American Civil Liberties Union, requested the Supreme Court for stay on his execution and an expedited consideration, according to the filing on Saturday, hours before… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “'There's no way to prepare': The Americans who have witnessed firing squad executions” · Deutsche Welle: “US military executes Fort Hood shooter by firing squad” · The Hill: “Supreme Court again denies Hasan’s motion to delay execution”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad” · Washington Examiner: “Nidal Hasan lawyers appeal to Supreme Court to stay execution”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T08:54:40+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
+          "published": "2026-12-05T15:52:19+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad",
+          "url": "https://nypost.com/2026/12/05/us-news/nidal-hasan-terrorist-responsible-for-fort-hood-massacre-executed-by-firing-squad/",
+          "published": "2026-12-05T19:24:32+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US military executes Fort Hood shooter by firing squad",
+          "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-05T19:26:00+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/",
+          "published": "2026-12-05T17:31:14+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court again denies Hasan’s motion to delay execution",
+          "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
+          "published": "2026-12-05T19:03:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Read: Huang’s over 250-page testimony from his closed-door House hearing",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Ahead of his public grilling on Thursday before the Senate Banking Committee, Nvidia CEO Jensen Huang participated in a closed-door interview with members of the House Foreign Affairs and China Select committees on Tuesday. Huang spent nearly 12 hours behind closed doors on Tuesday fielding questions about his extramarital affair with a suspected Chinese spy… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show” · BBC News (World): “Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony” · TechCrunch (AI): “Jensen Huang does not recall” · The Hill: “Read: Huang’s over 250-page testimony from his closed-door House hearing”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “House panels release Jensen Huang transcript after committees cite 138 'do not recall' remarks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+          "published": "2026-12-05T13:52:30+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+          "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
+          "published": "2026-12-05T15:42:04+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "House panels release Jensen Huang transcript after committees cite 138 'do not recall' remarks",
+          "url": "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks",
+          "published": "2026-12-05T02:08:15+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:44:06+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "published": "2026-12-05T16:45:11+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Read: Huang’s over 250-page testimony from his closed-door House hearing",
+          "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+          "published": "2026-12-05T01:47:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump signs order renaming California forest and peak after John Wayne – video",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Donald Trump signed an executive order renaming a national forest and a mountain peak in California after the actor John Wayne. It came after Orange county stripped the actor’s name from its airport because of his history of racist remarks. Trump signed the order while speaking at the Ronald Reagan presidential library in southern California, with Wayne’s family joining him on stage. He said the order changes the name of San Bernardino national forest to John Wayne national forest and renames Santiago Peak, the highest point in Orange county, after the film star Trump signs order to rename… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Trump renames California national forest after John Wayne days after airport removal” · The Guardian (US): “Trump signs order renaming California forest and peak after John Wayne – video”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “List of Places Donald Trump Wants to Name After John Wayne” · BBC News (World): “Trump renames California forest after film star John Wayne” · The Hill: “Trump renames California forest, peak for John Wayne”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Trump To Rename Forest And Mountain After John Wayne, Whose Name Was Just Stripped From Airport: REPORT”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "List of Places Donald Trump Wants to Name After John Wayne",
+          "url": "https://www.newsweek.com/list-of-places-donald-trump-wants-to-name-after-john-wayne-12796971",
+          "published": "2026-12-05T16:27:52+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
+          "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+          "published": "2026-12-05T17:13:08+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump To Rename Forest And Mountain After John Wayne, Whose Name Was Just Stripped From Airport: REPORT",
+          "url": "https://dailycaller.com/2026/12/05/trump-john-wayne-national-forest-executive-order-orange-county-airport",
+          "published": "2026-12-05T14:05:55+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump renames California forest after film star John Wayne",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T16:59:38+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump signs order renaming California forest and peak after John Wayne – video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video",
+          "published": "2026-12-05T10:42:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump renames California forest, peak for John Wayne",
+          "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
+          "published": "2026-12-05T01:42:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Anthropic and OpenAI say they are speeding up implementation of AI safeguards”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hacker News: “OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing” · BleepingComputer: “Anthropic, OpenAI confirm flaws in cryptography securing the internet”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Anthropic and OpenAI say their discovery of cybersecurity weaknesses prompted nationwide cryptography push”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hacker News",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "published": "2026-12-05T18:12:30+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+          "published": "2026-12-05T19:15:21+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Anthropic and OpenAI say their discovery of cybersecurity weaknesses prompted nationwide cryptography push",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/",
+          "published": "2026-12-05T19:13:37+00:00"
+        },
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "published": "2026-12-05T19:29:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian Thompson Luigi Mangione, the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge to sentence him to no ⁠more than 25 years in ⁠prison in a court filing ​on Saturday. In a letter to the US district judge Margaret Garnett attached to his lawyers’ sentencing memorandum, the 28-year-old apologized to Thompson’s family and said his supporters were wrong to celebrate his actions. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing” · PBS NewsHour: “Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Luigi Mangione asks judge to cap prison sentence at 25 years”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Luigi Mangione's lawyers request 25-year sentence for health exec murderer”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
+          "url": "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/",
+          "published": "2026-12-05T15:53:45+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+          "published": "2026-12-05T16:39:24+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Luigi Mangione's lawyers request 25-year sentence for health exec murderer",
+          "url": "https://www.foxnews.com/us/luigi-mangione-lawyers-request-25-year-sentence-health-exec-murderer",
+          "published": "2026-12-05T18:49:44+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+          "published": "2026-12-05T18:22:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Monroe police sergeant placed on administrative leave after hit-and-run",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "A Monroe Police Department sergeant has been placed on administrative leave following a Friday night hit-and-run crash near Unionville-Brief Road and N.C. 218. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Monroe police sergeant placed on leave after hit-and-run crash, officials say” · WCNC (NBC Charlotte): “Police sergeant placed on administrative leave after hit-and-run crash” · WSOC-TV (ABC Charlotte): “Monroe police sergeant placed on administrative leave after hit-and-run” · Queen City News (FOX 46): “Monroe Sergeant on administrative leave after hit-and-run while off-duty: Police”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monroe police sergeant placed on leave after hit-and-run crash, officials say",
+          "url": "https://www.wbtv.com/2026/12/05/monroe-police-sergeant-placed-leave-after-hit-and-run-crash-officials-say/",
+          "published": "2026-12-05T18:23:57+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Police sergeant placed on administrative leave after hit-and-run crash",
+          "url": "https://www.wcnc.com/article/news/local/police-sergeant-placed-on-administrative-leave-after-hit-and-run-crash/275-87ecc3b8-5bf3-4201-818c-5aa703cd2aaf",
+          "published": "2026-12-05T17:16:29+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monroe police sergeant placed on administrative leave after hit-and-run",
+          "url": "https://www.wsoctv.com/news/local/monroe-officer-placed-administrative-leave-after-hit-and-run/45564RZ35BHFHE53WMQ7HYP7UE/",
+          "published": "2026-12-05T17:51:40+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monroe Sergeant on administrative leave after hit-and-run while off-duty: Police",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/union-county/monroe/monroe-sergeant-on-administrative-leave-after-hit-and-run-while-off-duty-police/",
+          "published": "2026-12-05T17:19:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Driver killed in violent crash involving on-duty cop in Southern California",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "A motorist is dead and a Whittier police officer has been discharged from the hospital after a violent two-vehicle collision tore a sedan apart at a Los Angeles County intersection late Friday night. (New York Post)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “One killed, driver arrested after two-vehicle crash in Lancaster, South Carolina”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Driver killed in violent crash involving on-duty cop in Southern California”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One killed, driver arrested after two-vehicle crash in Lancaster, South Carolina",
+          "url": "https://www.wcnc.com/article/news/local/one-killed-driver-arrested-after-two-vehicle-crash-in-lancaster-south-carolina/275-6c75d9fc-dbdb-4b4c-a650-25903f050e78",
+          "published": "2026-12-05T19:27:11+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Driver killed in violent crash involving on-duty cop in Southern California",
+          "url": "https://nypost.com/2026/12/05/us-news/driver-killed-in-violent-crash-involving-on-duty-cop-in-southern-california/",
+          "published": "2026-12-05T18:57:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "S. Korea, Mercosur to resume FTA talks",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "South Korea's trade ministry said Saturday free trade talks with the South American trade bloc Mercosur will resume, five years after negotiations had stalled. Mercosur consists of Brazil, Argentina, Paraguay, Uruguay and Bolivia, along with several associate members. South Korea and the bloc launched negotiations over a trade deal in 2018, but formal trade talks have been stalled since 2021. According to the ministry, leaders from the Mercosur member countries decided to resume free trade talks (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) S. Korea, Mercosur to resume FTA talks” · The Korea Herald: “S. Korea, Mercosur to resume FTA talks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) S. Korea, Mercosur to resume FTA talks",
+          "url": "https://en.yna.co.kr/view/AEN20261205000751320",
+          "published": "2026-12-05T12:06:29+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "S. Korea, Mercosur to resume FTA talks",
+          "url": "https://www.koreaherald.com/article/10960035",
+          "published": "2026-12-05T03:38:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Trump again floats Kim meeting",
+      "topics": [
+        "Korea",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "US President Donald Trump again hinted Friday at the possibility of a meeting with North Korean leader Kim Jong-un, following Kim's recent summit with Chinese President Xi Jinping in Beijing. \"We'll be meeting. Yeah,\" Trump said after a reporter at the White House mentioned the Kim-Xi summit held Tuesday during the North Korean leader's state visit to China this week Trump did not explicitly identify whom he was referring to or elaborate further on his remarks. In an interview with NBC News last (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) Trump again hints at possibility of meeting N. Korean leader” · The Korea Herald: “Trump again floats Kim meeting”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) Trump again hints at possibility of meeting N. Korean leader",
+          "url": "https://en.yna.co.kr/view/AEN20261205000251315",
+          "published": "2026-12-05T06:25:58+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump again floats Kim meeting",
+          "url": "https://www.koreaherald.com/article/10960051",
+          "published": "2026-12-05T04:26:34+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “‘Unified across the political spectrum’: protesters march in London to demand AI regulation” (The Guardian (World))",
+      "links": [
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+          "published": "2026-12-05T15:20:27+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 9,
+    "center": 24,
+    "right": 9
+  },
+  "stats": {
+    "articles": 346,
+    "stories_found": 252,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

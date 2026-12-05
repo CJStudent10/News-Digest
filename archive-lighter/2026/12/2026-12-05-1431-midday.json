@@ -1,0 +1,297 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-05T19:31:12.745739+00:00",
+  "local_time": "Saturday, December 5, 2026 · 2:31 PM EST",
+  "local_date": "Dec 5, 2026",
+  "slug": "2026-12-05-1431-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Ninety minutes and a powerhouse Canadian team stand between Jamaica’s Reggae Girlz and their first-ever Concacaf W Championship title today. Having already rewritten the nation’s football history with a statement 3-0 win over Costa Rica in the quarterfinals and a massive semifinal win over the United States of America (USA), Jamaica enter the final on the brink of a defining triumph. The final kicks off at 6:30 p.m. Jamaica time at the Shell Energy Stadium in Houston, Texas. The USA will face Mexico in the third-place play-off at 3 p.m. Jamaica time. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title",
+          "url": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
+          "published": "2026-12-05T06:06:33+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "ONE LAST PUSH!",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/one-last-push/",
+          "published": "2026-12-05T05:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump grants posthumous pardon to Billie Holiday",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump awarded a posthumous pardon to American jazz icon Billie Holiday as part of a series of over 60 clemency grants. The legendary singer, whose real name was Eleanora Fagan, was convicted on a narcotics possession charge, according to the Justice Department’s Office of the Pardon Attorney — which published a full list of… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump grants posthumous pardon to Billie Holiday",
+          "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
+          "published": "2026-12-05T04:09:34+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+          "published": "2026-12-05T18:25:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Granville United target third straight win against Reggae Youths",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Granville United target third straight win against Reggae Youths",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/granville-united-target-third-straight-win-reggae-youths/",
+          "published": "2026-12-05T19:22:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Saturday December 5, 2026",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Page 2 Saturday December 5, 2026 (Jamaica Observer)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Saturday December 5, 2026",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/saturday-december-5-2026-20261205-1121-047808/",
+          "published": "2026-12-05T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for Free",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "The SEC Championship kicks off Saturday at 1 p.m. PT/4 p.m. ET, with several streaming services offering free trials to watch Lil Jon’s performance online. (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for Free",
+          "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/",
+          "published": "2026-12-05T17:00:00+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lil Jon To Headline Free Concert As SEC Championship Game Ends 35-Year Run",
+          "url": "https://allhiphop.com/news/lil-jon-to-headline-free-concert-as-sec-championship-game-ends-35-year-run/",
+          "published": "2026-12-05T17:12:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Bridgestone closing two plants west of Charlotte as it exits Firestone Fibers and Textiles business",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Bridgestone Americas⁠ disclosed plans on Dec. 4 to shut down its Firestone Fibers and Textiles business, including manufacturing facilities in Gastonia and Kings Mountain. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC",
+          "url": "https://www.wcnc.com/article/money/business/bridgestone-plans-to-close-manufacturing-facilities-in-kings-mountain-and-gastonia-nc/275-8988f218-82e2-4f9f-8bec-9279527aea9d",
+          "published": "2026-12-05T04:45:55+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bridgestone closing two plants west of Charlotte as it exits Firestone Fibers and Textiles business",
+          "url": "https://www.wsoctv.com/news/local/bridgestone-closing-two-plants-west-charlotte-it-exits-firestone-fibers-textiles-business/RHPYXZJWKVC6BCOTOBGN4EL5UE/",
+          "published": "2026-12-05T14:08:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "All I want for Christmas is a…Benz GLE 63?",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "All I want for Christmas is a…Benz GLE 63?",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/want-christmas-benz-gle-63/",
+          "published": "2026-12-05T14:22:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Soulja Boy’s Ex Says Rapper Visited His Kid Once In 2026",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Jackilyn Martinez says a DNA test points to Soulja Boy as the father and asks a court for custody and help with legal costs. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Soulja Boy’s Ex Says Rapper Visited His Kid Once In 2026",
+          "url": "https://allhiphop.com/news/soulja-boys-ex-says-rapper-visited-his-kid-once-in-2026/",
+          "published": "2026-12-05T19:15:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 11,
+    "right": 0
+  },
+  "stats": {
+    "articles": 183,
+    "stories_found": 153,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Newsweek",
+      "Positive News"
+    ]
+  }
+}

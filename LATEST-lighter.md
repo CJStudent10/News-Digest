@@ -1,93 +1,85 @@
-# The Lighter Brief: Evening edition
-_Friday, December 4, 2026 · 10:51 PM EST · 299 articles from 23 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Saturday, December 5, 2026 · 2:31 PM EST · 183 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Planes drop leaflets over Havana calling for free Cuban elections
-`US Headlines` `Jamaica` · Covered by 2 outlets
+## 1. SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title
+`Jamaica` · Covered by 2 outlets
 
-Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation. (NPR)
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/plane-drops-independence-leaflets-mash-potato-cuba/): Plane drops ‘independence’ leaflets and mash potato over Cuba
-- [NPR](https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba): Planes drop leaflets over Havana calling for free Cuban elections
-
-
-## 2. Trump critic John Bolton gets six months behind bars
-`US Headlines` · Covered by 4 outlets
-
-President Trump's former national security adviser John Bolton was sentenced to six months in prison Friday for mishandling classified information, according to multiple reports . Why it matters: Bolton became a top critic of the president after leaving the administration — and his prosecution is one of the Trump administration's only wins in prosecuting perceived political foes. According to the Associated Press, Bolton had requested probation instead of serving time, but U.S. District Judge Theodore Chuang called it "insufficient." Bolton also apologized for his actions during Friday's… (Axios)
+Ninety minutes and a powerhouse Canadian team stand between Jamaica’s Reggae Girlz and their first-ever Concacaf W Championship title today. Having already rewritten the nation’s football history with a statement 3-0 win over Costa Rica in the quarterfinals and a massive semifinal win over the United States of America (USA), Jamaica enter the final on the brink of a defining triumph. The final kicks off at 6:30 p.m. Jamaica time at the Shell Energy Stadium in Houston, Texas. The USA will face Mexico in the third-place play-off at 3 p.m. Jamaica time. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss): Ex-Trump adviser John Bolton jailed for mishandling classified material
-- [NPR](https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material): John Bolton sentenced to 6 months in prison over sharing classified materials
-- [Axios](https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information): Trump critic John Bolton gets six months behind bars
-- [The Hill](https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/): Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf): SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/one-last-push/): ONE LAST PUSH!
 
 
-## 3. Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC
-`Charlotte` · Covered by 3 outlets
+## 2. Trump grants posthumous pardon to Billie Holiday
+`US Headlines` · Covered by 2 outlets
 
-The company announced on Friday plans to close its Firestone Fibers & Textiles business. The plant closures will impact about 165 employees. (WCNC (NBC Charlotte))
+President Trump awarded a posthumous pardon to American jazz icon Billie Holiday as part of a series of over 60 clemency grants. The legendary singer, whose real name was Eleanora Fagan, was convicted on a narcotics possession charge, according to the Justice Department’s Office of the Pardon Attorney — which published a full list of… (The Hill)
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/firestone-fibers-textiles-closing-business-after-nearly-100-years-laying-off-gaston-county-workers/): Firestone Fibers & Textiles closing after nearly 100 years, shutting down Gaston County plants
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/money/business/bridgestone-plans-to-close-manufacturing-facilities-in-kings-mountain-and-gastonia-nc/275-8988f218-82e2-4f9f-8bec-9279527aea9d): Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/bridgestone-closing-firestone-manufacturing-facilities-in-kings-mountain-and-gastonia/): Bridgestone closing Firestone manufacturing facilities in Kings Mountain and Gastonia
+- [The Hill](https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/): Trump grants posthumous pardon to Billie Holiday
+- [NPR](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday): Trump pardons jazz singer Billie Holiday, dozens of others
 
 
-## 4. GOP "hunger" to remove Lutnick rises in the Senate
-`US Headlines` · Covered by 3 outlets
-
-There's a new Cabinet head on the congressional chopping block: Commerce Secretary Howard Lutnick . Why it matters: Lutnick's handling of the Nvidia scandal is feeding a GOP willingness to help Democrats impeach him, and even make him the first Cabinet secretary ever removed from office by the Senate. And he didn't have many friends on Capitol Hill to begin with. At issue are accusations that Lutnick's department impeded criminal investigations into alleged export control violations of Nvidia computer chips to China , creating what lawmakers in both parties call a threat to national security.… (Axios)
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove): GOP "hunger" to remove Lutnick rises in the Senate
-- [NPR](https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick): Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'
-- [The Hill](https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/): Trump praises Lutnick amid Nvidia scrutiny
-
-
-## 5. Trump can proceed with Kennedy Center closure — but not its renaming
-`US Headlines` · Covered by 3 outlets
-
-A federal judge on Friday cleared the way for President Trump 's temporary planned closure of the Kennedy Center's main building. Why it matters: The ruling allows the iconic D.C. landmark and performing arts venue to remain closed for a planned two-year renovation , giving the president a win over those who protested the plan. Driving the news: U.S. District Judge Christopher Cooper ruled Friday to allow the closure, partially lifting his own preliminary injunction. Cooper wrote in his 47-page order that the closure is "no cause for celebration, given the Center's importance to the Nation… (Axios)
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure): Trump can proceed with Kennedy Center closure — but not its renaming
-- [NPR](https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations): Federal court allows Kennedy Center's main building to close for renovations
-- [The Hill](https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/): Federal judge rules Kennedy Center can close for renovations, lifting block
-
-
-## 6. Warm Saturday before more wet weather Sunday night
-`Charlotte` · Covered by 2 outlets
-
-Enjoy warm temps for outdoor activities Saturday, but brace for rain and possible thunderstorms by Sunday night as a weather shift looms. (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Warm Saturday before more wet weather Sunday night
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-rain-headed-charlotte-tonight-ahead-warm-sunday-showers/FYWOVATQBNDXZNFTIP3AXECVAI/): FORECAST: Rain headed to Charlotte tonight ahead of warm Sunday showers
-
-
-## 7. Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office
-`Charlotte` `Cute Animals` · Covered by 2 outlets
-
-Brent Cagle will leave his role as CATS interim CEO on Dec. 31 and return to the Charlotte City Manager's Office as the agency becomes independent. (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/brent-cagle-to-step-down-as-interim-ceo-of-cats/275-a2c4fce2-8c31-40c8-9dfa-82f90d6ad3c6): Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/interim-ceo-cats-leaving-transit-agency-return-city-job/): Interim CEO of Charlotte’s transit system leaving agency to return to city job
-
-
-## 8. Bitcoin falls below US$50,000 for first time since 2024
+## 3. Granville United target third straight win against Reggae Youths
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/bitcoin-falls-us50000-first-time-since-2024/): Bitcoin falls below US$50,000 for first time since 2024
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/granville-united-target-third-straight-win-reggae-youths/): Granville United target third straight win against Reggae Youths
+
+
+## 4. Saturday December 5, 2026
+`Jamaica` · Covered by 1 outlet
+
+Page 2 Saturday December 5, 2026 (Jamaica Observer)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/saturday-december-5-2026-20261205-1121-047808/): Saturday December 5, 2026
+
+
+## 5. How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for Free
+`Hip Hop & Celebrity` · Covered by 2 outlets
+
+The SEC Championship kicks off Saturday at 1 p.m. PT/4 p.m. ET, with several streaming services offering free trials to watch Lil Jon’s performance online. (Billboard)
+
+**Read it yourself:**
+- [Billboard](https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/): How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for Free
+- [AllHipHop](https://allhiphop.com/news/lil-jon-to-headline-free-concert-as-sec-championship-game-ends-35-year-run/): Lil Jon To Headline Free Concert As SEC Championship Game Ends 35-Year Run
+
+
+## 6. Bridgestone closing two plants west of Charlotte as it exits Firestone Fibers and Textiles business
+`Charlotte` · Covered by 2 outlets
+
+Bridgestone Americas⁠ disclosed plans on Dec. 4 to shut down its Firestone Fibers and Textiles business, including manufacturing facilities in Gastonia and Kings Mountain. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/money/business/bridgestone-plans-to-close-manufacturing-facilities-in-kings-mountain-and-gastonia-nc/275-8988f218-82e2-4f9f-8bec-9279527aea9d): Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/bridgestone-closing-two-plants-west-charlotte-it-exits-firestone-fibers-textiles-business/RHPYXZJWKVC6BCOTOBGN4EL5UE/): Bridgestone closing two plants west of Charlotte as it exits Firestone Fibers and Textiles business
+
+
+## 7. All I want for Christmas is a…Benz GLE 63?
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/want-christmas-benz-gle-63/): All I want for Christmas is a…Benz GLE 63?
+
+
+## 8. Soulja Boy’s Ex Says Rapper Visited His Kid Once In 2026
+`Hip Hop & Celebrity` · Covered by 1 outlet
+
+Jackilyn Martinez says a DNA test points to Soulja Boy as the father and asks a court for custody and help with legal costs. (AllHipHop)
+
+**Read it yourself:**
+- [AllHipHop](https://allhiphop.com/news/soulja-boys-ex-says-rapper-visited-his-kid-once-in-2026/): Soulja Boy’s Ex Says Rapper Visited His Kid Once In 2026
 
 
 ---
-_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Positive News_
+_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Newsweek, Positive News_
