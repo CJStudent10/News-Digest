@@ -1,12 +1,22 @@
-# The Lighter Brief: Midday edition
-_Friday, December 4, 2026 · 2:55 PM EST · 288 articles from 23 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Friday, December 4, 2026 · 10:51 PM EST · 299 articles from 23 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Trump critic John Bolton gets six months behind bars
-`US Headlines` · Covered by 5 outlets
+## 1. Planes drop leaflets over Havana calling for free Cuban elections
+`US Headlines` `Jamaica` · Covered by 2 outlets
+
+Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation. (NPR)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/plane-drops-independence-leaflets-mash-potato-cuba/): Plane drops ‘independence’ leaflets and mash potato over Cuba
+- [NPR](https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba): Planes drop leaflets over Havana calling for free Cuban elections
+
+
+## 2. Trump critic John Bolton gets six months behind bars
+`US Headlines` · Covered by 4 outlets
 
 President Trump's former national security adviser John Bolton was sentenced to six months in prison Friday for mishandling classified information, according to multiple reports . Why it matters: Bolton became a top critic of the president after leaving the administration — and his prosecution is one of the Trump administration's only wins in prosecuting perceived political foes. According to the Associated Press, Bolton had requested probation instead of serving time, but U.S. District Judge Theodore Chuang called it "insufficient." Bolton also apologized for his actions during Friday's… (Axios)
 
@@ -17,7 +27,18 @@ President Trump's former national security adviser John Bolton was sentenced to 
 - [The Hill](https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/): Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls
 
 
-## 2. GOP "hunger" to remove Lutnick rises in the Senate
+## 3. Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC
+`Charlotte` · Covered by 3 outlets
+
+The company announced on Friday plans to close its Firestone Fibers & Textiles business. The plant closures will impact about 165 employees. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/firestone-fibers-textiles-closing-business-after-nearly-100-years-laying-off-gaston-county-workers/): Firestone Fibers & Textiles closing after nearly 100 years, shutting down Gaston County plants
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/money/business/bridgestone-plans-to-close-manufacturing-facilities-in-kings-mountain-and-gastonia-nc/275-8988f218-82e2-4f9f-8bec-9279527aea9d): Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/bridgestone-closing-firestone-manufacturing-facilities-in-kings-mountain-and-gastonia/): Bridgestone closing Firestone manufacturing facilities in Kings Mountain and Gastonia
+
+
+## 4. GOP "hunger" to remove Lutnick rises in the Senate
 `US Headlines` · Covered by 3 outlets
 
 There's a new Cabinet head on the congressional chopping block: Commerce Secretary Howard Lutnick . Why it matters: Lutnick's handling of the Nvidia scandal is feeding a GOP willingness to help Democrats impeach him, and even make him the first Cabinet secretary ever removed from office by the Senate. And he didn't have many friends on Capitol Hill to begin with. At issue are accusations that Lutnick's department impeded criminal investigations into alleged export control violations of Nvidia computer chips to China , creating what lawmakers in both parties call a threat to national security.… (Axios)
@@ -25,46 +46,28 @@ There's a new Cabinet head on the congressional chopping block: Commerce Secreta
 **Read it yourself:**
 - [Axios](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove): GOP "hunger" to remove Lutnick rises in the Senate
 - [NPR](https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick): Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'
-- [The Hill](https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/): Senate Commerce members push to join Lutnick hearing
+- [The Hill](https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/): Trump praises Lutnick amid Nvidia scrutiny
 
 
-## 3. AI MONEY TRAIN - Amazon VP urges Jamaica to clear path for AI infrastructure, saying benefits outweigh downsides
-`Jamaica` · Covered by 2 outlets
+## 5. Trump can proceed with Kennedy Center closure — but not its renaming
+`US Headlines` · Covered by 3 outlets
 
-A Jamaica-born international technology expert has challenged the Government to show leadership and “clear the way” for the build-out of artificial intelligence (AI) infrastructure locally, insisting that the benefits would far outweigh the downsides and are “just too great to be ignored”. Wayne Purboo, a vice-president of global chain Amazon and founder of several technology firms, suggested, too, that the country’s main parliamentary Opposition get on board with what he described as a “transformative” project. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261204/ai-money-train-amazon-vp-urges-jamaica-clear-path-ai-infrastructure-saying): AI MONEY TRAIN - Amazon VP urges Jamaica to clear path for AI infrastructure, saying benefits outweigh downsides
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/amazon-vp-urges-jamaica-embrace-ai-drive-economic-growth/): Amazon VP urges Jamaica to embrace AI to drive economic growth
-
-
-## 4. Angie Martinez’s Tupac Interview Hits Netflix As A Fifth Episode
-`Hip Hop & Celebrity` · Covered by 2 outlets
-
-Angie Martinez's long-held Tupac recording gets its own episode on Netflix following the original four-part series. (AllHipHop)
+A federal judge on Friday cleared the way for President Trump 's temporary planned closure of the Kennedy Center's main building. Why it matters: The ruling allows the iconic D.C. landmark and performing arts venue to remain closed for a planned two-year renovation , giving the president a win over those who protested the plan. Driving the news: U.S. District Judge Christopher Cooper ruled Friday to allow the closure, partially lifting his own preliminary injunction. Cooper wrote in his 47-page order that the closure is "no cause for celebration, given the Center's importance to the Nation… (Axios)
 
 **Read it yourself:**
-- [VIBE](https://www.vibe.com/lists/full-tupac-tapes-with-angie-martinez-things-we-learned/): 11 More Things We Learned From Angie Martinez’s Full ‘Tupac Tapes ‘Interview
-- [AllHipHop](https://allhiphop.com/news/angie-martinezs-tupac-interview-hits-netflix-as-a-fifth-episode/): Angie Martinez’s Tupac Interview Hits Netflix As A Fifth Episode
+- [Axios](https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure): Trump can proceed with Kennedy Center closure — but not its renaming
+- [NPR](https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations): Federal court allows Kennedy Center's main building to close for renovations
+- [The Hill](https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/): Federal judge rules Kennedy Center can close for renovations, lifting block
 
 
-## 5. Health ministry lifts restrictions on Pan Caribbean Sugar Company products
-`Jamaica` · Covered by 1 outlet
+## 6. Warm Saturday before more wet weather Sunday night
+`Charlotte` · Covered by 2 outlets
 
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/health-ministry-lifts-restrictions-pan-caribbean-sugar-company-products/): Health ministry lifts restrictions on Pan Caribbean Sugar Company products
-
-
-## 6. Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit
-`Hip Hop & Celebrity` · Covered by 2 outlets
-
-A Bronx judge signed the ruling five months after the hip-hop pioneer's death (VIBE)
+Enjoy warm temps for outdoor activities Saturday, but brace for rain and possible thunderstorms by Sunday night as a weather shift looms. (WCNC (NBC Charlotte))
 
 **Read it yourself:**
-- [VIBE](https://www.vibe.com/news/national/afrika-bambaataa-child-sex-abuse-lawsuit-ten-million-1235205847/): Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit
-- [XXL](https://www.xxlmag.com/afrika-bambaataa-accuser-awarded-10-million-sexual-abuse/): Man Awarded $10 Million After Suing Afrika Bambaataa for Abuse
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Warm Saturday before more wet weather Sunday night
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-rain-headed-charlotte-tonight-ahead-warm-sunday-showers/FYWOVATQBNDXZNFTIP3AXECVAI/): FORECAST: Rain headed to Charlotte tonight ahead of warm Sunday showers
 
 
 ## 7. Brent Cagle to step down as interim CEO of CATS, returns to Charlotte City Manager's Office
@@ -77,14 +80,13 @@ Brent Cagle will leave his role as CATS interim CEO on Dec. 31 and return to the
 - [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/04/interim-ceo-cats-leaving-transit-agency-return-city-job/): Interim CEO of Charlotte’s transit system leaving agency to return to city job
 
 
-## 8. Inmate dies at Rowan County Detention Center
-`Charlotte` · Covered by 2 outlets
+## 8. Bitcoin falls below US$50,000 for first time since 2024
+`Jamaica` · Covered by 1 outlet
 
-ROWAN COUNTY, N.C. (QUEEN CITY NEWS) -- An investigation is underway into the death of an inmate at the Rowan County Detention Center. It happened Friday, December 4. Sheriff's office officials say they found Mark Dancy, 64, unresponsive at approximately 5:33 am. Despite life-saving attempts from nursing staff and medical workers, Dancy was pronounced dead [...] (Queen City News (FOX 46))
+
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/inmate-found-unresponsive-dies-rowan-county-detention-center/ESLMDMZQQRGXBABZC3NVEWWLH4/): Inmate found unresponsive, dies at Rowan County Detention Center
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/rowan-county/inmate-dies-at-rowan-county-detention-center/): Inmate dies at Rowan County Detention Center
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/04/bitcoin-falls-us50000-first-time-since-2024/): Bitcoin falls below US$50,000 for first time since 2024
 
 
 ---
