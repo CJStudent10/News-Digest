@@ -1,86 +1,87 @@
-# The Lighter Brief: Evening edition
-_Saturday, December 5, 2026 · 10:30 PM EST · 191 articles from 23 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Sunday, December 6, 2026 · 2:30 PM EST · 167 articles from 23 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Why Waltz's move from the U.N. to press secretary is actually a promotion
-`US Headlines` · Covered by 4 outlets
+## 1. Chuck Schumer won't seek reelection in 2028
+`US Headlines` · Covered by 6 outlets
 
-Mike Waltz's appointment as White House press secretary marks a major comeback for the former national security adviser into Trump's inner circle. Why it matters: For Trump, there are few positions more influential — or personal — than press secretary. Waltz's current job as ambassador to the UN is not one of them, a close Trump adviser said. Waltz, 52, has demonstrated the qualities Trump prizes most for the job: the ability to deliver a cogent message and a "central casting" look made for TV. The appointment of Waltz — a former Green Beret with hawkish foreign policy views — signals a White… (Axios)
+Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two years after decades on the Hill leading Senate Democrats through the end of President Trump's term. His departure will trigger auditions for the leadership role — and hones the spotlight on Rep. Alexandria Ocasio-Cortez as a potential successor for his Senate seat. Driving the news: "It's time to pass the torch," Schumer, 76, told the Times. "But you don't… (Axios)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss): From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
-- [NPR](https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz): What you need to know about new White House press secretary Mike Waltz
-- [Axios](https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion): Why Waltz's move from the U.N. to press secretary is actually a promotion
-- [The Hill](https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/): Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/senate-democratic-leader-chuck-schumer-wont-run-2028/BOGGJ7ZKKFBUHDQPKH7L5FJU2Y/): Senate Democratic leader Chuck Schumer won’t run in 2028
+- [NPR](https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028): ​Democratic leader Chuck Schumer to retire at the end of 2028
+- [Axios](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028): Chuck Schumer won't seek reelection in 2028
+- [The Hill](https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/): Schumer says leadership challenge did not influence retirement decision
 
 
-## 2. Weather Impact Alert Sunday night for strong storms and heavy rain
+## 2. Charlotte FC bests FC Cincinnati, advances to first conference final in club history
 `Charlotte` · Covered by 3 outlets
 
-A strong storm system approaching from the west on Sunday may bring severe thunderstorms and localized flooding to the Carolinas, especially North Carolina. (WCNC (NBC Charlotte))
+With a 2-0 win over FC Cincinnati, Charlotte FC advances to the Eastern Conference Final (WCNC (NBC Charlotte))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/05/warm-saturday-ahead-potentially-severe-sunday-storms-carolinas/): First Alert: Tracking dense fog plus rain and storms for Sunday
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Weather Impact Alert Sunday night for strong storms and heavy rain
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-strong-storms-arrive-overnight-sunday-into-monday/OLBEBITWZBA7DHKCVBBYIBQXFI/): FORECAST: Strong storms arrive overnight Sunday into Monday
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c): Charlotte FC bests FC Cincinnati, advances to first conference final in club history
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/): Charlotte FC makes history, advances to the Eastern Conference Finals
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/): Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati
 
 
-## 3. Reggae Girlz starting XI unchanged vs Canada in Concacaf W Championship final
+## 3. KSAMC steps up Christmas preparations with traffic, parking and garbage measures
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/06/ksamc-steps-christmas-preparations-traffic-parking-garbage-measures/): KSAMC steps up Christmas preparations with traffic, parking and garbage measures
+
+
+## 4. PCOA’s TOPS ceremony celebrates Area 4’s finest
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/reggae-girlz-starting-xi-unchanged-vs-canada-concacaf-w-championship-final/): Reggae Girlz starting XI unchanged vs Canada in Concacaf W Championship final
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/06/pcoas-tops-ceremony-celebrates-area-4s-finest/): PCOA’s TOPS ceremony celebrates Area 4’s finest
 
 
-## 4. Trump renames California forest after film star John Wayne
-`US Headlines` · Covered by 2 outlets
-
-Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport. (BBC News (US & Canada))
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss): Trump renames California forest after film star John Wayne
-- [NPR](https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change): Trump renames 2 California landmarks in honor of John Wayne after airport name change
-
-
-## 5. Malahoo Forte touts bipartisan approach to constituency development
+## 5. ‘I will not shut up’: Gov’t senator touts achievements in healthcare
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/malahoo-forte-touts-bipartisan-approach-constituency-development/): Malahoo Forte touts bipartisan approach to constituency development
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/06/will-not-shut-govt-senator-touts-achievements-healthcare/): ‘I will not shut up’: Gov’t senator touts achievements in healthcare
 
 
-## 6. Danlyonn, RGNA DXN and Kyxgston unite for ‘A Ghetto Fairy Tale’
+## 6. Morris raps gov’t over broken down ‘what lef’ school buses
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/05/danlyonn-rgna-dxn-kyxgston-unite-ghetto-fairy-tale/): Danlyonn, RGNA DXN and Kyxgston unite for ‘A Ghetto Fairy Tale’
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/06/morris-raps-govt-broken-lef-school-buses/): Morris raps gov’t over broken down ‘what lef’ school buses
 
 
-## 7. Uncle Murda Questions Rick Ross’ Role In Meek Mill’s Early Record Deal
-`Hip Hop & Celebrity` · Covered by 1 outlet
+## 7. Don Toliver Joins Sarah Sherman In Hanukkah Sketch During His SNL Debut
+`Hip Hop & Celebrity` · Covered by 2 outlets
 
-Uncle Murda compares Rick Ross' mentorship of Meek Mill with the answer he got when he took an Empire offer to 50 Cent. (AllHipHop)
-
-**Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/uncle-murda-questions-rick-ross-role-in-meek-mills-early-record-deal/): Uncle Murda Questions Rick Ross’ Role In Meek Mill’s Early Record Deal
-
-
-## 8. Stephen A. Smith Explains Why He Stood With Ice Cube Over Trump Backlash
-`Hip Hop & Celebrity` · Covered by 1 outlet
-
-Stephen A. Smith revisits Ice Cube's 2020 political controversy and shares why he thinks Black voters are taken for granted. (AllHipHop)
+Don Toliver makes his SNL musical debut and steps into a Hanukkah comedy sketch before his performance at the Kia Forum. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/stephen-a-smith-explains-why-he-stood-with-ice-cube-over-trump-backlash/): Stephen A. Smith Explains Why He Stood With Ice Cube Over Trump Backlash
+- [Billboard](https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/): Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’
+- [AllHipHop](https://allhiphop.com/news/don-toliver-joins-sarah-sherman-in-hanukkah-sketch-during-his-snl-debut/): Don Toliver Joins Sarah Sherman In Hanukkah Sketch During His SNL Debut
+
+
+## 8. Chance of severe storms Sunday evening across Charlotte as strong cold front arrives
+`Charlotte` · Covered by 2 outlets
+
+Following a foggy morning, a strong cold front is set to bring rain and a risk of severe thunderstorms tonight, followed by cooler and drier weather starting Tuesday. (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Weather Impact Alert this evening for strong storms and heavy rain
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/chance-of-severe-storms-sunday-evening-across-charlotte-as-strong-cold-front-arrives/): Chance of severe storms Sunday evening across Charlotte as strong cold front arrives
 
 
 ---

@@ -1,0 +1,604 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-06T19:30:28.935259+00:00",
+  "local_time": "Sunday, December 6, 2026 · 2:30 PM EST",
+  "local_date": "Dec 6, 2026",
+  "slug": "2026-12-06-1430-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Chuck Schumer won't seek reelection in 2028",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two years after decades on the Hill leading Senate Democrats through the end of President Trump's term. His departure will trigger auditions for the leadership role — and hones the spotlight on Rep. Alexandria Ocasio-Cortez as a potential successor for his Senate seat. Driving the news: \"It's time to pass the torch,\" Schumer, 76, told the Times. \"But you don't… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader” · Vox: “Why Chuck Schumer’s retirement matters”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Chuck Schumer won't seek reelection in 2028” · The Hill: “El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Schumer’s retirement opens the door to a high-profile New York Senate race” · Washington Examiner: “Progressives give retiring Schumer his flowers: ‘There will never be another’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 5,
+        "center": 7,
+        "right": 3
+      },
+      "n_outlets": 15,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chuck Schumer won't seek reelection in 2028",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+          "published": "2026-12-06T18:08:12+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "published": "2026-12-06T15:34:04+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Schumer’s retirement opens the door to a high-profile New York Senate race",
+          "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
+          "published": "2026-12-06T18:03:10+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’",
+          "url": "https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/",
+          "published": "2026-12-06T15:04:36+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "Why Chuck Schumer’s retirement matters",
+          "url": "https://www.vox.com/politics/513456/chuck-schumers-retirement-2028",
+          "published": "2026-12-06T17:40:00+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Progressives give retiring Schumer his flowers: ‘There will never be another’",
+          "url": "https://www.washingtonexaminer.com/news/senate/4824447/progressive-democrats-schumer-retiring/",
+          "published": "2026-12-06T15:59:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump names Waltz as White House Press Secretary",
+      "topics": [
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "WASHINGTON (AFP) -- US President Donald Trump tapped UN ambassador Mike Waltz on Friday to be the next White House press secretary, as his administration prepared for stronger oversight from a Democrat-controlled Congress. Trump has been searching for a replacement for Karoline Leavitt, a staunch ally who defended him at combative media briefings before stepping down in August. Her successor Katie Zacharia lasted less than a week, and the post has been vacant since mid-October. The Republican pr (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Mike Waltz vows to be a fighter for Trump as the next press secretary”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Trump names Waltz as White House Press Secretary” · The Hill: “Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump names Waltz as White House Press Secretary",
+          "url": "https://www.koreaherald.com/article/10960382",
+          "published": "2026-12-06T04:17:05+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+          "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+          "published": "2026-12-06T17:08:54+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
+          "url": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
+          "published": "2026-12-06T17:22:06+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’",
+          "url": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/",
+          "published": "2026-12-06T16:44:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "China's test lifts veil on space warfare: US",
+      "topics": [
+        "Asia Business & Politics",
+        "Korea"
+      ],
+      "summary": "China's first-ever test of a weapon fired from an orbital satellite has lifted the veil on space warfare, a top US admiral said Saturday, expressing surprise at ‌Beijing's brazenness and warning of a new military challenge. Reuters exclusively reported on Friday that China conducted a groundbreaking weapons test in late October, attempting to intercept a missile launched from Earth with a projectile fired from an orbiting satellite ⁠hundreds of kilometers above the planet. The test marked a pote (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Newsweek: “SpaceX Launches US Spy Satellites Amid Growing China Space Threat” · The Korea Herald: “China's test lifts veil on space warfare: US”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Top US military official surprised at China's 'brazenness' in testing space-based weapons”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SpaceX Launches US Spy Satellites Amid Growing China Space Threat",
+          "url": "https://www.newsweek.com/spacex-launches-us-spy-satellites-amid-growing-china-space-threat-12798130",
+          "published": "2026-12-06T16:22:56+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Top US military official surprised at China's 'brazenness' in testing space-based weapons",
+          "url": "https://www.foxnews.com/politics/top-us-military-official-surprised-chinas-brazen-testing-space-based-weapons",
+          "published": "2026-12-06T18:58:25+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China's test lifts veil on space warfare: US",
+          "url": "https://www.koreaherald.com/article/10960375",
+          "published": "2026-12-06T04:11:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "ELI STEELE: The march for Jacky Liang was a march for America",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Thousands marched across the Brooklyn Bridge for slain chef Jacky Liang, chanting \"Where is Mamdani?\" at City Hall over subway safety failures. (Fox News)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Newsweek: “‘Where’s Mamdani?’ Chants at NY Subway Attack Protests: ‘Asian Lives Matter’” · BBC News (World): “New Yorkers march to honour immigrant chef killed in subway attack”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “ELI STEELE: The march for Jacky Liang was a march for America”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Where’s Mamdani?’ Chants at NY Subway Attack Protests: ‘Asian Lives Matter’",
+          "url": "https://www.newsweek.com/wheres-mamdani-chants-at-ny-subway-attack-protests-asian-lives-matter-12798085",
+          "published": "2026-12-06T17:29:15+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "ELI STEELE: The march for Jacky Liang was a march for America",
+          "url": "https://www.foxnews.com/opinion/eli-steele-march-jacky-liang-march-america",
+          "published": "2026-12-06T17:18:32+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T16:45:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Sen. John Kennedy (R-LA) threatened Sunday to strip Commerce Secretary Howard Lutnick of his authority over U.S. export controls as Congress investigates how advanced Nvidia chips made their way to China despite federal restrictions. Kennedy, a member of the Senate banking committee, suggested Congress could transfer that authority to Treasury Secretary Scott Bessent or Secretary […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hill: “Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Kennedy threatens to strip Lutnick of export controls over China chip scrutiny”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio",
+          "url": "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/",
+          "published": "2026-12-06T15:35:56+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
+          "url": "https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/",
+          "published": "2026-12-06T19:21:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Carolina Panthers look to pick up another win against Vikings Sunday",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "The Carolina Panthers are riding a wave of momentum into Sunday's matchup with the Minnesota Vikings. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Queen City News (FOX 46): “Carolina Panthers look to pick up another win against Vikings Sunday”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Polymarket promo code NYPMAX1: Deposit $10, get $25 for Panthers vs. Vikings”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Carolina Panthers look to pick up another win against Vikings Sunday",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/carolina-panthers-look-to-pick-up-another-win-against-vikings-sunday/",
+          "published": "2026-12-06T13:48:36+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Polymarket promo code NYPMAX1: Deposit $10, get $25 for Panthers vs. Vikings",
+          "url": "https://nypost.com/2026/12/06/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-panthers-vs-vikings/",
+          "published": "2026-12-06T19:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Hezbollah vows to protest Lebanon government",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "BEIRUT (AFP) -- Hezbollah supporters hit the streets for a fifth day on Saturday after their chief Naim Qassem vowed the movement would keep up protests \"indefinitely\" against Lebanon's government, which is cracking down on the group. As Beirut saw fresh skirmishes, Prime Minister Nawaf Salam said more than 80 soldiers and security forces were hurt in clashes since Tuesday, when the government decided to refer a case involving seized explosives belonging to Hezbollah to a top judicial body. \"Tod (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Lebanon on edge as Hezbollah continues ‘existential’ protests”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Hezbollah vows to protest Lebanon government”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hezbollah vows to protest Lebanon government",
+          "url": "https://www.koreaherald.com/article/10960380",
+          "published": "2026-12-06T04:15:18+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+          "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case",
+          "published": "2026-12-06T13:08:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Attorney General Todd Blanche said on Sunday that the Department of Justice has no evidence Nvidia or its CEO, Jensen Huang, violated federal law, defending the chipmaker as it faces mounting congressional scrutiny over the smuggling of its advanced chips to China. Blanche’s defense of Nvidia follows Huang’s testimony before Congress, during which the CEO […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hill: “Blanche blames second- or third-party companies for chip smuggling”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Blanche blames second- or third-party companies for chip smuggling",
+          "url": "https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips/",
+          "published": "2026-12-06T16:52:16+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law",
+          "url": "https://www.washingtonexaminer.com/news/justice/4824485/todd-blanche-nvidia-jensen-huang-crime/",
+          "published": "2026-12-06T18:18:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Israeli strike kills Hamas military chief and three others in Gaza",
+      "topics": [],
+      "summary": "DEIR AL BALAH, Gaza Strip (AP) — An Israeli airstrike killed Hamas’s military chief early Sunday in the Gaza Strip, Israel said. Three senior commanders were also killed in the same strike, Hamas said. Nafiz Sobaih was the third leader of Hamas‘s military wing killed by Israel since the militant group’s longtime leader, Yahya Sinwar, […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’” · NPR: “Israeli strike kills Hamas military chief in Gaza” · PBS NewsHour: “Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Hamas military chief killed in overnight Gaza strike”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Israeli strike kills Hamas military chief and three others in Gaza”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T12:17:02+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone",
+          "published": "2026-12-06T13:05:38+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Israeli strike kills Hamas military chief and three others in Gaza",
+          "url": "https://www.washingtonexaminer.com/news/world/4824448/israel-strike-hamas-military-chief-killed-gaza/",
+          "published": "2026-12-06T15:32:05+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "published": "2026-12-06T14:55:35+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+          "published": "2026-12-06T15:45:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Charlotte FC bests FC Cincinnati, advances to first conference final in club history",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "With a 2-0 win over FC Cincinnati, Charlotte FC advances to the Eastern Conference Final (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “Charlotte FC bests FC Cincinnati, advances to first conference final in club history” · WSOC-TV (ABC Charlotte): “Charlotte FC makes history, advances to the Eastern Conference Finals” · Queen City News (FOX 46): “Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC bests FC Cincinnati, advances to first conference final in club history",
+          "url": "https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c",
+          "published": "2026-12-06T19:06:43+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC makes history, advances to the Eastern Conference Finals",
+          "url": "https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/",
+          "published": "2026-12-06T19:21:22+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati",
+          "url": "https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/",
+          "published": "2026-12-06T18:54:16+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 7,
+    "center": 16,
+    "right": 9
+  },
+  "stats": {
+    "articles": 360,
+    "stories_found": 269,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

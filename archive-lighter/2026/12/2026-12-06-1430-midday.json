@@ -1,0 +1,320 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-06T19:30:35.939663+00:00",
+  "local_time": "Sunday, December 6, 2026 · 2:30 PM EST",
+  "local_date": "Dec 6, 2026",
+  "slug": "2026-12-06-1430-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Chuck Schumer won't seek reelection in 2028",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two years after decades on the Hill leading Senate Democrats through the end of President Trump's term. His departure will trigger auditions for the leadership role — and hones the spotlight on Rep. Alexandria Ocasio-Cortez as a potential successor for his Senate seat. Driving the news: \"It's time to pass the torch,\" Schumer, 76, told the Times. \"But you don't… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate Democratic leader Chuck Schumer won’t run in 2028",
+          "url": "https://www.wsoctv.com/news/local/senate-democratic-leader-chuck-schumer-wont-run-2028/BOGGJ7ZKKFBUHDQPKH7L5FJU2Y/",
+          "published": "2026-12-06T13:06:03+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+          "published": "2026-12-06T12:25:35+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chuck Schumer won't seek reelection in 2028",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+          "published": "2026-12-06T18:08:12+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer says leadership challenge did not influence retirement decision",
+          "url": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
+          "published": "2026-12-06T17:32:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Charlotte FC bests FC Cincinnati, advances to first conference final in club history",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "With a 2-0 win over FC Cincinnati, Charlotte FC advances to the Eastern Conference Final (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC bests FC Cincinnati, advances to first conference final in club history",
+          "url": "https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c",
+          "published": "2026-12-06T19:06:43+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC makes history, advances to the Eastern Conference Finals",
+          "url": "https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/",
+          "published": "2026-12-06T19:21:22+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati",
+          "url": "https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/",
+          "published": "2026-12-06T18:54:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "KSAMC steps up Christmas preparations with traffic, parking and garbage measures",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "KSAMC steps up Christmas preparations with traffic, parking and garbage measures",
+          "url": "https://www.jamaicaobserver.com/2026/12/06/ksamc-steps-christmas-preparations-traffic-parking-garbage-measures/",
+          "published": "2026-12-06T19:04:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "PCOA’s TOPS ceremony celebrates Area 4’s finest",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "PCOA’s TOPS ceremony celebrates Area 4’s finest",
+          "url": "https://www.jamaicaobserver.com/2026/12/06/pcoas-tops-ceremony-celebrates-area-4s-finest/",
+          "published": "2026-12-06T18:46:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "‘I will not shut up’: Gov’t senator touts achievements in healthcare",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘I will not shut up’: Gov’t senator touts achievements in healthcare",
+          "url": "https://www.jamaicaobserver.com/2026/12/06/will-not-shut-govt-senator-touts-achievements-healthcare/",
+          "published": "2026-12-06T18:35:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Morris raps gov’t over broken down ‘what lef’ school buses",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Morris raps gov’t over broken down ‘what lef’ school buses",
+          "url": "https://www.jamaicaobserver.com/2026/12/06/morris-raps-govt-broken-lef-school-buses/",
+          "published": "2026-12-06T18:28:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Don Toliver Joins Sarah Sherman In Hanukkah Sketch During His SNL Debut",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Don Toliver makes his SNL musical debut and steps into a Hanukkah comedy sketch before his performance at the Kia Forum. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
+          "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
+          "published": "2026-12-06T07:05:54+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Don Toliver Joins Sarah Sherman In Hanukkah Sketch During His SNL Debut",
+          "url": "https://allhiphop.com/news/don-toliver-joins-sarah-sherman-in-hanukkah-sketch-during-his-snl-debut/",
+          "published": "2026-12-06T15:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Chance of severe storms Sunday evening across Charlotte as strong cold front arrives",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Following a foggy morning, a strong cold front is set to bring rain and a risk of severe thunderstorms tonight, followed by cooler and drier weather starting Tuesday. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Weather Impact Alert this evening for strong storms and heavy rain",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-06T12:23:58+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chance of severe storms Sunday evening across Charlotte as strong cold front arrives",
+          "url": "https://www.qcnews.com/weather/weather-forecast/chance-of-severe-storms-sunday-evening-across-charlotte-as-strong-cold-front-arrives/",
+          "published": "2026-12-06T12:53:22+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 14,
+    "right": 0
+  },
+  "stats": {
+    "articles": 167,
+    "stories_found": 145,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}

@@ -1,170 +1,163 @@
-# My Daily Brief: Evening edition
-_Saturday, December 5, 2026 · 10:30 PM EST · 342 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Midday edition
+_Sunday, December 6, 2026 · 2:30 PM EST · 360 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 13 left · 21 center · 7 right
+**Sources linked in this edition:** 7 left · 16 center · 9 right
 
 ---
 
-## 1. U.S. military executes Fort Hood shooter by firing squad
-`US Headlines` · Covered by 13 outlets (L 3 · C 8 · R 2)
+## 1. Chuck Schumer won't seek reelection in 2028
+`US Headlines` · Covered by 15 outlets (L 5 · C 7 · R 3)
 
-The United States executed former Army Maj. Nidal Hasan by firing squad Saturday at Fort Hood, Texas, 17 years after he killed 13 people at the military base. The big picture: The execution ends 65 years in which the U.S. military refrained from putting prisoners to death, reopening a chapter in the history of American military justice that many had thought was closed. The president alone has the authority to approve military death sentences. President Trump approved Hasan's on Oct. 2. Three other former soldiers remain on military death row. Driving the news: Hasan, 56, was pronounced dead… (Axios)
-
-**How it's being framed**
-- **Left:** The Guardian (US): “US executes Fort Hood shooter by military firing squad” · PBS NewsHour: “Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people”
-- **Center:** Axios: “U.S. military executes Fort Hood shooter by firing squad” · The Hill: “Supreme Court again denies Hasan’s motion to delay execution”
-- **Right:** The Daily Caller: “Fort Hood Jihadist Shooter Nidal Hasan Executed, Capping 17-Year Demand For Justice” · Washington Examiner: “Witnesses recount execution of Fort Hood shooter Nidal Hasan”
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad) (center): U.S. military executes Fort Hood shooter by firing squad
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution) (lean-left): US executes Fort Hood shooter by military firing squad
-- [The Daily Caller](https://dailycaller.com/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army) (right): Fort Hood Jihadist Shooter Nidal Hasan Executed, Capping 17-Year Demand For Justice
-- [The Hill](https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/) (center): Supreme Court again denies Hasan’s motion to delay execution
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood) (lean-left): Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people
-- [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/) (lean-right): Witnesses recount execution of Fort Hood shooter Nidal Hasan
-
-
-## 2. Why Waltz's move from the U.N. to press secretary is actually a promotion
-`US Headlines` · Covered by 8 outlets (L 3 · C 4 · R 1)
-
-Mike Waltz's appointment as White House press secretary marks a major comeback for the former national security adviser into Trump's inner circle. Why it matters: For Trump, there are few positions more influential — or personal — than press secretary. Waltz's current job as ambassador to the UN is not one of them, a close Trump adviser said. Waltz, 52, has demonstrated the qualities Trump prizes most for the job: the ability to deliver a cogent message and a "central casting" look made for TV. The appointment of Waltz — a former Green Beret with hawkish foreign policy views — signals a White… (Axios)
+Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two years after decades on the Hill leading Senate Democrats through the end of President Trump's term. His departure will trigger auditions for the leadership role — and hones the spotlight on Rep. Alexandria Ocasio-Cortez as a potential successor for his Senate seat. Driving the news: "It's time to pass the torch," Schumer, 76, told the Times. "But you don't… (Axios)
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary” · NPR: “What you need to know about new White House press secretary Mike Waltz”
-- **Center:** CNBC: “Trump names Michael Waltz as White House press secretary” · Axios: “Why Waltz's move from the U.N. to press secretary is actually a promotion” · The Hill: “Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’”
-- **Right:** The Daily Caller: “Trump Announces Former National Security Adviser, UN Ambassador Mike Waltz As New White House Press Secretary”
+- **Left:** The Guardian (US): “Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader” · Vox: “Why Chuck Schumer’s retirement matters”
+- **Center:** Axios: “Chuck Schumer won't seek reelection in 2028” · The Hill: “El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’”
+- **Right:** Fox News: “Schumer’s retirement opens the door to a high-profile New York Senate race” · Washington Examiner: “Progressives give retiring Schumer his flowers: ‘There will never be another’”
 
 **Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html) (center): Trump names Michael Waltz as White House press secretary
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary) (lean-left): Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary
-- [The Daily Caller](https://dailycaller.com/2026/12/05/donald-trump-announces-mike-waltz-new-white-house-press-secretary) (right): Trump Announces Former National Security Adviser, UN Ambassador Mike Waltz As New White House Press Secretary
-- [Axios](https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion) (center): Why Waltz's move from the U.N. to press secretary is actually a promotion
-- [NPR](https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz) (lean-left): What you need to know about new White House press secretary Mike Waltz
-- [The Hill](https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/) (center): Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’
+- [Axios](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028) (center): Chuck Schumer won't seek reelection in 2028
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader) (lean-left): Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader
+- [Fox News](https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race) (right): Schumer’s retirement opens the door to a high-profile New York Senate race
+- [The Hill](https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/) (center): El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’
+- [Vox](https://www.vox.com/politics/513456/chuck-schumers-retirement-2028) (left): Why Chuck Schumer’s retirement matters
+- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4824447/progressive-democrats-schumer-retiring/) (lean-right): Progressives give retiring Schumer his flowers: ‘There will never be another’
 
 
-## 3. Anthropic and OpenAI say they are speeding up implementation of AI safeguards
-`AI & Cybersecurity` · Covered by 6 outlets (L 2 · C 3 · R 1)
+## 2. Trump names Waltz as White House Press Secretary
+`US Headlines` `Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading... (The Guardian (US))
+WASHINGTON (AFP) -- US President Donald Trump tapped UN ambassador Mike Waltz on Friday to be the next White House press secretary, as his administration prepared for stronger oversight from a Democrat-controlled Congress. Trump has been searching for a replacement for Karoline Leavitt, a staunch ally who defended him at combative media briefings before stepping down in August. Her successor Katie Zacharia lasted less than a week, and the post has been vacant since mid-October. The Republican pr (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Verge: “OpenAI and Anthropic found ‘weaknesses’ in internet cryptography” · The Guardian (US): “Anthropic and OpenAI say they are speeding up implementation of AI safeguards”
-- **Center:** The Hacker News: “OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing” · BleepingComputer: “Anthropic, OpenAI confirm flaws in cryptography securing the internet” · TechCrunch (AI): “OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’”
-- **Right:** Washington Examiner: “Anthropic and OpenAI say their discovery of cybersecurity weaknesses prompted nationwide cryptography push”
+- **Left:** PBS NewsHour: “Mike Waltz vows to be a fighter for Trump as the next press secretary”
+- **Center:** The Korea Herald: “Trump names Waltz as White House Press Secretary” · The Hill: “Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’”
+- **Right:** Fox News: “Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room”
 
 **Read it yourself:**
-- [The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html) (center): OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
-- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) (lean-left): OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/) (lean-right): Anthropic and OpenAI say their discovery of cybersecurity weaknesses prompted nationwide cryptography push
-- [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) (center): Anthropic, OpenAI confirm flaws in cryptography securing the internet
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards) (lean-left): Anthropic and OpenAI say they are speeding up implementation of AI safeguards
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) (center): OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+- [The Korea Herald](https://www.koreaherald.com/article/10960382) (center): Trump names Waltz as White House Press Secretary
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary) (lean-left): Mike Waltz vows to be a fighter for Trump as the next press secretary
+- [Fox News](https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room) (right): Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room
+- [The Hill](https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/) (center): Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’
 
 
-## 4. Trump signs order renaming California forest and peak after John Wayne – video
-· Covered by 7 outlets (L 3 · C 1 · R 3)
+## 3. China's test lifts veil on space warfare: US
+`Asia Business & Politics` `Korea` · Covered by 3 outlets (L 0 · C 2 · R 1)
 
-Donald Trump signed an executive order renaming a national forest and a mountain peak in California after the actor John Wayne. It came after Orange county stripped the actor’s name from its airport because of his history of racist remarks. Trump signed the order while speaking at the Ronald Reagan presidential library in southern California, with Wayne’s family joining him on stage. He said the order changes the name of San Bernardino national forest to John Wayne national forest and renames Santiago Peak, the highest point in Orange county, after the film star Trump signs order to rename… (The Guardian (US))
+China's first-ever test of a weapon fired from an orbital satellite has lifted the veil on space warfare, a top US admiral said Saturday, expressing surprise at ‌Beijing's brazenness and warning of a new military challenge. Reuters exclusively reported on Friday that China conducted a groundbreaking weapons test in late October, attempting to intercept a missile launched from Earth with a projectile fired from an orbiting satellite ⁠hundreds of kilometers above the planet. The test marked a pote (The Korea Herald)
 
 **How it's being framed**
-- **Left:** NPR: “Trump renames 2 California landmarks in honor of John Wayne after airport name change” · PBS NewsHour: “Trump renames California national forest after John Wayne days after airport removal” · The Guardian (US): “Trump signs order renaming California forest and peak after John Wayne – video”
-- **Center:** BBC News (World): “Trump renames California forest after film star John Wayne”
-- **Right:** New York Post: “The insane price tag for canceling John Wayne” · Fox News: “Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California”
+- **Center:** Newsweek: “SpaceX Launches US Spy Satellites Amid Growing China Space Threat” · The Korea Herald: “China's test lifts veil on space warfare: US”
+- **Right:** Fox News: “Top US military official surprised at China's 'brazenness' in testing space-based weapons”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss) (center): Trump renames California forest after film star John Wayne
-- [NPR](https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change) (lean-left): Trump renames 2 California landmarks in honor of John Wayne after airport name change
-- [New York Post](https://nypost.com/2026/12/05/opinion/the-insane-price-tag-for-canceling-john-wayne/) (lean-right): The insane price tag for canceling John Wayne
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal) (lean-left): Trump renames California national forest after John Wayne days after airport removal
-- [Fox News](https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california) (right): Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California
-- [The Guardian (US)](https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video) (lean-left): Trump signs order renaming California forest and peak after John Wayne – video
+- [Newsweek](https://www.newsweek.com/spacex-launches-us-spy-satellites-amid-growing-china-space-threat-12798130) (center): SpaceX Launches US Spy Satellites Amid Growing China Space Threat
+- [Fox News](https://www.foxnews.com/politics/top-us-military-official-surprised-chinas-brazen-testing-space-based-weapons) (right): Top US military official surprised at China's 'brazenness' in testing space-based weapons
+- [The Korea Herald](https://www.koreaherald.com/article/10960375) (center): China's test lifts veil on space warfare: US
 
 
-## 5. ‘His life was not cheap’: New York City march honors chef slain in subway attack
-`Asia Business & Politics` · Covered by 4 outlets (L 3 · C 0 · R 1)
+## 4. ELI STEELE: The march for Jacky Liang was a march for America
+`Asia Business & Politics` · Covered by 3 outlets (L 0 · C 2 · R 1)
 
-Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and… (The Guardian (US))
+Thousands marched across the Brooklyn Bridge for slain chef Jacky Liang, chanting "Where is Mamdani?" at City Hall over subway safety failures. (Fox News)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “New Yorkers march to honour Chinese chef killed in subway attack” · PBS NewsHour: “Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged” · The Guardian (US): “‘His life was not cheap’: New York City march honors chef slain in subway attack”
-- **Right:** Fox News: “Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death”
+- **Center:** Newsweek: “‘Where’s Mamdani?’ Chants at NY Subway Attack Protests: ‘Asian Lives Matter’” · BBC News (World): “New Yorkers march to honour immigrant chef killed in subway attack”
+- **Right:** Fox News: “ELI STEELE: The march for Jacky Liang was a march for America”
 
 **Read it yourself:**
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack) (lean-left): New Yorkers march to honour Chinese chef killed in subway attack
-- [Fox News](https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death) (right): Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged) (lean-left): Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march) (lean-left): ‘His life was not cheap’: New York City march honors chef slain in subway attack
+- [Newsweek](https://www.newsweek.com/wheres-mamdani-chants-at-ny-subway-attack-protests-asian-lives-matter-12798085) (center): ‘Where’s Mamdani?’ Chants at NY Subway Attack Protests: ‘Asian Lives Matter’
+- [Fox News](https://www.foxnews.com/opinion/eli-steele-march-jacky-liang-march-america) (right): ELI STEELE: The march for Jacky Liang was a march for America
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss) (center): New Yorkers march to honour immigrant chef killed in subway attack
 
 
-## 6. Man charged after person fatally shot in southeast Charlotte shopping center: CMPD
-`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 5. Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
-CHARLOTTE (QUEEN CITY NEWS) -- A man has been charged after a deadly shooting in a shopping center in southeast Charlotte, police say. Shortly before 2:30 p.m. on Dec. 5, officers responded to an assault with a deadly weapon with injuries call for service at a busy shopping center in the 900 block of North [...] (Queen City News (FOX 46))
+Sen. John Kennedy (R-LA) threatened Sunday to strip Commerce Secretary Howard Lutnick of his authority over U.S. export controls as Congress investigates how advanced Nvidia chips made their way to China despite federal restrictions. Kennedy, a member of the Senate banking committee, suggested Congress could transfer that authority to Treasury Secretary Scott Bessent or Secretary […] (Washington Examiner)
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “‘Completely floored’: Man shot, killed in busy southeast Charlotte shopping center” · WBTV (CBS Charlotte): “1 shot, killed after reports of gunshots in southeast Charlotte, medics say” · WCNC (NBC Charlotte): “One person killed in shooting at shopping center in southeast Charlotte; suspect arrested” · Queen City News (FOX 46): “Man charged after person fatally shot in southeast Charlotte shopping center: CMPD”
+- **Center:** The Hill: “Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio”
+- **Right:** Washington Examiner: “Kennedy threatens to strip Lutnick of export controls over China chip scrutiny”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/one-person-dead-after-saturday-afternoon-shooting/SOL4GC6K2FFZDKJILNVVB3DFOY/) (center): ‘Completely floored’: Man shot, killed in busy southeast Charlotte shopping center
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/05/1-shot-killed-after-reports-gunshots-southeast-charlotte/) (center): 1 shot, killed after reports of gunshots in southeast Charlotte, medics say
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/one-person-killed-in-shooting-on-wendover-road-in-charlotte-medic-says/275-f3e26809-7c87-46ed-adf3-852b01c48267) (center): One person killed in shooting at shopping center in southeast Charlotte; suspect arrested
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/one-dead-after-reported-shooting-in-southeast-charlotte-medic/) (center): Man charged after person fatally shot in southeast Charlotte shopping center: CMPD
+- [The Hill](https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/) (center): Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio
+- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/) (lean-right): Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
 
 
-## 7. Protesting fans block Man United bus and force delayed kickoff in Premier League game
+## 6. Carolina Panthers look to pick up another win against Vikings Sunday
+`Charlotte Local` · Covered by 2 outlets (L 0 · C 1 · R 1)
+
+The Carolina Panthers are riding a wave of momentum into Sunday's matchup with the Minnesota Vikings. (Queen City News (FOX 46))
+
+**How it's being framed**
+- **Center:** Queen City News (FOX 46): “Carolina Panthers look to pick up another win against Vikings Sunday”
+- **Right:** New York Post: “Polymarket promo code NYPMAX1: Deposit $10, get $25 for Panthers vs. Vikings”
+
+**Read it yourself:**
+- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/carolina-panthers-look-to-pick-up-another-win-against-vikings-sunday/) (center): Carolina Panthers look to pick up another win against Vikings Sunday
+- [New York Post](https://nypost.com/2026/12/06/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-panthers-vs-vikings/) (lean-right): Polymarket promo code NYPMAX1: Deposit $10, get $25 for Panthers vs. Vikings
+
+
+## 7. Hezbollah vows to protest Lebanon government
 `Korea` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-Manchester United was forced to delay the start of its Premier League match by 95 minutes on Saturday after it was trapped by protesting fans at its training ground, escalating a crisis at the English soccer giant. The home match against Coventry was scheduled to begin at 3 p.m. local time and eventually kicked off at 4:35 p.m. at Old Trafford, against a backdrop of calls by disgruntled supporters for a change of ownership at the 20-time English champion. United won 3-1 for just its second victo (The Korea Herald)
+BEIRUT (AFP) -- Hezbollah supporters hit the streets for a fifth day on Saturday after their chief Naim Qassem vowed the movement would keep up protests "indefinitely" against Lebanon's government, which is cracking down on the group. As Beirut saw fresh skirmishes, Prime Minister Nawaf Salam said more than 80 soldiers and security forces were hurt in clashes since Tuesday, when the government decided to refer a case involving seized explosives belonging to Hezbollah to a top judicial body. "Tod (The Korea Herald)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Man United fans block team bus, delaying Coventry match”
-- **Center:** The Korea Herald: “Protesting fans block Man United bus and force delayed kickoff in Premier League game”
+- **Left:** Al Jazeera English: “Lebanon on edge as Hezbollah continues ‘existential’ protests”
+- **Center:** The Korea Herald: “Hezbollah vows to protest Lebanon government”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10960279) (center): Protesting fans block Man United bus and force delayed kickoff in Premier League game
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match) (lean-left): Man United fans block team bus, delaying Coventry match
+- [The Korea Herald](https://www.koreaherald.com/article/10960380) (center): Hezbollah vows to protest Lebanon government
+- [Al Jazeera English](https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case) (lean-left): Lebanon on edge as Hezbollah continues ‘existential’ protests
 
 
-## 8. Monroe police sergeant placed on administrative leave after hit-and-run
-`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 8. Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
-A Monroe Police Department sergeant has been placed on administrative leave following a Friday night hit-and-run crash near Unionville-Brief Road and N.C. 218. (WSOC-TV (ABC Charlotte))
+Attorney General Todd Blanche said on Sunday that the Department of Justice has no evidence Nvidia or its CEO, Jensen Huang, violated federal law, defending the chipmaker as it faces mounting congressional scrutiny over the smuggling of its advanced chips to China. Blanche’s defense of Nvidia follows Huang’s testimony before Congress, during which the CEO […] (Washington Examiner)
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Monroe police sergeant placed on leave after hit-and-run crash, officials say” · WCNC (NBC Charlotte): “Police sergeant placed on administrative leave after hit-and-run crash” · WSOC-TV (ABC Charlotte): “Monroe police sergeant placed on administrative leave after hit-and-run” · Queen City News (FOX 46): “Monroe Sergeant on administrative leave after hit-and-run while off-duty: Police”
+- **Center:** The Hill: “Blanche blames second- or third-party companies for chip smuggling”
+- **Right:** Washington Examiner: “Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/05/monroe-police-sergeant-placed-leave-after-hit-and-run-crash-officials-say/) (center): Monroe police sergeant placed on leave after hit-and-run crash, officials say
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/police-sergeant-placed-on-administrative-leave-after-hit-and-run-crash/275-87ecc3b8-5bf3-4201-818c-5aa703cd2aaf) (center): Police sergeant placed on administrative leave after hit-and-run crash
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/monroe-officer-placed-administrative-leave-after-hit-and-run/45564RZ35BHFHE53WMQ7HYP7UE/) (center): Monroe police sergeant placed on administrative leave after hit-and-run
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/union-county/monroe/monroe-sergeant-on-administrative-leave-after-hit-and-run-while-off-duty-police/) (center): Monroe Sergeant on administrative leave after hit-and-run while off-duty: Police
+- [The Hill](https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips/) (center): Blanche blames second- or third-party companies for chip smuggling
+- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4824485/todd-blanche-nvidia-jensen-huang-crime/) (lean-right): Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law
 
 
-## 9. Global IB forecasts for S. Korea's 2027 growth range from 2.9% to 4.2%
-`Korea` `AI & Cybersecurity` · Covered by 2 outlets (L 0 · C 2 · R 0)
+## 9. Israeli strike kills Hamas military chief and three others in Gaza
+· Covered by 5 outlets (L 3 · C 1 · R 1)
 
-Global investment banks are split over South Korea's economic growth outlook for next year, with forecasts ranging from 2.9 percent to 4.2 percent, even after the Bank of Korea sharply raised its projection to 4.1 percent. The central bank on Nov. 26 revised up its 2027 growth outlook by 1.2 percentage points from its previous forecast of 2.9 percent released in August, citing strong exports of semiconductors used in artificial intelligence applications. However, Nomura Securities and Barclays m (The Korea Herald)
+DEIR AL BALAH, Gaza Strip (AP) — An Israeli airstrike killed Hamas’s military chief early Sunday in the Gaza Strip, Israel said. Three senior commanders were also killed in the same strike, Hamas said. Nafiz Sobaih was the third leader of Hamas‘s military wing killed by Israel since the militant group’s longtime leader, Yahya Sinwar, […] (Washington Examiner)
 
 **How it's being framed**
-- **Center:** Yonhap News (English): “Global IB forecasts for S. Korea's 2027 growth range from 2.9 pct to 4.2 pct” · The Korea Herald: “Global IB forecasts for S. Korea's 2027 growth range from 2.9% to 4.2%”
+- **Left:** Al Jazeera English: “Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’” · NPR: “Israeli strike kills Hamas military chief in Gaza” · PBS NewsHour: “Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza”
+- **Center:** BBC News (World): “Hamas military chief killed in overnight Gaza strike”
+- **Right:** Washington Examiner: “Israeli strike kills Hamas military chief and three others in Gaza”
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261206000600320) (center): Global IB forecasts for S. Korea's 2027 growth range from 2.9 pct to 4.2 pct
-- [The Korea Herald](https://www.koreaherald.com/article/10960338) (center): Global IB forecasts for S. Korea's 2027 growth range from 2.9% to 4.2%
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss) (center): Hamas military chief killed in overnight Gaza strike
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone) (lean-left): Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’
+- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4824448/israel-strike-hamas-military-chief-killed-gaza/) (lean-right): Israeli strike kills Hamas military chief and three others in Gaza
+- [NPR](https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza) (lean-left): Israeli strike kills Hamas military chief in Gaza
+- [PBS NewsHour](https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza) (lean-left): Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza
 
 
-## 10. Vietnam takes over 14% of South Korea’s chip exports
-`AI & Cybersecurity` `Korea` `Asia Business & Politics` · Covered by 1 outlet (L 0 · C 1 · R 0)
+## 10. Charlotte FC bests FC Cincinnati, advances to first conference final in club history
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Vietnam has emerged as South Korea’s third-largest semiconductor export market, accounting for more than 14 percent of outbound chip shipments as Korean manufacturers expand their production networks in Southeast Asia, a report showed Sunday. According to the Korea Institute for Industrial Economics and Trade, semiconductor exports to Vietnam reached $24.6 billion in 2025, trailing only China ($47.8 billion) and Taiwan ($36.3 billion). The country received nearly five times as much as Malaysia, (The Korea Herald)
+With a 2-0 win over FC Cincinnati, Charlotte FC advances to the Eastern Conference Final (WCNC (NBC Charlotte))
 
 **How it's being framed**
-- **Center:** The Korea Herald: “Vietnam takes over 14% of South Korea’s chip exports”
+- **Center:** WCNC (NBC Charlotte): “Charlotte FC bests FC Cincinnati, advances to first conference final in club history” · WSOC-TV (ABC Charlotte): “Charlotte FC makes history, advances to the Eastern Conference Finals” · Queen City News (FOX 46): “Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10960339) (center): Vietnam takes over 14% of South Korea’s chip exports
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c) (center): Charlotte FC bests FC Cincinnati, advances to first conference final in club history
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/) (center): Charlotte FC makes history, advances to the Eastern Conference Finals
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/) (center): Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati
 
 
 ---
@@ -173,5 +166,4 @@ Vietnam has emerged as South Korea’s third-largest semiconductor export market
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “‘Unified across the political spectrum’: protesters march in London to demand AI regulation” (The Guardian (World))
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation) (lean-left): ‘Unified across the political spectrum’: protesters march in London to demand AI regulation
+No matching coverage this edition.
