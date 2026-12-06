@@ -1,0 +1,311 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-06T03:30:38.467504+00:00",
+  "local_time": "Saturday, December 5, 2026 · 10:30 PM EST",
+  "local_date": "Dec 5, 2026",
+  "slug": "2026-12-05-2230-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Mike Waltz's appointment as White House press secretary marks a major comeback for the former national security adviser into Trump's inner circle. Why it matters: For Trump, there are few positions more influential — or personal — than press secretary. Waltz's current job as ambassador to the UN is not one of them, a close Trump adviser said. Waltz, 52, has demonstrated the qualities Trump prizes most for the job: the ability to deliver a cogent message and a \"central casting\" look made for TV. The appointment of Waltz — a former Green Beret with hawkish foreign policy views — signals a White… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T10:04:08+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "published": "2026-12-05T22:01:00+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+          "url": "https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion",
+          "published": "2026-12-05T18:35:13+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’",
+          "url": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/",
+          "published": "2026-12-05T15:07:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Weather Impact Alert Sunday night for strong storms and heavy rain",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A strong storm system approaching from the west on Sunday may bring severe thunderstorms and localized flooding to the Carolinas, especially North Carolina. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "First Alert: Tracking dense fog plus rain and storms for Sunday",
+          "url": "https://www.wbtv.com/2026/12/05/warm-saturday-ahead-potentially-severe-sunday-storms-carolinas/",
+          "published": "2026-12-06T01:29:19+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Weather Impact Alert Sunday night for strong storms and heavy rain",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-05T23:22:12+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Strong storms arrive overnight Sunday into Monday",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-strong-storms-arrive-overnight-sunday-into-monday/OLBEBITWZBA7DHKCVBBYIBQXFI/",
+          "published": "2026-12-06T00:59:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Reggae Girlz starting XI unchanged vs Canada in Concacaf W Championship final",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Reggae Girlz starting XI unchanged vs Canada in Concacaf W Championship final",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/reggae-girlz-starting-xi-unchanged-vs-canada-concacaf-w-championship-final/",
+          "published": "2026-12-05T23:38:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump renames California forest after film star John Wayne",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport. (BBC News (US & Canada))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump renames California forest after film star John Wayne",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T16:59:38+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+          "published": "2026-12-06T00:28:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Malahoo Forte touts bipartisan approach to constituency development",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Malahoo Forte touts bipartisan approach to constituency development",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/malahoo-forte-touts-bipartisan-approach-constituency-development/",
+          "published": "2026-12-05T21:52:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Danlyonn, RGNA DXN and Kyxgston unite for ‘A Ghetto Fairy Tale’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Danlyonn, RGNA DXN and Kyxgston unite for ‘A Ghetto Fairy Tale’",
+          "url": "https://www.jamaicaobserver.com/2026/12/05/danlyonn-rgna-dxn-kyxgston-unite-ghetto-fairy-tale/",
+          "published": "2026-12-05T21:44:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Uncle Murda Questions Rick Ross’ Role In Meek Mill’s Early Record Deal",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Uncle Murda compares Rick Ross' mentorship of Meek Mill with the answer he got when he took an Empire offer to 50 Cent. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Uncle Murda Questions Rick Ross’ Role In Meek Mill’s Early Record Deal",
+          "url": "https://allhiphop.com/news/uncle-murda-questions-rick-ross-role-in-meek-mills-early-record-deal/",
+          "published": "2026-12-06T03:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Stephen A. Smith Explains Why He Stood With Ice Cube Over Trump Backlash",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Stephen A. Smith revisits Ice Cube's 2020 political controversy and shares why he thinks Black voters are taken for granted. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Stephen A. Smith Explains Why He Stood With Ice Cube Over Trump Backlash",
+          "url": "https://allhiphop.com/news/stephen-a-smith-explains-why-he-stood-with-ice-cube-over-trump-backlash/",
+          "published": "2026-12-06T02:30:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 12,
+    "right": 0
+  },
+  "stats": {
+    "articles": 191,
+    "stories_found": 155,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}
