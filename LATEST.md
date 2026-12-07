@@ -1,78 +1,143 @@
-# My Daily Brief: Midday edition
-_Sunday, December 6, 2026 · 2:30 PM EST · 360 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Sunday, December 6, 2026 · 10:49 PM EST · 423 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 7 left · 16 center · 9 right
+**Sources linked in this edition:** 9 left · 22 center · 6 right
 
 ---
 
 ## 1. Chuck Schumer won't seek reelection in 2028
-`US Headlines` · Covered by 15 outlets (L 5 · C 7 · R 3)
+`US Headlines` · Covered by 13 outlets (L 4 · C 8 · R 1)
 
 Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two years after decades on the Hill leading Senate Democrats through the end of President Trump's term. His departure will trigger auditions for the leadership role — and hones the spotlight on Rep. Alexandria Ocasio-Cortez as a potential successor for his Senate seat. Driving the news: "It's time to pass the torch," Schumer, 76, told the Times. "But you don't… (Axios)
 
 **How it's being framed**
 - **Left:** The Guardian (US): “Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader” · Vox: “Why Chuck Schumer’s retirement matters”
-- **Center:** Axios: “Chuck Schumer won't seek reelection in 2028” · The Hill: “El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’”
-- **Right:** Fox News: “Schumer’s retirement opens the door to a high-profile New York Senate race” · Washington Examiner: “Progressives give retiring Schumer his flowers: ‘There will never be another’”
+- **Center:** Deutsche Welle: “Chuck Schumer to retire from US Senate in 2029” · Axios: “Chuck Schumer won't seek reelection in 2028” · The Hill: “El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’”
+- **Right:** The Daily Caller: “Sen Chuck Schumer Announces Intent To Retire After 2028”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028) (center): Chuck Schumer won't seek reelection in 2028
+- [Deutsche Welle](https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf) (center): Chuck Schumer to retire from US Senate in 2029
 - [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader) (lean-left): Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader
-- [Fox News](https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race) (right): Schumer’s retirement opens the door to a high-profile New York Senate race
-- [The Hill](https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/) (center): El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’
+- [The Daily Caller](https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times) (right): Sen Chuck Schumer Announces Intent To Retire After 2028
+- [Axios](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028) (center): Chuck Schumer won't seek reelection in 2028
 - [Vox](https://www.vox.com/politics/513456/chuck-schumers-retirement-2028) (left): Why Chuck Schumer’s retirement matters
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4824447/progressive-democrats-schumer-retiring/) (lean-right): Progressives give retiring Schumer his flowers: ‘There will never be another’
+- [The Hill](https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/) (center): El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’
 
 
-## 2. Trump names Waltz as White House Press Secretary
-`US Headlines` `Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 2. Israel's Eisenkot says he's formed a government, vote expected this week
+· Covered by 9 outlets (L 4 · C 3 · R 2)
 
-WASHINGTON (AFP) -- US President Donald Trump tapped UN ambassador Mike Waltz on Friday to be the next White House press secretary, as his administration prepared for stronger oversight from a Democrat-controlled Congress. Trump has been searching for a replacement for Karoline Leavitt, a staunch ally who defended him at combative media briefings before stepping down in August. Her successor Katie Zacharia lasted less than a week, and the post has been vacant since mid-October. The Republican pr (The Korea Herald)
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Mike Waltz vows to be a fighter for Trump as the next press secretary”
-- **Center:** The Korea Herald: “Trump names Waltz as White House Press Secretary” · The Hill: “Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’”
-- **Right:** Fox News: “Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10960382) (center): Trump names Waltz as White House Press Secretary
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary) (lean-left): Mike Waltz vows to be a fighter for Trump as the next press secretary
-- [Fox News](https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room) (right): Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room
-- [The Hill](https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/) (center): Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’
-
-
-## 3. China's test lifts veil on space warfare: US
-`Asia Business & Politics` `Korea` · Covered by 3 outlets (L 0 · C 2 · R 1)
-
-China's first-ever test of a weapon fired from an orbital satellite has lifted the veil on space warfare, a top US admiral said Saturday, expressing surprise at ‌Beijing's brazenness and warning of a new military challenge. Reuters exclusively reported on Friday that China conducted a groundbreaking weapons test in late October, attempting to intercept a missile launched from Earth with a projectile fired from an orbiting satellite ⁠hundreds of kilometers above the planet. The test marked a pote (The Korea Herald)
+Israel's opposition leader Gadi Eisenkot announced Sunday that he's succeeded in forming a new government and will seek a vote of confidence in the next few days to replace Prime Minister Benjamin Netanyahu. Why it matters: Though Eisenkot's effort to create a centrist governing coalition could still fall apart, his move signals that Netanyahu is on the brink of losing power. An Eisenkot-led government could reshape Israel's international standing, which has been damaged under Netanyahu. Driving the news: Eisenkot made the announcement hours before his mandate was set to expire. After four… (Axios)
 
 **How it's being framed**
-- **Center:** Newsweek: “SpaceX Launches US Spy Satellites Amid Growing China Space Threat” · The Korea Herald: “China's test lifts veil on space warfare: US”
-- **Right:** Fox News: “Top US military official surprised at China's 'brazenness' in testing space-based weapons”
+- **Left:** The Guardian (World): “Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened” · PBS NewsHour: “Israeli opposition leader Eisenkot says he has formed a new government for parliament approval”
+- **Center:** Deutsche Welle: “Gadi Eisenkot: A former IDF general and Israel's next prime minister” · Axios: “Israel's Eisenkot says he's formed a government, vote expected this week”
+- **Right:** Fox News (World): “Netanyahu’s grip on power set to end as former Israeli military chief forms coalition” · Washington Examiner: “Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval”
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/spacex-launches-us-spy-satellites-amid-growing-china-space-threat-12798130) (center): SpaceX Launches US Spy Satellites Amid Growing China Space Threat
-- [Fox News](https://www.foxnews.com/politics/top-us-military-official-surprised-chinas-brazen-testing-space-based-weapons) (right): Top US military official surprised at China's 'brazenness' in testing space-based weapons
-- [The Korea Herald](https://www.koreaherald.com/article/10960375) (center): China's test lifts veil on space warfare: US
+- [Deutsche Welle](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf) (center): Gadi Eisenkot: A former IDF general and Israel's next prime minister
+- [The Guardian (World)](https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates) (lean-left): Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened
+- [Fox News (World)](https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition) (right): Netanyahu’s grip on power set to end as former Israeli military chief forms coalition
+- [Axios](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu) (center): Israel's Eisenkot says he's formed a government, vote expected this week
+- [PBS NewsHour](https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval) (lean-left): Israeli opposition leader Eisenkot says he has formed a new government for parliament approval
+- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/) (lean-right): Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval
 
 
-## 4. ELI STEELE: The march for Jacky Liang was a march for America
-`Asia Business & Politics` · Covered by 3 outlets (L 0 · C 2 · R 1)
+## 3. F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says
+· Covered by 7 outlets (L 3 · C 3 · R 1)
 
-Thousands marched across the Brooklyn Bridge for slain chef Jacky Liang, chanting "Where is Mamdani?" at City Hall over subway safety failures. (Fox News)
+US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an… (The Guardian (US))
 
 **How it's being framed**
-- **Center:** Newsweek: “‘Where’s Mamdani?’ Chants at NY Subway Attack Protests: ‘Asian Lives Matter’” · BBC News (World): “New Yorkers march to honour immigrant chef killed in subway attack”
-- **Right:** Fox News: “ELI STEELE: The march for Jacky Liang was a march for America”
+- **Left:** PBS NewsHour: “F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says” · The Guardian (US): “F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says”
+- **Center:** BBC News (World): “Fighter jet downed near Hormuz was 'friendly fire' incident, US military says” · Deutsche Welle: “US F-16 downed near Iran mistakenly targeted by own side, US says” · The Hill: “Centcom confirms F-16 downed by friendly fire near Strait of Hormuz”
+- **Right:** Washington Examiner: “F-16 downed by ‘incorrect targeting’ from another US aircraft”
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/wheres-mamdani-chants-at-ny-subway-attack-protests-asian-lives-matter-12798085) (center): ‘Where’s Mamdani?’ Chants at NY Subway Attack Protests: ‘Asian Lives Matter’
-- [Fox News](https://www.foxnews.com/opinion/eli-steele-march-jacky-liang-march-america) (right): ELI STEELE: The march for Jacky Liang was a march for America
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss) (center): New Yorkers march to honour immigrant chef killed in subway attack
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss) (center): Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
+- [PBS NewsHour](https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says) (lean-left): F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/) (lean-right): F-16 downed by ‘incorrect targeting’ from another US aircraft
+- [Deutsche Welle](https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf) (center): US F-16 downed near Iran mistakenly targeted by own side, US says
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting) (lean-left): F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says
+- [The Hill](https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/) (center): Centcom confirms F-16 downed by friendly fire near Strait of Hormuz
 
 
-## 5. Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
+## 4. I See Buildings Fall Like Lightning named best British independent film
+`Korea` · Covered by 3 outlets (L 1 · C 2 · R 0)
+
+Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top contender Elsinore and its star, Andrew Scott. The winning film, which follows five friends from a working-class estate in Birmingham as they grapple with life in their late 20s, took home five awards at the British independent film awards (Bifas). Clio Barnard won best director for the first time, after… (The Guardian (World))
+
+**How it's being framed**
+- **Left:** The Guardian (World): “I See Buildings Fall Like Lightning named best British independent film”
+- **Center:** Yonhap News (English): “'Possible Love' wins 3 awards from Los Angeles Film Critics Association” · The Korea Herald: “'Possible Love' wins 3 awards from Los Angeles Film Critics Association”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207002600315) (center): 'Possible Love' wins 3 awards from Los Angeles Film Critics Association
+- [The Guardian (World)](https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film) (lean-left): I See Buildings Fall Like Lightning named best British independent film
+- [The Korea Herald](https://www.koreaherald.com/article/10961031) (center): 'Possible Love' wins 3 awards from Los Angeles Film Critics Association
+
+
+## 5. US military disables tanker attempting to break Iran naval blockade in Gulf of Oman
+`AI & Cybersecurity` · Covered by 3 outlets (L 0 · C 2 · R 1)
+
+The U.S. military disabled a commercial tanker that it said was trying to break the Iran blockade, according to U.S. Central Command (Centcom). Centcom said in a press release that on Sunday in the Gulf of Oman, it “disabled” the commercial tanker “after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to… (The Hill)
+
+**How it's being framed**
+- **Center:** CNBC: “U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall” · The Hill: “US military disables tanker attempting to break Iran naval blockade in Gulf of Oman”
+- **Right:** Fox News: “US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings”
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html) (center): U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall
+- [Fox News](https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings) (right): US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings
+- [The Hill](https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/) (center): US military disables tanker attempting to break Iran naval blockade in Gulf of Oman
+
+
+## 6. Search for missing MH370 plane resumes, families say
+`Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
+
+The renewed search for missing MH370 comes more than 12 years after the Malaysia Airlines plane disappeared with 239 people on board, leaving families still waiting for answers. (CNA (Channel NewsAsia))
+
+**How it's being framed**
+- **Left:** Al Jazeera English: “Search for missing Malaysia Airlines Flight MH370 resumes”
+- **Center:** BBC News (World): “Search for missing MH370 plane resumes, families say, as they 'remain hopeful'” · CNA (Channel NewsAsia): “Search for missing MH370 plane resumes, families say”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss) (center): Search for missing MH370 plane resumes, families say, as they 'remain hopeful'
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes) (lean-left): Search for missing Malaysia Airlines Flight MH370 resumes
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581) (center): Search for missing MH370 plane resumes, families say
+
+
+## 7. Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati
+`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+
+No. 5 seed Charlotte travels to play the third-seeded New England Revolution on Saturday in the Eastern Conference final. (WBTV (CBS Charlotte))
+
+**How it's being framed**
+- **Center:** WBTV (CBS Charlotte): “Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati” · WCNC (NBC Charlotte): “Charlotte FC bests FC Cincinnati, advances to first conference final in club history” · WSOC-TV (ABC Charlotte): “Charlotte FC makes history, advances to first Eastern Conference Finals” · Queen City News (FOX 46): “Charlotte FC advances to first Eastern Conference Final with 3-1 win over Cincinnati”
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/06/charlotte-advances-first-eastern-conference-final-with-3-1-victory-over-cincinnati/) (center): Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c) (center): Charlotte FC bests FC Cincinnati, advances to first conference final in club history
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/) (center): Charlotte FC makes history, advances to first Eastern Conference Finals
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/) (center): Charlotte FC advances to first Eastern Conference Final with 3-1 win over Cincinnati
+
+
+## 8. Nearly 5 million under tornado watch in US amid severe weather in south
+`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands without power. A violent night of severe storms and tornadoes across the Great Plains and south intensified overnight as a large tornado ripped through Siloam Springs, Arkansas – a city of less than 25,000 people near the border of Oklahoma – devastating much of the town and injuring… (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Nearly 5 million under tornado watch in US amid severe weather in south”
+- **Center:** Queen City News (FOX 46): “Severe weather risk with potentially damaging winds overnight in the Charlotte region”
+
+**Read it yourself:**
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/severe-weather-risk-with-potentially-damaging-winds-overnight-in-the-charlotte-region/) (center): Severe weather risk with potentially damaging winds overnight in the Charlotte region
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south) (lean-left): Nearly 5 million under tornado watch in US amid severe weather in south
+
+
+## 9. Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
 `AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
 Sen. John Kennedy (R-LA) threatened Sunday to strip Commerce Secretary Howard Lutnick of his authority over U.S. export controls as Congress investigates how advanced Nvidia chips made their way to China despite federal restrictions. Kennedy, a member of the Senate banking committee, suggested Congress could transfer that authority to Treasury Secretary Scott Bessent or Secretary […] (Washington Examiner)
@@ -86,78 +151,17 @@ Sen. John Kennedy (R-LA) threatened Sunday to strip Commerce Secretary Howard Lu
 - [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/) (lean-right): Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
 
 
-## 6. Carolina Panthers look to pick up another win against Vikings Sunday
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 1 · R 1)
+## 10. LG Energy Solution suspends global production following cyberattack
+`AI & Cybersecurity` `Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-The Carolina Panthers are riding a wave of momentum into Sunday's matchup with the Minnesota Vikings. (Queen City News (FOX 46))
-
-**How it's being framed**
-- **Center:** Queen City News (FOX 46): “Carolina Panthers look to pick up another win against Vikings Sunday”
-- **Right:** New York Post: “Polymarket promo code NYPMAX1: Deposit $10, get $25 for Panthers vs. Vikings”
-
-**Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/carolina-panthers-look-to-pick-up-another-win-against-vikings-sunday/) (center): Carolina Panthers look to pick up another win against Vikings Sunday
-- [New York Post](https://nypost.com/2026/12/06/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-panthers-vs-vikings/) (lean-right): Polymarket promo code NYPMAX1: Deposit $10, get $25 for Panthers vs. Vikings
-
-
-## 7. Hezbollah vows to protest Lebanon government
-`Korea` · Covered by 2 outlets (L 1 · C 1 · R 0)
-
-BEIRUT (AFP) -- Hezbollah supporters hit the streets for a fifth day on Saturday after their chief Naim Qassem vowed the movement would keep up protests "indefinitely" against Lebanon's government, which is cracking down on the group. As Beirut saw fresh skirmishes, Prime Minister Nawaf Salam said more than 80 soldiers and security forces were hurt in clashes since Tuesday, when the government decided to refer a case involving seized explosives belonging to Hezbollah to a top judicial body. "Tod (The Korea Herald)
+LG Energy Solution has suspended production at all its facilities following a cyberattack to prevent further damage. The company has yet to determine when operations will resume. In a regulatory filing on Monday, the company said it detected an external cyberattack early Sunday and shut down its network systems to prevent the incident from spreading. The suspension covers all production facilities worldwide, including its Ochang 1 and 2 plants in South Korea. According to the filing, the affecte (The Korea Herald)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Lebanon on edge as Hezbollah continues ‘existential’ protests”
-- **Center:** The Korea Herald: “Hezbollah vows to protest Lebanon government”
+- **Center:** Yonhap News (English): “(LEAD) LG Energy Solution suspends production at global plants after cyberattack” · The Korea Herald: “LG Energy Solution suspends global production following cyberattack”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10960380) (center): Hezbollah vows to protest Lebanon government
-- [Al Jazeera English](https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case) (lean-left): Lebanon on edge as Hezbollah continues ‘existential’ protests
-
-
-## 8. Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 0 · C 1 · R 1)
-
-Attorney General Todd Blanche said on Sunday that the Department of Justice has no evidence Nvidia or its CEO, Jensen Huang, violated federal law, defending the chipmaker as it faces mounting congressional scrutiny over the smuggling of its advanced chips to China. Blanche’s defense of Nvidia follows Huang’s testimony before Congress, during which the CEO […] (Washington Examiner)
-
-**How it's being framed**
-- **Center:** The Hill: “Blanche blames second- or third-party companies for chip smuggling”
-- **Right:** Washington Examiner: “Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips/) (center): Blanche blames second- or third-party companies for chip smuggling
-- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4824485/todd-blanche-nvidia-jensen-huang-crime/) (lean-right): Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law
-
-
-## 9. Israeli strike kills Hamas military chief and three others in Gaza
-· Covered by 5 outlets (L 3 · C 1 · R 1)
-
-DEIR AL BALAH, Gaza Strip (AP) — An Israeli airstrike killed Hamas’s military chief early Sunday in the Gaza Strip, Israel said. Three senior commanders were also killed in the same strike, Hamas said. Nafiz Sobaih was the third leader of Hamas‘s military wing killed by Israel since the militant group’s longtime leader, Yahya Sinwar, […] (Washington Examiner)
-
-**How it's being framed**
-- **Left:** Al Jazeera English: “Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’” · NPR: “Israeli strike kills Hamas military chief in Gaza” · PBS NewsHour: “Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza”
-- **Center:** BBC News (World): “Hamas military chief killed in overnight Gaza strike”
-- **Right:** Washington Examiner: “Israeli strike kills Hamas military chief and three others in Gaza”
-
-**Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss) (center): Hamas military chief killed in overnight Gaza strike
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone) (lean-left): Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4824448/israel-strike-hamas-military-chief-killed-gaza/) (lean-right): Israeli strike kills Hamas military chief and three others in Gaza
-- [NPR](https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza) (lean-left): Israeli strike kills Hamas military chief in Gaza
-- [PBS NewsHour](https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza) (lean-left): Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza
-
-
-## 10. Charlotte FC bests FC Cincinnati, advances to first conference final in club history
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
-
-With a 2-0 win over FC Cincinnati, Charlotte FC advances to the Eastern Conference Final (WCNC (NBC Charlotte))
-
-**How it's being framed**
-- **Center:** WCNC (NBC Charlotte): “Charlotte FC bests FC Cincinnati, advances to first conference final in club history” · WSOC-TV (ABC Charlotte): “Charlotte FC makes history, advances to the Eastern Conference Finals” · Queen City News (FOX 46): “Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati”
-
-**Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c) (center): Charlotte FC bests FC Cincinnati, advances to first conference final in club history
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/) (center): Charlotte FC makes history, advances to the Eastern Conference Finals
-- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/) (center): Charlotte FC advances to Eastern Conference Final with 3-1 win over Cincinnati
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207004051320) (center): (LEAD) LG Energy Solution suspends production at global plants after cyberattack
+- [The Korea Herald](https://www.koreaherald.com/article/10961127) (center): LG Energy Solution suspends global production following cyberattack
 
 
 ---
