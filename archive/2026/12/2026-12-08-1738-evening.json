@@ -1,0 +1,704 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-08T22:38:42.282561+00:00",
+  "local_time": "Tuesday, December 8, 2026 · 5:38 PM EST",
+  "local_date": "Dec 8, 2026",
+  "slug": "2026-12-08-1738-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed” · The Verge: “DOJ links Megaspeed to alleged Nvidia chip smuggling”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Chinese CEO charged with conspiracy to divert Nvidia tech to China” · TechCrunch (AI): “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” · The Hill: “DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Chinese Exec Indicted Over Alleged Scheme Diverting Billions In Nvidia Chips To China”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+          "published": "2026-12-08T21:54:50+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published": "2026-12-08T20:05:39+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Chinese Exec Indicted Over Alleged Scheme Diverting Billions In Nvidia Chips To China",
+          "url": "https://dailycaller.com/2026/12/08/chinese-exec-indicted-nvidia-chips-megaspeed-china",
+          "published": "2026-12-08T17:09:46+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "published": "2026-12-08T17:00:38+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "published": "2026-12-08T19:40:46+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed",
+          "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/",
+          "published": "2026-12-08T17:08:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "AOC will run for Senate in 2028. Which Democrats might run for president?",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Lawmaker’s announcement has voters thinking ahead, as midterms showed ideological intraparty lines less clear Alexandria Ocasio-Cortez, the New York congresswoman, announced on Tuesday that she would run for US Senate, ending speculation about a presidential bid for the 37-year-old while igniting questions of who will run for the top ticket in 2028. Her early announcement, so soon after the conclusion of the midterms and just days after the US senator Chuck Schumer announced he would not seek re-election next cycle, allows other presidential hopefuls to weigh their own decisions, with one of… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “AOC will run for Senate in 2028. Which Democrats might run for president?” · Vox: “AOC isn’t running for president. What will the left do now?” · PBS NewsHour: “Ocasio-Cortez announces 2028 Senate campaign to replace Schumer”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “What AOC's Senate run could mean for her political future” · Axios: “AOC is running for Senate. Some supporters still see a future president.” · The Hill: “Ocasio-Cortez crushes dreams of progressives with Senate decision”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 5,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 9,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T21:24:03+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "AOC will run for Senate in 2028. Which Democrats might run for president?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president",
+          "published": "2026-12-08T19:50:32+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "AOC is running for Senate. Some supporters still see a future president.",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny",
+          "published": "2026-12-08T14:46:30+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "AOC isn’t running for president. What will the left do now?",
+          "url": "https://www.vox.com/politics/513588/aoc-left-senate-president-candidate-2028",
+          "published": "2026-12-08T17:30:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+          "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
+          "published": "2026-12-08T21:33:15+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+          "url": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer",
+          "published": "2026-12-08T15:57:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Trump's White House messaging reboot starts with a new press secretary",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "On a Friday flight out West, President Trump was thinking about expanding his communications staff when he realized his next White House press secretary was sitting in front of him: UN Ambassador Mike Waltz . \"POTUS offered it to him on Air Force One and Mike couldn't say no,\" said a source briefed on the conversation. Why it matters: Naming Waltz as the new press secretary fills in a missing puzzle piece for the White House's messaging operation, which Trump wants to expand to prepare for the new dynamic of a hostile Democratic Congress in his final two years in office, advisers say. As a UN… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Steven Cheung to step down as Trump’s White House communications director”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Steven Cheung to step down as Trump's White House communications director” · CNBC: “White House communications director Steven Cheung to step down” · Axios: “Trump's White House messaging reboot starts with a new press secretary” · The Hill: “Waltz’s new White House role praised as sharp move”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “White House Comms Director Steven Cheung Announces His Exit”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Steven Cheung to step down as Trump's White House communications director",
+          "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T22:03:43+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Steven Cheung to step down as Trump’s White House communications director",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+          "published": "2026-12-08T21:08:57+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "White House Comms Director Steven Cheung Announces His Exit",
+          "url": "https://dailycaller.com/2026/12/08/steven-cheung-mike-walz-white-house-private-sector-communications",
+          "published": "2026-12-08T19:52:25+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "White House communications director Steven Cheung to step down",
+          "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+          "published": "2026-12-08T19:52:18+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump's White House messaging reboot starts with a new press secretary",
+          "url": "https://www.axios.com/2026/12/08/trump-mike-waltz-white-house-comms",
+          "published": "2026-12-08T10:20:06+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Waltz’s new White House role praised as sharp move",
+          "url": "https://thehill.com/homenews/6264270-waltzs-new-white-house-role-praised-as-sharp-move/",
+          "published": "2026-12-08T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Federal Reserve likely to raise rates to keep up inflation fight",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity"
+      ],
+      "summary": "Federal Reserve officials are likely to raise interest rates by a quarter point Wednesday as they seek to tamp down persistent inflation and bring it closer to their 2 percent target. A quarter-point increase would mark the second one in three meetings of the Federal Open Market Committee (FOMC). The Fed hiked rates in September… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike” · The Hill: “Federal Reserve likely to raise rates to keep up inflation fight”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “The Fed is poised to raise rates again. What comes next could be key.”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+          "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+          "published": "2026-12-08T16:27:27+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+          "published": "2026-12-08T20:47:32+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "The Fed is poised to raise rates again. What comes next could be key.",
+          "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+          "published": "2026-12-08T11:00:16+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Federal Reserve likely to raise rates to keep up inflation fight",
+          "url": "https://thehill.com/business/6266282-fed-rate-hike-likely-inflation/",
+          "published": "2026-12-08T18:19:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Far-right politician elected as German state premier for first time since 1945",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called a “profound turning point” for the country. It was a political earthquake in a country that since 1945 has tried to maintain a “firewall” against the far right, and a profound blow for Merz, who had promised to reduce the AfD’s… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Far-right politician elected as German state premier for first time since 1945” · NPR: “A far-right party will lead a German state for the first time since the Nazi era” · PBS NewsHour: “A far-right party will lead a German state for the 1st time since the Nazi era”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Who is Ulrich Siegmund, Germany's first AfD premier?” · BBC News (World): “Far right takes power in German state for first time since World War Two” · Axios: “For the first time since Nazi Germany, the far right will run a German state”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+          "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-08T11:35:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "published": "2026-12-08T15:45:55+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T16:56:50+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "published": "2026-12-08T12:29:28+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "For the first time since Nazi Germany, the far right will run a German state",
+          "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+          "published": "2026-12-08T16:48:18+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "A far-right party will lead a German state for the 1st time since the Nazi era",
+          "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era",
+          "published": "2026-12-08T16:47:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Lawyer for family of Jacky Jie Cai Liang says there’s no evidence the Chinese chef’s subway killing was a hate crime The New York City police department (NYPD) said Tuesday that it had sent 100 additional officers to patrol the city’s subway network in response to Friday’s death of Jacky Jie Cai Liang, a Chinese chef who was beaten by three teenagers in an attack late November. “Since this horrific murder, we have increased our deployment in transit by an additional 100 officers each day,” the department said in a statement reported by the city’s ABC7 news affiliate. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “NYPD sends 100 additional officers to patrol city’s subways after killing of chef” · PBS NewsHour: “NYPD and National Guard increase subway presence after fatal attack on Chinese chef”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “NYPD adds 100 officers, Hochul promises National Guard troops after deadly subway attack”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NYPD adds 100 officers, Hochul promises National Guard troops after deadly subway attack",
+          "url": "https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/",
+          "published": "2026-12-08T22:25:11+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+          "published": "2026-12-08T20:30:12+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "NYPD and National Guard increase subway presence after fatal attack on Chinese chef",
+          "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
+          "published": "2026-12-08T21:18:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "‘My plan all along’: Communications show consultant, law firm sought to expand role at CMS",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Law firm Poyner Spruill and controversial consultant Raki McGregor worked this spring to expand their work in Charlotte-Mecklenburg Schools without disclosing McGregor’s involvement, new emails and text messages show. (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “‘My plan all along’: Communications show consultant, law firm sought to expand role at CMS”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Texts reveal CMS consultant sought to hide identity from district”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Texts reveal CMS consultant sought to hide identity from district",
+          "url": "https://www.wsoctv.com/news/local/texts-reveal-cms-consultant-sought-hide-identity-district/UL3QHEOOXBGA3HZME2DMF4YPXU/",
+          "published": "2026-12-08T22:16:28+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘My plan all along’: Communications show consultant, law firm sought to expand role at CMS",
+          "url": "https://www.wfae.org/education/2026-12-08/my-plan-all-along-communications-show-consultant-law-firm-sought-to-expand-role-at-cms",
+          "published": "2026-12-08T20:33:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Mecklenburg County issues warning about kratom, often called 'gas station heroin'",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Mecklenburg County health officials are warning residents about concentrated kratom products that contain 7-OH, an addictive compound linked to hospitalizations, overdoses and deaths. (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Mecklenburg County issues warning about kratom, often called 'gas station heroin'”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Mecklenburg County warns of rising kratom use among young people”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mecklenburg County warns of rising kratom use among young people",
+          "url": "https://www.wsoctv.com/news/local/mecklenburg-county-warns-rising-kratom-use-among-young-people/7H5WZBLY7FBEBD7LYU5CYAWZKY/",
+          "published": "2026-12-08T21:00:18+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Mecklenburg County issues warning about kratom, often called 'gas station heroin'",
+          "url": "https://www.wfae.org/health/2026-12-08/mecklenburg-county-issues-warning-about-kratom-often-called-gas-station-heroin",
+          "published": "2026-12-08T21:39:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Does NewJeans' comeback as a duo signal the end?",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "NewJeans is set to return as a duo nearly three years after its last release, prompting music critics to question whether the formerly five-member group is effectively heading toward disbandment. Ador, a subsidiary of Hybe, announced Tuesday that Haerin and Hyein will release a new album under the NewJeans name in the first half of 2027, while Minji will pursue an acting career and Hanni will continue her music career as a solo artist. Haerin and Hyein have been involved in the early stages of a (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Does NewJeans' comeback as a duo signal the end?” · BBC News (Asia): “NewJeans to return as duo after bruising battle with record label” · Yonhap News (English): “(LEAD) NewJeans to return in first half of 2027 with Haerin, Hyein”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Does NewJeans' comeback as a duo signal the end?",
+          "url": "https://www.koreaherald.com/article/10963032",
+          "published": "2026-12-08T08:51:18+00:00"
+        },
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NewJeans to return as duo after bruising battle with record label",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T09:07:06+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) NewJeans to return in first half of 2027 with Haerin, Hyein",
+          "url": "https://en.yna.co.kr/view/AEN20261208005651315",
+          "published": "2026-12-08T05:49:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Personal info of some 5.7m digital wallet service users breached in cyberattack",
+      "topics": [
+        "Korea",
+        "AI & Cybersecurity"
+      ],
+      "summary": "Local digital payment service NHN PAYCO was compromised via a cyberattack, resulting in the leakage of personal information of some 5.7 million users and 360,000 affiliated merchants, the company said Tuesday. The data breach, caused by malware installed from an unauthorized user, was detected on Sunday, NHN PAYCO said. Personal information that was breached includes user names, addresses, phone numbers, account numbers and nationalities. Sensitive information from some users, such as resident r (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack” · The Korea Herald: “Personal info of some 5.7m digital wallet service users breached in cyberattack” · CNA (Channel NewsAsia): “South Korea's NHN Payco says data breach exposed personal information of about 6 million users”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
+          "url": "https://en.yna.co.kr/view/AEN20261208005352320",
+          "published": "2026-12-08T05:55:00+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Personal info of some 5.7m digital wallet service users breached in cyberattack",
+          "url": "https://www.koreaherald.com/article/10962763",
+          "published": "2026-12-08T06:04:51+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "South Korea's NHN Payco says data breach exposed personal information of about 6 million users",
+          "url": "https://www.channelnewsasia.com/business/south-korea-nhn-payco-data-breach-6627271",
+          "published": "2026-12-08T05:09:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "4 matching article(s), latest: “World on borrowed time with AI safety, Microsoft warns” (BBC News (World))",
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T17:47:05+00:00"
+        },
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "California lawmakers push aggressive new AI safety legislation",
+          "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+          "published": "2026-12-08T15:08:00+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+          "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "published": "2026-12-08T14:30:39+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+          "published": "2026-12-08T14:22:39+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 14,
+    "center": 24,
+    "right": 3
+  },
+  "stats": {
+    "articles": 630,
+    "stories_found": 456,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

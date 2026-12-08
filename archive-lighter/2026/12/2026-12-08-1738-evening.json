@@ -1,0 +1,321 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-08T22:38:49.846517+00:00",
+  "local_time": "Tuesday, December 8, 2026 · 5:38 PM EST",
+  "local_date": "Dec 8, 2026",
+  "slug": "2026-12-08-1738-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "AOC is running for Senate. Some supporters still see a future president.",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Rep. Alexandria Ocasio-Cortez 's announcement that she will run for Chuck Schumer's Senate seat in 2028 has already reshaped the political calculus for Democrats. The big picture: Ocasio-Cortez's decision takes a prominent progressive contender out of the 2028 presidential race and makes her an early front-runner for Schumer's seat. What they're saying: The responses to AOC's announcement, which comes days after incoming Senate Majority Leader Chuck Schumer's (D-N.Y.) weekend retirement announcement , have ranged from praise for making the decision early in the 2028 race to skepticism about… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T21:24:03+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "published": "2026-12-08T13:58:43+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "AOC is running for Senate. Some supporters still see a future president.",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny",
+          "published": "2026-12-08T14:46:30+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+          "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
+          "published": "2026-12-08T21:33:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Epidemiologists release measles death criteria, urge CDC to use state counts",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "Coordinating with the Centers for Disease Control and Prevention (CDC), a national group of state epidemiologists released a new definition for measles deaths, recommending federal authorities accept the counts states provide. The Council of State and Territorial Epidemiologists (CSTE) announced on Monday it was adopting a new definition for measles-associated deaths. Under the new definition,… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Epidemiologists release measles death criteria, urge CDC to use state counts",
+          "url": "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/",
+          "published": "2026-12-08T21:27:48+00:00"
+        },
+        {
+          "source": "NPR Health",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Public health group releases new definition for measles-related death",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+          "published": "2026-12-08T09:45:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "More than 1,200 kids celebrate the holidays at Panthers ‘Joy to the Carolinas’ event",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- The holiday season was a little brighter for more than 1,200 children across the Carolinas on Tuesday. The David and Nicole Tepper Foundation teamed up with the Carolina Panthers and Coca-Cola Consolidated for the 8th annual \"Joy to the Carolinas\" celebration at Bank of America Stadium. Students from several elementary [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Carolina Panthers spread holiday joy to more than 1,200 children",
+          "url": "https://www.wsoctv.com/news/local/carolina-panthers-spread-holiday-joy-more-than-1200-children/WNPI3CKIVRG4TCA467C4QA5GLI/",
+          "published": "2026-12-08T21:35:41+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "More than 1,200 kids celebrate the holidays at Panthers ‘Joy to the Carolinas’ event",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/more-than-1200-kids-celebrate-the-holidays-at-panthers-joy-to-the-carolinas-event/",
+          "published": "2026-12-08T19:46:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Murkowski: ‘Wrong’ for Trump administration to use TikTok settlement money to fund DC projects",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Sen. Lisa Murkowski (R-Alaska) on Monday said it is “wrong” for the Trump administration to use $300 million from the Department of Justice’s (DOJ) settlement with TikTok to fund President Trump’s various construction projects across Washington, D.C. “To use the settlement funds from a lawsuit that effectively went after TikTok, went after social media, for… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Murkowski: ‘Wrong’ for Trump administration to use TikTok settlement money to fund DC projects",
+          "url": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/",
+          "published": "2026-12-08T13:26:32+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+          "published": "2026-12-08T11:57:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Chilly weather settles in Charlotte with cool nights and midweek rain forecast",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A colder December pattern is setting into the Carolinas, bringing freezing overnight temperatures. Expect rain late Wednesday, with chilly, cloudy days ahead. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rain showers, mountain snow returning to the Carolinas",
+          "url": "https://www.wbtv.com/2026/12/08/rain-showers-mountain-snow-returning-carolinas-latest-forecast/",
+          "published": "2026-12-08T21:04:49+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chilly weather settles in Charlotte with cool nights and midweek rain forecast",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-08T19:19:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Schools urged to host PEP Maths Winter Camps Dec 7-18",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schools urged to host PEP Maths Winter Camps Dec 7-18",
+          "url": "https://www.jamaicaobserver.com/2026/12/08/schools-urged-host-pep-maths-winter-camps-dec-7-18/",
+          "published": "2026-12-08T22:31:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Eight men charged in France over child sex abuse in the Philippines",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Eight men charged in France over child sex abuse in the Philippines",
+          "url": "https://www.jamaicaobserver.com/2026/12/08/eight-men-charged-france-child-sex-abuse-philippines/",
+          "published": "2026-12-08T21:51:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Damian and Stephen Marley’s ‘Medication’ nets gold in France",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Damian and Stephen Marley’s ‘Medication’ nets gold in France",
+          "url": "https://www.jamaicaobserver.com/2026/12/08/damian-stephen-marleys-medication-nets-gold-france/",
+          "published": "2026-12-08T21:42:06+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 3,
+    "center": 12,
+    "right": 0
+  },
+  "stats": {
+    "articles": 301,
+    "stories_found": 259,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

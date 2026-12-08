@@ -1,177 +1,171 @@
-# My Daily Brief: Morning edition
-_Tuesday, December 8, 2026 · 2:53 AM EST · 591 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Tuesday, December 8, 2026 · 5:38 PM EST · 630 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 13 left · 25 center · 6 right
+**Sources linked in this edition:** 14 left · 24 center · 3 right
 
 ---
 
-## 1. Two teens charged with murder over killing of chef in New York subway
-`Asia Business & Politics` · Covered by 8 outlets (L 3 · C 4 · R 1)
+## 1. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
+`AI & Cybersecurity` `Asia Business & Politics` · Covered by 9 outlets (L 4 · C 4 · R 1)
 
-Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s death has set off protests in the city against what civic officials, celebrities and political leaders have called anti-Asian violence. Authorities say the youths involved in the attack were 17, 15 and 12 when the incident occurred last month. Liang died on 4 December after lingering in a coma for… (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Two teens charged with murder over killing of chef in New York subway” · PBS NewsHour: “Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways”
-- **Center:** Deutsche Welle: “China condemns killing of immigrant chef Liang Jie Cai in New York” · BBC News (US & Canada): “How the fatal NYC subway attack on Liang Jie Cai unfolded” · The Hill: “Insane leftists make excuses for killing of Jie Cai Liang on NYC subway”
-- **Right:** Fox News: “Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf) (center): China condemns killing of immigrant chef Liang Jie Cai in New York
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas) (lean-left): Two teens charged with murder over killing of chef in New York subway
-- [Fox News](https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal) (right): Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss) (center): How the fatal NYC subway attack on Liang Jie Cai unfolded
-- [PBS NewsHour](https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways) (lean-left): Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways
-- [The Hill](https://thehill.com/opinion/robbys-radar/6263808-nyc-subway-violence-protests/) (center): Insane leftists make excuses for killing of Jie Cai Liang on NYC subway
-
-
-## 2. House lawmakers release closed-door testimony from Nvidia’s general counsel
-`AI & Cybersecurity` `Asia Business & Politics` · Covered by 7 outlets (L 1 · C 4 · R 2)
-
-House lawmakers on Monday released a 183-page transcript of its closed-door briefing with Nvidia’s general counsel Tim Teter, underscoring the conversation left them with “more questions” despite the lawyer’s “candor.” Teter testified before the chairs and ranking members of the House Foreign Affairs Committee and House Select Committee on the Chinese Communist Party on Wednesday… (The Hill)
+DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter”
-- **Center:** CNBC: “Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript” · BBC News (US & Canada): “Nvidia shares fall further as Huang's affair delays financial filing” · The Hill: “House lawmakers release closed-door testimony from Nvidia’s general counsel”
-- **Right:** New York Post: “Nvidia lawyer told House lawmakers how he learned about Jensen Huang’s affair with alleged Chinese spy” · Washington Examiner: “Nvidia didn’t tell US government it put Megaspeed on its no-sell list, counsel reveals”
+- **Left:** The Guardian (World): “Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed” · The Verge: “DOJ links Megaspeed to alleged Nvidia chip smuggling”
+- **Center:** CNBC: “Chinese CEO charged with conspiracy to divert Nvidia tech to China” · TechCrunch (AI): “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” · The Hill: “DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed”
+- **Right:** The Daily Caller: “Chinese Exec Indicted Over Alleged Scheme Diverting Billions In Nvidia Chips To China”
 
 **Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html) (center): Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter) (lean-left): US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter
-- [New York Post](https://nypost.com/2026/12/08/us-news/nvidia-lawyer-told-house-lawmakers-how-he-learned-about-jensen-huangs-affair-with-alleged-chinese-spy/) (lean-right): Nvidia lawyer told House lawmakers how he learned about Jensen Huang’s affair with alleged Chinese spy
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss) (center): Nvidia shares fall further as Huang's affair delays financial filing
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4825386/nvidia-megaspeed-no-sell-list-counsel/) (lean-right): Nvidia didn’t tell US government it put Megaspeed on its no-sell list, counsel reveals
-- [The Hill](https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/) (center): House lawmakers release closed-door testimony from Nvidia’s general counsel
+- [CNBC](https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html) (center): Chinese CEO charged with conspiracy to divert Nvidia tech to China
+- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china) (lean-left): Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
+- [The Daily Caller](https://dailycaller.com/2026/12/08/chinese-exec-indicted-nvidia-chips-megaspeed-china) (right): Chinese Exec Indicted Over Alleged Scheme Diverting Billions In Nvidia Chips To China
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) (center): US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
+- [The Verge](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj) (lean-left): DOJ links Megaspeed to alleged Nvidia chip smuggling
+- [The Hill](https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/) (center): DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed
 
 
-## 3. Trump administration plans to use $300m TikTok settlement to fund DC arch
-`US Headlines` · Covered by 7 outlets (L 3 · C 3 · R 1)
+## 2. AOC will run for Senate in 2028. Which Democrats might run for president?
+`US Headlines` · Covered by 9 outlets (L 5 · C 4 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out the settlement earlier this year to resolve allegations it had violated children’s privacy and illegally collected their information. Continue reading... (The Guardian (US))
+Lawmaker’s announcement has voters thinking ahead, as midterms showed ideological intraparty lines less clear Alexandria Ocasio-Cortez, the New York congresswoman, announced on Tuesday that she would run for US Senate, ending speculation about a presidential bid for the 37-year-old while igniting questions of who will run for the top ticket in 2028. Her early announcement, so soon after the conclusion of the midterms and just days after the US senator Chuck Schumer announced he would not seek re-election next cycle, allows other presidential hopefuls to weigh their own decisions, with one of… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Trump administration plans to use $300m TikTok settlement to fund DC arch” · PBS NewsHour: “Trump seeks to divert TikTok settlement funds to build his triumphal arch”
-- **Center:** BBC News (World): “White House uses $300m in settlement funds for Trump's DC projects” · CNBC: “Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington” · The Hill: “Watchdog cries foul over Trump plan to use TikTok settlement for DC projects”
-- **Right:** Reason: “Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch”
+- **Left:** The Guardian (US): “AOC will run for Senate in 2028. Which Democrats might run for president?” · Vox: “AOC isn’t running for president. What will the left do now?” · PBS NewsHour: “Ocasio-Cortez announces 2028 Senate campaign to replace Schumer”
+- **Center:** BBC News (US & Canada): “What AOC's Senate run could mean for her political future” · Axios: “AOC is running for Senate. Some supporters still see a future president.” · The Hill: “Ocasio-Cortez crushes dreams of progressives with Senate decision”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss) (center): White House uses $300m in settlement funds for Trump's DC projects
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch) (lean-left): Trump administration plans to use $300m TikTok settlement to fund DC arch
-- [Reason](https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/) (lean-right): Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch
-- [CNBC](https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html) (center): Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington
-- [PBS NewsHour](https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch) (lean-left): Trump seeks to divert TikTok settlement funds to build his triumphal arch
-- [The Hill](https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/) (center): Watchdog cries foul over Trump plan to use TikTok settlement for DC projects
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss) (center): What AOC's Senate run could mean for her political future
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president) (lean-left): AOC will run for Senate in 2028. Which Democrats might run for president?
+- [Axios](https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny) (center): AOC is running for Senate. Some supporters still see a future president.
+- [Vox](https://www.vox.com/politics/513588/aoc-left-senate-president-candidate-2028) (left): AOC isn’t running for president. What will the left do now?
+- [The Hill](https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/) (center): Ocasio-Cortez crushes dreams of progressives with Senate decision
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer) (lean-left): Ocasio-Cortez announces 2028 Senate campaign to replace Schumer
 
 
-## 4. Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown
-`US Headlines` `Asia Business & Politics` · Covered by 7 outlets (L 2 · C 5 · R 0)
+## 3. Trump's White House messaging reboot starts with a new press secretary
+`US Headlines` · Covered by 6 outlets (L 1 · C 4 · R 1)
 
-President issues ultimatum as lawmakers scramble to extend government funding beyond end of the week Donald Trump on Monday threatened to end aid to Ukraine and withdraw US troops from Nato countries if Congress does not agree to extend government funding beyond Friday. The president’s ultimatum came as lawmakers from both parties scramble to avert a shutdown that will begin after the government’s current funding authorization expires on 11 December. It will be one of the last acts of the Republican-controlled Congress before the newly elected Democratic majorities take over at the start of… (The Guardian (US))
+On a Friday flight out West, President Trump was thinking about expanding his communications staff when he realized his next White House press secretary was sitting in front of him: UN Ambassador Mike Waltz . "POTUS offered it to him on Air Force One and Mike couldn't say no," said a source briefed on the conversation. Why it matters: Naming Waltz as the new press secretary fills in a missing puzzle piece for the White House's messaging operation, which Trump wants to expand to prepare for the new dynamic of a hostile Democratic Congress in his final two years in office, advisers say. As a UN… (Axios)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Trump threatens Ukraine aid, military shift over budget row with Democrats” · The Guardian (US): “Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown”
-- **Center:** Deutsche Welle: “Trump threatens Ukraine aid cuts if US government shuts down” · WBTV (CBS Charlotte): “Clock ticks towards federal government shutdown” · Axios: “Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.” · The Hill: “Trump warns shutdown would force troop withdrawals, cuts to foreign aid”
+- **Left:** The Guardian (US): “Steven Cheung to step down as Trump’s White House communications director”
+- **Center:** BBC News (US & Canada): “Steven Cheung to step down as Trump's White House communications director” · CNBC: “White House communications director Steven Cheung to step down” · Axios: “Trump's White House messaging reboot starts with a new press secretary” · The Hill: “Waltz’s new White House role praised as sharp move”
+- **Right:** The Daily Caller: “White House Comms Director Steven Cheung Announces His Exit”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf) (center): Trump threatens Ukraine aid cuts if US government shuts down
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats) (lean-left): Trump threatens Ukraine aid, military shift over budget row with Democrats
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/08/clock-ticks-towards-federal-government-shutdown/) (center): Clock ticks towards federal government shutdown
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding) (lean-left): Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown
-- [Axios](https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline) (center): Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.
-- [The Hill](https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/) (center): Trump warns shutdown would force troop withdrawals, cuts to foreign aid
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss) (center): Steven Cheung to step down as Trump's White House communications director
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration) (lean-left): Steven Cheung to step down as Trump’s White House communications director
+- [The Daily Caller](https://dailycaller.com/2026/12/08/steven-cheung-mike-walz-white-house-private-sector-communications) (right): White House Comms Director Steven Cheung Announces His Exit
+- [CNBC](https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html) (center): White House communications director Steven Cheung to step down
+- [Axios](https://www.axios.com/2026/12/08/trump-mike-waltz-white-house-comms) (center): Trump's White House messaging reboot starts with a new press secretary
+- [The Hill](https://thehill.com/homenews/6264270-waltzs-new-white-house-role-praised-as-sharp-move/) (center): Waltz’s new White House role praised as sharp move
 
 
-## 5. Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders
-`Asia Business & Politics` · Covered by 4 outlets (L 2 · C 1 · R 1)
+## 4. Federal Reserve likely to raise rates to keep up inflation fight
+`US Headlines` `AI & Cybersecurity` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in the Sydney CBD on Tuesday morning.… (The Guardian (World))
+Federal Reserve officials are likely to raise interest rates by a quarter point Wednesday as they seek to tamp down persistent inflation and bring it closer to their 2 percent target. A quarter-point increase would mark the second one in three meetings of the Federal Open Market Committee (FOMC). The Fed hiked rates in September… (The Hill)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders” · Al Jazeera English: “Australian police arrest citizen accused of spying for China”
-- **Center:** BBC News (Asia): “Australia police arrest accountant accused of spying for China”
-- **Right:** New York Post: “Australian man accused of compiling spy dossiers for China arrested”
+- **Left:** PBS NewsHour: “WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision”
+- **Center:** CNBC: “‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike” · The Hill: “Federal Reserve likely to raise rates to keep up inflation fight”
+- **Right:** Fox Business: “The Fed is poised to raise rates again. What comes next could be key.”
 
 **Read it yourself:**
-- [BBC News (Asia)](https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss) (center): Australia police arrest accountant accused of spying for China
-- [The Guardian (World)](https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb) (lean-left): Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders
-- [New York Post](https://nypost.com/2026/12/08/world-news/australian-man-accused-of-compiling-spy-dossiers-for-china-arrested/) (lean-right): Australian man accused of compiling spy dossiers for China arrested
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china) (lean-left): Australian police arrest citizen accused of spying for China
+- [CNBC](https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html) (center): ‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike
+- [PBS NewsHour](https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2) (lean-left): WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision
+- [Fox Business](https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key) (lean-right): The Fed is poised to raise rates again. What comes next could be key.
+- [The Hill](https://thehill.com/business/6266282-fed-rate-hike-likely-inflation/) (center): Federal Reserve likely to raise rates to keep up inflation fight
 
 
-## 6. Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened
-`AI & Cybersecurity` `US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
+## 5. Far-right politician elected as German state premier for first time since 1945
+`US Headlines` · Covered by 7 outlets (L 4 · C 3 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-This live blog is now closed. Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential… (The Guardian (US))
+Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called a “profound turning point” for the country. It was a political earthquake in a country that since 1945 has tried to maintain a “firewall” against the far right, and a profound blow for Merz, who had promised to reduce the AfD’s… (The Guardian (World))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened”
-- **Center:** The Hill: “Blumenthal questions Huang over alleged pay-to-play White House ballroom donation”
-- **Right:** Washington Examiner: “Blumenthal alleges ‘pay-to-play scheme’ in Nvidia’s $25 million ballroom donation”
+- **Left:** The Guardian (World): “Far-right politician elected as German state premier for first time since 1945” · NPR: “A far-right party will lead a German state for the first time since the Nazi era” · PBS NewsHour: “A far-right party will lead a German state for the 1st time since the Nazi era”
+- **Center:** Deutsche Welle: “Who is Ulrich Siegmund, Germany's first AfD premier?” · BBC News (World): “Far right takes power in German state for first time since World War Two” · Axios: “For the first time since Nazi Germany, the far right will run a German state”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (center): Blumenthal questions Huang over alleged pay-to-play White House ballroom donation
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates) (lean-left): Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4825907/blumenthal-nvidia-huang-trump-ballroom-donation/) (lean-right): Blumenthal alleges ‘pay-to-play scheme’ in Nvidia’s $25 million ballroom donation
+- [Deutsche Welle](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf) (center): Who is Ulrich Siegmund, Germany's first AfD premier?
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt) (lean-left): Far-right politician elected as German state premier for first time since 1945
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss) (center): Far right takes power in German state for first time since World War Two
+- [NPR](https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party) (lean-left): A far-right party will lead a German state for the first time since the Nazi era
+- [Axios](https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era) (center): For the first time since Nazi Germany, the far right will run a German state
+- [PBS NewsHour](https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era) (lean-left): A far-right party will lead a German state for the 1st time since the Nazi era
 
 
-## 7. Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion
-`Charlotte Local` · Covered by 4 outlets (L 1 · C 3 · R 0)
+## 6. NYPD sends 100 additional officers to patrol city’s subways after killing of chef
+`Asia Business & Politics` · Covered by 3 outlets (L 2 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-City Council member Danté Anderson says the group will go through orientation then begin to meet to discuss how to best spend the money. (Queen City News (FOX 46))
+Lawyer for family of Jacky Jie Cai Liang says there’s no evidence the Chinese chef’s subway killing was a hate crime The New York City police department (NYPD) said Tuesday that it had sent 100 additional officers to patrol the city’s subway network in response to Friday’s death of Jacky Jie Cai Liang, a Chinese chef who was beaten by three teenagers in an attack late November. “Since this horrific murder, we have increased our deployment in transit by an additional 100 officers each day,” the department said in a statement reported by the city’s ABC7 news affiliate. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** WFAE (Charlotte NPR): “City Council, Mayor appoint I-77 benefits task force”
-- **Center:** WBTV (CBS Charlotte): “West Charlotte residents affected by I-77 project will help guide $300 million in community benefits” · WCNC (NBC Charlotte): “City Council appoints members of I-77 community benefits working group” · Queen City News (FOX 46): “Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion”
+- **Left:** The Guardian (US): “NYPD sends 100 additional officers to patrol city’s subways after killing of chef” · PBS NewsHour: “NYPD and National Guard increase subway presence after fatal attack on Chinese chef”
+- **Center:** The Hill: “NYPD adds 100 officers, Hochul promises National Guard troops after deadly subway attack”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/08/west-charlotte-residents-affected-by-i-77-project-will-help-guide-300-million-community-benefits/) (center): West Charlotte residents affected by I-77 project will help guide $300 million in community benefits
-- [WFAE (Charlotte NPR)](https://www.wfae.org/2026-12-07/city-council-mayor-make-appointments-to-i-77-benefits-task-force) (lean-left): City Council, Mayor appoint I-77 benefits task force
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/politics/charlotte-city-council-interstate-77-community-benefits-working-group-appointments/275-b5d34d2c-cd78-402c-87a5-e3fdf184050b) (center): City Council appoints members of I-77 community benefits working group
-- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/charlotte-residents-to-help-decide-how-to-spend-300-million-in-community-benefits-tied-to-i-77-toll-expansion/) (center): Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion
+- [The Hill](https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/) (center): NYPD adds 100 officers, Hochul promises National Guard troops after deadly subway attack
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence) (lean-left): NYPD sends 100 additional officers to patrol city’s subways after killing of chef
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef) (lean-left): NYPD and National Guard increase subway presence after fatal attack on Chinese chef
 
 
-## 8. Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'
-`Korea` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 7. ‘My plan all along’: Communications show consultant, law firm sought to expand role at CMS
+`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-The Golden Globe nominations have their share of snubs and surprises. Tom Cruise and Emily Blunt received nods for their roles in "Digger" and "Disclosure Day." Robert Pattinson was overlooked for several films but recognized for "Primetime." (PBS NewsHour)
+Law firm Poyner Spruill and controversial consultant Raki McGregor worked this spring to expand their work in Charlotte-Mecklenburg Schools without disclosing McGregor’s involvement, new emails and text messages show. (WFAE (Charlotte NPR))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'”
-- **Center:** Yonhap News (English): “Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations” · BBC News (World): “Snubs and surprises from this year's Golden Globe nominations”
+- **Left:** WFAE (Charlotte NPR): “‘My plan all along’: Communications show consultant, law firm sought to expand role at CMS”
+- **Center:** WSOC-TV (ABC Charlotte): “Texts reveal CMS consultant sought to hide identity from district”
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207010000315) (center): Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations
-- [PBS NewsHour](https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything) (lean-left): Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'
-- [BBC News (World)](https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss) (center): Snubs and surprises from this year's Golden Globe nominations
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/texts-reveal-cms-consultant-sought-hide-identity-district/UL3QHEOOXBGA3HZME2DMF4YPXU/) (center): Texts reveal CMS consultant sought to hide identity from district
+- [WFAE (Charlotte NPR)](https://www.wfae.org/education/2026-12-08/my-plan-all-along-communications-show-consultant-law-firm-sought-to-expand-role-at-cms) (lean-left): ‘My plan all along’: Communications show consultant, law firm sought to expand role at CMS
 
 
-## 9. Family fights to clear admiral's name 85 years after the attack on Pearl Harbor
-`Asia Business & Politics` `Charlotte Local` `US Headlines` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 8. Mecklenburg County issues warning about kratom, often called 'gas station heroin'
+`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-ROCK HILL, S.C. (QUEEN CITY NEWS) -- It's been 85 years since the Japanese launched a surprise attack on Pearl Harbor -- killing 2,400 Americans and wounding 1,100 more. The event thrust the U.S. into World War II. As President Franklin D. Roosevelt would declare, "a date that would live in infamy." A subsequent investigation [...] (Queen City News (FOX 46))
+Mecklenburg County health officials are warning residents about concentrated kratom products that contain 7-OH, an addictive compound linked to hospitalizations, overdoses and deaths. (WFAE (Charlotte NPR))
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “After 85 years, Pearl Harbor victim identified as local Catawba County man” · WBTV (CBS Charlotte): “Pearl Harbor sailor laid to rest alongside his sister nearly 85 years after his death” · Queen City News (FOX 46): “Family fights to clear admiral's name 85 years after the attack on Pearl Harbor” · The Hill: “85 years after Pearl Harbor, could another surprise attack be lurking?”
+- **Left:** WFAE (Charlotte NPR): “Mecklenburg County issues warning about kratom, often called 'gas station heroin'”
+- **Center:** WSOC-TV (ABC Charlotte): “Mecklenburg County warns of rising kratom use among young people”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/after-85-years-pearl-harbor-victim-identified-local-catawba-county-man/BFBN7DS3PVEOXN4KPHFZUUATK4/) (center): After 85 years, Pearl Harbor victim identified as local Catawba County man
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/07/pearl-harbor-sailor-laid-rest-alongside-his-sister-nearly-85-years-after-his-death/) (center): Pearl Harbor sailor laid to rest alongside his sister nearly 85 years after his death
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/family-fights-to-clear-admirals-name-85-years-after-the-attack-on-pearl-harbor/) (center): Family fights to clear admiral's name 85 years after the attack on Pearl Harbor
-- [The Hill](https://thehill.com/opinion/national-security/6262302-ai-potential-nuclear-weapons-impact/) (center): 85 years after Pearl Harbor, could another surprise attack be lurking?
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/mecklenburg-county-warns-rising-kratom-use-among-young-people/7H5WZBLY7FBEBD7LYU5CYAWZKY/) (center): Mecklenburg County warns of rising kratom use among young people
+- [WFAE (Charlotte NPR)](https://www.wfae.org/health/2026-12-08/mecklenburg-county-issues-warning-about-kratom-often-called-gas-station-heroin) (lean-left): Mecklenburg County issues warning about kratom, often called 'gas station heroin'
 
 
-## 10. Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island
-`Korea` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 9. Does NewJeans' comeback as a duo signal the end?
+`Korea` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi… (The Guardian (World))
+NewJeans is set to return as a duo nearly three years after its last release, prompting music critics to question whether the formerly five-member group is effectively heading toward disbandment. Ador, a subsidiary of Hybe, announced Tuesday that Haerin and Hyein will release a new album under the NewJeans name in the first half of 2027, while Minji will pursue an acting career and Hanni will continue her music career as a solo artist. Haerin and Hyein have been involved in the early stages of a (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island”
-- **Center:** The Korea Herald: “Houthis say Saudi strikes kill 9”
+- **Center:** The Korea Herald: “Does NewJeans' comeback as a duo signal the end?” · BBC News (Asia): “NewJeans to return as duo after bruising battle with record label” · Yonhap News (English): “(LEAD) NewJeans to return in first half of 2027 with Haerin, Hyein”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10962550) (center): Houthis say Saudi strikes kill 9
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia) (lean-left): Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island
+- [The Korea Herald](https://www.koreaherald.com/article/10963032) (center): Does NewJeans' comeback as a duo signal the end?
+- [BBC News (Asia)](https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss) (center): NewJeans to return as duo after bruising battle with record label
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261208005651315) (center): (LEAD) NewJeans to return in first half of 2027 with Haerin, Hyein
+
+
+## 10. Personal info of some 5.7m digital wallet service users breached in cyberattack
+`Korea` `AI & Cybersecurity` · Covered by 3 outlets (L 0 · C 3 · R 0)
+
+Local digital payment service NHN PAYCO was compromised via a cyberattack, resulting in the leakage of personal information of some 5.7 million users and 360,000 affiliated merchants, the company said Tuesday. The data breach, caused by malware installed from an unauthorized user, was detected on Sunday, NHN PAYCO said. Personal information that was breached includes user names, addresses, phone numbers, account numbers and nationalities. Sensitive information from some users, such as resident r (The Korea Herald)
+
+**How it's being framed**
+- **Center:** Yonhap News (English): “(LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack” · The Korea Herald: “Personal info of some 5.7m digital wallet service users breached in cyberattack” · CNA (Channel NewsAsia): “South Korea's NHN Payco says data breach exposed personal information of about 6 million users”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261208005352320) (center): (LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack
+- [The Korea Herald](https://www.koreaherald.com/article/10962763) (center): Personal info of some 5.7m digital wallet service users breached in cyberattack
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/business/south-korea-nhn-payco-data-breach-6627271) (center): South Korea's NHN Payco says data breach exposed personal information of about 6 million users
 
 
 ---
@@ -180,5 +174,8 @@ Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after t
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “Ars Live: How to make sure AI benefits society” (Ars Technica)
-- [Ars Technica](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/) (center): Ars Live: How to make sure AI benefits society
+🆕 4 matching article(s), latest: “World on borrowed time with AI safety, Microsoft warns” (BBC News (World))
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss) (center): World on borrowed time with AI safety, Microsoft warns
+- [The Record (Recorded Future News)](https://therecord.media/california-lawmakers-push-ai-safety-legislation) (center): California lawmakers push aggressive new AI safety legislation
+- [Ars Technica](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/) (center): Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern
+- [The Guardian (US)](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) (lean-left): Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’
