@@ -1,0 +1,707 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-08T00:48:31.733773+00:00",
+  "local_time": "Monday, December 7, 2026 · 7:48 PM EST",
+  "local_date": "Dec 7, 2026",
+  "slug": "2026-12-07-1948-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Schumer's Project 2029",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Senate Democratic leader Chuck Schumer is laying out a detailed, three-pronged legislative strategy to confront the current president and write the agenda for the next one. His goal is bigger than a 60-seat Senate majority (which no one's had since 2010), the House and the White House. It's a mandate for the transformational change he says the country wants. Why it matters: Call it Project 2029, Schumer-style. \"I believe if we put all our energy and muscle into achieving these goals, we will pave the way for an almost Rooseveltian era of change that Americans want,\" Schumer said on the Senate… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress” · PBS NewsHour: “Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “‘Pass the baton’: Schumer says his current term will be his last” · Axios: “Schumer's Project 2029” · The Hill: “Schumer lays out ‘three-bucket’ Democratic plan to spur ‘Rooseveltian’ era of change”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Democrats will rewrite the tax code, Schumer says in speech laying out agenda”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Pass the baton’: Schumer says his current term will be his last",
+          "url": "https://www.wbtv.com/2026/12/07/pass-baton-schumer-says-his-current-term-will-be-his-last/",
+          "published": "2026-12-07T21:24:13+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+          "published": "2026-12-07T23:36:26+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Democrats will rewrite the tax code, Schumer says in speech laying out agenda",
+          "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4825656/democrats-will-rewrite-the-tax-code-schumer-says-in-speech-laying-out-agenda/",
+          "published": "2026-12-07T22:10:51+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer's Project 2029",
+          "url": "https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028",
+          "published": "2026-12-08T00:31:01+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
+          "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
+          "published": "2026-12-07T23:57:39+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer lays out ‘three-bucket’ Democratic plan to spur ‘Rooseveltian’ era of change",
+          "url": "https://thehill.com/the-120/6264371-schumer-lays-out-democratic-agenda/",
+          "published": "2026-12-07T21:53:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out the settlement earlier this year to resolve allegations it had violated children’s privacy and illegally collected their information. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump administration plans to use $300m TikTok settlement to fund DC arch” · PBS NewsHour: “Trump seeks to divert TikTok settlement funds to build his triumphal arch”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “White House uses $300m in settlement funds for Trump's DC projects” · CNBC: “TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says” · The Hill: “Watchdog cries foul over Trump plan to use TikTok settlement for DC projects”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T20:59:09+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+          "published": "2026-12-07T23:46:04+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch",
+          "url": "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/",
+          "published": "2026-12-07T21:35:28+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+          "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+          "published": "2026-12-07T23:10:17+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+          "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
+          "published": "2026-12-07T23:40:48+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
+          "url": "https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/",
+          "published": "2026-12-07T19:55:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Two teens charged with murder over killing of chef in New York subway",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s death has set off protests in the city against what civic officials, celebrities and political leaders have called anti-Asian violence. Authorities say the youths involved in the attack were 17, 15 and 12 when the incident occurred last month. Liang died on 4 December after lingering in a coma for… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Two teens charged with murder over killing of chef in New York subway” · PBS NewsHour: “Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “China condemns killing of immigrant chef Liang Jie Cai in New York” · CNA (Channel NewsAsia): “China urges US to prevent 'discriminatory' attacks after immigrant chef killed” · BBC News (US & Canada): “How the fatal NYC subway attack on Liang Jie Cai unfolded” · The Hill: “Insane leftists make excuses for killing of Jie Cai Liang on NYC subway”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+          "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-07T17:27:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Two teens charged with murder over killing of chef in New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+          "published": "2026-12-07T23:15:05+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China urges US to prevent 'discriminatory' attacks after immigrant chef killed",
+          "url": "https://www.channelnewsasia.com/world/china-us-discriminator-attacks-immigrant-chef-jacky-liang-killed-6612736",
+          "published": "2026-12-07T08:20:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
+          "url": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways",
+          "published": "2026-12-07T23:45:31+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T22:39:30+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Insane leftists make excuses for killing of Jie Cai Liang on NYC subway",
+          "url": "https://thehill.com/opinion/robbys-radar/6263808-nyc-subway-violence-protests/",
+          "published": "2026-12-07T18:15:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Tesla, SpaceX won't merge after failing to agree to terms",
+      "topics": [],
+      "summary": "Tesla and SpaceX will not merge after failing to agree on valuation and other terms for a combination, Tesla said in a regulatory filing Monday. Why it matters: It's a shocking turn of events for investors who have long believed a merger of Elon Musk's companies was inevitable. What they're saying: \" The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Tesla and SpaceX call off a merger — at least for now”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “SpaceX and Tesla terminate merger talks after valuation clash” · TechCrunch (AI): “Tesla, SpaceX call off merger over disagreements on valuation” · Axios: “Tesla, SpaceX won't merge after failing to agree to terms” · The Hill: “Tesla, SpaceX ending merger talks”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Tesla, SpaceX end talks to combine companies over core disagreement”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 6,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "published": "2026-12-07T21:44:32+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Tesla and SpaceX call off a merger — at least for now",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "published": "2026-12-07T15:38:23+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
+          "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement",
+          "published": "2026-12-07T12:14:08+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "published": "2026-12-07T14:09:15+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tesla, SpaceX won't merge after failing to agree to terms",
+          "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
+          "published": "2026-12-07T14:37:41+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tesla, SpaceX ending merger talks",
+          "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
+          "published": "2026-12-07T13:27:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "US supreme court weighs challenge to trans youth protection law",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Supreme court hears arguments in case dealing with a Washington state law, trans youth and parental rights The supreme court heard arguments on Monday in a case that deals with transgender youth and parental rights, issues that have been increasingly scrutinized in courts and public policy. At issue is whether a group of parents and organizations have the legal right to sue over a 2023 Washington state law intended to protect transgender kids – and also those seeking reproductive healthcare – in the state’s youth shelter system. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US supreme court weighs challenge to trans youth protection law” · Vox: “The Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents” · PBS NewsHour: “News Wrap: Supreme Court hears case on whether parents can challenge trans youth law”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Kalshi wants the Supreme Court to punt on sports prediction markets case” · WBTV (CBS Charlotte): “Justices appear skeptical of parents’ bid to sue over state law” · The Hill: “Listen: Supreme Court weighs parental rights dispute tied to gender-affirming care for minors”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+          "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+          "published": "2026-12-07T20:14:20+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US supreme court weighs challenge to trans youth protection law",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
+          "published": "2026-12-07T18:07:49+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Justices appear skeptical of parents’ bid to sue over state law",
+          "url": "https://www.wbtv.com/2026/12/08/justices-appear-skeptical-parents-bid-sue-over-state-law/",
+          "published": "2026-12-08T00:12:54+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "The Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents",
+          "url": "https://www.vox.com/politics/513511/supreme-court-international-partners-ferguson-anti-transgender-parents",
+          "published": "2026-12-07T20:30:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Listen: Supreme Court weighs parental rights dispute tied to gender-affirming care for minors",
+          "url": "https://thehill.com/regulation/court-battles/6262933-listen-live-supreme-court-weighs-parental-rights-dispute-tied-to-gender-affirming-care-for-minors/",
+          "published": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
+          "published": "2026-12-07T23:50:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "The Golden Globe nominations have their share of snubs and surprises. Tom Cruise and Emily Blunt received nods for their roles in \"Digger\" and \"Disclosure Day.\" Robert Pattinson was overlooked for several films but recognized for \"Primetime.\" (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations” · BBC News (US & Canada): “Snubs and surprises from this year's Golden Globe nominations”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations",
+          "url": "https://en.yna.co.kr/view/AEN20261207010000315",
+          "published": "2026-12-07T14:09:46+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'",
+          "url": "https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything",
+          "published": "2026-12-07T19:46:27+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Snubs and surprises from this year's Golden Globe nominations",
+          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T21:19:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "LG Energy resumes operations at 13 plants after cyberattack",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "LG Energy Solution, South Korea's leading battery maker, said Tuesday it has resumed operations at 13 of its 15 global plants following a cyberattack on its computer systems. As of 8 a.m., 13 plants had completed system checks and resumed operations, while the remaining two will restart gradually after safety inspections, the company said in a press release. LGES operates production facilities in South Korea, Poland, Canada, China, Indonesia and the United States. LGES detected an external attac (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “Battery giant LG Energy Solution restarts some factories after cyberattack halts production” · BleepingComputer: “LG Energy Solution cyberattack disrupts global production” · Yonhap News (English): “(5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack” · The Korea Herald: “LG Energy resumes operations at 13 plants after cyberattack”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+          "url": "https://therecord.media/lg-energy-cyberattack-factories",
+          "published": "2026-12-07T13:00:00+00:00"
+        },
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "LG Energy Solution cyberattack disrupts global production",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+          "published": "2026-12-07T20:30:40+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack",
+          "url": "https://en.yna.co.kr/view/AEN20261207004055320",
+          "published": "2026-12-07T13:59:10+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "LG Energy resumes operations at 13 plants after cyberattack",
+          "url": "https://www.koreaherald.com/article/10962001",
+          "published": "2026-12-08T00:14:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Blumenthal questions Huang over alleged pay-to-play White House ballroom donation”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Blumenthal questions Huang over alleged pay-to-play White House ballroom donation",
+          "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
+          "published": "2026-12-08T00:34:15+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+          "published": "2026-12-08T00:17:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Gaston County names longtime commissioner as new board chair",
+      "topics": [
+        "Charlotte Local",
+        "US Headlines"
+      ],
+      "summary": "Keigher narrowly defeated Democrat Jessica Maria Morena in November's election, 51.6 percent to 48.4. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “CMS chair, vice chair elections mean more than usual on this year’s fractious board”"
+        },
+        {
+          "lean": "center",
+          "framing": "Queen City News (FOX 46): “Gaston County names longtime commissioner as new board chair”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gaston County names longtime commissioner as new board chair",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/gaston-county/gaston-county-names-longtime-commissioner-as-new-board-chair/",
+          "published": "2026-12-07T22:28:10+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "CMS chair, vice chair elections mean more than usual on this year’s fractious board",
+          "url": "https://www.wfae.org/education/2026-12-07/cms-chair-vice-chair-elections-mean-more-than-usual-on-this-years-fractious-board",
+          "published": "2026-12-07T21:07:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Charlotte weighs incentives for new tennis complex tied to tennis events",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Charlotte could spend public money on incentives to help build a new tennis complex that could host major professional tournaments.The Charlotte City Council’s economic development committee discussed the possibility Monday. The discussion follows the Women’s Tennis Association’s announcement this fall that it will move its headquarters from Florida to Charlotte.The WTA also announced it will bring its season-ending championship to Charlotte for three years beginning in 2027.The organization wants to partner with local governments to build a tennis complex capable of hosting larger… (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Charlotte weighs incentives for new tennis complex tied to tennis events”"
+        },
+        {
+          "lean": "center",
+          "framing": "Queen City News (FOX 46): “Leaders eye economic boost from women's tennis expanding in Charlotte”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Leaders eye economic boost from women's tennis expanding in Charlotte",
+          "url": "https://www.qcnews.com/charlotte/leaders-eye-economic-boost-from-womens-tennis-expanding-in-charlotte/",
+          "published": "2026-12-07T21:49:16+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Charlotte weighs incentives for new tennis complex tied to tennis events",
+          "url": "https://www.wfae.org/politics/2026-12-07/charlotte-weighs-incentives-for-new-tennis-complex-tied-to-tennis-events",
+          "published": "2026-12-07T20:37:45+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "2 matching article(s), latest: “Ars Live: How to make sure AI benefits society” (Ars Technica)",
+      "links": [
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ars Live: How to make sure AI benefits society",
+          "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "published": "2026-12-07T16:00:39+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The potential risks of generative AI in education",
+          "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-04/the-potential-risks-of-generative-ai-in-education",
+          "published": "2026-12-07T14:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 14,
+    "center": 26,
+    "right": 3
+  },
+  "stats": {
+    "articles": 576,
+    "stories_found": 429,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

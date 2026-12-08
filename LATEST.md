@@ -1,167 +1,174 @@
 # My Daily Brief: Evening edition
-_Sunday, December 6, 2026 · 10:49 PM EST · 423 articles from 39 outlets · basic mode (outlet blurbs)_
+_Monday, December 7, 2026 · 7:48 PM EST · 576 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 9 left · 22 center · 6 right
+**Sources linked in this edition:** 14 left · 26 center · 3 right
 
 ---
 
-## 1. Chuck Schumer won't seek reelection in 2028
-`US Headlines` · Covered by 13 outlets (L 4 · C 8 · R 1)
+## 1. Schumer's Project 2029
+`US Headlines` · Covered by 7 outlets (L 3 · C 3 · R 1)
 
-Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two years after decades on the Hill leading Senate Democrats through the end of President Trump's term. His departure will trigger auditions for the leadership role — and hones the spotlight on Rep. Alexandria Ocasio-Cortez as a potential successor for his Senate seat. Driving the news: "It's time to pass the torch," Schumer, 76, told the Times. "But you don't… (Axios)
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader” · Vox: “Why Chuck Schumer’s retirement matters”
-- **Center:** Deutsche Welle: “Chuck Schumer to retire from US Senate in 2029” · Axios: “Chuck Schumer won't seek reelection in 2028” · The Hill: “El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’”
-- **Right:** The Daily Caller: “Sen Chuck Schumer Announces Intent To Retire After 2028”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf) (center): Chuck Schumer to retire from US Senate in 2029
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader) (lean-left): Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader
-- [The Daily Caller](https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times) (right): Sen Chuck Schumer Announces Intent To Retire After 2028
-- [Axios](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028) (center): Chuck Schumer won't seek reelection in 2028
-- [Vox](https://www.vox.com/politics/513456/chuck-schumers-retirement-2028) (left): Why Chuck Schumer’s retirement matters
-- [The Hill](https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/) (center): El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’
-
-
-## 2. Israel's Eisenkot says he's formed a government, vote expected this week
-· Covered by 9 outlets (L 4 · C 3 · R 2)
-
-Israel's opposition leader Gadi Eisenkot announced Sunday that he's succeeded in forming a new government and will seek a vote of confidence in the next few days to replace Prime Minister Benjamin Netanyahu. Why it matters: Though Eisenkot's effort to create a centrist governing coalition could still fall apart, his move signals that Netanyahu is on the brink of losing power. An Eisenkot-led government could reshape Israel's international standing, which has been damaged under Netanyahu. Driving the news: Eisenkot made the announcement hours before his mandate was set to expire. After four… (Axios)
+Senate Democratic leader Chuck Schumer is laying out a detailed, three-pronged legislative strategy to confront the current president and write the agenda for the next one. His goal is bigger than a 60-seat Senate majority (which no one's had since 2010), the House and the White House. It's a mandate for the transformational change he says the country wants. Why it matters: Call it Project 2029, Schumer-style. "I believe if we put all our energy and muscle into achieving these goals, we will pave the way for an almost Rooseveltian era of change that Americans want," Schumer said on the Senate… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened” · PBS NewsHour: “Israeli opposition leader Eisenkot says he has formed a new government for parliament approval”
-- **Center:** Deutsche Welle: “Gadi Eisenkot: A former IDF general and Israel's next prime minister” · Axios: “Israel's Eisenkot says he's formed a government, vote expected this week”
-- **Right:** Fox News (World): “Netanyahu’s grip on power set to end as former Israeli military chief forms coalition” · Washington Examiner: “Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval”
+- **Left:** The Guardian (US): “From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress” · PBS NewsHour: “Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs”
+- **Center:** WBTV (CBS Charlotte): “‘Pass the baton’: Schumer says his current term will be his last” · Axios: “Schumer's Project 2029” · The Hill: “Schumer lays out ‘three-bucket’ Democratic plan to spur ‘Rooseveltian’ era of change”
+- **Right:** Washington Examiner: “Democrats will rewrite the tax code, Schumer says in speech laying out agenda”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf) (center): Gadi Eisenkot: A former IDF general and Israel's next prime minister
-- [The Guardian (World)](https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates) (lean-left): Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened
-- [Fox News (World)](https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition) (right): Netanyahu’s grip on power set to end as former Israeli military chief forms coalition
-- [Axios](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu) (center): Israel's Eisenkot says he's formed a government, vote expected this week
-- [PBS NewsHour](https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval) (lean-left): Israeli opposition leader Eisenkot says he has formed a new government for parliament approval
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/) (lean-right): Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/07/pass-baton-schumer-says-his-current-term-will-be-his-last/) (center): ‘Pass the baton’: Schumer says his current term will be his last
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities) (lean-left): From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/finance-and-economy/4825656/democrats-will-rewrite-the-tax-code-schumer-says-in-speech-laying-out-agenda/) (lean-right): Democrats will rewrite the tax code, Schumer says in speech laying out agenda
+- [Axios](https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028) (center): Schumer's Project 2029
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs) (lean-left): Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs
+- [The Hill](https://thehill.com/the-120/6264371-schumer-lays-out-democratic-agenda/) (center): Schumer lays out ‘three-bucket’ Democratic plan to spur ‘Rooseveltian’ era of change
 
 
-## 3. F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says
-· Covered by 7 outlets (L 3 · C 3 · R 1)
+## 2. Trump administration plans to use $300m TikTok settlement to fund DC arch
+`US Headlines` · Covered by 7 outlets (L 3 · C 3 · R 1)
 
-US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an… (The Guardian (US))
+Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out the settlement earlier this year to resolve allegations it had violated children’s privacy and illegally collected their information. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says” · The Guardian (US): “F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says”
-- **Center:** BBC News (World): “Fighter jet downed near Hormuz was 'friendly fire' incident, US military says” · Deutsche Welle: “US F-16 downed near Iran mistakenly targeted by own side, US says” · The Hill: “Centcom confirms F-16 downed by friendly fire near Strait of Hormuz”
-- **Right:** Washington Examiner: “F-16 downed by ‘incorrect targeting’ from another US aircraft”
+- **Left:** The Guardian (US): “Trump administration plans to use $300m TikTok settlement to fund DC arch” · PBS NewsHour: “Trump seeks to divert TikTok settlement funds to build his triumphal arch”
+- **Center:** BBC News (World): “White House uses $300m in settlement funds for Trump's DC projects” · CNBC: “TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says” · The Hill: “Watchdog cries foul over Trump plan to use TikTok settlement for DC projects”
+- **Right:** Reason: “Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss) (center): Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
-- [PBS NewsHour](https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says) (lean-left): F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/) (lean-right): F-16 downed by ‘incorrect targeting’ from another US aircraft
-- [Deutsche Welle](https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf) (center): US F-16 downed near Iran mistakenly targeted by own side, US says
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting) (lean-left): F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says
-- [The Hill](https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/) (center): Centcom confirms F-16 downed by friendly fire near Strait of Hormuz
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss) (center): White House uses $300m in settlement funds for Trump's DC projects
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch) (lean-left): Trump administration plans to use $300m TikTok settlement to fund DC arch
+- [Reason](https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/) (lean-right): Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch
+- [CNBC](https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html) (center): TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says
+- [PBS NewsHour](https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch) (lean-left): Trump seeks to divert TikTok settlement funds to build his triumphal arch
+- [The Hill](https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/) (center): Watchdog cries foul over Trump plan to use TikTok settlement for DC projects
 
 
-## 4. I See Buildings Fall Like Lightning named best British independent film
+## 3. Two teens charged with murder over killing of chef in New York subway
+`Asia Business & Politics` · Covered by 7 outlets (L 2 · C 5 · R 0)
+
+Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s death has set off protests in the city against what civic officials, celebrities and political leaders have called anti-Asian violence. Authorities say the youths involved in the attack were 17, 15 and 12 when the incident occurred last month. Liang died on 4 December after lingering in a coma for… (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Two teens charged with murder over killing of chef in New York subway” · PBS NewsHour: “Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways”
+- **Center:** Deutsche Welle: “China condemns killing of immigrant chef Liang Jie Cai in New York” · CNA (Channel NewsAsia): “China urges US to prevent 'discriminatory' attacks after immigrant chef killed” · BBC News (US & Canada): “How the fatal NYC subway attack on Liang Jie Cai unfolded” · The Hill: “Insane leftists make excuses for killing of Jie Cai Liang on NYC subway”
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf) (center): China condemns killing of immigrant chef Liang Jie Cai in New York
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas) (lean-left): Two teens charged with murder over killing of chef in New York subway
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/world/china-us-discriminator-attacks-immigrant-chef-jacky-liang-killed-6612736) (center): China urges US to prevent 'discriminatory' attacks after immigrant chef killed
+- [PBS NewsHour](https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways) (lean-left): Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss) (center): How the fatal NYC subway attack on Liang Jie Cai unfolded
+- [The Hill](https://thehill.com/opinion/robbys-radar/6263808-nyc-subway-violence-protests/) (center): Insane leftists make excuses for killing of Jie Cai Liang on NYC subway
+
+
+## 4. Tesla, SpaceX won't merge after failing to agree to terms
+· Covered by 8 outlets (L 1 · C 6 · R 1)
+
+Tesla and SpaceX will not merge after failing to agree on valuation and other terms for a combination, Tesla said in a regulatory filing Monday. Why it matters: It's a shocking turn of events for investors who have long believed a merger of Elon Musk's companies was inevitable. What they're saying: " The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential… (Axios)
+
+**How it's being framed**
+- **Left:** NPR: “Tesla and SpaceX call off a merger — at least for now”
+- **Center:** CNBC: “SpaceX and Tesla terminate merger talks after valuation clash” · TechCrunch (AI): “Tesla, SpaceX call off merger over disagreements on valuation” · Axios: “Tesla, SpaceX won't merge after failing to agree to terms” · The Hill: “Tesla, SpaceX ending merger talks”
+- **Right:** Fox Business: “Tesla, SpaceX end talks to combine companies over core disagreement”
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html) (center): SpaceX and Tesla terminate merger talks after valuation clash
+- [NPR](https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off) (lean-left): Tesla and SpaceX call off a merger — at least for now
+- [Fox Business](https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement) (lean-right): Tesla, SpaceX end talks to combine companies over core disagreement
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/) (center): Tesla, SpaceX call off merger over disagreements on valuation
+- [Axios](https://www.axios.com/2026/12/07/tesla-spacex-musk-merger) (center): Tesla, SpaceX won't merge after failing to agree to terms
+- [The Hill](https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/) (center): Tesla, SpaceX ending merger talks
+
+
+## 5. US supreme court weighs challenge to trans youth protection law
+`US Headlines` · Covered by 6 outlets (L 3 · C 3 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+
+Supreme court hears arguments in case dealing with a Washington state law, trans youth and parental rights The supreme court heard arguments on Monday in a case that deals with transgender youth and parental rights, issues that have been increasingly scrutinized in courts and public policy. At issue is whether a group of parents and organizations have the legal right to sue over a 2023 Washington state law intended to protect transgender kids – and also those seeking reproductive healthcare – in the state’s youth shelter system. Continue reading... (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “US supreme court weighs challenge to trans youth protection law” · Vox: “The Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents” · PBS NewsHour: “News Wrap: Supreme Court hears case on whether parents can challenge trans youth law”
+- **Center:** CNBC: “Kalshi wants the Supreme Court to punt on sports prediction markets case” · WBTV (CBS Charlotte): “Justices appear skeptical of parents’ bid to sue over state law” · The Hill: “Listen: Supreme Court weighs parental rights dispute tied to gender-affirming care for minors”
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html) (center): Kalshi wants the Supreme Court to punt on sports prediction markets case
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington) (lean-left): US supreme court weighs challenge to trans youth protection law
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/08/justices-appear-skeptical-parents-bid-sue-over-state-law/) (center): Justices appear skeptical of parents’ bid to sue over state law
+- [Vox](https://www.vox.com/politics/513511/supreme-court-international-partners-ferguson-anti-transgender-parents) (left): The Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents
+- [The Hill](https://thehill.com/regulation/court-battles/6262933-listen-live-supreme-court-weighs-parental-rights-dispute-tied-to-gender-affirming-care-for-minors/) (center): Listen: Supreme Court weighs parental rights dispute tied to gender-affirming care for minors
+- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law) (lean-left): News Wrap: Supreme Court hears case on whether parents can challenge trans youth law
+
+
+## 6. Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'
 `Korea` · Covered by 3 outlets (L 1 · C 2 · R 0)
 
-Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top contender Elsinore and its star, Andrew Scott. The winning film, which follows five friends from a working-class estate in Birmingham as they grapple with life in their late 20s, took home five awards at the British independent film awards (Bifas). Clio Barnard won best director for the first time, after… (The Guardian (World))
+The Golden Globe nominations have their share of snubs and surprises. Tom Cruise and Emily Blunt received nods for their roles in "Digger" and "Disclosure Day." Robert Pattinson was overlooked for several films but recognized for "Primetime." (PBS NewsHour)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “I See Buildings Fall Like Lightning named best British independent film”
-- **Center:** Yonhap News (English): “'Possible Love' wins 3 awards from Los Angeles Film Critics Association” · The Korea Herald: “'Possible Love' wins 3 awards from Los Angeles Film Critics Association”
+- **Left:** PBS NewsHour: “Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'”
+- **Center:** Yonhap News (English): “Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations” · BBC News (US & Canada): “Snubs and surprises from this year's Golden Globe nominations”
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207002600315) (center): 'Possible Love' wins 3 awards from Los Angeles Film Critics Association
-- [The Guardian (World)](https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film) (lean-left): I See Buildings Fall Like Lightning named best British independent film
-- [The Korea Herald](https://www.koreaherald.com/article/10961031) (center): 'Possible Love' wins 3 awards from Los Angeles Film Critics Association
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207010000315) (center): Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations
+- [PBS NewsHour](https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything) (lean-left): Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss) (center): Snubs and surprises from this year's Golden Globe nominations
 
 
-## 5. US military disables tanker attempting to break Iran naval blockade in Gulf of Oman
-`AI & Cybersecurity` · Covered by 3 outlets (L 0 · C 2 · R 1)
+## 7. LG Energy resumes operations at 13 plants after cyberattack
+`AI & Cybersecurity` `Korea` · Covered by 4 outlets (L 0 · C 4 · R 0)
 
-The U.S. military disabled a commercial tanker that it said was trying to break the Iran blockade, according to U.S. Central Command (Centcom). Centcom said in a press release that on Sunday in the Gulf of Oman, it “disabled” the commercial tanker “after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to… (The Hill)
+LG Energy Solution, South Korea's leading battery maker, said Tuesday it has resumed operations at 13 of its 15 global plants following a cyberattack on its computer systems. As of 8 a.m., 13 plants had completed system checks and resumed operations, while the remaining two will restart gradually after safety inspections, the company said in a press release. LGES operates production facilities in South Korea, Poland, Canada, China, Indonesia and the United States. LGES detected an external attac (The Korea Herald)
 
 **How it's being framed**
-- **Center:** CNBC: “U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall” · The Hill: “US military disables tanker attempting to break Iran naval blockade in Gulf of Oman”
-- **Right:** Fox News: “US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings”
+- **Center:** The Record (Recorded Future News): “Battery giant LG Energy Solution restarts some factories after cyberattack halts production” · BleepingComputer: “LG Energy Solution cyberattack disrupts global production” · Yonhap News (English): “(5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack” · The Korea Herald: “LG Energy resumes operations at 13 plants after cyberattack”
 
 **Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html) (center): U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall
-- [Fox News](https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings) (right): US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings
-- [The Hill](https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/) (center): US military disables tanker attempting to break Iran naval blockade in Gulf of Oman
+- [The Record (Recorded Future News)](https://therecord.media/lg-energy-cyberattack-factories) (center): Battery giant LG Energy Solution restarts some factories after cyberattack halts production
+- [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) (center): LG Energy Solution cyberattack disrupts global production
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207004055320) (center): (5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack
+- [The Korea Herald](https://www.koreaherald.com/article/10962001) (center): LG Energy resumes operations at 13 plants after cyberattack
 
 
-## 6. Search for missing MH370 plane resumes, families say
-`Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 8. Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-The renewed search for missing MH370 comes more than 12 years after the Malaysia Airlines plane disappeared with 239 people on board, leaving families still waiting for answers. (CNA (Channel NewsAsia))
+Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Search for missing Malaysia Airlines Flight MH370 resumes”
-- **Center:** BBC News (World): “Search for missing MH370 plane resumes, families say, as they 'remain hopeful'” · CNA (Channel NewsAsia): “Search for missing MH370 plane resumes, families say”
+- **Left:** The Guardian (US): “Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live”
+- **Center:** The Hill: “Blumenthal questions Huang over alleged pay-to-play White House ballroom donation”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss) (center): Search for missing MH370 plane resumes, families say, as they 'remain hopeful'
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes) (lean-left): Search for missing Malaysia Airlines Flight MH370 resumes
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581) (center): Search for missing MH370 plane resumes, families say
+- [The Hill](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (center): Blumenthal questions Huang over alleged pay-to-play White House ballroom donation
+- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates) (lean-left): Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live
 
 
-## 7. Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati
-`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 9. Gaston County names longtime commissioner as new board chair
+`Charlotte Local` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-No. 5 seed Charlotte travels to play the third-seeded New England Revolution on Saturday in the Eastern Conference final. (WBTV (CBS Charlotte))
+Keigher narrowly defeated Democrat Jessica Maria Morena in November's election, 51.6 percent to 48.4. (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati” · WCNC (NBC Charlotte): “Charlotte FC bests FC Cincinnati, advances to first conference final in club history” · WSOC-TV (ABC Charlotte): “Charlotte FC makes history, advances to first Eastern Conference Finals” · Queen City News (FOX 46): “Charlotte FC advances to first Eastern Conference Final with 3-1 win over Cincinnati”
+- **Left:** WFAE (Charlotte NPR): “CMS chair, vice chair elections mean more than usual on this year’s fractious board”
+- **Center:** Queen City News (FOX 46): “Gaston County names longtime commissioner as new board chair”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/06/charlotte-advances-first-eastern-conference-final-with-3-1-victory-over-cincinnati/) (center): Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc-bests-fc-cincinnati-advances-to-first-conference-final-in-club-history/275-0377d99f-8a2a-4510-b327-3f08bf66ea7c) (center): Charlotte FC bests FC Cincinnati, advances to first conference final in club history
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-fc-makes-history-advances-eastern-conference-finals/FFFXY7TLJJE43KFTSOQ6CVQ3YU/) (center): Charlotte FC makes history, advances to first Eastern Conference Finals
-- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/charlotte-fc-takes-2-0-lead-over-cincinnati-in-playoff-semifinal/) (center): Charlotte FC advances to first Eastern Conference Final with 3-1 win over Cincinnati
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/gaston-county/gaston-county-names-longtime-commissioner-as-new-board-chair/) (center): Gaston County names longtime commissioner as new board chair
+- [WFAE (Charlotte NPR)](https://www.wfae.org/education/2026-12-07/cms-chair-vice-chair-elections-mean-more-than-usual-on-this-years-fractious-board) (lean-left): CMS chair, vice chair elections mean more than usual on this year’s fractious board
 
 
-## 8. Nearly 5 million under tornado watch in US amid severe weather in south
+## 10. Charlotte weighs incentives for new tennis complex tied to tennis events
 `Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands without power. A violent night of severe storms and tornadoes across the Great Plains and south intensified overnight as a large tornado ripped through Siloam Springs, Arkansas – a city of less than 25,000 people near the border of Oklahoma – devastating much of the town and injuring… (The Guardian (US))
+Charlotte could spend public money on incentives to help build a new tennis complex that could host major professional tournaments.The Charlotte City Council’s economic development committee discussed the possibility Monday. The discussion follows the Women’s Tennis Association’s announcement this fall that it will move its headquarters from Florida to Charlotte.The WTA also announced it will bring its season-ending championship to Charlotte for three years beginning in 2027.The organization wants to partner with local governments to build a tennis complex capable of hosting larger… (WFAE (Charlotte NPR))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Nearly 5 million under tornado watch in US amid severe weather in south”
-- **Center:** Queen City News (FOX 46): “Severe weather risk with potentially damaging winds overnight in the Charlotte region”
+- **Left:** WFAE (Charlotte NPR): “Charlotte weighs incentives for new tennis complex tied to tennis events”
+- **Center:** Queen City News (FOX 46): “Leaders eye economic boost from women's tennis expanding in Charlotte”
 
 **Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/severe-weather-risk-with-potentially-damaging-winds-overnight-in-the-charlotte-region/) (center): Severe weather risk with potentially damaging winds overnight in the Charlotte region
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south) (lean-left): Nearly 5 million under tornado watch in US amid severe weather in south
-
-
-## 9. Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
-`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
-
-Sen. John Kennedy (R-LA) threatened Sunday to strip Commerce Secretary Howard Lutnick of his authority over U.S. export controls as Congress investigates how advanced Nvidia chips made their way to China despite federal restrictions. Kennedy, a member of the Senate banking committee, suggested Congress could transfer that authority to Treasury Secretary Scott Bessent or Secretary […] (Washington Examiner)
-
-**How it's being framed**
-- **Center:** The Hill: “Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio”
-- **Right:** Washington Examiner: “Kennedy threatens to strip Lutnick of export controls over China chip scrutiny”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/) (center): Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/) (lean-right): Kennedy threatens to strip Lutnick of export controls over China chip scrutiny
-
-
-## 10. LG Energy Solution suspends global production following cyberattack
-`AI & Cybersecurity` `Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-LG Energy Solution has suspended production at all its facilities following a cyberattack to prevent further damage. The company has yet to determine when operations will resume. In a regulatory filing on Monday, the company said it detected an external cyberattack early Sunday and shut down its network systems to prevent the incident from spreading. The suspension covers all production facilities worldwide, including its Ochang 1 and 2 plants in South Korea. According to the filing, the affecte (The Korea Herald)
-
-**How it's being framed**
-- **Center:** Yonhap News (English): “(LEAD) LG Energy Solution suspends production at global plants after cyberattack” · The Korea Herald: “LG Energy Solution suspends global production following cyberattack”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261207004051320) (center): (LEAD) LG Energy Solution suspends production at global plants after cyberattack
-- [The Korea Herald](https://www.koreaherald.com/article/10961127) (center): LG Energy Solution suspends global production following cyberattack
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/leaders-eye-economic-boost-from-womens-tennis-expanding-in-charlotte/) (center): Leaders eye economic boost from women's tennis expanding in Charlotte
+- [WFAE (Charlotte NPR)](https://www.wfae.org/politics/2026-12-07/charlotte-weighs-incentives-for-new-tennis-complex-tied-to-tennis-events) (lean-left): Charlotte weighs incentives for new tennis complex tied to tennis events
 
 
 ---
@@ -170,4 +177,6 @@ LG Energy Solution has suspended production at all its facilities following a cy
 
 ### What is happening with AI regulation in the US and EU?
 
-No matching coverage this edition.
+🆕 2 matching article(s), latest: “Ars Live: How to make sure AI benefits society” (Ars Technica)
+- [Ars Technica](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/) (center): Ars Live: How to make sure AI benefits society
+- [WFAE (Charlotte NPR)](https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-04/the-potential-risks-of-generative-ai-in-education) (lean-left): The potential risks of generative AI in education

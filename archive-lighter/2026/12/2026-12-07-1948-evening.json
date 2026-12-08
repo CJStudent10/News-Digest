@@ -1,0 +1,312 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-08T00:48:45.104569+00:00",
+  "local_time": "Monday, December 7, 2026 · 7:48 PM EST",
+  "local_date": "Dec 7, 2026",
+  "slug": "2026-12-07-1948-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Schumer's audacious last act",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "In conversation after conversation about Sen. Chuck Schumer's new political reality, one word keeps cropping up: unencumbered . Why it matters: Schumer, 76, has been a political beast in his 52 years in public life. He'll be a slightly different animal in his final two, but YOLO Chuck's appetite for power hasn't gone anywhere. The New York Democrat capped his retirement press conference in Manhattan on Sunday with two new goals: a 60-seat Senate majority and a Democratic White House. A 56-44 Senate will be sworn in on Jan. 3. \"I ran for office 52 years ago as an optimistic, idealistic young… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer's audacious last act",
+          "url": "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
+          "published": "2026-12-07T10:54:39+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "published": "2026-12-07T12:09:08+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate Republican: Schumer ‘won the battle but lost the war’",
+          "url": "https://thehill.com/homenews/senate/6263204-dave-mccormick-chuck-schumer-2028-retirement/",
+          "published": "2026-12-07T15:34:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Chilly weather settles in Charlotte with cool nights and midweek rain forecast",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A colder December pattern is setting into the Carolinas, bringing freezing overnight temperatures. Expect rain late Wednesday, with chilly, cloudy days ahead. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chilly weather settles in Charlotte with cool nights and midweek rain forecast",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-08T00:29:30+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Colder temperatures arriving in the Carolinas: What to expect",
+          "url": "https://www.wbtv.com/2026/12/07/december-chill-returning-carolinas-latest-forecast/",
+          "published": "2026-12-07T23:38:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Knicks owner gifts Trump championship ring during White House visit without players",
+      "topics": [
+        "US Headlines",
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "James Dolan, owner of the New York Knicks, on Monday gifted President Trump with a championship ring and a special jersey at the White House, without the players in attendance. “On behalf of the New York Knicks, it is an honor to present President Trump, a native New Yorker and a long-time fan, with a… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Donald Trump Gets Knicks Championship Ring As Players Skip White House",
+          "url": "https://allhiphop.com/news/donald-trump-gets-knicks-championship-ring-as-players-skip-white-house/",
+          "published": "2026-12-07T23:15:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Knicks owner gifts Trump championship ring during White House visit without players",
+          "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
+          "published": "2026-12-07T23:35:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Excavator damages gas line amid west Charlotte building demolition, fire department says",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "West Boulevard open after temporarily closing at Remount Road on Monday (WBTV (CBS Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Excavator damages gas line amid west Charlotte building demolition, fire department says",
+          "url": "https://www.wbtv.com/2026/12/07/excavator-damages-gas-line-amid-west-charlotte-building-demolition-fire-department-says/",
+          "published": "2026-12-07T23:34:00+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Stovetop fire causes $11K damage at west Charlotte apartments",
+          "url": "https://www.wsoctv.com/news/local/stovetop-fire-causes-11k-damage-west-charlotte-apartments/AFNI5BIFMJFZNE5N5A7HVMVSRQ/",
+          "published": "2026-12-07T19:48:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Travis Scott’s “The Odyssey” Song Faces Taylor Swift At Golden Globes",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Travis Scott's Odyssey closing song enters the Golden Globe race alongside James Blake, Ludwig Göransson and Christopher Nolan. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Taylor Swift Reacts to Golden Globes Nod for ‘Toy Story 5’ Song: ‘Blown Away by This Honor’",
+          "url": "https://www.billboard.com/music/awards/taylor-swift-reacts-golden-globes-nod-toy-story-5-song-1236397904/",
+          "published": "2026-12-07T22:15:42+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Travis Scott’s “The Odyssey” Song Faces Taylor Swift At Golden Globes",
+          "url": "https://allhiphop.com/news/travis-scotts-the-odyssey-song-faces-taylor-swift-at-golden-globes/",
+          "published": "2026-12-07T23:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Holness: Undocumented Jamaicans in informal settlements could slow regularisation efforts",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Holness: Undocumented Jamaicans in informal settlements could slow regularisation efforts",
+          "url": "https://www.jamaicaobserver.com/2026/12/07/holness-undocumented-jamaicans-informal-settlements-slow-regularisation-efforts/",
+          "published": "2026-12-08T00:19:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Granville United take over lead in St James Major League",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Granville United take over lead in St James Major League",
+          "url": "https://www.jamaicaobserver.com/2026/12/07/granville-united-take-lead-st-james-major-league/",
+          "published": "2026-12-08T00:14:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Runkus’ Supernova ranked among Billboard’s The Best 50 Best Albums of 2026",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Runkus’ Supernova ranked among Billboard’s The Best 50 Best Albums of 2026",
+          "url": "https://www.jamaicaobserver.com/2026/12/07/runkus-supernova-ranked-among-billboards-best-50-best-albums-2026/",
+          "published": "2026-12-07T23:28:47+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 299,
+    "stories_found": 263,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}
