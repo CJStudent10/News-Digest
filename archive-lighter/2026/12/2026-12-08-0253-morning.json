@@ -1,0 +1,343 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-08T07:53:24.333865+00:00",
+  "local_time": "Tuesday, December 8, 2026 · 2:53 AM EST",
+  "local_date": "Dec 8, 2026",
+  "slug": "2026-12-08-0253-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "City Council member Danté Anderson says the group will go through orientation then begin to meet to discuss how to best spend the money. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "West Charlotte residents affected by I-77 project will help guide $300 million in community benefits",
+          "url": "https://www.wbtv.com/2026/12/08/west-charlotte-residents-affected-by-i-77-project-will-help-guide-300-million-community-benefits/",
+          "published": "2026-12-08T03:53:45+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "City Council appoints members of I-77 community benefits working group",
+          "url": "https://www.wcnc.com/article/news/politics/charlotte-city-council-interstate-77-community-benefits-working-group-appointments/275-b5d34d2c-cd78-402c-87a5-e3fdf184050b",
+          "published": "2026-12-08T01:07:35+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion",
+          "url": "https://www.qcnews.com/charlotte/charlotte-residents-to-help-decide-how-to-spend-300-million-in-community-benefits-tied-to-i-77-toll-expansion/",
+          "published": "2026-12-08T03:14:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "City leaders raise concerns over hosting Military World Summers Games, citing lack of specific plans and resources",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- City council members say they have concerns about a major international event set to come to Charlotte next year. The city is slated to host the CISM Military World Summer Games from June 25 to July 4, but officials are wondering whether there are enough time and resources to bring [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Months away from the 2027 World Military Games, is Charlotte ready?",
+          "url": "https://www.wsoctv.com/news/local/months-away-2027-world-military-games-is-charlotte-ready/LYD5DZIF45BE7OEIRCRGCDFRGQ/",
+          "published": "2026-12-08T03:49:25+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council members concerned with lack of security plans for Military World Games",
+          "url": "https://www.wbtv.com/2026/12/08/charlotte-city-council-members-concerned-with-lack-security-plans-military-world-games/",
+          "published": "2026-12-08T01:43:38+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "City leaders raise concerns over hosting Military World Summers Games, citing lack of specific plans and resources",
+          "url": "https://www.qcnews.com/charlotte/city-leaders-raise-concerns-over-hosting-military-world-summers-games-citing-lack-of-specific-plans-and-resources/",
+          "published": "2026-12-08T03:09:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "An environmental watchdog group is hitting back on the Trump administration’s plan to use the $300 million from the TikTok settlement to fund the planned triumphal arch and other construction projects around Washington, D.C. Public Employees for Environmental Responsibility (PEER) argues that the money from the settlement is federally required to go to the Treasury… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T20:59:09+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+          "published": "2026-12-07T21:38:10+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
+          "url": "https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/",
+          "published": "2026-12-07T19:55:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump on Monday claimed a government shutdown would force the U.S. to withdraw troops overseas, cut off foreign aid and halt assistance to immigrants. The big picture: With a government funding deadline looming Friday, Trump is threatening to upend U.S. military commitments and cut some foreign and domestic aid , even though a shutdown wouldn't require such cuts. House Democrats are largely steering clear of using a shutdown threat as leverage to end the war in Iran. What he's saying: \"If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T03:23:34+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clock ticks towards federal government shutdown",
+          "url": "https://www.wbtv.com/2026/12/08/clock-ticks-towards-federal-government-shutdown/",
+          "published": "2026-12-08T01:34:04+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+          "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+          "published": "2026-12-07T20:24:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid",
+          "url": "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/",
+          "published": "2026-12-07T19:23:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "BUS PAIN",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "At least two high schools in St Elizabeth are reporting a relapse into tardiness and absenteeism among students since buses assigned to them under the Rural School Bus Programme have been out of service. “It is extremely unfortunate that better planning wasn’t put in place to ensure that the service would run smoothly without these hiccups,” George Lewis, principal of Roger Clarke High School, told The Gleaner. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "BUS PAIN",
+          "url": "http://jamaica-gleaner.com/article/news/20261208/bus-pain",
+          "published": "2026-12-08T06:09:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Clear policies needed for police body cameras, say experts",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Jamaica Constabulary Force (JCF) will need clearly defined policies governing the use of body-worn cameras to ensure the technology delivers greater accountability and transparency in policing, two Canadian criminology academics have warned. Dr Christopher Schneider, a sociology professor at Brandon University in Manitoba, Canada, said there must be agreement among the police, civilian oversight bodies and members of the public on what accountability and transparency mean before an effective framework can be established. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clear policies needed for police body cameras, say experts",
+          "url": "http://jamaica-gleaner.com/article/news/20261208/clear-policies-needed-police-body-cameras-say-experts",
+          "published": "2026-12-08T06:09:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Chuck urges better pay for Jamaican workers",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Western Bureau: Justice Minister Delroy Chuck has joined the call for business operators to offer better compensation to Jamaican workers, arguing that it is one of the best ways to make them feel that they are important stakeholders in the country’s future. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chuck urges better pay for Jamaican workers",
+          "url": "http://jamaica-gleaner.com/article/news/20261208/chuck-urges-better-pay-jamaican-workers",
+          "published": "2026-12-08T06:09:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "EXCLUSIVE: Sauce Walka Accused Of Taking Most Of Woman’s Estimated $1 Million In Sex Trafficking Case",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "A Houston FBI agent describes the photographs and messages behind a woman's sex trafficking allegations against Sauce Walka. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "EXCLUSIVE: Sauce Walka Accused Of Taking Most Of Woman’s Estimated $1 Million In Sex Trafficking Case",
+          "url": "https://allhiphop.com/news/exclusive-sauce-walka-accused-of-taking-most-of-womans-estimated-1-million-in-sex-trafficking-case/",
+          "published": "2026-12-08T01:09:18+00:00"
+        },
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
+          "url": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+          "published": "2026-12-08T01:39:09+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 292,
+    "stories_found": 250,
+    "sources_ok": 23,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News"
+    ]
+  }
+}

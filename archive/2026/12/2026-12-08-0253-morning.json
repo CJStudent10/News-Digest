@@ -1,0 +1,718 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-08T07:53:15.837802+00:00",
+  "local_time": "Tuesday, December 8, 2026 · 2:53 AM EST",
+  "local_date": "Dec 8, 2026",
+  "slug": "2026-12-08-0253-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Two teens charged with murder over killing of chef in New York subway",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s death has set off protests in the city against what civic officials, celebrities and political leaders have called anti-Asian violence. Authorities say the youths involved in the attack were 17, 15 and 12 when the incident occurred last month. Liang died on 4 December after lingering in a coma for… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Two teens charged with murder over killing of chef in New York subway” · PBS NewsHour: “Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “China condemns killing of immigrant chef Liang Jie Cai in New York” · BBC News (US & Canada): “How the fatal NYC subway attack on Liang Jie Cai unfolded” · The Hill: “Insane leftists make excuses for killing of Jie Cai Liang on NYC subway”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+          "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-07T17:27:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Two teens charged with murder over killing of chef in New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+          "published": "2026-12-07T23:15:05+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
+          "url": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+          "published": "2026-12-08T03:06:44+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T22:39:30+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
+          "url": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways",
+          "published": "2026-12-07T23:45:31+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Insane leftists make excuses for killing of Jie Cai Liang on NYC subway",
+          "url": "https://thehill.com/opinion/robbys-radar/6263808-nyc-subway-violence-protests/",
+          "published": "2026-12-07T18:15:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "House lawmakers release closed-door testimony from Nvidia’s general counsel",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "House lawmakers on Monday released a 183-page transcript of its closed-door briefing with Nvidia’s general counsel Tim Teter, underscoring the conversation left them with “more questions” despite the lawyer’s “candor.” Teter testified before the chairs and ranking members of the House Foreign Affairs Committee and House Select Committee on the Chinese Communist Party on Wednesday… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript” · BBC News (US & Canada): “Nvidia shares fall further as Huang's affair delays financial filing” · The Hill: “House lawmakers release closed-door testimony from Nvidia’s general counsel”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Nvidia lawyer told House lawmakers how he learned about Jensen Huang’s affair with alleged Chinese spy” · Washington Examiner: “Nvidia didn’t tell US government it put Megaspeed on its no-sell list, counsel reveals”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 2
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+          "published": "2026-12-08T00:00:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter",
+          "published": "2026-12-08T01:44:35+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nvidia lawyer told House lawmakers how he learned about Jensen Huang’s affair with alleged Chinese spy",
+          "url": "https://nypost.com/2026/12/08/us-news/nvidia-lawyer-told-house-lawmakers-how-he-learned-about-jensen-huangs-affair-with-alleged-chinese-spy/",
+          "published": "2026-12-08T05:04:30+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T21:16:30+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nvidia didn’t tell US government it put Megaspeed on its no-sell list, counsel reveals",
+          "url": "https://www.washingtonexaminer.com/news/house/4825386/nvidia-megaspeed-no-sell-list-counsel/",
+          "published": "2026-12-07T22:57:14+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House lawmakers release closed-door testimony from Nvidia’s general counsel",
+          "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
+          "published": "2026-12-08T00:43:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out the settlement earlier this year to resolve allegations it had violated children’s privacy and illegally collected their information. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump administration plans to use $300m TikTok settlement to fund DC arch” · PBS NewsHour: “Trump seeks to divert TikTok settlement funds to build his triumphal arch”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “White House uses $300m in settlement funds for Trump's DC projects” · CNBC: “Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington” · The Hill: “Watchdog cries foul over Trump plan to use TikTok settlement for DC projects”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T20:59:09+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+          "published": "2026-12-07T23:46:04+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch",
+          "url": "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/",
+          "published": "2026-12-07T21:35:28+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+          "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+          "published": "2026-12-08T01:12:37+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+          "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
+          "published": "2026-12-07T23:40:48+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
+          "url": "https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/",
+          "published": "2026-12-07T19:55:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "President issues ultimatum as lawmakers scramble to extend government funding beyond end of the week Donald Trump on Monday threatened to end aid to Ukraine and withdraw US troops from Nato countries if Congress does not agree to extend government funding beyond Friday. The president’s ultimatum came as lawmakers from both parties scramble to avert a shutdown that will begin after the government’s current funding authorization expires on 11 December. It will be one of the last acts of the Republican-controlled Congress before the newly elected Democratic majorities take over at the start of… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Trump threatens Ukraine aid, military shift over budget row with Democrats” · The Guardian (US): “Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Trump threatens Ukraine aid cuts if US government shuts down” · WBTV (CBS Charlotte): “Clock ticks towards federal government shutdown” · Axios: “Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.” · The Hill: “Trump warns shutdown would force troop withdrawals, cuts to foreign aid”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+          "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-08T04:53:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+          "published": "2026-12-07T22:59:50+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clock ticks towards federal government shutdown",
+          "url": "https://www.wbtv.com/2026/12/08/clock-ticks-towards-federal-government-shutdown/",
+          "published": "2026-12-08T01:34:04+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+          "published": "2026-12-07T21:01:51+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+          "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+          "published": "2026-12-07T20:24:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid",
+          "url": "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/",
+          "published": "2026-12-07T19:23:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in the Sydney CBD on Tuesday morning.… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders” · Al Jazeera English: “Australian police arrest citizen accused of spying for China”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (Asia): “Australia police arrest accountant accused of spying for China”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Australian man accused of compiling spy dossiers for China arrested”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Australia police arrest accountant accused of spying for China",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T05:53:01+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "published": "2026-12-08T05:08:56+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Australian man accused of compiling spy dossiers for China arrested",
+          "url": "https://nypost.com/2026/12/08/world-news/australian-man-accused-of-compiling-spy-dossiers-for-china-arrested/",
+          "published": "2026-12-08T07:04:17+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Australian police arrest citizen accused of spying for China",
+          "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china",
+          "published": "2026-12-08T02:29:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "This live blog is now closed. Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Blumenthal questions Huang over alleged pay-to-play White House ballroom donation”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Blumenthal alleges ‘pay-to-play scheme’ in Nvidia’s $25 million ballroom donation”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Blumenthal questions Huang over alleged pay-to-play White House ballroom donation",
+          "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
+          "published": "2026-12-08T00:34:15+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+          "published": "2026-12-08T03:03:06+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Blumenthal alleges ‘pay-to-play scheme’ in Nvidia’s $25 million ballroom donation",
+          "url": "https://www.washingtonexaminer.com/news/senate/4825907/blumenthal-nvidia-huang-trump-ballroom-donation/",
+          "published": "2026-12-08T01:35:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "City Council member Danté Anderson says the group will go through orientation then begin to meet to discuss how to best spend the money. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “City Council, Mayor appoint I-77 benefits task force”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “West Charlotte residents affected by I-77 project will help guide $300 million in community benefits” · WCNC (NBC Charlotte): “City Council appoints members of I-77 community benefits working group” · Queen City News (FOX 46): “Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "West Charlotte residents affected by I-77 project will help guide $300 million in community benefits",
+          "url": "https://www.wbtv.com/2026/12/08/west-charlotte-residents-affected-by-i-77-project-will-help-guide-300-million-community-benefits/",
+          "published": "2026-12-08T03:53:45+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "City Council, Mayor appoint I-77 benefits task force",
+          "url": "https://www.wfae.org/2026-12-07/city-council-mayor-make-appointments-to-i-77-benefits-task-force",
+          "published": "2026-12-08T02:19:13+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "City Council appoints members of I-77 community benefits working group",
+          "url": "https://www.wcnc.com/article/news/politics/charlotte-city-council-interstate-77-community-benefits-working-group-appointments/275-b5d34d2c-cd78-402c-87a5-e3fdf184050b",
+          "published": "2026-12-08T01:07:35+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte residents to help decide how to spend $300 million in community benefits tied to I-77 toll expansion",
+          "url": "https://www.qcnews.com/charlotte/charlotte-residents-to-help-decide-how-to-spend-300-million-in-community-benefits-tied-to-i-77-toll-expansion/",
+          "published": "2026-12-08T03:14:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "The Golden Globe nominations have their share of snubs and surprises. Tom Cruise and Emily Blunt received nods for their roles in \"Digger\" and \"Disclosure Day.\" Robert Pattinson was overlooked for several films but recognized for \"Primetime.\" (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations” · BBC News (World): “Snubs and surprises from this year's Golden Globe nominations”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee Chang-dong's 'Possible Love' earns 4 Golden Globe nominations",
+          "url": "https://en.yna.co.kr/view/AEN20261207010000315",
+          "published": "2026-12-07T14:09:46+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'",
+          "url": "https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything",
+          "published": "2026-12-07T19:46:27+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Snubs and surprises from this year's Golden Globe nominations",
+          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T21:19:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Family fights to clear admiral's name 85 years after the attack on Pearl Harbor",
+      "topics": [
+        "Asia Business & Politics",
+        "Charlotte Local",
+        "US Headlines"
+      ],
+      "summary": "ROCK HILL, S.C. (QUEEN CITY NEWS) -- It's been 85 years since the Japanese launched a surprise attack on Pearl Harbor -- killing 2,400 Americans and wounding 1,100 more. The event thrust the U.S. into World War II. As President Franklin D. Roosevelt would declare, \"a date that would live in infamy.\" A subsequent investigation [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “After 85 years, Pearl Harbor victim identified as local Catawba County man” · WBTV (CBS Charlotte): “Pearl Harbor sailor laid to rest alongside his sister nearly 85 years after his death” · Queen City News (FOX 46): “Family fights to clear admiral's name 85 years after the attack on Pearl Harbor” · The Hill: “85 years after Pearl Harbor, could another surprise attack be lurking?”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "After 85 years, Pearl Harbor victim identified as local Catawba County man",
+          "url": "https://www.wsoctv.com/news/local/after-85-years-pearl-harbor-victim-identified-local-catawba-county-man/BFBN7DS3PVEOXN4KPHFZUUATK4/",
+          "published": "2026-12-07T22:00:00+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pearl Harbor sailor laid to rest alongside his sister nearly 85 years after his death",
+          "url": "https://www.wbtv.com/2026/12/07/pearl-harbor-sailor-laid-rest-alongside-his-sister-nearly-85-years-after-his-death/",
+          "published": "2026-12-07T23:20:56+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Family fights to clear admiral's name 85 years after the attack on Pearl Harbor",
+          "url": "https://www.qcnews.com/news/family-fights-to-clear-admirals-name-85-years-after-the-attack-on-pearl-harbor/",
+          "published": "2026-12-08T03:01:17+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "85 years after Pearl Harbor, could another surprise attack be lurking?",
+          "url": "https://thehill.com/opinion/national-security/6262302-ai-potential-nuclear-weapons-impact/",
+          "published": "2026-12-07T16:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Houthis say Saudi strikes kill 9”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Houthis say Saudi strikes kill 9",
+          "url": "https://www.koreaherald.com/article/10962550",
+          "published": "2026-12-08T03:57:03+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "published": "2026-12-08T02:59:17+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “Ars Live: How to make sure AI benefits society” (Ars Technica)",
+      "links": [
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ars Live: How to make sure AI benefits society",
+          "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "published": "2026-12-07T16:00:39+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 13,
+    "center": 25,
+    "right": 6
+  },
+  "stats": {
+    "articles": 591,
+    "stories_found": 424,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
