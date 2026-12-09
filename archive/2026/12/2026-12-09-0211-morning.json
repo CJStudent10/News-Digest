@@ -1,0 +1,767 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-09T07:11:08.116875+00:00",
+  "local_time": "Wednesday, December 9, 2026 · 2:11 AM EST",
+  "local_date": "Dec 9, 2026",
+  "slug": "2026-12-09-0211-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China” · The Guardian (World): “Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed” · The Verge: “DOJ links Megaspeed to alleged Nvidia chip smuggling”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed” · TechCrunch (AI): “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” · The Hill: “DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
+          "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001",
+          "published": "2026-12-08T22:58:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+          "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china",
+          "published": "2026-12-08T23:50:28+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "published": "2026-12-08T17:00:38+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published": "2026-12-08T20:05:39+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed",
+          "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/",
+          "published": "2026-12-08T17:08:08+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "published": "2026-12-08T19:40:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The first, and to date, only female House speaker will retire in January after a nearly 40-year congressional career Nancy Pelosi, closing the curtain on a nearly 40-year congressional career, on Tuesday challenged her colleagues to pursue “transformational” action to lift the lives of the Americans they represent in an emotional farewell speech delivered from the House chamber she once led. The retiring California Democrat is widely regarded as one of the most consequential congressional leaders in modern history and was the first – and to this day only – female to serve as speaker of the… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech” · PBS NewsHour: “WATCH: Speaker Emerita Nancy Pelosi gives farewell speech on the House floor” · Al Jazeera English: “Nancy Pelosi bids farewell to the House”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Watch live: Pelosi gives farewell speech from House floor”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years” · Washington Examiner: “WATCH LIVE: Nancy Pelosi delivers farewell address from House floor”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch live: Pelosi gives farewell speech from House floor",
+          "url": "https://thehill.com/homenews/house/6266744-watch-live-nancy-pelosi-farewell-speech-house-floor/",
+          "published": "2026-12-08T23:30:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech",
+          "published": "2026-12-09T03:02:46+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years",
+          "url": "https://www.foxnews.com/politics/i-am-proud-of-my-wounds-pelosi-bids-farewell-congress-nearly-40-years",
+          "published": "2026-12-09T04:57:48+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH: Speaker Emerita Nancy Pelosi gives farewell speech on the House floor",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-speaker-emerita-nancy-pelosi-gives-farewell-speech-on-the-house-floor",
+          "published": "2026-12-08T21:37:57+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "WATCH LIVE: Nancy Pelosi delivers farewell address from House floor",
+          "url": "https://www.washingtonexaminer.com/news/house/4826590/watch-live-nancy-pelosi-farewell-address-house/",
+          "published": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nancy Pelosi bids farewell to the House",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house",
+          "published": "2026-12-09T05:07:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Anthropic bans using Claude chatbot to crack encryption systems” · The Verge: “Anthropic blocks Claude from cybersecurity research that could crack encryption”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hacker News: “Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography” · BleepingComputer: “Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness” · TechCrunch (AI): “Anthropic bans use of Claude to research vulnerabilities in widely used encryption” · CNBC: “Anthropic restricts Claude AI models from being used to break cryptography”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hacker News",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+          "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+          "published": "2026-12-09T04:52:38+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+          "published": "2026-12-08T22:37:46+00:00"
+        },
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+          "published": "2026-12-08T22:56:57+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "published": "2026-12-08T21:31:00+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "published": "2026-12-08T19:45:07+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+          "published": "2026-12-08T19:52:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it” · Al Jazeera English: “AI is ‘slipping beyond our control’, top Microsoft executive warns”"
+        },
+        {
+          "lean": "center",
+          "framing": "TechCrunch (AI): “Microsoft calls for AI laws, warning that agents are slipping out of human control” · BBC News (World): “World on borrowed time with AI safety, Microsoft warns” · CNBC: “Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation” · The Hill: “Microsoft president: AI is ‘slipping beyond our control’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "published": "2026-12-08T23:06:51+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "published": "2026-12-08T18:21:20+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T17:47:05+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+          "published": "2026-12-09T03:01:04+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+          "published": "2026-12-08T17:13:26+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Microsoft president: AI is ‘slipping beyond our control’",
+          "url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/",
+          "published": "2026-12-08T16:43:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Steven Cheung to step down as Trump’s White House communications director",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Cheung, who had similar role in Trump’s 2024 campaign, says he will focus on ‘private sector and outside projects’ Steven Cheung, the White House communications director and one of Donald Trump ’s key allies, has said that he is leaving the administration. Cheung, who has been in Trump’s orbit since his 2016 presidential run, was also the communications director for his 2024 campaign. He also served as a White House staffer during Trump’s term in office. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Steven Cheung to step down as Trump’s White House communications director”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Steven Cheung to step down as Trump's White House communications director” · CNBC: “White House communications director Steven Cheung to step down” · Axios: “Trump's communications director to leave White House in new year” · The Hill: “Trump communications head Steven Cheung leaving White House”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “White House Comms Director Steven Cheung Announces His Exit”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Steven Cheung to step down as Trump's White House communications director",
+          "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T22:03:43+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Steven Cheung to step down as Trump’s White House communications director",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+          "published": "2026-12-08T21:08:57+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "White House Comms Director Steven Cheung Announces His Exit",
+          "url": "https://dailycaller.com/2026/12/08/steven-cheung-mike-walz-white-house-private-sector-communications",
+          "published": "2026-12-08T19:52:25+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "White House communications director Steven Cheung to step down",
+          "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+          "published": "2026-12-08T19:52:18+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump's communications director to leave White House in new year",
+          "url": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
+          "published": "2026-12-08T20:07:35+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump communications head Steven Cheung leaving White House",
+          "url": "https://thehill.com/homenews/administration/6266756-steven-cheung-trump-white-house-communications-director/",
+          "published": "2026-12-08T19:37:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "This live blog is now closed. Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened” · PBS NewsHour: “News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate” · NPR: “Alexandria Ocasio-Cortez says she will run for U.S. Senate”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Alexandria Ocasio-Cortez to run for Senate in 2028” · Axios: “AOC says she'll run for Senate in New York in 2028” · The Hill: “Ocasio-Cortez crushes dreams of progressives with Senate decision”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T02:54:35+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+          "published": "2026-12-09T03:03:32+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "AOC says she'll run for Senate in New York in 2028",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+          "published": "2026-12-08T14:26:06+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-alexandria-ocasio-cortez-announces-2028-bid-for-senate",
+          "published": "2026-12-08T23:45:48+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+          "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
+          "published": "2026-12-08T21:33:15+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "published": "2026-12-08T13:58:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- \"Collaboration, teamwork, and, of course, accountability and transparency.\" Gregory \"Dee\" Rankin and Lenora Shipp are now the Charlotte-Mecklenburg School District's most prominent leaders, and they hope to push that agenda into the second half of the school year. In a Tuesday night vote, district members voted to keep Dee Rankin [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Rankin, Shipp elected CMS board chair and vice chair”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Charlotte-Mecklenburg school board elects new chair, vice chair following months of turmoil” · Queen City News (FOX 46): “CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair” · WCNC (NBC Charlotte): “CMS elects board chair, vice chair after leadership shakeup, controversy”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte-Mecklenburg school board elects new chair, vice chair following months of turmoil",
+          "url": "https://www.wbtv.com/2026/12/09/charlotte-mecklenburg-school-board-elects-new-chair-vice-chair-following-months-turmoil/",
+          "published": "2026-12-09T02:07:40+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rankin, Shipp elected CMS board chair and vice chair",
+          "url": "https://www.wfae.org/education/2026-12-08/rankin-shipp-elected-cms-board-chair-and-vice-chair",
+          "published": "2026-12-09T01:14:49+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-leaders-vote-to-keep-gregory-rankin-as-board-chair-selects-new-vice-chair/",
+          "published": "2026-12-09T03:24:42+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS elects board chair, vice chair after leadership shakeup, controversy",
+          "url": "https://www.wcnc.com/article/news/education/dee-rankin-re-elected-cms-chair-lenora-shipp-elected-vice-chair/275-35771b43-a69f-48c5-ac81-632805e9f7e6",
+          "published": "2026-12-09T05:02:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Korea on brink of first-ever chief justice impeachment trial",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "South Korea's ruling Democratic Party of Korea and four minor opposition parties filed an impeachment motion against Supreme Court Chief Justice Jo Hee-de on Wednesday, setting the stage for what could become the country's first-ever impeachment trial of a chief justice. The move marks a major escalation in tensions between the ruling party and the judiciary, with the Democratic Party holding enough seats in the National Assembly to pass the motion on its own. The 269-page motion cites six groun (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “South Korea’s governing party files motion to impeach chief justice”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Korea on brink of first-ever chief justice impeachment trial” · Yonhap News (English): “(LEAD) DP, minor liberal parties propose impeachment motion against Supreme Court chief”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Korea on brink of first-ever chief justice impeachment trial",
+          "url": "https://www.koreaherald.com/article/10964357",
+          "published": "2026-12-09T06:18:39+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "South Korea’s governing party files motion to impeach chief justice",
+          "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice",
+          "published": "2026-12-09T06:46:52+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) DP, minor liberal parties propose impeachment motion against Supreme Court chief",
+          "url": "https://en.yna.co.kr/view/AEN20261209001651315",
+          "published": "2026-12-09T02:56:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "US Treasury Secretary Scott Bessent announced Tuesday that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran. Treasury imposed sanctions on a former Ukrainian regional lawmaker who became a Russian national, Viktor Baranskyi, who is accused of leading a network of front companies that has helped transport hundreds of millions of dollars’ worth of Iranian oil. Earlier this year, Treasury says Ba (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'” · Fox Business: “Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 3,
+      "blindspot": "right",
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+          "url": "https://www.koreaherald.com/article/10964009",
+          "published": "2026-12-09T04:46:08+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
+          "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
+          "published": "2026-12-08T23:38:07+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade",
+          "url": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network",
+          "published": "2026-12-08T14:30:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Mecklenburg County issues warning about kratom, often called 'gas station heroin'",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Mecklenburg County health officials are warning residents about concentrated kratom products that contain 7-OH, an addictive compound linked to hospitalizations, overdoses and deaths. (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Mecklenburg County issues warning about kratom, often called 'gas station heroin'”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Mecklenburg County warns of rising kratom use among young people”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mecklenburg County warns of rising kratom use among young people",
+          "url": "https://www.wsoctv.com/news/local/mecklenburg-county-warns-rising-kratom-use-among-young-people/7H5WZBLY7FBEBD7LYU5CYAWZKY/",
+          "published": "2026-12-08T22:42:56+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Mecklenburg County issues warning about kratom, often called 'gas station heroin'",
+          "url": "https://www.wfae.org/health/2026-12-08/mecklenburg-county-issues-warning-about-kratom-often-called-gas-station-heroin",
+          "published": "2026-12-08T21:39:36+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "4 matching article(s), latest: “AI is ‘slipping beyond our control’, top Microsoft executive warns” (Al Jazeera English)",
+      "links": [
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+          "published": "2026-12-09T03:01:04+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T17:47:05+00:00"
+        },
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "California lawmakers push aggressive new AI safety legislation",
+          "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+          "published": "2026-12-08T15:08:00+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+          "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "published": "2026-12-08T14:30:39+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 17,
+    "center": 26,
+    "right": 5
+  },
+  "stats": {
+    "articles": 618,
+    "stories_found": 448,
+    "sources_ok": 38,
+    "sources_total": 39,
+    "failed": [
+      "Newsweek"
+    ]
+  }
+}

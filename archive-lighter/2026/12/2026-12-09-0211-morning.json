@@ -1,0 +1,371 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-09T07:11:15.916001+00:00",
+  "local_time": "Wednesday, December 9, 2026 · 2:11 AM EST",
+  "local_date": "Dec 9, 2026",
+  "slug": "2026-12-09-0211-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "AOC is running for Senate. Some supporters still see a future president.",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Rep. Alexandria Ocasio-Cortez 's announcement that she will run for Chuck Schumer's Senate seat in 2028 has already reshaped the political calculus for Democrats. The big picture: Ocasio-Cortez's decision takes a prominent progressive contender out of the 2028 presidential race and makes her an early front-runner for Schumer's seat. What they're saying: The responses to AOC's announcement, which comes days after incoming Senate Majority Leader Chuck Schumer's (D-N.Y.) weekend retirement announcement , have ranged from praise for making the decision early in the 2028 race to skepticism about… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T21:24:03+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "published": "2026-12-08T13:58:43+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "AOC is running for Senate. Some supporters still see a future president.",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny",
+          "published": "2026-12-08T14:46:30+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+          "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
+          "published": "2026-12-08T21:33:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Supreme Court weighs the future of citizenship-related voter purges",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Supreme Court wrestled Tuesday with how far states can go to verify voters' citizenship, weighing two Arizona laws that require citizenship documents and allow mass voter roll purges in the weeks before federal elections. Why it matters: A ruling upholding the Arizona laws could give Republicans more latitude to impose registration hurdles and last-minute voter purges that critics warn could disenfranchise eligible voters. Driving the news: The Republican National Committee, backed by the Trump administration, asked the court to reverse a federal appeals court ruling. Between the lines:… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Justices appear split in Arizona proof-of-citizenship voting case",
+          "url": "https://www.wbtv.com/2026/12/08/justices-appear-split-arizona-proof-of-citizenship-voting-case/",
+          "published": "2026-12-08T23:49:50+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+          "published": "2026-12-08T22:56:49+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court weighs the future of citizenship-related voter purges",
+          "url": "https://www.axios.com/2026/12/08/supreme-court-voter-roll-purges-citizenship-arizona",
+          "published": "2026-12-08T20:24:38+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court wrestles with Arizona proof-of-citizenship, voter purge laws",
+          "url": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/",
+          "published": "2026-12-08T20:28:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "More than 1,200 kids celebrate the holidays at Panthers ‘Joy to the Carolinas’ event",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- The holiday season was a little brighter for more than 1,200 children across the Carolinas on Tuesday. The David and Nicole Tepper Foundation teamed up with the Carolina Panthers and Coca-Cola Consolidated for the 8th annual \"Joy to the Carolinas\" celebration at Bank of America Stadium. Students from several elementary [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Carolina Panthers spread holiday joy to more than 1,200 children",
+          "url": "https://www.wsoctv.com/news/local/carolina-panthers-spread-holiday-joy-more-than-1200-children/WNPI3CKIVRG4TCA467C4QA5GLI/",
+          "published": "2026-12-08T22:46:52+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "More than 1,200 kids celebrate the holidays at Panthers ‘Joy to the Carolinas’ event",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/more-than-1200-kids-celebrate-the-holidays-at-panthers-joy-to-the-carolinas-event/",
+          "published": "2026-12-08T19:46:53+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Carolina Panthers host 8th annual Joy to the Carolinas for over 1,200 students with David and Nicole Tepper Foundation",
+          "url": "https://www.wcnc.com/article/life/holidays/carolina-panthers-host-8th-annual-joy-to-the-carolinas-for-over-1300-students-with-tepper-foundation/275-65dc1260-4af9-40b9-8b4a-545c23ac9c28",
+          "published": "2026-12-09T05:03:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- \"Collaboration, teamwork, and, of course, accountability and transparency.\" Gregory \"Dee\" Rankin and Lenora Shipp are now the Charlotte-Mecklenburg School District's most prominent leaders, and they hope to push that agenda into the second half of the school year. In a Tuesday night vote, district members voted to keep Dee Rankin [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte-Mecklenburg school board elects new chair, vice chair following months of turmoil",
+          "url": "https://www.wbtv.com/2026/12/09/charlotte-mecklenburg-school-board-elects-new-chair-vice-chair-following-months-turmoil/",
+          "published": "2026-12-09T02:07:40+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-leaders-vote-to-keep-gregory-rankin-as-board-chair-selects-new-vice-chair/",
+          "published": "2026-12-09T03:24:42+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS elects board chair, vice chair after leadership shakeup, controversy",
+          "url": "https://www.wcnc.com/article/news/education/dee-rankin-re-elected-cms-chair-lenora-shipp-elected-vice-chair/275-35771b43-a69f-48c5-ac81-632805e9f7e6",
+          "published": "2026-12-09T05:02:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Davidson leaders debate potential impacts of proposed Red Line project",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "DAVIDSON, N.C. (QUEEN CITY NEWS) -- The Red Line project remains on track, but questions were raised about how the proposed northern end of the commuter rail line in Davidson would impact the community. Tuesday night, transit leaders met with town officials and residents to discuss changes to the long-planned rail line. \"We understand that [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Davidson evaluates Red Line commuter rail plans after Mooresville withdrawal",
+          "url": "https://www.wsoctv.com/news/local/davidson-evaluates-red-line-commuter-rail-plans-after-mooresville-withdrawal/YEOR75HO7VAONOJMCIP6O5FN4Y/",
+          "published": "2026-12-09T03:34:16+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Davidson leaders weigh options for Red Line station after Mooresville withdraws from project",
+          "url": "https://www.wbtv.com/2026/12/09/davidson-leaders-weighing-options-red-line-station-after-mooresville-withdraws-project/",
+          "published": "2026-12-09T04:34:36+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Davidson leaders debate potential impacts of proposed Red Line project",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/davidson/davidson-leaders-debate-potential-impacts-of-proposed-red-line-project/",
+          "published": "2026-12-09T03:53:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "OVERCHARGED",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Integrity Commission (IC) has recommended that the South East Regional Health Authority (SERHA) withhold the $15 million still owed on a $31-million neurosurgical drill contract awarded to Medical Technologies, finding that taxpayers were overcharged, and SERHA breached key procurement rules. In an 80-page report tabled in Parliament on Tuesday, IC Director of Investigation (DI) Kevon Stephenson said SERHA paid $31 million for the equipment, its components, and maintenance although the supplier, Meditech, paid approximately $13.5 million to purchase, import, and clear it. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OVERCHARGED",
+          "url": "http://jamaica-gleaner.com/article/news/20261209/overcharged",
+          "published": "2026-12-09T06:09:40+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "IC wants Greene held accountable in $31 million drill purchase",
+          "url": "https://www.jamaicaobserver.com/2026/12/08/ic-wants-greene-held-accountable-31-million-drill-purchase/",
+          "published": "2026-12-08T23:21:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "‘Wi chat yuh language’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "NEW YORK: Jamaican Patois has been recognised as an eligible home language under New York State’s Seal of Biliteracy programme, opening the way for Jamaican students in the state’s school system to earn an official distinction for their proficiency in the language. Jamaican Patois is included on the New York State Department of Education’s list of languages for which students can qualify for the seal. New York City public schools also recognise it as a distinct home language, allowing students who speak it to demonstrate their proficiency and earn the distinction. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Wi chat yuh language’",
+          "url": "http://jamaica-gleaner.com/article/news/20261209/wi-chat-yuh-language",
+          "published": "2026-12-09T06:09:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Warmington accuses health ministry of failing dying woman; CMO rejects claim",
+      "topics": [
+        "Jamaica",
+        "Health & Medicine"
+      ],
+      "summary": "Chief Medical Officer (CMO) Dr Jacquiline Bisasor-McKenzie rebuked controversial lawmaker Everald Warmington on Tuesday after he suggested that a woman died because senior technocrats at the Ministry of Health and Wellness did not respond to her request for urgent financial assistance to go overseas for treatment. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Warmington accuses health ministry of failing dying woman; CMO rejects claim",
+          "url": "http://jamaica-gleaner.com/article/news/20261209/warmington-accuses-health-ministry-failing-dying-woman-cmo-rejects-claim",
+          "published": "2026-12-09T06:09:32+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 19,
+    "right": 0
+  },
+  "stats": {
+    "articles": 275,
+    "stories_found": 230,
+    "sources_ok": 21,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Newsweek",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
