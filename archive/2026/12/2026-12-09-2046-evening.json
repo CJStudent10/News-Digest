@@ -1,0 +1,692 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-10T01:46:13.506500+00:00",
+  "local_time": "Wednesday, December 9, 2026 · 8:46 PM EST",
+  "local_date": "Dec 9, 2026",
+  "slug": "2026-12-09-2046-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Fed raises rates, sees more to come in '27",
+      "topics": [
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "The Federal Reserve raised its target interest rate a quarter point Wednesday and released projections showing nearly all of the central bank's top leaders think at least two more rate hikes will be needed in 2027. Why it matters: Even as President Trump demands lower rates, Fed officials overwhelmingly see a need to tighten monetary policy to bring inflation under control after nearly six years of rapid price increases. Driving the news: The Federal Open Market Committee unanimously voted to raise its target range to 4% to 4.25%, the second increase this year. In new projections, 17 of 18… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Fed votes to raise interest rates for second time this year in bid to curb inflation” · PBS NewsHour: “Why the Fed raised interest rates despite White House pressure”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “US Fed raises key interest rate by quarter point, signals further hikes in 2027” · Axios: “Fed raises rates, sees more to come in '27”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Fed officials signal at least 2 more rate hikes in 2027 to curb inflation” · The Daily Caller: “Fed Hikes Interest Rates Despite Trump Imploring Members Not To”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 8,
+        "right": 2
+      },
+      "n_outlets": 14,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Fed raises key interest rate by quarter point, signals further hikes in 2027",
+          "url": "https://www.koreaherald.com/article/10964995",
+          "published": "2026-12-10T00:35:10+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "published": "2026-12-09T22:49:18+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Fed officials signal at least 2 more rate hikes in 2027 to curb inflation",
+          "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation",
+          "published": "2026-12-09T22:41:15+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Fed raises rates, sees more to come in '27",
+          "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+          "published": "2026-12-09T21:45:42+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Why the Fed raised interest rates despite White House pressure",
+          "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+          "published": "2026-12-09T23:55:22+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Fed Hikes Interest Rates Despite Trump Imploring Members Not To",
+          "url": "https://dailycaller.com/2026/12/09/fed-hikes-interest-rates-despite-trump-imploring-them-not-to",
+          "published": "2026-12-09T19:00:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointed to a scandal still in its infancy. Zoom in: Consider what's come to light since Trump assured Nvidia's board that Huang posed no national security risk, following what he called a \"very thorough… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Jensen Huang to be paid $1 a year, Nvidia says in delayed filing” · PBS NewsHour: “A look Trump's relationship with Nvidia and his personal financial gains” · The Verge: “Just how shady is Trump’s Nvidia stock?”"
+        },
+        {
+          "lean": "center",
+          "framing": "TechCrunch (AI): “Nvidia has reduced CEO Jensen Huang’s salary to $1” · Axios: “Nvidia's premature victory lap: 5 revelations since Huang's reinstatement” · The Hill: “Most say Trump push to reinstate Huang inappropriate: Survey”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "published": "2026-12-09T21:48:56+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+          "published": "2026-12-09T23:38:18+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+          "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+          "published": "2026-12-09T10:15:05+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "A look Trump's relationship with Nvidia and his personal financial gains",
+          "url": "https://www.pbs.org/newshour/show/a-look-trumps-relationship-with-nvidia-and-his-personal-financial-gains",
+          "published": "2026-12-09T23:25:38+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Most say Trump push to reinstate Huang inappropriate: Survey",
+          "url": "https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/",
+          "published": "2026-12-09T14:48:46+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Just how shady is Trump’s Nvidia stock?",
+          "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+          "published": "2026-12-09T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "House passes bill to avert government shutdown",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders are pursuing competing plans with just two days until government funding is set to lapse — and neither wants to be jammed by the other. The House voted 344-74 to fund the government through March 19, and to fully fund military construction, veterans programs and some farm programs through Sept. 30. Driving the news: Senate leaders are pursuing a sprawling package that is expected to include the… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Republicans are on divergent paths as they try to avoid another government shutdown” · The Guardian (US): “US House approves stopgap funding measure to avert government shutdown”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Senate stumbles on funding proposal, as shutdown looms” · Axios: “House passes bill to avert government shutdown” · The Hill: “Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Senate Dems block government funding package just days before shutdown deadline”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate stumbles on funding proposal, as shutdown looms",
+          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+          "published": "2026-12-10T00:08:43+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+          "published": "2026-12-09T18:20:36+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Senate Dems block government funding package just days before shutdown deadline",
+          "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline",
+          "published": "2026-12-09T23:57:16+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes bill to avert government shutdown",
+          "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+          "published": "2026-12-09T18:40:03+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House approves stopgap funding measure to avert government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+          "published": "2026-12-10T00:46:09+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike",
+          "url": "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/",
+          "published": "2026-12-09T22:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "BTS RM mourns chef killed in New York subway assault",
+      "topics": [
+        "Asia Business & Politics",
+        "Korea"
+      ],
+      "summary": "BTS leader RM on Wednesday paid tribute to a Chinese immigrant and chef who recently died after being assaulted by a group of teenagers on the New York City subway. The singer shared a black-and-white photo of the victim, Jacky Jie Cai Liang, on Instagram bearing the words \"In Loving Memory.\" Liang, a 42-year-old Chinese immigrant from Guangdong province, was on his way home after an 11-hour shift at around 9:20 p.m. on Nov. 25 when he was confronted by a group of teenagers aboard a D train in B (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “BTS RM mourns chef killed in New York subway assault” · WBTV (CBS Charlotte): “Mom of chef beaten to death on subway still doesn’t know her son died, reports say”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "BTS RM mourns chef killed in New York subway assault",
+          "url": "https://www.koreaherald.com/article/10964595",
+          "published": "2026-12-09T09:08:01+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
+          "url": "https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway",
+          "published": "2026-12-09T21:22:20+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating",
+          "url": "https://www.foxnews.com/media/mamdani-tax-rich-rallygoers-speak-out-jacky-liang-fatal-nyc-subway-beating",
+          "published": "2026-12-10T00:00:00+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mom of chef beaten to death on subway still doesn’t know her son died, reports say",
+          "url": "https://www.wbtv.com/2026/12/09/mom-chef-beaten-death-subway-still-doesnt-know-her-son-died-reports-say/",
+          "published": "2026-12-09T22:01:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "House passes bill to limit stock trading by top government officials",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The bipartisan bill bars officeholders to buy stocks from publicly traded companies, but a broader proposal fell short The House passed a bill to curb stock trading by government officials on Wednesday as lawmakers sought to use the final days of a lame-duck Congress to show voters they are acting on concerns about government corruption. Cracking down on stock trading by members of Congress has been a longstanding and bipartisan effort that has continually fallen short during recent congressional sessions. Republicans teed up votes on two bills on the issue. The bill sponsored by Bryan Steil,… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “House passes bill to limit stock trading by top government officials”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “House advances bill to curb congressional stock trading, with few legislative days left” · The Hill: “House passes stock trading ban that extends to all three branches”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Stock trading ban for all three government branches clears House in final weeks of GOP majority” · New York Post: “House lawmakers overwhelmingly approve congressional stock trading ban”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+          "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+          "published": "2026-12-09T23:24:29+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "House passes bill to limit stock trading by top government officials",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
+          "published": "2026-12-10T00:22:09+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+          "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
+          "published": "2026-12-09T22:53:01+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes stock trading ban that extends to all three branches",
+          "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/",
+          "published": "2026-12-09T23:18:22+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "House lawmakers overwhelmingly approve congressional stock trading ban",
+          "url": "https://nypost.com/2026/12/09/us-news/house-lawmakers-overwhelmingly-approve-congressional-stock-trading-ban/",
+          "published": "2026-12-10T01:11:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Justice Department has withdrawn grand jury subpoenas for former FBI agents and analysts involved in the investigation into President Donald Trump’s handling of classified documents, marking a shift in the department’s pursuit of a suspected criminal conspiracy against the president. Acting Deputy Attorney General Trent McCotter and U.S. Attorney Yara Klukas informed U.S. District […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Subpoenas to ex-FBI employees in Trump classified files case rescinded”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Subpoenas to ex-FBI employees in Trump classified files case rescinded",
+          "url": "https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/",
+          "published": "2026-12-09T16:30:39+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
+          "url": "https://www.pbs.org/newshour/politics/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case",
+          "published": "2026-12-09T21:45:59+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation",
+          "url": "https://www.washingtonexaminer.com/news/justice/4828620/doj-drops-subpoenas-fbi-mar-a-lago-raid-investigation/",
+          "published": "2026-12-09T22:22:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Iran shuts government offices and businesses to save fuel as war strains energy supplies”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Iran in public shutdown over flu outbreak and gas shortages” · Deutsche Welle: “Iran shuts down public facilities over fuel shortages, flu outbreak” · The Hill: “Iran orders nationwide shutdown amid energy shortage, flu spike”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T12:49:43+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+          "published": "2026-12-09T12:32:30+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
+          "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-09T10:19:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Iran orders nationwide shutdown amid energy shortage, flu spike",
+          "url": "https://thehill.com/policy/international/6269894-iran-war-shutdown-flu-energy/",
+          "published": "2026-12-09T21:30:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "5 takeaways from Rubio’s marathon press conference",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was “ungrateful” for American support, and defended his role in thwarting China’s pursuit of advanced artificial intelligence chips. These were just some of the topics covered during a marathon press conference at the State Department, where the… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hill: “5 takeaways from Rubio’s marathon press conference”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “The art of not running: Marathon man Rubio charms media as 2028 fever dominates press conference”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "5 takeaways from Rubio’s marathon press conference",
+          "url": "https://thehill.com/policy/international/6270330-rubio-press-conference-nvidia-zelensky/",
+          "published": "2026-12-09T23:16:02+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "The art of not running: Marathon man Rubio charms media as 2028 fever dominates press conference",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4828169/marco-rubio-press-conference-foreign-policy-2028-questions/",
+          "published": "2026-12-10T00:28:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Charlotte man charged in deadly pit bull attack",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Authorities have charged a 51-year-old Charlotte man with involuntary manslaughter after two pit bulls killed Isaac Cureton and seriously injured another person in separate attacks in west Charlotte on Nov. 28. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Charlotte man charged in deadly pit bull attack” · WCNC (NBC Charlotte): “Deadly dog attack: Suspect charged involuntary manslaughter after man killed in west Charlotte” · Queen City News (FOX 46): “Alleged dog owner charged in fatal northwest Charlotte dog attack”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte man charged in deadly pit bull attack",
+          "url": "https://www.wsoctv.com/news/local/charlotte-man-charged-with-involuntary-manslaughter-deadly-pit-bull-attack/HJKBJFVST5D43APWGGWSZ2QZQ4/",
+          "published": "2026-12-09T23:21:01+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Deadly dog attack: Suspect charged involuntary manslaughter after man killed in west Charlotte",
+          "url": "https://www.wcnc.com/article/news/crime/deadly-dog-attack-suspect-arrested-charlotte-north-carolina/275-8ee5079c-e167-407f-8f11-39324be436fa",
+          "published": "2026-12-09T16:33:36+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Alleged dog owner charged in fatal northwest Charlotte dog attack",
+          "url": "https://www.qcnews.com/crime-and-public-safety/alleged-dog-owner-charged-in-fatal-northwest-charlotte-dog-attack/",
+          "published": "2026-12-09T17:05:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Police seek person in menorah theft at Mooresville park",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Mooresville police are asking for the public’s help identifying a person suspected of stealing a menorah decoration from a downtown park. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Person accused of taking lighted menorah decoration from Iredell County park” · WSOC-TV (ABC Charlotte): “Police seek person in menorah theft at Mooresville park” · Queen City News (FOX 46): “Mooresville Police looking for young man accused of tampering with local park's menorah”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Person accused of taking lighted menorah decoration from Iredell County park",
+          "url": "https://www.wbtv.com/2026/12/09/person-accused-taking-lighted-menorah-decoration-iredell-county-park/",
+          "published": "2026-12-09T19:00:19+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Police seek person in menorah theft at Mooresville park",
+          "url": "https://www.wsoctv.com/news/local/police-seek-suspect-menorah-theft-mooresville-park/N4U3HBESY5CYLLN7RCL2DEGDJE/",
+          "published": "2026-12-09T22:12:21+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville Police looking for young man accused of tampering with local park's menorah",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville/mooresville-police-looking-for-young-man-accused-of-tampering-with-local-parks-menorah/",
+          "published": "2026-12-09T20:59:37+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 23,
+    "right": 8
+  },
+  "stats": {
+    "articles": 627,
+    "stories_found": 455,
+    "sources_ok": 38,
+    "sources_total": 39,
+    "failed": [
+      "Newsweek"
+    ]
+  }
+}

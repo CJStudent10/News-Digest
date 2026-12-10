@@ -1,179 +1,174 @@
-# My Daily Brief: Morning edition
-_Wednesday, December 9, 2026 · 2:11 AM EST · 618 articles from 38 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Wednesday, December 9, 2026 · 8:46 PM EST · 627 articles from 38 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 17 left · 26 center · 5 right
+**Sources linked in this edition:** 11 left · 23 center · 8 right
 
 ---
 
-## 1. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
-`AI & Cybersecurity` `Asia Business & Politics` · Covered by 8 outlets (L 3 · C 5 · R 0)
+## 1. Fed raises rates, sees more to come in '27
+`US Headlines` `Korea` · Covered by 14 outlets (L 4 · C 8 · R 2)
 
-DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading... (The Guardian (World))
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China” · The Guardian (World): “Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed” · The Verge: “DOJ links Megaspeed to alleged Nvidia chip smuggling”
-- **Center:** CNA (Channel NewsAsia): “Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed” · TechCrunch (AI): “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” · The Hill: “DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed”
-
-**Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001) (center): Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed
-- [PBS NewsHour](https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china) (lean-left): DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) (center): US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china) (lean-left): Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
-- [The Hill](https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/) (center): DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed
-- [The Verge](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj) (lean-left): DOJ links Megaspeed to alleged Nvidia chip smuggling
-
-
-## 2. Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech
-`US Headlines` · Covered by 6 outlets (L 3 · C 1 · R 2)
-
-The first, and to date, only female House speaker will retire in January after a nearly 40-year congressional career Nancy Pelosi, closing the curtain on a nearly 40-year congressional career, on Tuesday challenged her colleagues to pursue “transformational” action to lift the lives of the Americans they represent in an emotional farewell speech delivered from the House chamber she once led. The retiring California Democrat is widely regarded as one of the most consequential congressional leaders in modern history and was the first – and to this day only – female to serve as speaker of the… (The Guardian (US))
+The Federal Reserve raised its target interest rate a quarter point Wednesday and released projections showing nearly all of the central bank's top leaders think at least two more rate hikes will be needed in 2027. Why it matters: Even as President Trump demands lower rates, Fed officials overwhelmingly see a need to tighten monetary policy to bring inflation under control after nearly six years of rapid price increases. Driving the news: The Federal Open Market Committee unanimously voted to raise its target range to 4% to 4.25%, the second increase this year. In new projections, 17 of 18… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech” · PBS NewsHour: “WATCH: Speaker Emerita Nancy Pelosi gives farewell speech on the House floor” · Al Jazeera English: “Nancy Pelosi bids farewell to the House”
-- **Center:** The Hill: “Watch live: Pelosi gives farewell speech from House floor”
-- **Right:** Fox News: “'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years” · Washington Examiner: “WATCH LIVE: Nancy Pelosi delivers farewell address from House floor”
+- **Left:** The Guardian (US): “Fed votes to raise interest rates for second time this year in bid to curb inflation” · PBS NewsHour: “Why the Fed raised interest rates despite White House pressure”
+- **Center:** The Korea Herald: “US Fed raises key interest rate by quarter point, signals further hikes in 2027” · Axios: “Fed raises rates, sees more to come in '27”
+- **Right:** Fox Business: “Fed officials signal at least 2 more rate hikes in 2027 to curb inflation” · The Daily Caller: “Fed Hikes Interest Rates Despite Trump Imploring Members Not To”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/house/6266744-watch-live-nancy-pelosi-farewell-speech-house-floor/) (center): Watch live: Pelosi gives farewell speech from House floor
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech) (lean-left): Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech
-- [Fox News](https://www.foxnews.com/politics/i-am-proud-of-my-wounds-pelosi-bids-farewell-congress-nearly-40-years) (right): 'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-live-speaker-emerita-nancy-pelosi-gives-farewell-speech-on-the-house-floor) (lean-left): WATCH: Speaker Emerita Nancy Pelosi gives farewell speech on the House floor
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4826590/watch-live-nancy-pelosi-farewell-address-house/) (lean-right): WATCH LIVE: Nancy Pelosi delivers farewell address from House floor
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house) (lean-left): Nancy Pelosi bids farewell to the House
+- [The Korea Herald](https://www.koreaherald.com/article/10964995) (center): US Fed raises key interest rate by quarter point, signals further hikes in 2027
+- [The Guardian (US)](https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation) (lean-left): Fed votes to raise interest rates for second time this year in bid to curb inflation
+- [Fox Business](https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation) (lean-right): Fed officials signal at least 2 more rate hikes in 2027 to curb inflation
+- [Axios](https://www.axios.com/2026/12/09/fed-rates-warsh-trump) (center): Fed raises rates, sees more to come in '27
+- [PBS NewsHour](https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure) (lean-left): Why the Fed raised interest rates despite White House pressure
+- [The Daily Caller](https://dailycaller.com/2026/12/09/fed-hikes-interest-rates-despite-trump-imploring-them-not-to) (right): Fed Hikes Interest Rates Despite Trump Imploring Members Not To
 
 
-## 3. Anthropic bans using Claude chatbot to crack encryption systems
-`AI & Cybersecurity` · Covered by 6 outlets (L 2 · C 4 · R 0)
+## 2. Nvidia's premature victory lap: 5 revelations since Huang's reinstatement
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 9 outlets (L 4 · C 5 · R 0)
 
-Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption… (The Guardian (World))
+Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointed to a scandal still in its infancy. Zoom in: Consider what's come to light since Trump assured Nvidia's board that Huang posed no national security risk, following what he called a "very thorough… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Anthropic bans using Claude chatbot to crack encryption systems” · The Verge: “Anthropic blocks Claude from cybersecurity research that could crack encryption”
-- **Center:** The Hacker News: “Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography” · BleepingComputer: “Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness” · TechCrunch (AI): “Anthropic bans use of Claude to research vulnerabilities in widely used encryption” · CNBC: “Anthropic restricts Claude AI models from being used to break cryptography”
+- **Left:** The Guardian (World): “Jensen Huang to be paid $1 a year, Nvidia says in delayed filing” · PBS NewsHour: “A look Trump's relationship with Nvidia and his personal financial gains” · The Verge: “Just how shady is Trump’s Nvidia stock?”
+- **Center:** TechCrunch (AI): “Nvidia has reduced CEO Jensen Huang’s salary to $1” · Axios: “Nvidia's premature victory lap: 5 revelations since Huang's reinstatement” · The Hill: “Most say Trump push to reinstate Huang inappropriate: Survey”
 
 **Read it yourself:**
-- [The Hacker News](https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html) (center): Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption) (lean-left): Anthropic bans using Claude chatbot to crack encryption systems
-- [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/) (center): Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
-- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) (lean-left): Anthropic blocks Claude from cybersecurity research that could crack encryption
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) (center): Anthropic bans use of Claude to research vulnerabilities in widely used encryption
-- [CNBC](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (center): Anthropic restricts Claude AI models from being used to break cryptography
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) (center): Nvidia has reduced CEO Jensen Huang’s salary to $1
+- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing) (lean-left): Jensen Huang to be paid $1 a year, Nvidia says in delayed filing
+- [Axios](https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock) (center): Nvidia's premature victory lap: 5 revelations since Huang's reinstatement
+- [PBS NewsHour](https://www.pbs.org/newshour/show/a-look-trumps-relationship-with-nvidia-and-his-personal-financial-gains) (lean-left): A look Trump's relationship with Nvidia and his personal financial gains
+- [The Hill](https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/) (center): Most say Trump push to reinstate Huang inappropriate: Survey
+- [The Verge](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia) (lean-left): Just how shady is Trump’s Nvidia stock?
 
 
-## 4. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
-`AI & Cybersecurity` `US Headlines` · Covered by 6 outlets (L 2 · C 4 · R 0)
+## 3. House passes bill to avert government shutdown
+`US Headlines` · Covered by 8 outlets (L 4 · C 3 · R 1)
 
-Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […] (The Verge)
+The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders are pursuing competing plans with just two days until government funding is set to lapse — and neither wants to be jammed by the other. The House voted 344-74 to fund the government through March 19, and to fully fund military construction, veterans programs and some farm programs through Sept. 30. Driving the news: Senate leaders are pursuing a sprawling package that is expected to include the… (Axios)
 
 **How it's being framed**
-- **Left:** The Verge: “Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it” · Al Jazeera English: “AI is ‘slipping beyond our control’, top Microsoft executive warns”
-- **Center:** TechCrunch (AI): “Microsoft calls for AI laws, warning that agents are slipping out of human control” · BBC News (World): “World on borrowed time with AI safety, Microsoft warns” · CNBC: “Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation” · The Hill: “Microsoft president: AI is ‘slipping beyond our control’”
+- **Left:** NPR: “Republicans are on divergent paths as they try to avoid another government shutdown” · The Guardian (US): “US House approves stopgap funding measure to avert government shutdown”
+- **Center:** CNBC: “Senate stumbles on funding proposal, as shutdown looms” · Axios: “House passes bill to avert government shutdown” · The Hill: “Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike”
+- **Right:** Fox News: “Senate Dems block government funding package just days before shutdown deadline”
 
 **Read it yourself:**
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) (center): Microsoft calls for AI laws, warning that agents are slipping out of human control
-- [The Verge](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety) (lean-left): Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss) (center): World on borrowed time with AI safety, Microsoft warns
-- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns) (lean-left): AI is ‘slipping beyond our control’, top Microsoft executive warns
-- [CNBC](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (center): Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation
-- [The Hill](https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/) (center): Microsoft president: AI is ‘slipping beyond our control’
+- [CNBC](https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html) (center): Senate stumbles on funding proposal, as shutdown looms
+- [NPR](https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown) (lean-left): Republicans are on divergent paths as they try to avoid another government shutdown
+- [Fox News](https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline) (right): Senate Dems block government funding package just days before shutdown deadline
+- [Axios](https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill) (center): House passes bill to avert government shutdown
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill) (lean-left): US House approves stopgap funding measure to avert government shutdown
+- [The Hill](https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/) (center): Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike
 
 
-## 5. Steven Cheung to step down as Trump’s White House communications director
-`US Headlines` · Covered by 6 outlets (L 1 · C 4 · R 1)
+## 4. BTS RM mourns chef killed in New York subway assault
+`Asia Business & Politics` `Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-Cheung, who had similar role in Trump’s 2024 campaign, says he will focus on ‘private sector and outside projects’ Steven Cheung, the White House communications director and one of Donald Trump ’s key allies, has said that he is leaving the administration. Cheung, who has been in Trump’s orbit since his 2016 presidential run, was also the communications director for his 2024 campaign. He also served as a White House staffer during Trump’s term in office. Continue reading... (The Guardian (US))
+BTS leader RM on Wednesday paid tribute to a Chinese immigrant and chef who recently died after being assaulted by a group of teenagers on the New York City subway. The singer shared a black-and-white photo of the victim, Jacky Jie Cai Liang, on Instagram bearing the words "In Loving Memory." Liang, a 42-year-old Chinese immigrant from Guangdong province, was on his way home after an 11-hour shift at around 9:20 p.m. on Nov. 25 when he was confronted by a group of teenagers aboard a D train in B (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Steven Cheung to step down as Trump’s White House communications director”
-- **Center:** BBC News (US & Canada): “Steven Cheung to step down as Trump's White House communications director” · CNBC: “White House communications director Steven Cheung to step down” · Axios: “Trump's communications director to leave White House in new year” · The Hill: “Trump communications head Steven Cheung leaving White House”
-- **Right:** The Daily Caller: “White House Comms Director Steven Cheung Announces His Exit”
+- **Left:** PBS NewsHour: “Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway”
+- **Center:** The Korea Herald: “BTS RM mourns chef killed in New York subway assault” · WBTV (CBS Charlotte): “Mom of chef beaten to death on subway still doesn’t know her son died, reports say”
+- **Right:** Fox News: “Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating”
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss) (center): Steven Cheung to step down as Trump's White House communications director
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration) (lean-left): Steven Cheung to step down as Trump’s White House communications director
-- [The Daily Caller](https://dailycaller.com/2026/12/08/steven-cheung-mike-walz-white-house-private-sector-communications) (right): White House Comms Director Steven Cheung Announces His Exit
-- [CNBC](https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html) (center): White House communications director Steven Cheung to step down
-- [Axios](https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house) (center): Trump's communications director to leave White House in new year
-- [The Hill](https://thehill.com/homenews/administration/6266756-steven-cheung-trump-white-house-communications-director/) (center): Trump communications head Steven Cheung leaving White House
+- [The Korea Herald](https://www.koreaherald.com/article/10964595) (center): BTS RM mourns chef killed in New York subway assault
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway) (lean-left): Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway
+- [Fox News](https://www.foxnews.com/media/mamdani-tax-rich-rallygoers-speak-out-jacky-liang-fatal-nyc-subway-beating) (right): Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/mom-chef-beaten-death-subway-still-doesnt-know-her-son-died-reports-say/) (center): Mom of chef beaten to death on subway still doesn’t know her son died, reports say
 
 
-## 6. Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened
-`US Headlines` · Covered by 6 outlets (L 3 · C 3 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+## 5. House passes bill to limit stock trading by top government officials
+`US Headlines` · Covered by 5 outlets (L 1 · C 2 · R 2)
 
-This live blog is now closed. Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat… (The Guardian (US))
+The bipartisan bill bars officeholders to buy stocks from publicly traded companies, but a broader proposal fell short The House passed a bill to curb stock trading by government officials on Wednesday as lawmakers sought to use the final days of a lame-duck Congress to show voters they are acting on concerns about government corruption. Cracking down on stock trading by members of Congress has been a longstanding and bipartisan effort that has continually fallen short during recent congressional sessions. Republicans teed up votes on two bills on the issue. The bill sponsored by Bryan Steil,… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened” · PBS NewsHour: “News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate” · NPR: “Alexandria Ocasio-Cortez says she will run for U.S. Senate”
-- **Center:** BBC News (World): “Alexandria Ocasio-Cortez to run for Senate in 2028” · Axios: “AOC says she'll run for Senate in New York in 2028” · The Hill: “Ocasio-Cortez crushes dreams of progressives with Senate decision”
+- **Left:** The Guardian (US): “House passes bill to limit stock trading by top government officials”
+- **Center:** CNBC: “House advances bill to curb congressional stock trading, with few legislative days left” · The Hill: “House passes stock trading ban that extends to all three branches”
+- **Right:** Fox News: “Stock trading ban for all three government branches clears House in final weeks of GOP majority” · New York Post: “House lawmakers overwhelmingly approve congressional stock trading ban”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss) (center): Alexandria Ocasio-Cortez to run for Senate in 2028
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates) (lean-left): Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened
-- [Axios](https://www.axios.com/2026/12/08/aoc-senate-2028-president) (center): AOC says she'll run for Senate in New York in 2028
-- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-alexandria-ocasio-cortez-announces-2028-bid-for-senate) (lean-left): News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate
-- [The Hill](https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/) (center): Ocasio-Cortez crushes dreams of progressives with Senate decision
-- [NPR](https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate) (lean-left): Alexandria Ocasio-Cortez says she will run for U.S. Senate
+- [CNBC](https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html) (center): House advances bill to curb congressional stock trading, with few legislative days left
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials) (lean-left): House passes bill to limit stock trading by top government officials
+- [Fox News](https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority) (right): Stock trading ban for all three government branches clears House in final weeks of GOP majority
+- [The Hill](https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/) (center): House passes stock trading ban that extends to all three branches
+- [New York Post](https://nypost.com/2026/12/09/us-news/house-lawmakers-overwhelmingly-approve-congressional-stock-trading-ban/) (lean-right): House lawmakers overwhelmingly approve congressional stock trading ban
 
 
-## 7. CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair
-`Charlotte Local` · Covered by 4 outlets (L 1 · C 3 · R 0)
+## 6. DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation
+`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
 
-CHARLOTTE (QUEEN CITY NEWS) -- "Collaboration, teamwork, and, of course, accountability and transparency." Gregory "Dee" Rankin and Lenora Shipp are now the Charlotte-Mecklenburg School District's most prominent leaders, and they hope to push that agenda into the second half of the school year. In a Tuesday night vote, district members voted to keep Dee Rankin [...] (Queen City News (FOX 46))
+The Justice Department has withdrawn grand jury subpoenas for former FBI agents and analysts involved in the investigation into President Donald Trump’s handling of classified documents, marking a shift in the department’s pursuit of a suspected criminal conspiracy against the president. Acting Deputy Attorney General Trent McCotter and U.S. Attorney Yara Klukas informed U.S. District […] (Washington Examiner)
 
 **How it's being framed**
-- **Left:** WFAE (Charlotte NPR): “Rankin, Shipp elected CMS board chair and vice chair”
-- **Center:** WBTV (CBS Charlotte): “Charlotte-Mecklenburg school board elects new chair, vice chair following months of turmoil” · Queen City News (FOX 46): “CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair” · WCNC (NBC Charlotte): “CMS elects board chair, vice chair after leadership shakeup, controversy”
+- **Left:** PBS NewsHour: “Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case”
+- **Center:** The Hill: “Subpoenas to ex-FBI employees in Trump classified files case rescinded”
+- **Right:** Washington Examiner: “DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/charlotte-mecklenburg-school-board-elects-new-chair-vice-chair-following-months-turmoil/) (center): Charlotte-Mecklenburg school board elects new chair, vice chair following months of turmoil
-- [WFAE (Charlotte NPR)](https://www.wfae.org/education/2026-12-08/rankin-shipp-elected-cms-board-chair-and-vice-chair) (lean-left): Rankin, Shipp elected CMS board chair and vice chair
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-leaders-vote-to-keep-gregory-rankin-as-board-chair-selects-new-vice-chair/) (center): CMS leaders vote to keep Gregory Rankin as board chair, selects new vice chair
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/dee-rankin-re-elected-cms-chair-lenora-shipp-elected-vice-chair/275-35771b43-a69f-48c5-ac81-632805e9f7e6) (center): CMS elects board chair, vice chair after leadership shakeup, controversy
+- [The Hill](https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/) (center): Subpoenas to ex-FBI employees in Trump classified files case rescinded
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case) (lean-left): Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case
+- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4828620/doj-drops-subpoenas-fbi-mar-a-lago-raid-investigation/) (lean-right): DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation
 
 
-## 8. Korea on brink of first-ever chief justice impeachment trial
-`Korea` `US Headlines` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 7. Iran shuts government offices and businesses to save fuel as war strains energy supplies
+`US Headlines` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-South Korea's ruling Democratic Party of Korea and four minor opposition parties filed an impeachment motion against Supreme Court Chief Justice Jo Hee-de on Wednesday, setting the stage for what could become the country's first-ever impeachment trial of a chief justice. The move marks a major escalation in tensions between the ruling party and the judiciary, with the Democratic Party holding enough seats in the National Assembly to pass the motion on its own. The 269-page motion cites six groun (The Korea Herald)
+President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “South Korea’s governing party files motion to impeach chief justice”
-- **Center:** The Korea Herald: “Korea on brink of first-ever chief justice impeachment trial” · Yonhap News (English): “(LEAD) DP, minor liberal parties propose impeachment motion against Supreme Court chief”
+- **Left:** The Guardian (World): “Iran shuts government offices and businesses to save fuel as war strains energy supplies”
+- **Center:** BBC News (World): “Iran in public shutdown over flu outbreak and gas shortages” · Deutsche Welle: “Iran shuts down public facilities over fuel shortages, flu outbreak” · The Hill: “Iran orders nationwide shutdown amid energy shortage, flu spike”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10964357) (center): Korea on brink of first-ever chief justice impeachment trial
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice) (lean-left): South Korea’s governing party files motion to impeach chief justice
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261209001651315) (center): (LEAD) DP, minor liberal parties propose impeachment motion against Supreme Court chief
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss) (center): Iran in public shutdown over flu outbreak and gas shortages
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies) (lean-left): Iran shuts government offices and businesses to save fuel as war strains energy supplies
+- [Deutsche Welle](https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf) (center): Iran shuts down public facilities over fuel shortages, flu outbreak
+- [The Hill](https://thehill.com/policy/international/6269894-iran-war-shutdown-flu-energy/) (center): Iran orders nationwide shutdown amid energy shortage, flu spike
 
 
-## 9. US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic
-`Korea` `Asia Business & Politics` · Covered by 3 outlets (L 0 · C 1 · R 2) · ⚠️ Mostly covered by right-leaning outlets
+## 8. 5 takeaways from Rubio’s marathon press conference
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
-US Treasury Secretary Scott Bessent announced Tuesday that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran. Treasury imposed sanctions on a former Ukrainian regional lawmaker who became a Russian national, Viktor Baranskyi, who is accused of leading a network of front companies that has helped transport hundreds of millions of dollars’ worth of Iranian oil. Earlier this year, Treasury says Ba (The Korea Herald)
+Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was “ungrateful” for American support, and defended his role in thwarting China’s pursuit of advanced artificial intelligence chips. These were just some of the topics covered during a marathon press conference at the State Department, where the… (The Hill)
 
 **How it's being framed**
-- **Center:** The Korea Herald: “US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic”
-- **Right:** Fox News (World): “US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'” · Fox Business: “Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade”
+- **Center:** The Hill: “5 takeaways from Rubio’s marathon press conference”
+- **Right:** Washington Examiner: “The art of not running: Marathon man Rubio charms media as 2028 fever dominates press conference”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10964009) (center): US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic
-- [Fox News (World)](https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam) (right): US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'
-- [Fox Business](https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network) (lean-right): Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade
+- [The Hill](https://thehill.com/policy/international/6270330-rubio-press-conference-nvidia-zelensky/) (center): 5 takeaways from Rubio’s marathon press conference
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4828169/marco-rubio-press-conference-foreign-policy-2028-questions/) (lean-right): The art of not running: Marathon man Rubio charms media as 2028 fever dominates press conference
 
 
-## 10. Mecklenburg County issues warning about kratom, often called 'gas station heroin'
-`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 9. Charlotte man charged in deadly pit bull attack
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Mecklenburg County health officials are warning residents about concentrated kratom products that contain 7-OH, an addictive compound linked to hospitalizations, overdoses and deaths. (WFAE (Charlotte NPR))
+Authorities have charged a 51-year-old Charlotte man with involuntary manslaughter after two pit bulls killed Isaac Cureton and seriously injured another person in separate attacks in west Charlotte on Nov. 28. (WSOC-TV (ABC Charlotte))
 
 **How it's being framed**
-- **Left:** WFAE (Charlotte NPR): “Mecklenburg County issues warning about kratom, often called 'gas station heroin'”
-- **Center:** WSOC-TV (ABC Charlotte): “Mecklenburg County warns of rising kratom use among young people”
+- **Center:** WSOC-TV (ABC Charlotte): “Charlotte man charged in deadly pit bull attack” · WCNC (NBC Charlotte): “Deadly dog attack: Suspect charged involuntary manslaughter after man killed in west Charlotte” · Queen City News (FOX 46): “Alleged dog owner charged in fatal northwest Charlotte dog attack”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/mecklenburg-county-warns-rising-kratom-use-among-young-people/7H5WZBLY7FBEBD7LYU5CYAWZKY/) (center): Mecklenburg County warns of rising kratom use among young people
-- [WFAE (Charlotte NPR)](https://www.wfae.org/health/2026-12-08/mecklenburg-county-issues-warning-about-kratom-often-called-gas-station-heroin) (lean-left): Mecklenburg County issues warning about kratom, often called 'gas station heroin'
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-man-charged-with-involuntary-manslaughter-deadly-pit-bull-attack/HJKBJFVST5D43APWGGWSZ2QZQ4/) (center): Charlotte man charged in deadly pit bull attack
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/deadly-dog-attack-suspect-arrested-charlotte-north-carolina/275-8ee5079c-e167-407f-8f11-39324be436fa) (center): Deadly dog attack: Suspect charged involuntary manslaughter after man killed in west Charlotte
+- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/alleged-dog-owner-charged-in-fatal-northwest-charlotte-dog-attack/) (center): Alleged dog owner charged in fatal northwest Charlotte dog attack
+
+
+## 10. Police seek person in menorah theft at Mooresville park
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
+
+Mooresville police are asking for the public’s help identifying a person suspected of stealing a menorah decoration from a downtown park. (WSOC-TV (ABC Charlotte))
+
+**How it's being framed**
+- **Center:** WBTV (CBS Charlotte): “Person accused of taking lighted menorah decoration from Iredell County park” · WSOC-TV (ABC Charlotte): “Police seek person in menorah theft at Mooresville park” · Queen City News (FOX 46): “Mooresville Police looking for young man accused of tampering with local park's menorah”
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/person-accused-taking-lighted-menorah-decoration-iredell-county-park/) (center): Person accused of taking lighted menorah decoration from Iredell County park
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/police-seek-suspect-menorah-theft-mooresville-park/N4U3HBESY5CYLLN7RCL2DEGDJE/) (center): Police seek person in menorah theft at Mooresville park
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville/mooresville-police-looking-for-young-man-accused-of-tampering-with-local-parks-menorah/) (center): Mooresville Police looking for young man accused of tampering with local park's menorah
 
 
 ---
@@ -182,11 +177,7 @@ Mecklenburg County health officials are warning residents about concentrated kra
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 4 matching article(s), latest: “AI is ‘slipping beyond our control’, top Microsoft executive warns” (Al Jazeera English)
-- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns) (lean-left): AI is ‘slipping beyond our control’, top Microsoft executive warns
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss) (center): World on borrowed time with AI safety, Microsoft warns
-- [The Record (Recorded Future News)](https://therecord.media/california-lawmakers-push-ai-safety-legislation) (center): California lawmakers push aggressive new AI safety legislation
-- [Ars Technica](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/) (center): Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern
+No matching coverage this edition.
 
 ---
 _Feeds that failed this run: Newsweek_
