@@ -1,5 +1,5 @@
-# The Lighter Brief: Evening edition
-_Wednesday, December 9, 2026 · 8:46 PM EST · 285 articles from 21 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Morning edition
+_Thursday, December 10, 2026 · 5:51 AM EST · 279 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
@@ -17,7 +17,17 @@ The Federal Reserve raised its target interest rate a quarter point Wednesday an
 - [The Hill](https://thehill.com/business/6265424-fed-hikes-interest-rates/): Federal Reserve raises interest rates by quarter point to combat inflation
 
 
-## 2. House passes bill to avert government shutdown
+## 2. Lessons learnt but Vaz ‘not looking back’
+`Jamaica` · Covered by 2 outlets
+
+Transport Minister Daryl Vaz has acknowledged that lessons have been learnt from the rollout of the Rural School Bus Programme, which he said would inform improvements going forward. “The important thing is, if you learn from the lessons, then you’re way ahead of the game. If you don’t learn from the lessons, then you’re doomed to repeat and fail,” Vaz said during yesterday’s post-Cabinet press briefing at Jamaica House in St Andrew. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261210/lessons-learnt-vaz-not-looking-back): Lessons learnt but Vaz ‘not looking back’
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/09/vaz-defends-rural-school-bus-programme/): Vaz defends rural school bus programme
+
+
+## 3. House passes bill to avert government shutdown
 `US Headlines` · Covered by 3 outlets
 
 The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders are pursuing competing plans with just two days until government funding is set to lapse — and neither wants to be jammed by the other. The House voted 344-74 to fund the government through March 19, and to fully fund military construction, veterans programs and some farm programs through Sept. 30. Driving the news: Senate leaders are pursuing a sprawling package that is expected to include the… (Axios)
@@ -28,64 +38,52 @@ The House passed a short-term government funding bill Wednesday, moving ahead wi
 - [The Hill](https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/): Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike
 
 
-## 3. Police seek person in menorah theft at Mooresville park
-`Charlotte` · Covered by 3 outlets
+## 4. School bus pullover - PNP says blundered management of $1.4 billion on used units should rule out further funding
+`Jamaica` · Covered by 1 outlet
 
-Mooresville police are asking for the public’s help identifying a person suspected of stealing a menorah decoration from a downtown park. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/person-accused-taking-lighted-menorah-decoration-iredell-county-park/): Person accused of taking lighted menorah decoration from Iredell County park
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/police-seek-suspect-menorah-theft-mooresville-park/N4U3HBESY5CYLLN7RCL2DEGDJE/): Police seek person in menorah theft at Mooresville park
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville/mooresville-police-looking-for-young-man-accused-of-tampering-with-local-parks-menorah/): Mooresville Police looking for young man accused of tampering with local park's menorah
-
-
-## 4. Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer
-`Jamaica` · Covered by 2 outlets
-
-The parents of Celeste Rivas Hernandez say they want to "solely focus" on the criminal case against the singer. (BBC News (US & Canada))
+The parliamentary Opposition has called on the Ministry of Finance and the Public Service to reject a request from the Ministry of Energy, Transport and Telecommunications to inject a further $600 million into the Government’s Rural School Bus Programme, arguing that the $1.4 billion already spent on the used buses was mismanaged. Transport Minister Daryl Vaz, who has been the face of the programme, disclosed that approximately 50 per cent of the 110 buses purchased through Elhydro Limited are out of commission, awaiting parts and maintenance. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cq0l32d8d664o?at_medium=RSS&at_campaign=rss): Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/09/celeste-rivas-hernandezs-family-drops-civil-suit-d4vd-focus-criminal-case/): Celeste Rivas Hernandez’s family drops civil suit against D4vd to focus on criminal case
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261210/school-bus-pullover-pnp-says-blundered-management-14-billion-used-units): School bus pullover - PNP says blundered management of $1.4 billion on used units should rule out further funding
 
 
-## 5. Duke Energy begins power grid upgrades in Uptown
+## 5. ‘Baseless’ - Greene hits back at findings of IC’s drill procurement probe
+`Jamaica` · Covered by 1 outlet
+
+Former regional Director and head of entity of the South East Regional Health Authority (SERHA), Errol Greene, has described as baseless a recommendation by the Integrity Commission (IC) that he be held accountable in the saga surrounding the procurement of a neurosurgical drill. In an investigation report tabled in Parliament on Tuesday, IC Director of Investigation Kevon Stephenson recommended that Greene be held accountable for failing to ensure that the procurement of the neurosurgical drill complied with government laws and regulations. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261210/baseless-greene-hits-back-findings-ics-drill-procurement-probe): ‘Baseless’ - Greene hits back at findings of IC’s drill procurement probe
+
+
+## 6. Showers Wednesday night, mountain snow later Thursday
 `Charlotte` · Covered by 2 outlets
 
-CHARLOTTE (QUEEN CITY NEWS) -- Duke Energy and the City of Charlotte are moving forward with a series of infrastructure and lighting improvements in Uptown aimed at supporting growth, increasing electrical capacity and improving visibility along one of the city's busiest corridors. Transportation officials said the project also reflects a longer-term effort to expand energy-efficient [...] (Queen City News (FOX 46))
+The week will end on a chilly note followed by some moderation in our temperatures over the weekend. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/duke-energy-upgrading-uptown-energy-grid/U3ASYE2EPNCJLP3CVMD3V2WPAY/): Duke Energy upgrading Uptown energy grid
-- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/duke-energy-begins-power-grid-upgrades-in-uptown/): Duke Energy begins power grid upgrades in Uptown
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/): Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/showers-wednesday-night-mountain-snow-later-thursday/): Showers Wednesday night, mountain snow later Thursday
 
 
-## 6. Colombian president’s helicopter targeted in drone strike, one dead
-`Jamaica` `US Headlines` · Covered by 1 outlet
+## 7. Don Toliver and More Land on Obama’s Favorite Songs of 2026 List
+`Hip Hop & Celebrity` `US Headlines` · Covered by 2 outlets
 
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/09/colombian-presidents-helicopter-targeted-drone-strike-one-dead/): Colombian president’s helicopter targeted in drone strike, one dead
-
-
-## 7. Obama lists favorite movies, books, songs of the year
-`US Headlines` `Hip Hop & Celebrity` · Covered by 2 outlets
-
-Noah Kahan’s hit “Doors,” Anand Gopal’s “Days of Love and Rage” and “You Can See Everything” are among some of former President Obama’s top 2026 picks in songs, books and movies, according to his annual end-of-the-year list. The 44th president continued his yearly tradition on Tuesday by releasing rundowns of his favorites in the worlds of… (The Hill)
+Win McNamee/Getty Images/Derek White/Getty Images for iHeartRadio/Jason Mendez/Getty Images for Netflix/Rebecca Sapp/Getty Images for The Recording Academy (XXL)
 
 **Read it yourself:**
 - [VIBE](https://www.vibe.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-tinashe-1235206388/): Obama Lists Beyoncé, Don Toliver, Tinashe, and D’Angelo Among Top Songs of the Year
-- [The Hill](https://thehill.com/blogs/in-the-know/6268350-obama-2026-favorite-movies-books-songs/): Obama lists favorite movies, books, songs of the year
+- [XXL](https://www.xxlmag.com/barack-obama-2026-favorite-songs-bossman-dlow-don-toliver-vince-staples/): Don Toliver and More Land on Obama’s Favorite Songs of 2026 List
 
 
-## 8. Sovrenty issues a ‘Wake Up Call’ with debut album
-`Jamaica` · Covered by 1 outlet
+## 8. City Councilman JD Mazuera returns to East Meck High School with a message
+`Charlotte` · Covered by 1 outlet
 
-
+Charlotte City Councilman JD Mazuera Arias is going back to high school. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/09/sovrenty-issues-wake-call-debut-album/): Sovrenty issues a ‘Wake Up Call’ with debut album
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/city-councilman-jd-mazuera-returns-to-east-meck-high-school-with-a-message/): City Councilman JD Mazuera returns to East Meck High School with a message
 
 
 ---
-_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Newsweek, Positive News, Fierce Pharma_
+_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Positive News, Fierce Pharma_

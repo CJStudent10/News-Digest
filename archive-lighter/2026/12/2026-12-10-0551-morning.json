@@ -1,0 +1,329 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-10T10:51:13.425164+00:00",
+  "local_time": "Thursday, December 10, 2026 · 5:51 AM EST",
+  "local_date": "Dec 10, 2026",
+  "slug": "2026-12-10-0551-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Fed raises rates, sees more to come in '27",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Federal Reserve raised its target interest rate a quarter point Wednesday and released projections showing nearly all of the central bank's top leaders think at least two more rate hikes will be needed in 2027. Why it matters: Even as President Trump demands lower rates, Fed officials overwhelmingly see a need to tighten monetary policy to bring inflation under control after nearly six years of rapid price increases. Driving the news: The Federal Open Market Committee unanimously voted to raise its target range to 4% to 4.25%, the second increase this year. In new projections, 17 of 18… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+          "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T19:12:42+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+          "published": "2026-12-09T19:05:41+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Fed raises rates, sees more to come in '27",
+          "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+          "published": "2026-12-09T21:45:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Federal Reserve raises interest rates by quarter point to combat inflation",
+          "url": "https://thehill.com/business/6265424-fed-hikes-interest-rates/",
+          "published": "2026-12-09T19:04:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Lessons learnt but Vaz ‘not looking back’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Transport Minister Daryl Vaz has acknowledged that lessons have been learnt from the rollout of the Rural School Bus Programme, which he said would inform improvements going forward. “The important thing is, if you learn from the lessons, then you’re way ahead of the game. If you don’t learn from the lessons, then you’re doomed to repeat and fail,” Vaz said during yesterday’s post-Cabinet press briefing at Jamaica House in St Andrew. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lessons learnt but Vaz ‘not looking back’",
+          "url": "http://jamaica-gleaner.com/article/news/20261210/lessons-learnt-vaz-not-looking-back",
+          "published": "2026-12-10T06:10:05+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Vaz defends rural school bus programme",
+          "url": "https://www.jamaicaobserver.com/2026/12/09/vaz-defends-rural-school-bus-programme/",
+          "published": "2026-12-10T03:32:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "House passes bill to avert government shutdown",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders are pursuing competing plans with just two days until government funding is set to lapse — and neither wants to be jammed by the other. The House voted 344-74 to fund the government through March 19, and to fully fund military construction, veterans programs and some farm programs through Sept. 30. Driving the news: Senate leaders are pursuing a sprawling package that is expected to include the… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes bill to avert government shutdown",
+          "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+          "published": "2026-12-09T18:40:03+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+          "published": "2026-12-09T18:20:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike",
+          "url": "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/",
+          "published": "2026-12-09T22:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "School bus pullover - PNP says blundered management of $1.4 billion on used units should rule out further funding",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The parliamentary Opposition has called on the Ministry of Finance and the Public Service to reject a request from the Ministry of Energy, Transport and Telecommunications to inject a further $600 million into the Government’s Rural School Bus Programme, arguing that the $1.4 billion already spent on the used buses was mismanaged. Transport Minister Daryl Vaz, who has been the face of the programme, disclosed that approximately 50 per cent of the 110 buses purchased through Elhydro Limited are out of commission, awaiting parts and maintenance. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "School bus pullover - PNP says blundered management of $1.4 billion on used units should rule out further funding",
+          "url": "http://jamaica-gleaner.com/article/news/20261210/school-bus-pullover-pnp-says-blundered-management-14-billion-used-units",
+          "published": "2026-12-10T06:10:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "‘Baseless’ - Greene hits back at findings of IC’s drill procurement probe",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Former regional Director and head of entity of the South East Regional Health Authority (SERHA), Errol Greene, has described as baseless a recommendation by the Integrity Commission (IC) that he be held accountable in the saga surrounding the procurement of a neurosurgical drill. In an investigation report tabled in Parliament on Tuesday, IC Director of Investigation Kevon Stephenson recommended that Greene be held accountable for failing to ensure that the procurement of the neurosurgical drill complied with government laws and regulations. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Baseless’ - Greene hits back at findings of IC’s drill procurement probe",
+          "url": "http://jamaica-gleaner.com/article/news/20261210/baseless-greene-hits-back-findings-ics-drill-procurement-probe",
+          "published": "2026-12-10T06:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Showers Wednesday night, mountain snow later Thursday",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The week will end on a chilly note followed by some moderation in our temperatures over the weekend. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
+          "url": "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
+          "published": "2026-12-10T03:58:29+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Showers Wednesday night, mountain snow later Thursday",
+          "url": "https://www.qcnews.com/weather/weather-forecast/showers-wednesday-night-mountain-snow-later-thursday/",
+          "published": "2026-12-10T00:43:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Don Toliver and More Land on Obama’s Favorite Songs of 2026 List",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "Win McNamee/Getty Images/Derek White/Getty Images for iHeartRadio/Jason Mendez/Getty Images for Netflix/Rebecca Sapp/Getty Images for The Recording Academy (XXL)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and D’Angelo Among Top Songs of the Year",
+          "url": "https://www.vibe.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-tinashe-1235206388/",
+          "published": "2026-12-09T19:45:33+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Don Toliver and More Land on Obama’s Favorite Songs of 2026 List",
+          "url": "https://www.xxlmag.com/barack-obama-2026-favorite-songs-bossman-dlow-don-toliver-vince-staples/",
+          "published": "2026-12-09T19:49:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "City Councilman JD Mazuera returns to East Meck High School with a message",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Charlotte City Councilman JD Mazuera Arias is going back to high school. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "City Councilman JD Mazuera returns to East Meck High School with a message",
+          "url": "https://www.qcnews.com/news/local-news/city-councilman-jd-mazuera-returns-to-east-meck-high-school-with-a-message/",
+          "published": "2026-12-10T10:41:18+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 14,
+    "right": 0
+  },
+  "stats": {
+    "articles": 279,
+    "stories_found": 228,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

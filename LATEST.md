@@ -1,23 +1,23 @@
-# My Daily Brief: Evening edition
-_Wednesday, December 9, 2026 · 8:46 PM EST · 627 articles from 38 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Morning edition
+_Thursday, December 10, 2026 · 5:51 AM EST · 655 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 11 left · 23 center · 8 right
+**Sources linked in this edition:** 12 left · 25 center · 8 right
 
 ---
 
 ## 1. Fed raises rates, sees more to come in '27
-`US Headlines` `Korea` · Covered by 14 outlets (L 4 · C 8 · R 2)
+`US Headlines` · Covered by 15 outlets (L 4 · C 9 · R 2)
 
 The Federal Reserve raised its target interest rate a quarter point Wednesday and released projections showing nearly all of the central bank's top leaders think at least two more rate hikes will be needed in 2027. Why it matters: Even as President Trump demands lower rates, Fed officials overwhelmingly see a need to tighten monetary policy to bring inflation under control after nearly six years of rapid price increases. Driving the news: The Federal Open Market Committee unanimously voted to raise its target range to 4% to 4.25%, the second increase this year. In new projections, 17 of 18… (Axios)
 
 **How it's being framed**
 - **Left:** The Guardian (US): “Fed votes to raise interest rates for second time this year in bid to curb inflation” · PBS NewsHour: “Why the Fed raised interest rates despite White House pressure”
-- **Center:** The Korea Herald: “US Fed raises key interest rate by quarter point, signals further hikes in 2027” · Axios: “Fed raises rates, sees more to come in '27”
+- **Center:** The Korea Herald: “US Fed's rate hike puts Korea in a tighter spot” · Axios: “Fed raises rates, sees more to come in '27”
 - **Right:** Fox Business: “Fed officials signal at least 2 more rate hikes in 2027 to curb inflation” · The Daily Caller: “Fed Hikes Interest Rates Despite Trump Imploring Members Not To”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10964995) (center): US Fed raises key interest rate by quarter point, signals further hikes in 2027
+- [The Korea Herald](https://www.koreaherald.com/article/10965709) (center): US Fed's rate hike puts Korea in a tighter spot
 - [The Guardian (US)](https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation) (lean-left): Fed votes to raise interest rates for second time this year in bid to curb inflation
 - [Fox Business](https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation) (lean-right): Fed officials signal at least 2 more rate hikes in 2027 to curb inflation
 - [Axios](https://www.axios.com/2026/12/09/fed-rates-warsh-trump) (center): Fed raises rates, sees more to come in '27
@@ -25,112 +25,145 @@ The Federal Reserve raised its target interest rate a quarter point Wednesday an
 - [The Daily Caller](https://dailycaller.com/2026/12/09/fed-hikes-interest-rates-despite-trump-imploring-them-not-to) (right): Fed Hikes Interest Rates Despite Trump Imploring Members Not To
 
 
-## 2. Nvidia's premature victory lap: 5 revelations since Huang's reinstatement
-`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 9 outlets (L 4 · C 5 · R 0)
+## 2. Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock
+`AI & Cybersecurity` · Covered by 10 outlets (L 2 · C 7 · R 1)
 
-Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointed to a scandal still in its infancy. Zoom in: Consider what's come to light since Trump assured Nvidia's board that Huang posed no national security risk, following what he called a "very thorough… (Axios)
+Embattled Nvidia chief Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday. However, the drastic salary cut will barely make a ripple in Huang's mega-billion bank balance, which is estimated to put him among the world's wealthiest people. Huang resigned on Nov. 11, 2026, over violations of the company's code of conduct, forfeiting all unvest (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Jensen Huang to be paid $1 a year, Nvidia says in delayed filing” · PBS NewsHour: “A look Trump's relationship with Nvidia and his personal financial gains” · The Verge: “Just how shady is Trump’s Nvidia stock?”
-- **Center:** TechCrunch (AI): “Nvidia has reduced CEO Jensen Huang’s salary to $1” · Axios: “Nvidia's premature victory lap: 5 revelations since Huang's reinstatement” · The Hill: “Most say Trump push to reinstate Huang inappropriate: Survey”
+- **Left:** The Verge: “Just how shady is Trump’s Nvidia stock?” · NPR: “Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker”
+- **Center:** The Korea Herald: “Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock” · Deutsche Welle: “Nvidia chief Jensen Huang's salary slashed to $1” · The Hill: “Nvidia board reduced Huang’s base salary to $1 after reinstatement”
+- **Right:** Fox Business: “Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement”
 
 **Read it yourself:**
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) (center): Nvidia has reduced CEO Jensen Huang’s salary to $1
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing) (lean-left): Jensen Huang to be paid $1 a year, Nvidia says in delayed filing
-- [Axios](https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock) (center): Nvidia's premature victory lap: 5 revelations since Huang's reinstatement
-- [PBS NewsHour](https://www.pbs.org/newshour/show/a-look-trumps-relationship-with-nvidia-and-his-personal-financial-gains) (lean-left): A look Trump's relationship with Nvidia and his personal financial gains
-- [The Hill](https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/) (center): Most say Trump push to reinstate Huang inappropriate: Survey
+- [The Korea Herald](https://www.koreaherald.com/article/10965594) (center): Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock
 - [The Verge](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia) (lean-left): Just how shady is Trump’s Nvidia stock?
+- [Fox Business](https://www.foxbusiness.com/business-leaders/nvidia-slashes-embattled-ceo-jensen-huangs-salary-1-following-reinstatement) (lean-right): Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement
+- [Deutsche Welle](https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf) (center): Nvidia chief Jensen Huang's salary slashed to $1
+- [NPR](https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary) (lean-left): Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
+- [The Hill](https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/) (center): Nvidia board reduced Huang’s base salary to $1 after reinstatement
 
 
-## 3. House passes bill to avert government shutdown
-`US Headlines` · Covered by 8 outlets (L 4 · C 3 · R 1)
+## 3. Diana's 'revenge dress' sold for recording-setting $5.8m at New York City auction - video
+`Charlotte Local` · Covered by 7 outlets (L 1 · C 5 · R 1)
 
-The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders are pursuing competing plans with just two days until government funding is set to lapse — and neither wants to be jammed by the other. The House voted 344-74 to fund the government through March 19, and to fully fund military construction, veterans programs and some farm programs through Sept. 30. Driving the news: Senate leaders are pursuing a sprawling package that is expected to include the… (Axios)
-
-**How it's being framed**
-- **Left:** NPR: “Republicans are on divergent paths as they try to avoid another government shutdown” · The Guardian (US): “US House approves stopgap funding measure to avert government shutdown”
-- **Center:** CNBC: “Senate stumbles on funding proposal, as shutdown looms” · Axios: “House passes bill to avert government shutdown” · The Hill: “Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike”
-- **Right:** Fox News: “Senate Dems block government funding package just days before shutdown deadline”
-
-**Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html) (center): Senate stumbles on funding proposal, as shutdown looms
-- [NPR](https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown) (lean-left): Republicans are on divergent paths as they try to avoid another government shutdown
-- [Fox News](https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline) (right): Senate Dems block government funding package just days before shutdown deadline
-- [Axios](https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill) (center): House passes bill to avert government shutdown
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill) (lean-left): US House approves stopgap funding measure to avert government shutdown
-- [The Hill](https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/) (center): Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike
-
-
-## 4. BTS RM mourns chef killed in New York subway assault
-`Asia Business & Politics` `Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
-
-BTS leader RM on Wednesday paid tribute to a Chinese immigrant and chef who recently died after being assaulted by a group of teenagers on the New York City subway. The singer shared a black-and-white photo of the victim, Jacky Jie Cai Liang, on Instagram bearing the words "In Loving Memory." Liang, a 42-year-old Chinese immigrant from Guangdong province, was on his way home after an 11-hour shift at around 9:20 p.m. on Nov. 25 when he was confronted by a group of teenagers aboard a D train in B (The Korea Herald)
+Diana, Princess of Wales’s famous 'revenge dress' sold at an auction in New York City on Wednesday for $5.8m. The sale will break the previous record set by Marilyn Monroe’s 1962 Jean Louis gown, which sold for $4.81m in 2016 Diana’s ‘revenge dress’ sells at New York City auction for a record $5.8m Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway”
-- **Center:** The Korea Herald: “BTS RM mourns chef killed in New York subway assault” · WBTV (CBS Charlotte): “Mom of chef beaten to death on subway still doesn’t know her son died, reports say”
-- **Right:** Fox News: “Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating”
+- **Left:** The Guardian (US): “Diana's 'revenge dress' sold for recording-setting $5.8m at New York City auction - video”
+- **Center:** BBC News (World): “Diana's iconic 'revenge dress' sells for $5.8m at New York auction” · CNBC: “Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record” · BBC News (US & Canada): “Diana's dress auction 'exceeded expectation on every level'” · The Hill: “Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction”
+- **Right:** The Daily Caller: “Princess Diana’s ‘Revenge Dress’ Fetches Record-Breaking $5.8 Million At Auction”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10964595) (center): BTS RM mourns chef killed in New York subway assault
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway) (lean-left): Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway
-- [Fox News](https://www.foxnews.com/media/mamdani-tax-rich-rallygoers-speak-out-jacky-liang-fatal-nyc-subway-beating) (right): Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/mom-chef-beaten-death-subway-still-doesnt-know-her-son-died-reports-say/) (center): Mom of chef beaten to death on subway still doesn’t know her son died, reports say
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss) (center): Diana's iconic 'revenge dress' sells for $5.8m at New York auction
+- [The Guardian (US)](https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video) (lean-left): Diana's 'revenge dress' sold for recording-setting $5.8m at New York City auction - video
+- [The Daily Caller](https://dailycaller.com/2026/12/09/princess-diana-revenge-dress-sells-record-breaking-millions-sothebys-auction-prince-charles-affair-carmela) (right): Princess Diana’s ‘Revenge Dress’ Fetches Record-Breaking $5.8 Million At Auction
+- [CNBC](https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html) (center): Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c699elz23379o?at_medium=RSS&at_campaign=rss) (center): Diana's dress auction 'exceeded expectation on every level'
+- [The Hill](https://thehill.com/blogs/in-the-know/6269241-princess-diana-revenge-dress-sothebys-auction/) (center): Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction
 
 
-## 5. House passes bill to limit stock trading by top government officials
-`US Headlines` · Covered by 5 outlets (L 1 · C 2 · R 2)
+## 4. Trump administration removes American Bar Association as official accreditor of law schools
+`Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
+
+Schools can still receive accreditation ⁠from ABA, but may need alternative ​accreditors to receive federal student aid The US Department of Education on Wednesday ended the ⁠American Bar Association’s 74-year run as the federally recognized accreditor of US law schools after finding that its accreditation division ⁠was not sufficiently independent. Nicholas Kent, the under secretary ⁠of education, said in a letter to the ABA that the organization’s status as the government’s designated law school accreditor was “terminated, ⁠effective immediately”. The decision comes after nearly two years… (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Trump administration removes American Bar Association as official accreditor of law schools”
+- **Center:** The Korea Herald: “[단독] 美변호사협회도 조희대 탄핵 재고 촉구…국제 법조계 우려 확산” · The Hill: “Education Department revokes American Bar Association’s ability to accredit law schools”
+- **Right:** Washington Examiner: “Education Department strips American Bar Association of law school accrediting role”
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10965605) (center): [단독] 美변호사협회도 조희대 탄핵 재고 촉구…국제 법조계 우려 확산
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor) (lean-left): Trump administration removes American Bar Association as official accreditor of law schools
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/education/4829134/education-department-aba-law-school-accrediting/) (lean-right): Education Department strips American Bar Association of law school accrediting role
+- [The Hill](https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/) (center): Education Department revokes American Bar Association’s ability to accredit law schools
+
+
+## 5. Colombia president says his helicopter targeted in drone attack
+`US Headlines` · Covered by 5 outlets (L 2 · C 2 · R 1)
+
+One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured. In a video posted on the presidency’s social media accounts, De la Espriella said a “terrorist attack” had targeted his helicopter in Pasto, the capital of Nariño, a department bordering Ecuador where criminal groups have a strong presence. Continue reading... (The Guardian (World))
+
+**How it's being framed**
+- **Left:** The Guardian (World): “Colombia president says his helicopter targeted in drone attack” · Al Jazeera English: “Colombia’s president says drone missed him but killed a woman”
+- **Center:** BBC News (World): “Colombian president says his helicopter was targeted in fatal drone attack” · Deutsche Welle: “Colombia president says he was targeted by drone strike”
+- **Right:** Fox News (World): “Colombian president survives suspected assassination attempt as drone strike kills one”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss) (center): Colombian president says his helicopter was targeted in fatal drone attack
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack) (lean-left): Colombia president says his helicopter targeted in drone attack
+- [Fox News (World)](https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one) (right): Colombian president survives suspected assassination attempt as drone strike kills one
+- [Deutsche Welle](https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf) (center): Colombia president says he was targeted by drone strike
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman) (lean-left): Colombia’s president says drone missed him but killed a woman
+
+
+## 6. House passes bill to limit stock trading by top government officials
+`US Headlines` · Covered by 5 outlets (L 2 · C 2 · R 1)
 
 The bipartisan bill bars officeholders to buy stocks from publicly traded companies, but a broader proposal fell short The House passed a bill to curb stock trading by government officials on Wednesday as lawmakers sought to use the final days of a lame-duck Congress to show voters they are acting on concerns about government corruption. Cracking down on stock trading by members of Congress has been a longstanding and bipartisan effort that has continually fallen short during recent congressional sessions. Republicans teed up votes on two bills on the issue. The bill sponsored by Bryan Steil,… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “House passes bill to limit stock trading by top government officials”
+- **Left:** NPR: “House passes bill that would ban lawmakers from buying stocks” · The Guardian (US): “House passes bill to limit stock trading by top government officials”
 - **Center:** CNBC: “House advances bill to curb congressional stock trading, with few legislative days left” · The Hill: “House passes stock trading ban that extends to all three branches”
-- **Right:** Fox News: “Stock trading ban for all three government branches clears House in final weeks of GOP majority” · New York Post: “House lawmakers overwhelmingly approve congressional stock trading ban”
+- **Right:** The Daily Caller: “House Passes Bill Restricting Lawmakers From Purchasing New Stock”
 
 **Read it yourself:**
 - [CNBC](https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html) (center): House advances bill to curb congressional stock trading, with few legislative days left
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials) (lean-left): House passes bill to limit stock trading by top government officials
-- [Fox News](https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority) (right): Stock trading ban for all three government branches clears House in final weeks of GOP majority
+- [NPR](https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban) (lean-left): House passes bill that would ban lawmakers from buying stocks
+- [The Daily Caller](https://dailycaller.com/2026/12/09/house-bryan-steil-stock-trading-restriction) (right): House Passes Bill Restricting Lawmakers From Purchasing New Stock
 - [The Hill](https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/) (center): House passes stock trading ban that extends to all three branches
-- [New York Post](https://nypost.com/2026/12/09/us-news/house-lawmakers-overwhelmingly-approve-congressional-stock-trading-ban/) (lean-right): House lawmakers overwhelmingly approve congressional stock trading ban
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials) (lean-left): House passes bill to limit stock trading by top government officials
 
 
-## 6. DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation
-`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
+## 7. Supreme Court weighs Trump's third-country deportations
+`US Headlines` `Korea` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-The Justice Department has withdrawn grand jury subpoenas for former FBI agents and analysts involved in the investigation into President Donald Trump’s handling of classified documents, marking a shift in the department’s pursuit of a suspected criminal conspiracy against the president. Acting Deputy Attorney General Trent McCotter and U.S. Attorney Yara Klukas informed U.S. District […] (Washington Examiner)
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case”
-- **Center:** The Hill: “Subpoenas to ex-FBI employees in Trump classified files case rescinded”
-- **Right:** Washington Examiner: “DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/) (center): Subpoenas to ex-FBI employees in Trump classified files case rescinded
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case) (lean-left): Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case
-- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4828620/doj-drops-subpoenas-fbi-mar-a-lago-raid-investigation/) (lean-right): DOJ drops subpoenas for FBI personnel in Mar-a-Lago raid investigation
-
-
-## 7. Iran shuts government offices and businesses to save fuel as war strains energy supplies
-`US Headlines` · Covered by 4 outlets (L 1 · C 3 · R 0)
-
-President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading... (The Guardian (World))
+The Supreme Court heard arguments over one of the Trump administration's most controversial immigration policies. Nearly 30,000 migrants have been deported to third countries where they've never lived. The Supreme Court allowed the deportations to proceed on a temporary basis, but now the justices heard arguments on the merits of the policy. Geoff Bennett discussed more with Jazmine Ulloa. (PBS NewsHour)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Iran shuts government offices and businesses to save fuel as war strains energy supplies”
-- **Center:** BBC News (World): “Iran in public shutdown over flu outbreak and gas shortages” · Deutsche Welle: “Iran shuts down public facilities over fuel shortages, flu outbreak” · The Hill: “Iran orders nationwide shutdown amid energy shortage, flu spike”
+- **Left:** PBS NewsHour: “Supreme Court weighs Trump's third-country deportations”
+- **Center:** WBTV (CBS Charlotte): “Supreme Court hears third-country deportation case” · Yonhap News (English): “Supreme Court to rule on ex-interior minister's insurrection case next week” · The Hill: “Supreme Court calls into question judge’s block on ‘third-country’ deportations”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss) (center): Iran in public shutdown over flu outbreak and gas shortages
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies) (lean-left): Iran shuts government offices and businesses to save fuel as war strains energy supplies
-- [Deutsche Welle](https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf) (center): Iran shuts down public facilities over fuel shortages, flu outbreak
-- [The Hill](https://thehill.com/policy/international/6269894-iran-war-shutdown-flu-energy/) (center): Iran orders nationwide shutdown amid energy shortage, flu spike
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/10/supreme-court-hears-third-country-deportation-case/) (center): Supreme Court hears third-country deportation case
+- [PBS NewsHour](https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations) (lean-left): Supreme Court weighs Trump's third-country deportations
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261210006700315) (center): Supreme Court to rule on ex-interior minister's insurrection case next week
+- [The Hill](https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/) (center): Supreme Court calls into question judge’s block on ‘third-country’ deportations
 
 
-## 8. 5 takeaways from Rubio’s marathon press conference
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 2 outlets (L 0 · C 1 · R 1)
+## 8. AI attacks targeted at least 17 US states’ unemployment systems
+`AI & Cybersecurity` `Charlotte Local` · Covered by 4 outlets (L 1 · C 3 · R 0)
+
+At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began Friday. Continue reading... (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “AI attacks targeted at least 17 US states’ unemployment systems”
+- **Center:** BleepingComputer: “Texas, Maryland confirm cyber incidents as unemployment sites go dark” · WSOC-TV (ABC Charlotte): “AI-driven attacks hit unemployment systems in 17 states, including South Carolina” · Newsweek: “Unemployment Systems Attacked Across 17 States”
+
+**Read it yourself:**
+- [BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) (center): Texas, Maryland confirm cyber incidents as unemployment sites go dark
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems) (lean-left): AI attacks targeted at least 17 US states’ unemployment systems
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/ai-driven-attacks-hit-unemployment-systems-17-states-including-south-carolina/5T7LGLTGNNAGHAAQMQV53DXOXM/) (center): AI-driven attacks hit unemployment systems in 17 states, including South Carolina
+- [Newsweek](https://www.newsweek.com/unemployment-systems-attacked-across-17-states-cyberattack-artificial-intelligence-12811300) (center): Unemployment Systems Attacked Across 17 States
+
+
+## 9. S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence
+`Korea` `Asia Business & Politics` · Covered by 3 outlets (L 0 · C 3 · R 0)
+
+South Korea and the United States have reaffirmed their commitment to denuclearizing North Korea and strengthening their joint nuclear deterrence posture, amid growing concerns that Pyongyang's denuclearization is losing prominence on the international diplomatic agenda. According to South Korea's Ministry of National Defense on Thursday, the allies held the seventh meeting of the Nuclear Consultative Group at the Pentagon in Arlington, Virginia, from Monday through Tuesday. The meeting was co-c (The Korea Herald)
+
+**How it's being framed**
+- **Center:** The Korea Herald: “S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence” · Yonhap News (English): “(LEAD) S. Korea, U.S. reaffirm shared goal of denuclearizing N. Korea amid Pyongyang's nuclear push” · CNA (Channel NewsAsia): “US, South Korea still have 'shared goal' of North's denuclearisation”
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10965724) (center): S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261210001951315) (center): (LEAD) S. Korea, U.S. reaffirm shared goal of denuclearizing N. Korea amid Pyongyang's nuclear push
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/us-south-korea-shared-goals-north-nuclear-6660676) (center): US, South Korea still have 'shared goal' of North's denuclearisation
+
+
+## 10. 5 takeaways from Rubio’s marathon press conference
+`AI & Cybersecurity` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
 
 Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was “ungrateful” for American support, and defended his role in thwarting China’s pursuit of advanced artificial intelligence chips. These were just some of the topics covered during a marathon press conference at the State Department, where the… (The Hill)
 
@@ -143,34 +176,6 @@ Secretary of State Marco Rubio on Wednesday swatted away questions on his ambiti
 - [Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4828169/marco-rubio-press-conference-foreign-policy-2028-questions/) (lean-right): The art of not running: Marathon man Rubio charms media as 2028 fever dominates press conference
 
 
-## 9. Charlotte man charged in deadly pit bull attack
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
-
-Authorities have charged a 51-year-old Charlotte man with involuntary manslaughter after two pit bulls killed Isaac Cureton and seriously injured another person in separate attacks in west Charlotte on Nov. 28. (WSOC-TV (ABC Charlotte))
-
-**How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “Charlotte man charged in deadly pit bull attack” · WCNC (NBC Charlotte): “Deadly dog attack: Suspect charged involuntary manslaughter after man killed in west Charlotte” · Queen City News (FOX 46): “Alleged dog owner charged in fatal northwest Charlotte dog attack”
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-man-charged-with-involuntary-manslaughter-deadly-pit-bull-attack/HJKBJFVST5D43APWGGWSZ2QZQ4/) (center): Charlotte man charged in deadly pit bull attack
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/deadly-dog-attack-suspect-arrested-charlotte-north-carolina/275-8ee5079c-e167-407f-8f11-39324be436fa) (center): Deadly dog attack: Suspect charged involuntary manslaughter after man killed in west Charlotte
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/alleged-dog-owner-charged-in-fatal-northwest-charlotte-dog-attack/) (center): Alleged dog owner charged in fatal northwest Charlotte dog attack
-
-
-## 10. Police seek person in menorah theft at Mooresville park
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
-
-Mooresville police are asking for the public’s help identifying a person suspected of stealing a menorah decoration from a downtown park. (WSOC-TV (ABC Charlotte))
-
-**How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Person accused of taking lighted menorah decoration from Iredell County park” · WSOC-TV (ABC Charlotte): “Police seek person in menorah theft at Mooresville park” · Queen City News (FOX 46): “Mooresville Police looking for young man accused of tampering with local park's menorah”
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/person-accused-taking-lighted-menorah-decoration-iredell-county-park/) (center): Person accused of taking lighted menorah decoration from Iredell County park
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/police-seek-suspect-menorah-theft-mooresville-park/N4U3HBESY5CYLLN7RCL2DEGDJE/) (center): Police seek person in menorah theft at Mooresville park
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville/mooresville-police-looking-for-young-man-accused-of-tampering-with-local-parks-menorah/) (center): Mooresville Police looking for young man accused of tampering with local park's menorah
-
-
 ---
 
 ## 🔎 Following
@@ -178,6 +183,3 @@ Mooresville police are asking for the public’s help identifying a person suspe
 ### What is happening with AI regulation in the US and EU?
 
 No matching coverage this edition.
-
----
-_Feeds that failed this run: Newsweek_
