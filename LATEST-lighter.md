@@ -1,63 +1,53 @@
-# The Lighter Brief: Evening edition
-_Thursday, December 10, 2026 · 11:47 PM EST · 285 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Morning edition
+_Friday, December 11, 2026 · 6:48 AM EST · 208 articles from 21 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte
-`Charlotte` · Covered by 4 outlets
+## 1. Don McLean, singer-songwriter behind 'American Pie,' dies at 81
+`Jamaica` · Covered by 3 outlets
 
-The storm is still producing heavy rain, small hail and lightning as it moves east through the southern part of the Charlotte metro. (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/10/tornado-warning-issued-cleveland-york-counties-charlotte-area/): Tornado warning issued for Cleveland, York counties in Charlotte area
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/strong-storms-prompt-tornado-warnings/FMHHTJCQJ5BAFNNVL4X4MU5KEM/): Strong storms bring heavy winds, downpours, tornado warnings
-- [Queen City News (FOX 46)](https://www.qcnews.com/severe-weather/live-tornado-warning-issued-for-parts-of-the-carolinas-winter-weather-also-ahead/): Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599): Storms down trees and power lines in Cleveland County
-
-
-## 2. U.S. inflation cools sharply as gasoline prices drop
-`US Headlines` · Covered by 3 outlets
-
-Data: Bureau of Labor Statistics ; Note: October 2026 annual rates unavailable due to the 2025 shutdown; Chart: Courtenay Brown/Axios U.S. consumer prices fell in November as gasoline prices receded, while inflation excluding food and energy costs also eased, the Labor Department said on Thursday. Why it matters: After a string of disappointing inflation reports , the data suggests this year's resurgence in price pressures is starting to fade. By the numbers: The Consumer Price Index fell 0.1% in November from the prior month, after rising 0.4% in October. Core CPI — which strips out food and… (Axios)
+McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence "American Pie." (NPR)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss): US inflation steady at 3.7% - here's what is happening with prices
-- [NPR](https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve): Inflation stays high at 3.7% in November even as gas prices fall
-- [Axios](https://www.axios.com/2026/12/10/cpi-inflation-november-fed): U.S. inflation cools sharply as gasoline prices drop
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/bye-bye-american-pie-singer-don-mclean-died/): Bye bye, American Pie: singer Don McLean has died
+- [NPR](https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81): Don McLean, singer-songwriter behind 'American Pie,' dies at 81
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss): Looking back at the career of American Pie singer Don McLean
 
 
-## 3. Judge raises bond for suspect in deadly west Charlotte dog attack
-`Charlotte` `US Headlines` · Covered by 2 outlets
+## 2. Federal THC ban is a buzzkill for customers and businesses
+`Charlotte` · Covered by 2 outlets
 
-Malik Sharif Aljalil is charged with involuntary manslaughter in connection with a deadly dog attack in west Charlotte on Thanksgiving weekend. (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/11/lack-evidence-tying-man-dogs-involved-deadly-charlotte-attack-representative-says/): ‘Lack of evidence’ tying man to dogs involved in deadly Charlotte attack, representative says
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/deadly-dog-attack-suspect-arrested-after-neighborhood-attacked-man-killed-in-west-charlotte/275-779e3a74-cf7b-4fe5-8ae7-b4665eb943e8): Judge raises bond for suspect in deadly west Charlotte dog attack
-
-
-## 4. Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia
-`Charlotte` `Health & Medicine` · Covered by 2 outlets
-
-MOORESVILLE, N.C. (QUEEN CITY NEWS) — Samantha Busch spearheaded an event Thursday that gifted 3-year-old Everly Haas, who is battling acute lymphoblastic leukemia, a custom-built playset for her to have in her backyard. Busch, the wife of late NASCAR star Kyle Busch, worked alongside their son Brexton and Kyle Busch Motorsports, who partnered with Roc [...] (Queen City News (FOX 46))
+A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (NPR)
 
 **Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/samantha-busch-kbm-part-of-special-playset-build-for-3-year-old-batting-leukemia/): Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/life/heartwarming/samantha-and-brexton-busch-help-build-playset-for-local-child/275-c7244583-a093-4138-a245-5266a031bb61): Samantha and Brexton Busch help build playset for local child battling leukemia
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/hemp-businesses-brace-new-federal-thc-restrictions/UUZ3N3G7ERD2XOW5OIAQ3WFKVI/): THC ban threatens future of local businesses
+- [NPR](https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina): Federal THC ban is a buzzkill for customers and businesses
 
 
-## 5. Taxi drivers to get dedicated fuel pumps under Texaco, Marathon Insurance partnership
-`Jamaica` · Covered by 1 outlet
+## 3. Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown
+`US Headlines` `Cute Animals` · Covered by 2 outlets
 
-
+Congress is cruising toward a government shutdown as divisions between the House and Senate threaten to derail efforts to extend federal funding before Friday’s deadline. The House overwhelmingly approved a bipartisan stopgap bill Wednesday that would keep the government funded through March 19, while Senate Democrats blocked a procedural vote on legislation that Senate Majority… (The Hill)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/taxi-drivers-get-dedicated-fuel-pumps-texaco-marathon-insurance-partnership/): Taxi drivers to get dedicated fuel pumps under Texaco, Marathon Insurance partnership
+- [The Hill](https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/): Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown
+- [NPR](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote): With a potential shutdown looming, Senate will vote on government funding bill
 
 
-## 6. Mooresville substitute teacher and soccer coach accused of asking students for nude photos
+## 4. Intoxicating hemp ban posied to take effect
+`Charlotte` · Covered by 3 outlets
+
+Presented by Healthcare Distribution Alliance {beacon} Healthcare Healthcare The Big Story Intoxicating hemp ban posied to take effect Absent any last-minute relief, intoxicating hemp beverages, gummies and other products are set to be banned Friday. © Amy Beth Bennett, South Florida Sun Sentinel, Tribune News Service via Getty Images A congressional ban on the manufacture… (The Hill)
+
+**Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss): What to know about the new US ban on popular hemp products
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/11/hemp-ban-deadline-sparks-rush-orders-charlotte-beverage-company/): Hemp ban deadline sparks rush of orders for Charlotte beverage company
+- [The Hill](https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect/): Intoxicating hemp ban posied to take effect
+
+
+## 5. Mooresville substitute teacher and soccer coach accused of asking students for nude photos
 `Charlotte` · Covered by 2 outlets
 
 A 20-year-old substitute teacher and coach with the Mooresville High School boys' soccer team has been arrested after allegedly attempting to solicit nude images from students. (Queen City News (FOX 46))
@@ -67,23 +57,32 @@ A 20-year-old substitute teacher and coach with the Mooresville High School boys
 - [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/mooresville-soccer-coach-charged-with-soliciting-nude-images-from-minors/275-68887502-b302-4ab7-908e-697094a43c0a): Mooresville High School soccer coach charged with soliciting nude images from minors
 
 
-## 7. CVSS wants formal role in disaster response after Melissa volunteer surge
+## 6. UN tells Jamaica to repeal buggery laws, remove Charter shield
 `Jamaica` · Covered by 1 outlet
 
-
+The United Nations Human Rights Committee (UNHRC) is pressing Jamaica to repeal sections of the Offences Against the Person Act criminalising consensual same-sex acts and remove the Charter saving clause barring court challenges. The renewed push comes in the committee’s concluding observations on Jamaica’s fifth periodic review under the International Covenant on Civil and Political Rights. The committee also urged broader anti-discrimination protections and action against violence and stigma targeting LGBT people. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/cvss-wants-formal-role-disaster-response-melissa-volunteer-surge/): CVSS wants formal role in disaster response after Melissa volunteer surge
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261211/un-tells-jamaica-repeal-buggery-laws-remove-charter-shield): UN tells Jamaica to repeal buggery laws, remove Charter shield
 
 
-## 8. Reggae’s road to Africa: Maxine Stowe looks towards Shashamane
+## 7. Strengthen IC in corruption fight, UN urges Jamaica
+`Jamaica` `Health & Medicine` · Covered by 1 outlet
+
+The United Nations (UN) has urged the Government of Jamaica to strengthen the independence of the Integrity Commission by establishing the anti-corruption agency as an autonomous constitutional body. In its fifth periodic report of Jamaica released last month, the United Nations said Jamaica should increase its efforts “to investigate all allegations of corruption promptly, thoroughly, independently and impartially, and ensure that perpetrators are prosecuted and, if found guilty, adequately sanctioned, including in cases involving high-level public officials”. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261211/strengthen-ic-corruption-fight-un-urges-jamaica): Strengthen IC in corruption fight, UN urges Jamaica
+
+
+## 8. Clarendon MC remains at a standstill amid power struggle
 `Jamaica` · Covered by 1 outlet
 
-
+May Pen Mayor Joel Williams has said that he would have no difficulty relinquishing the post if the court rules against him in a protracted leadership dispute that on Thursday thwarted another meeting of the Clarendon Municipal Corporation (CMC). Williams is insisting that until a ruling is handed down, he remains the mayor and is entitled to preside over the affairs of the local authority despite the People’s National Party’s (PNP) newly established majority. “The injunction has been extended, and they need to abide by that until the court gives its decision,” he said. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/reggaes-road-africa-maxine-stowe-looks-towards-shashamane/): Reggae’s road to Africa: Maxine Stowe looks towards Shashamane
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261211/clarendon-mc-remains-standstill-amid-power-struggle): Clarendon MC remains at a standstill amid power struggle
 
 
 ---
-_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Positive News, Fierce Pharma_
+_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Newsweek, Positive News, Fierce Pharma_

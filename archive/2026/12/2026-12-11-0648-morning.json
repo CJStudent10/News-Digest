@@ -1,0 +1,721 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-11T11:48:24.007865+00:00",
+  "local_time": "Friday, December 11, 2026 · 6:48 AM EST",
+  "local_date": "Dec 11, 2026",
+  "slug": "2026-12-11-0648-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud providers moving forward, according to his prepared opening statement for a closed-door, classified congressional hearing Thursday. Why it matters: The proposed overhaul would mean that Nvidia could keep track of its most powerful systems to combat the diversion of its chips to China. Driving the news: Huang testified before the House Permanent Select Committee on Intelligence Thursday, marking his third appearance on Capitol Hill in ten days. Huang's return to Washington puts… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales” · Deutsche Welle: “US lawmakers blast Nvidia as it outlines new chip controls” · Axios: “Jensen Huang unveils sweeping plan to combat Nvidia chip diversion”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China” · Fox Business: “Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T11:15:53+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "published": "2026-12-10T21:28:16+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China",
+          "url": "https://dailycaller.com/2026/12/10/jensen-huang-nvidia-ai-chips-china-smuggling-house-intelligence-committee",
+          "published": "2026-12-10T19:22:24+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US lawmakers blast Nvidia as it outlines new chip controls",
+          "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T04:43:00+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
+          "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing",
+          "published": "2026-12-10T23:45:09+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+          "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+          "published": "2026-12-10T19:17:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump on Netanyahu's departure: \"It was time\"",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "\"It was time, don't you think?\" President Trump told me on Thursday evening, as we discussed the dramatic political developments that had taken place in Israel several hours earlier: Newcomer Gadi Eisenkot had unseated longtime Prime Minister Benjamin Netanyahu. Why it matters: For Trump, like many other leaders around the world, the name Netanyahu was synonymous with Israel. The government and its policies were shaped in Bibi's image. Now, change is coming. \"This is a big turn for the country,\" Trump said. Bibi is a household name in America. He is the most American non-American politician… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot” · Vox: “Meet Gadi Eisenkot, Israel’s new prime minister”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Gadi Eisenkot: A former IDF general and Israel's new prime minister” · Axios: “Trump on Netanyahu's departure: \"It was time\"” · The Hill: “Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-10T21:01:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+          "published": "2026-12-11T06:44:48+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+          "published": "2026-12-10T20:15:51+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump on Netanyahu's departure: \"It was time\"",
+          "url": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
+          "published": "2026-12-11T10:40:16+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "Meet Gadi Eisenkot, Israel’s new prime minister",
+          "url": "https://www.vox.com/today-explained-newsletter/513789/gadi-eisenkot-vote",
+          "published": "2026-12-10T22:15:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister",
+          "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+          "published": "2026-12-10T20:41:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "A security researcher claims he discovered security flaws in immigration systems of six nations The cost of Palantir’s controversial NHS England medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. The £570m bill was approved by HM Treasury last month as the government decided to extend the US data company’s deal to operate the NHS “federated data platform” until 2029. That decision came despite anger at the company’s work for the Israeli military and Donald Trump’s ICE immigration crackdown – and warnings the technology… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live”"
+        },
+        {
+          "lean": "center",
+          "framing": "Ars Technica: “The passport data of world leaders was exposed by flaws in border systems” · CNBC: “Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “UK royals, tech tycoons allegedly have passports exposed in major cyber security breach”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The passport data of world leaders was exposed by flaws in border systems",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+          "published": "2026-12-11T11:00:59+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
+          "published": "2026-12-11T11:37:58+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "UK royals, tech tycoons allegedly have passports exposed in major cyber security breach",
+          "url": "https://nypost.com/2026/12/11/world-news/prince-harry-meghan-markle-bill-gates-passports-allegedly-exposed-in-cyber-security-breach/",
+          "published": "2026-12-11T09:39:15+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+          "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+          "published": "2026-12-11T10:58:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Punch the monkey, dies at Japan's Ichikawa zoo” · CNA (Channel NewsAsia): “Baby monkey Punch, global internet sensation, dies in Japan”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Punch the monkey, who captured the hearts of millions after mother rejected him, dies”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+          "url": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T09:23:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "published": "2026-12-11T10:32:12+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Punch the monkey, who captured the hearts of millions after mother rejected him, dies",
+          "url": "https://nypost.com/2026/12/11/world-news/punch-the-monkey-who-captured-the-hearts-of-millions-after-mother-rejected-him-dies/",
+          "published": "2026-12-11T11:03:39+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Baby monkey Punch, global internet sensation, dies in Japan",
+          "url": "https://www.channelnewsasia.com/east-asia/baby-monkey-punch-dies-japan-zoo-6710141",
+          "published": "2026-12-11T09:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email to get newsletter alerts in your inbox After Chuck Schumer announced he would not seek re-election to the US Senate in a couple of years’ time, Alexandria Ocasio-Cortez, the progressive congresswoman from New York, announced she would run to replace him … and therefore would not run for president. In today’s Politics Weekly America , Jonathan Freedland speaks to the Guardian’s Ankita Rao about why so few women seem to be in… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Senate races to pass funding bill ahead of government shutdown deadline – US politics live” · Al Jazeera English: “Will the US government shut down? Here’s what to know” · PBS NewsHour: “Congress races to avert government shutdown as Friday deadline looms” · NPR: “With a potential shutdown looming, Senate will vote on government funding bill”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “What is a US government shutdown?” · The Hill: “Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What is a US government shutdown?",
+          "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T10:09:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "published": "2026-12-11T11:18:02+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown",
+          "url": "https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/",
+          "published": "2026-12-10T21:24:20+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Will the US government shut down? Here’s what to know",
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+          "published": "2026-12-11T04:26:04+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress races to avert government shutdown as Friday deadline looms",
+          "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms",
+          "published": "2026-12-10T23:45:48+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "published": "2026-12-11T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down 3.03%. Investors seemed particularly spooked by news that Nscale, an Nvidia-backed datacenter construction company, halted work at a key US site for Anthropic, citing trouble with financing. It was… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US stocks tumble amid fears over AI overspending and higher interest rates” · Al Jazeera English: “Asia’s stock markets plunge as AI, interest rate fears rattle investors”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates” · The Korea Herald: “Seoul stocks open sharply lower on AI funding, rate hike fears”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates",
+          "url": "https://en.yna.co.kr/view/AEN20261211005852320",
+          "published": "2026-12-11T07:34:01+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+          "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+          "published": "2026-12-10T22:02:47+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Seoul stocks open sharply lower on AI funding, rate hike fears",
+          "url": "https://www.koreaherald.com/article/10966434",
+          "published": "2026-12-11T00:44:09+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+          "published": "2026-12-11T07:59:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "topics": [
+        "Asia Business & Politics",
+        "Korea"
+      ],
+      "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Escaped tiger in India evades capture despite being hit by tranquilliser dart”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “India searches for escaped tiger with drones, elephants and commandos” · Yonhap News (English): “Tigers retain all 3 foreign players from 2026 season”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "India searches for escaped tiger with drones, elephants and commandos",
+          "url": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T07:54:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+          "published": "2026-12-11T08:36:51+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tigers retain all 3 foreign players from 2026 season",
+          "url": "https://en.yna.co.kr/view/AEN20261211005300315",
+          "published": "2026-12-11T05:41:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "'American Pie' singer-songwriter Don McLean dies at 81",
+      "topics": [],
+      "summary": "A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit \"American Pie,\" has died at the age of 81. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81” · NPR: “Don McLean, singer-songwriter behind 'American Pie,' dies at 81”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Don McLean, singer of American Pie, dies at 81” · Deutsche Welle: “'American Pie' singer-songwriter Don McLean dies at 81” · BBC News (World): “Looking back at the career of American Pie singer Don McLean”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Music Legend Don McLean Dead At 81”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Don McLean, singer of American Pie, dies at 81",
+          "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T01:06:31+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81",
+          "url": "https://www.pbs.org/newshour/arts/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81",
+          "published": "2026-12-10T22:25:21+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Music Legend Don McLean Dead At 81",
+          "url": "https://dailycaller.com/2026/12/10/music-legend-don-mclean-dead-81-grammy-american-pie-vincent-cardiac-arrest-obituary",
+          "published": "2026-12-10T22:00:34+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "'American Pie' singer-songwriter Don McLean dies at 81",
+          "url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T00:44:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
+          "published": "2026-12-11T11:39:40+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T22:16:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "US House passes fourth war powers resolution in effort to end Iran war",
+      "topics": [
+        "US Headlines",
+        "Charlotte Local"
+      ],
+      "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress. The war powers resolution introduced by Republican congressman Thomas Massie passed by a 213-208 vote, with the support of all Democrats and four Republicans. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “US House votes again to end war on Iran, with support of four Republicans” · The Guardian (US): “US House passes fourth war powers resolution in effort to end Iran war”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “House passes Iran war powers resolution for fourth time”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes Iran war powers resolution for fourth time",
+          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+          "published": "2026-12-10T23:20:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House votes again to end war on Iran, with support of four Republicans",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+          "published": "2026-12-11T04:16:11+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House passes fourth war powers resolution in effort to end Iran war",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "published": "2026-12-10T23:43:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Federal THC ban is a buzzkill for customers and businesses",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (NPR)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Federal THC ban is a buzzkill for customers and businesses”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “THC ban threatens future of local businesses”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "THC ban threatens future of local businesses",
+          "url": "https://www.wsoctv.com/news/local/hemp-businesses-brace-new-federal-thc-restrictions/UUZ3N3G7ERD2XOW5OIAQ3WFKVI/",
+          "published": "2026-12-10T22:51:57+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal THC ban is a buzzkill for customers and businesses",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+          "published": "2026-12-11T10:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates” (CNBC)",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+          "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+          "published": "2026-12-11T11:34:51+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 17,
+    "center": 21,
+    "right": 6
+  },
+  "stats": {
+    "articles": 562,
+    "stories_found": 409,
+    "sources_ok": 38,
+    "sources_total": 39,
+    "failed": [
+      "Newsweek"
+    ]
+  }
+}

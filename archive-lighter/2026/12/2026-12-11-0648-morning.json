@@ -1,0 +1,323 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-11T11:48:31.981623+00:00",
+  "local_time": "Friday, December 11, 2026 · 6:48 AM EST",
+  "local_date": "Dec 11, 2026",
+  "slug": "2026-12-11-0648-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\" (NPR)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bye bye, American Pie: singer Don McLean has died",
+          "url": "https://www.jamaicaobserver.com/2026/12/10/bye-bye-american-pie-singer-don-mclean-died/",
+          "published": "2026-12-11T00:15:52+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
+          "published": "2026-12-11T11:39:40+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T22:16:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Federal THC ban is a buzzkill for customers and businesses",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (NPR)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "THC ban threatens future of local businesses",
+          "url": "https://www.wsoctv.com/news/local/hemp-businesses-brace-new-federal-thc-restrictions/UUZ3N3G7ERD2XOW5OIAQ3WFKVI/",
+          "published": "2026-12-10T22:51:57+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal THC ban is a buzzkill for customers and businesses",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+          "published": "2026-12-11T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown",
+      "topics": [
+        "US Headlines",
+        "Cute Animals"
+      ],
+      "summary": "Congress is cruising toward a government shutdown as divisions between the House and Senate threaten to derail efforts to extend federal funding before Friday’s deadline. The House overwhelmingly approved a bipartisan stopgap bill Wednesday that would keep the government funded through March 19, while Senate Democrats blocked a procedural vote on legislation that Senate Majority… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown",
+          "url": "https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/",
+          "published": "2026-12-10T21:24:20+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "published": "2026-12-11T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Intoxicating hemp ban posied to take effect",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Presented by Healthcare Distribution Alliance {beacon} Healthcare Healthcare The Big Story Intoxicating hemp ban posied to take effect Absent any last-minute relief, intoxicating hemp beverages, gummies and other products are set to be banned Friday. © Amy Beth Bennett, South Florida Sun Sentinel, Tribune News Service via Getty Images A congressional ban on the manufacture… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What to know about the new US ban on popular hemp products",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T00:50:27+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hemp ban deadline sparks rush of orders for Charlotte beverage company",
+          "url": "https://www.wbtv.com/2026/12/11/hemp-ban-deadline-sparks-rush-orders-charlotte-beverage-company/",
+          "published": "2026-12-11T04:43:30+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Intoxicating hemp ban posied to take effect",
+          "url": "https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect/",
+          "published": "2026-12-10T23:18:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Mooresville substitute teacher and soccer coach accused of asking students for nude photos",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A 20-year-old substitute teacher and coach with the Mooresville High School boys' soccer team has been arrested after allegedly attempting to solicit nude images from students. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville substitute teacher and soccer coach accused of asking students for nude photos",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-substitute-teacher-and-soccer-coach-accused-of-asking-students-for-nude-photos/",
+          "published": "2026-12-10T20:46:01+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville High School soccer coach charged with soliciting nude images from minors",
+          "url": "https://www.wcnc.com/article/news/crime/mooresville-soccer-coach-charged-with-soliciting-nude-images-from-minors/275-68887502-b302-4ab7-908e-697094a43c0a",
+          "published": "2026-12-11T05:01:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "UN tells Jamaica to repeal buggery laws, remove Charter shield",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The United Nations Human Rights Committee (UNHRC) is pressing Jamaica to repeal sections of the Offences Against the Person Act criminalising consensual same-sex acts and remove the Charter saving clause barring court challenges. The renewed push comes in the committee’s concluding observations on Jamaica’s fifth periodic review under the International Covenant on Civil and Political Rights. The committee also urged broader anti-discrimination protections and action against violence and stigma targeting LGBT people. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UN tells Jamaica to repeal buggery laws, remove Charter shield",
+          "url": "http://jamaica-gleaner.com/article/news/20261211/un-tells-jamaica-repeal-buggery-laws-remove-charter-shield",
+          "published": "2026-12-11T06:06:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Strengthen IC in corruption fight, UN urges Jamaica",
+      "topics": [
+        "Jamaica",
+        "Health & Medicine"
+      ],
+      "summary": "The United Nations (UN) has urged the Government of Jamaica to strengthen the independence of the Integrity Commission by establishing the anti-corruption agency as an autonomous constitutional body. In its fifth periodic report of Jamaica released last month, the United Nations said Jamaica should increase its efforts “to investigate all allegations of corruption promptly, thoroughly, independently and impartially, and ensure that perpetrators are prosecuted and, if found guilty, adequately sanctioned, including in cases involving high-level public officials”. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strengthen IC in corruption fight, UN urges Jamaica",
+          "url": "http://jamaica-gleaner.com/article/news/20261211/strengthen-ic-corruption-fight-un-urges-jamaica",
+          "published": "2026-12-11T06:06:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Clarendon MC remains at a standstill amid power struggle",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "May Pen Mayor Joel Williams has said that he would have no difficulty relinquishing the post if the court rules against him in a protracted leadership dispute that on Thursday thwarted another meeting of the Clarendon Municipal Corporation (CMC). Williams is insisting that until a ruling is handed down, he remains the mayor and is entitled to preside over the affairs of the local authority despite the People’s National Party’s (PNP) newly established majority. “The injunction has been extended, and they need to abide by that until the court gives its decision,” he said. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clarendon MC remains at a standstill amid power struggle",
+          "url": "http://jamaica-gleaner.com/article/news/20261211/clarendon-mc-remains-standstill-amid-power-struggle",
+          "published": "2026-12-11T06:06:52+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 3,
+    "center": 12,
+    "right": 0
+  },
+  "stats": {
+    "articles": 208,
+    "stories_found": 176,
+    "sources_ok": 21,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Newsweek",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
