@@ -1,0 +1,330 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-11T04:47:41.918629+00:00",
+  "local_time": "Thursday, December 10, 2026 · 11:47 PM EST",
+  "local_date": "Dec 10, 2026",
+  "slug": "2026-12-10-2347-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The storm is still producing heavy rain, small hail and lightning as it moves east through the southern part of the Charlotte metro. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tornado warning issued for Cleveland, York counties in Charlotte area",
+          "url": "https://www.wbtv.com/2026/12/10/tornado-warning-issued-cleveland-york-counties-charlotte-area/",
+          "published": "2026-12-11T00:34:10+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong storms bring heavy winds, downpours, tornado warnings",
+          "url": "https://www.wsoctv.com/news/local/strong-storms-prompt-tornado-warnings/FMHHTJCQJ5BAFNNVL4X4MU5KEM/",
+          "published": "2026-12-10T23:48:35+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte",
+          "url": "https://www.qcnews.com/severe-weather/live-tornado-warning-issued-for-parts-of-the-carolinas-winter-weather-also-ahead/",
+          "published": "2026-12-10T22:04:08+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Storms down trees and power lines in Cleveland County",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599",
+          "published": "2026-12-11T01:02:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "U.S. inflation cools sharply as gasoline prices drop",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Data: Bureau of Labor Statistics ; Note: October 2026 annual rates unavailable due to the 2025 shutdown; Chart: Courtenay Brown/Axios U.S. consumer prices fell in November as gasoline prices receded, while inflation excluding food and energy costs also eased, the Labor Department said on Thursday. Why it matters: After a string of disappointing inflation reports , the data suggests this year's resurgence in price pressures is starting to fade. By the numbers: The Consumer Price Index fell 0.1% in November from the prior month, after rising 0.4% in October. Core CPI — which strips out food and… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US inflation steady at 3.7% - here's what is happening with prices",
+          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T14:37:50+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+          "published": "2026-12-10T13:40:28+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. inflation cools sharply as gasoline prices drop",
+          "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed",
+          "published": "2026-12-10T13:53:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Judge raises bond for suspect in deadly west Charlotte dog attack",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Malik Sharif Aljalil is charged with involuntary manslaughter in connection with a deadly dog attack in west Charlotte on Thanksgiving weekend. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Lack of evidence’ tying man to dogs involved in deadly Charlotte attack, representative says",
+          "url": "https://www.wbtv.com/2026/12/11/lack-evidence-tying-man-dogs-involved-deadly-charlotte-attack-representative-says/",
+          "published": "2026-12-11T01:02:48+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge raises bond for suspect in deadly west Charlotte dog attack",
+          "url": "https://www.wcnc.com/article/news/crime/deadly-dog-attack-suspect-arrested-after-neighborhood-attacked-man-killed-in-west-charlotte/275-779e3a74-cf7b-4fe5-8ae7-b4665eb943e8",
+          "published": "2026-12-11T01:20:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia",
+      "topics": [
+        "Charlotte",
+        "Health & Medicine"
+      ],
+      "summary": "MOORESVILLE, N.C. (QUEEN CITY NEWS) — Samantha Busch spearheaded an event Thursday that gifted 3-year-old Everly Haas, who is battling acute lymphoblastic leukemia, a custom-built playset for her to have in her backyard. Busch, the wife of late NASCAR star Kyle Busch, worked alongside their son Brexton and Kyle Busch Motorsports, who partnered with Roc [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia",
+          "url": "https://www.qcnews.com/news/local-news/samantha-busch-kbm-part-of-special-playset-build-for-3-year-old-batting-leukemia/",
+          "published": "2026-12-11T00:21:35+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Samantha and Brexton Busch help build playset for local child battling leukemia",
+          "url": "https://www.wcnc.com/article/life/heartwarming/samantha-and-brexton-busch-help-build-playset-for-local-child/275-c7244583-a093-4138-a245-5266a031bb61",
+          "published": "2026-12-11T00:59:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Taxi drivers to get dedicated fuel pumps under Texaco, Marathon Insurance partnership",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Taxi drivers to get dedicated fuel pumps under Texaco, Marathon Insurance partnership",
+          "url": "https://www.jamaicaobserver.com/2026/12/10/taxi-drivers-get-dedicated-fuel-pumps-texaco-marathon-insurance-partnership/",
+          "published": "2026-12-10T23:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Mooresville substitute teacher and soccer coach accused of asking students for nude photos",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A 20-year-old substitute teacher and coach with the Mooresville High School boys' soccer team has been arrested after allegedly attempting to solicit nude images from students. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville substitute teacher and soccer coach accused of asking students for nude photos",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-substitute-teacher-and-soccer-coach-accused-of-asking-students-for-nude-photos/",
+          "published": "2026-12-10T20:46:01+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mooresville High School soccer coach charged with soliciting nude images from minors",
+          "url": "https://www.wcnc.com/article/news/crime/mooresville-soccer-coach-charged-with-soliciting-nude-images-from-minors/275-68887502-b302-4ab7-908e-697094a43c0a",
+          "published": "2026-12-10T20:06:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "CVSS wants formal role in disaster response after Melissa volunteer surge",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CVSS wants formal role in disaster response after Melissa volunteer surge",
+          "url": "https://www.jamaicaobserver.com/2026/12/10/cvss-wants-formal-role-disaster-response-melissa-volunteer-surge/",
+          "published": "2026-12-10T22:31:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Reggae’s road to Africa: Maxine Stowe looks towards Shashamane",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Reggae’s road to Africa: Maxine Stowe looks towards Shashamane",
+          "url": "https://www.jamaicaobserver.com/2026/12/10/reggaes-road-africa-maxine-stowe-looks-towards-shashamane/",
+          "published": "2026-12-10T22:14:02+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 15,
+    "right": 0
+  },
+  "stats": {
+    "articles": 285,
+    "stories_found": 240,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

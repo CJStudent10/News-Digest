@@ -1,88 +1,88 @@
-# The Lighter Brief: Morning edition
-_Thursday, December 10, 2026 · 5:51 AM EST · 279 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Thursday, December 10, 2026 · 11:47 PM EST · 285 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Fed raises rates, sees more to come in '27
-`US Headlines` · Covered by 4 outlets
+## 1. Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte
+`Charlotte` · Covered by 4 outlets
 
-The Federal Reserve raised its target interest rate a quarter point Wednesday and released projections showing nearly all of the central bank's top leaders think at least two more rate hikes will be needed in 2027. Why it matters: Even as President Trump demands lower rates, Fed officials overwhelmingly see a need to tighten monetary policy to bring inflation under control after nearly six years of rapid price increases. Driving the news: The Federal Open Market Committee unanimously voted to raise its target range to 4% to 4.25%, the second increase this year. In new projections, 17 of 18… (Axios)
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss): Why the US central bank has raised interest rates despite Trump's call for cuts
-- [NPR](https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation): The Federal Reserve raises key interest rate despite pressure from Trump to cut
-- [Axios](https://www.axios.com/2026/12/09/fed-rates-warsh-trump): Fed raises rates, sees more to come in '27
-- [The Hill](https://thehill.com/business/6265424-fed-hikes-interest-rates/): Federal Reserve raises interest rates by quarter point to combat inflation
-
-
-## 2. Lessons learnt but Vaz ‘not looking back’
-`Jamaica` · Covered by 2 outlets
-
-Transport Minister Daryl Vaz has acknowledged that lessons have been learnt from the rollout of the Rural School Bus Programme, which he said would inform improvements going forward. “The important thing is, if you learn from the lessons, then you’re way ahead of the game. If you don’t learn from the lessons, then you’re doomed to repeat and fail,” Vaz said during yesterday’s post-Cabinet press briefing at Jamaica House in St Andrew. (The Jamaica Gleaner)
+The storm is still producing heavy rain, small hail and lightning as it moves east through the southern part of the Charlotte metro. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261210/lessons-learnt-vaz-not-looking-back): Lessons learnt but Vaz ‘not looking back’
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/09/vaz-defends-rural-school-bus-programme/): Vaz defends rural school bus programme
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/10/tornado-warning-issued-cleveland-york-counties-charlotte-area/): Tornado warning issued for Cleveland, York counties in Charlotte area
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/strong-storms-prompt-tornado-warnings/FMHHTJCQJ5BAFNNVL4X4MU5KEM/): Strong storms bring heavy winds, downpours, tornado warnings
+- [Queen City News (FOX 46)](https://www.qcnews.com/severe-weather/live-tornado-warning-issued-for-parts-of-the-carolinas-winter-weather-also-ahead/): Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599): Storms down trees and power lines in Cleveland County
 
 
-## 3. House passes bill to avert government shutdown
+## 2. U.S. inflation cools sharply as gasoline prices drop
 `US Headlines` · Covered by 3 outlets
 
-The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders are pursuing competing plans with just two days until government funding is set to lapse — and neither wants to be jammed by the other. The House voted 344-74 to fund the government through March 19, and to fully fund military construction, veterans programs and some farm programs through Sept. 30. Driving the news: Senate leaders are pursuing a sprawling package that is expected to include the… (Axios)
+Data: Bureau of Labor Statistics ; Note: October 2026 annual rates unavailable due to the 2025 shutdown; Chart: Courtenay Brown/Axios U.S. consumer prices fell in November as gasoline prices receded, while inflation excluding food and energy costs also eased, the Labor Department said on Thursday. Why it matters: After a string of disappointing inflation reports , the data suggests this year's resurgence in price pressures is starting to fade. By the numbers: The Consumer Price Index fell 0.1% in November from the prior month, after rising 0.4% in October. Core CPI — which strips out food and… (Axios)
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill): House passes bill to avert government shutdown
-- [NPR](https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown): Republicans are on divergent paths as they try to avoid another government shutdown
-- [The Hill](https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/): Live updates: House OKs 3-month funding bill to avert shutdown; Trump lambasts Fed over rate hike
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss): US inflation steady at 3.7% - here's what is happening with prices
+- [NPR](https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve): Inflation stays high at 3.7% in November even as gas prices fall
+- [Axios](https://www.axios.com/2026/12/10/cpi-inflation-november-fed): U.S. inflation cools sharply as gasoline prices drop
 
 
-## 4. School bus pullover - PNP says blundered management of $1.4 billion on used units should rule out further funding
+## 3. Judge raises bond for suspect in deadly west Charlotte dog attack
+`Charlotte` `US Headlines` · Covered by 2 outlets
+
+Malik Sharif Aljalil is charged with involuntary manslaughter in connection with a deadly dog attack in west Charlotte on Thanksgiving weekend. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/11/lack-evidence-tying-man-dogs-involved-deadly-charlotte-attack-representative-says/): ‘Lack of evidence’ tying man to dogs involved in deadly Charlotte attack, representative says
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/deadly-dog-attack-suspect-arrested-after-neighborhood-attacked-man-killed-in-west-charlotte/275-779e3a74-cf7b-4fe5-8ae7-b4665eb943e8): Judge raises bond for suspect in deadly west Charlotte dog attack
+
+
+## 4. Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia
+`Charlotte` `Health & Medicine` · Covered by 2 outlets
+
+MOORESVILLE, N.C. (QUEEN CITY NEWS) — Samantha Busch spearheaded an event Thursday that gifted 3-year-old Everly Haas, who is battling acute lymphoblastic leukemia, a custom-built playset for her to have in her backyard. Busch, the wife of late NASCAR star Kyle Busch, worked alongside their son Brexton and Kyle Busch Motorsports, who partnered with Roc [...] (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/samantha-busch-kbm-part-of-special-playset-build-for-3-year-old-batting-leukemia/): Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/life/heartwarming/samantha-and-brexton-busch-help-build-playset-for-local-child/275-c7244583-a093-4138-a245-5266a031bb61): Samantha and Brexton Busch help build playset for local child battling leukemia
+
+
+## 5. Taxi drivers to get dedicated fuel pumps under Texaco, Marathon Insurance partnership
 `Jamaica` · Covered by 1 outlet
 
-The parliamentary Opposition has called on the Ministry of Finance and the Public Service to reject a request from the Ministry of Energy, Transport and Telecommunications to inject a further $600 million into the Government’s Rural School Bus Programme, arguing that the $1.4 billion already spent on the used buses was mismanaged. Transport Minister Daryl Vaz, who has been the face of the programme, disclosed that approximately 50 per cent of the 110 buses purchased through Elhydro Limited are out of commission, awaiting parts and maintenance. (The Jamaica Gleaner)
+
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261210/school-bus-pullover-pnp-says-blundered-management-14-billion-used-units): School bus pullover - PNP says blundered management of $1.4 billion on used units should rule out further funding
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/taxi-drivers-get-dedicated-fuel-pumps-texaco-marathon-insurance-partnership/): Taxi drivers to get dedicated fuel pumps under Texaco, Marathon Insurance partnership
 
 
-## 5. ‘Baseless’ - Greene hits back at findings of IC’s drill procurement probe
-`Jamaica` · Covered by 1 outlet
-
-Former regional Director and head of entity of the South East Regional Health Authority (SERHA), Errol Greene, has described as baseless a recommendation by the Integrity Commission (IC) that he be held accountable in the saga surrounding the procurement of a neurosurgical drill. In an investigation report tabled in Parliament on Tuesday, IC Director of Investigation Kevon Stephenson recommended that Greene be held accountable for failing to ensure that the procurement of the neurosurgical drill complied with government laws and regulations. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261210/baseless-greene-hits-back-findings-ics-drill-procurement-probe): ‘Baseless’ - Greene hits back at findings of IC’s drill procurement probe
-
-
-## 6. Showers Wednesday night, mountain snow later Thursday
+## 6. Mooresville substitute teacher and soccer coach accused of asking students for nude photos
 `Charlotte` · Covered by 2 outlets
 
-The week will end on a chilly note followed by some moderation in our temperatures over the weekend. (Queen City News (FOX 46))
+A 20-year-old substitute teacher and coach with the Mooresville High School boys' soccer team has been arrested after allegedly attempting to solicit nude images from students. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/): Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/showers-wednesday-night-mountain-snow-later-thursday/): Showers Wednesday night, mountain snow later Thursday
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-substitute-teacher-and-soccer-coach-accused-of-asking-students-for-nude-photos/): Mooresville substitute teacher and soccer coach accused of asking students for nude photos
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/mooresville-soccer-coach-charged-with-soliciting-nude-images-from-minors/275-68887502-b302-4ab7-908e-697094a43c0a): Mooresville High School soccer coach charged with soliciting nude images from minors
 
 
-## 7. Don Toliver and More Land on Obama’s Favorite Songs of 2026 List
-`Hip Hop & Celebrity` `US Headlines` · Covered by 2 outlets
-
-Win McNamee/Getty Images/Derek White/Getty Images for iHeartRadio/Jason Mendez/Getty Images for Netflix/Rebecca Sapp/Getty Images for The Recording Academy (XXL)
-
-**Read it yourself:**
-- [VIBE](https://www.vibe.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-tinashe-1235206388/): Obama Lists Beyoncé, Don Toliver, Tinashe, and D’Angelo Among Top Songs of the Year
-- [XXL](https://www.xxlmag.com/barack-obama-2026-favorite-songs-bossman-dlow-don-toliver-vince-staples/): Don Toliver and More Land on Obama’s Favorite Songs of 2026 List
+## 7. CVSS wants formal role in disaster response after Melissa volunteer surge
+`Jamaica` · Covered by 1 outlet
 
 
-## 8. City Councilman JD Mazuera returns to East Meck High School with a message
-`Charlotte` · Covered by 1 outlet
-
-Charlotte City Councilman JD Mazuera Arias is going back to high school. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/city-councilman-jd-mazuera-returns-to-east-meck-high-school-with-a-message/): City Councilman JD Mazuera returns to East Meck High School with a message
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/cvss-wants-formal-role-disaster-response-melissa-volunteer-surge/): CVSS wants formal role in disaster response after Melissa volunteer surge
+
+
+## 8. Reggae’s road to Africa: Maxine Stowe looks towards Shashamane
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/reggaes-road-africa-maxine-stowe-looks-towards-shashamane/): Reggae’s road to Africa: Maxine Stowe looks towards Shashamane
 
 
 ---

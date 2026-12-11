@@ -1,0 +1,671 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-11T04:47:32.881042+00:00",
+  "local_time": "Thursday, December 10, 2026 · 11:47 PM EST",
+  "local_date": "Dec 10, 2026",
+  "slug": "2026-12-10-2347-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud providers moving forward, according to his prepared opening statement for a closed-door, classified congressional hearing Thursday. Why it matters: The proposed overhaul would mean that Nvidia could keep track of its most powerful systems to combat the diversion of its chips to China. Driving the news: Huang testified before the House Permanent Select Committee on Intelligence Thursday, marking his third appearance on Capitol Hill in ten days. Huang's return to Washington puts… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling” · Al Jazeera English: “Nvidia’s Huang announces new safeguards to prevent chip transfers to China”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “US lawmakers blast Nvidia as it outlines new chip controls” · Axios: “Jensen Huang unveils sweeping plan to combat Nvidia chip diversion”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China” · Fox Business: “Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US lawmakers blast Nvidia as it outlines new chip controls",
+          "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T04:43:00+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "published": "2026-12-10T21:28:16+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China",
+          "url": "https://dailycaller.com/2026/12/10/jensen-huang-nvidia-ai-chips-china-smuggling-house-intelligence-committee",
+          "published": "2026-12-10T19:22:24+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+          "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+          "published": "2026-12-10T19:17:01+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+          "published": "2026-12-11T01:34:40+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
+          "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing",
+          "published": "2026-12-10T23:45:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump invites Eisenkot to White House, he tells Axios",
+      "topics": [],
+      "summary": "President Trump, in a brief interview Thursday, said he invited newly minted Israeli Prime Minister Gadi Eisenkot to meet with him at the White House. Why it matters: This is the first Israeli prime minister other than Benjamin Netanyahu that Trump will work with. The two will need to build a rapport quickly given their shared interest in combating Iran, implementing Trump's peace plan for Gaza and expanding the Abraham Accords. What he's saying: \"It was a great call,\" Trump told Axios after they spoke. \"I congratulated him. I think he is a really nice guy. We are gonna see each other very… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “After three decades and two comebacks, is this the end of Netanyahu’s political career?” · Vox: “Meet Gadi Eisenkot, Israel’s new prime minister”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Trump invites Eisenkot to White House, he tells Axios” · The Hill: “Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Five things to know about new Israeli Prime Minister Gadi Eisenkot” · Fox News (World): “Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 2
+      },
+      "n_outlets": 10,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump invites Eisenkot to White House, he tells Axios",
+          "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
+          "published": "2026-12-10T23:09:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+          "published": "2026-12-10T20:24:24+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Five things to know about new Israeli Prime Minister Gadi Eisenkot",
+          "url": "https://www.washingtonexaminer.com/news/world/4830720/five-things-to-know-israel-prime-minister-gadi-eisenkot/",
+          "published": "2026-12-11T04:04:04+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister",
+          "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+          "published": "2026-12-10T20:41:29+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "Meet Gadi Eisenkot, Israel’s new prime minister",
+          "url": "https://www.vox.com/today-explained-newsletter/513789/gadi-eisenkot-vote",
+          "published": "2026-12-10T22:15:00+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+          "published": "2026-12-10T20:15:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "US House passes fourth war powers resolution in effort to end Iran war",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress. The war powers resolution introduced by Republican congressman Thomas Massie passed by a 213-208 vote, with the support of all Democrats and four Republicans. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “US House votes again to end war on Iran, with support of four Republicans” · The Guardian (US): “US House passes fourth war powers resolution in effort to end Iran war”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “U.S. House advances resolution to halt Iran war as government shutdown looms” · The Hill: “House passes Iran war powers resolution for fourth time”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “House passes latest Iran war powers resolution in rebuke to Trump”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+          "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+          "published": "2026-12-11T04:27:19+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House votes again to end war on Iran, with support of four Republicans",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+          "published": "2026-12-11T04:16:11+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "House passes latest Iran war powers resolution in rebuke to Trump",
+          "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
+          "published": "2026-12-10T23:18:06+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes Iran war powers resolution for fourth time",
+          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+          "published": "2026-12-10T23:20:38+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House passes fourth war powers resolution in effort to end Iran war",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "published": "2026-12-10T23:43:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday after becoming embroiled in what US intelligence believes to be an international espionage scandal. “I did not protect [my devices] the way the leader of a company like Nvidia must,” Huang said in his prepared statement before the committee, according to a copy of the testimony obtained by the Guardian. “I should have… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Jensen Huang expresses regret in testimony before House intelligence committee” · NPR: “Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing” · Al Jazeera English: “US lawmakers blast Nvidia CEO after classified hearing”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing” · The Hill: “Huang’s closed-door testimony fails to win over lawmakers”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "published": "2026-12-10T22:53:34+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+          "published": "2026-12-10T20:24:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Huang’s closed-door testimony fails to win over lawmakers",
+          "url": "https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/",
+          "published": "2026-12-11T01:50:33+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "published": "2026-12-10T20:19:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US lawmakers blast Nvidia CEO after classified hearing",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing",
+          "published": "2026-12-11T01:50:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Watch: Kirsten Davies, Trump’s pick for cyber chief, faces Senate questions",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Kirsten Davies, President Trump’s pick for national cyber director, will testify before the Senate Homeland Security Committee on Thursday amid growing concerns about cyber threats, technology outages and the risks posed by AI. Davies, the Pentagon’s chief information officer, was tapped to serve in the role after Trump ousted Sean Cairncross from that position. Her… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election” · CNBC: “Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'” · The Hill: “Watch: Kirsten Davies, Trump’s pick for cyber chief, faces Senate questions”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+          "url": "https://therecord.media/national-cyber-director-trump",
+          "published": "2026-12-10T18:45:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+          "url": "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack",
+          "published": "2026-12-10T20:16:08+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+          "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+          "published": "2026-12-10T23:09:59+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Kirsten Davies, Trump’s pick for cyber chief, faces Senate questions",
+          "url": "https://thehill.com/homenews/6270947-trump-pick-national-cyber-director/",
+          "published": "2026-12-10T14:03:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "South Korea and the United States have agreed to swiftly resume consultations on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing, National Security Adviser Wi Sung-lac said Thursday. \"We agreed to swiftly resume security-related consultations under the joint fact sheet in the near future, particularly in the areas of enrichment, reprocessing and nuclear-powered submarines,\" Wi told reporters in Washington. The first round of consultations took place in Seoul in (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “US, South Korea agree to resume nuclear submarine and fuel talks”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) S. Korea, U.S. agree to resume nuclear-powered submarine talks; no tangible progress on U.S.-N. Korea dialogue: Seoul official” · The Korea Herald: “S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) S. Korea, U.S. agree to resume nuclear-powered submarine talks; no tangible progress on U.S.-N. Korea dialogue: Seoul official",
+          "url": "https://en.yna.co.kr/view/AEN20261211000352315",
+          "published": "2026-12-10T19:47:39+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks",
+          "published": "2026-12-11T02:04:58+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official",
+          "url": "https://www.koreaherald.com/article/10966433",
+          "published": "2026-12-11T00:43:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down 3.03%. Investors seemed particularly spooked by news that Nscale, an Nvidia-backed datacenter construction company, halted work at a key US site for Anthropic, citing trouble with financing. It was… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US stocks tumble amid fears over AI overspending and higher interest rates”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Seoul stocks open sharply lower on AI funding, rate hike fears” · Yonhap News (English): “Seoul stocks sharply down late Fri. morning amid woes over AI funding, Fed rates”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Seoul stocks open sharply lower on AI funding, rate hike fears",
+          "url": "https://www.koreaherald.com/article/10966434",
+          "published": "2026-12-11T00:44:09+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+          "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+          "published": "2026-12-10T22:02:47+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Seoul stocks sharply down late Fri. morning amid woes over AI funding, Fed rates",
+          "url": "https://en.yna.co.kr/view/AEN20261211004400320",
+          "published": "2026-12-11T02:36:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Nvidia's Jensen Huang was back on Capitol Hill as lawmakers questioned him behind closed doors, hoping he would be more forthcoming than he was in two previous appearances. Republicans and Democrats alike are concerned that Huang's reported affair may have given China access to advanced American chips or sensitive information. Geoff Bennett discussed more with Democratic Rep. Raja Krishnamoorthi. (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Congressman criticizes Trump administration's oversight of Huang and Nvidia”"
+        },
+        {
+          "lean": "center",
+          "framing": "TechCrunch (AI): “Nvidia’s stock gives back its Huang bump entirely” · The Hill: “About half say Huang should not have returned to Nvidia: Survey”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "published": "2026-12-11T00:55:42+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+          "url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+          "published": "2026-12-10T23:35:59+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "About half say Huang should not have returned to Nvidia: Survey",
+          "url": "https://thehill.com/policy/technology/6272031-poll-nvidia-ceo-reinstatement/",
+          "published": "2026-12-10T16:56:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "The storm is still producing heavy rain, small hail and lightning as it moves east through the southern part of the Charlotte metro. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Tornado warning issued for Cleveland, York counties in Charlotte area” · WSOC-TV (ABC Charlotte): “Strong storms bring heavy winds, downpours, tornado warnings” · Queen City News (FOX 46): “Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte” · WCNC (NBC Charlotte): “Storms down trees and power lines in Cleveland County”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tornado warning issued for Cleveland, York counties in Charlotte area",
+          "url": "https://www.wbtv.com/2026/12/10/tornado-warning-issued-cleveland-york-counties-charlotte-area/",
+          "published": "2026-12-11T00:34:10+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong storms bring heavy winds, downpours, tornado warnings",
+          "url": "https://www.wsoctv.com/news/local/strong-storms-prompt-tornado-warnings/FMHHTJCQJ5BAFNNVL4X4MU5KEM/",
+          "published": "2026-12-10T23:48:35+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Storm produces Tornado Warnings for Mecklenburg, Union, South Carolina counties near Charlotte",
+          "url": "https://www.qcnews.com/severe-weather/live-tornado-warning-issued-for-parts-of-the-carolinas-winter-weather-also-ahead/",
+          "published": "2026-12-10T22:04:08+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Storms down trees and power lines in Cleveland County",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599",
+          "published": "2026-12-11T01:02:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Man pleads guilty in sextortion scheme targeting SC lawmaker’s son",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "A man accused of targeting a South Carolina lawmaker’s son in a sextortion scheme entered a guilty plea on Thursday. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Man pleads guilty in sextortion scheme targeting SC lawmaker’s son” · WCNC (NBC Charlotte): “Nigerian man pleads guilty in sextortion death of SC lawmaker's son”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man pleads guilty in sextortion scheme targeting SC lawmaker’s son",
+          "url": "https://www.wsoctv.com/news/local/man-accused-sextortion-scheme-targeting-sc-lawmakers-son-expected-take-plea-deal/ZJIRZMJNJVC7PPQSWTZ65G3DQ4/",
+          "published": "2026-12-11T03:54:47+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nigerian man pleads guilty in sextortion death of SC lawmaker's son",
+          "url": "https://www.wcnc.com/article/news/crime/man-pleads-guilty-in-sextortion-death-of-sc-lawmakers-son/275-3ea37129-88d1-4afe-b948-ccd28f41495e",
+          "published": "2026-12-10T17:29:37+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 13,
+    "center": 23,
+    "right": 5
+  },
+  "stats": {
+    "articles": 609,
+    "stories_found": 425,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
