@@ -1,88 +1,86 @@
-# The Lighter Brief: Morning edition
-_Friday, December 11, 2026 · 6:48 AM EST · 208 articles from 21 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Friday, December 11, 2026 · 11:32 PM EST · 251 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Don McLean, singer-songwriter behind 'American Pie,' dies at 81
-`Jamaica` · Covered by 3 outlets
+## 1. Senate clears key hurdle to avert government shutdown
+`US Headlines` · Covered by 4 outlets
 
-McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence "American Pie." (NPR)
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/10/bye-bye-american-pie-singer-don-mclean-died/): Bye bye, American Pie: singer Don McLean has died
-- [NPR](https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81): Don McLean, singer-songwriter behind 'American Pie,' dies at 81
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss): Looking back at the career of American Pie singer Don McLean
-
-
-## 2. Federal THC ban is a buzzkill for customers and businesses
-`Charlotte` · Covered by 2 outlets
-
-A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (NPR)
+The Senate advanced a House spending plan Friday that would keep the government funded into March. Why it matters: The 85-14 vote all but ensures Congress will avert another government shutdown ahead of Friday's midnight deadline. Eleven Democrats voted "no," along with three Republicans. Between the lines: Majority Leader John Thune (R-S.D.) fought hard to attach other major bipartisan priorities like the farm bill and National Defense Authorization Act to the spending measure. He lost to the will of the House. Speaker Mike Johnson (R-La.) managed to pass the "skinny" stopgap legislation… (Axios)
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/hemp-businesses-brace-new-federal-thc-restrictions/UUZ3N3G7ERD2XOW5OIAQ3WFKVI/): THC ban threatens future of local businesses
-- [NPR](https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina): Federal THC ban is a buzzkill for customers and businesses
+- [Newsweek](https://www.newsweek.com/senate-passes-spending-bill-to-delay-government-shutdown-12818691): Senate Passes Spending Bill to Delay Government Shutdown
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss): Senate passes funding bill to avert US government shutdown
+- [Axios](https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline): Senate clears key hurdle to avert government shutdown
+- [The Hill](https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-continuing-resolution-procedural-vote/): Senate takes first step to avoid shutdown, moves forward on House spending bill
 
 
-## 3. Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown
-`US Headlines` `Cute Animals` · Covered by 2 outlets
-
-Congress is cruising toward a government shutdown as divisions between the House and Senate threaten to derail efforts to extend federal funding before Friday’s deadline. The House overwhelmingly approved a bipartisan stopgap bill Wednesday that would keep the government funded through March 19, while Senate Democrats blocked a procedural vote on legislation that Senate Majority… (The Hill)
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/): Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown
-- [NPR](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote): With a potential shutdown looming, Senate will vote on government funding bill
+## 2. JCF urges caution on roads during Christmas season
+`Jamaica` `US Headlines` · Covered by 1 outlet
 
 
-## 4. Intoxicating hemp ban posied to take effect
-`Charlotte` · Covered by 3 outlets
-
-Presented by Healthcare Distribution Alliance {beacon} Healthcare Healthcare The Big Story Intoxicating hemp ban posied to take effect Absent any last-minute relief, intoxicating hemp beverages, gummies and other products are set to be banned Friday. © Amy Beth Bennett, South Florida Sun Sentinel, Tribune News Service via Getty Images A congressional ban on the manufacture… (The Hill)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss): What to know about the new US ban on popular hemp products
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/11/hemp-ban-deadline-sparks-rush-orders-charlotte-beverage-company/): Hemp ban deadline sparks rush of orders for Charlotte beverage company
-- [The Hill](https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect/): Intoxicating hemp ban posied to take effect
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/jcf-urges-caution-roads-christmas-season/): JCF urges caution on roads during Christmas season
 
 
-## 5. Mooresville substitute teacher and soccer coach accused of asking students for nude photos
-`Charlotte` · Covered by 2 outlets
-
-A 20-year-old substitute teacher and coach with the Mooresville High School boys' soccer team has been arrested after allegedly attempting to solicit nude images from students. (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/mooresville-substitute-teacher-and-soccer-coach-accused-of-asking-students-for-nude-photos/): Mooresville substitute teacher and soccer coach accused of asking students for nude photos
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/mooresville-soccer-coach-charged-with-soliciting-nude-images-from-minors/275-68887502-b302-4ab7-908e-697094a43c0a): Mooresville High School soccer coach charged with soliciting nude images from minors
-
-
-## 6. UN tells Jamaica to repeal buggery laws, remove Charter shield
+## 3. Detectives widen probe into death of 3-year-old Kazar Wolfe as JTA warns against ‘nine-day wonder’
 `Jamaica` · Covered by 1 outlet
 
-The United Nations Human Rights Committee (UNHRC) is pressing Jamaica to repeal sections of the Offences Against the Person Act criminalising consensual same-sex acts and remove the Charter saving clause barring court challenges. The renewed push comes in the committee’s concluding observations on Jamaica’s fifth periodic review under the International Covenant on Civil and Political Rights. The committee also urged broader anti-discrimination protections and action against violence and stigma targeting LGBT people. (The Jamaica Gleaner)
+
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261211/un-tells-jamaica-repeal-buggery-laws-remove-charter-shield): UN tells Jamaica to repeal buggery laws, remove Charter shield
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/detectives-widen-probe-death-3-year-old-kazar-wolfe-jta-warns-nine-day-wonder/): Detectives widen probe into death of 3-year-old Kazar Wolfe as JTA warns against ‘nine-day wonder’
 
 
-## 7. Strengthen IC in corruption fight, UN urges Jamaica
-`Jamaica` `Health & Medicine` · Covered by 1 outlet
+## 4. Gotye Sues Doechii For At Least $10 Million Over “Anxiety” Sample
+`Hip Hop & Celebrity` · Covered by 2 outlets
 
-The United Nations (UN) has urged the Government of Jamaica to strengthen the independence of the Integrity Commission by establishing the anti-corruption agency as an autonomous constitutional body. In its fifth periodic report of Jamaica released last month, the United Nations said Jamaica should increase its efforts “to investigate all allegations of corruption promptly, thoroughly, independently and impartially, and ensure that perpetrators are prosecuted and, if found guilty, adequately sanctioned, including in cases involving high-level public officials”. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261211/strengthen-ic-corruption-fight-un-urges-jamaica): Strengthen IC in corruption fight, UN urges Jamaica
-
-
-## 8. Clarendon MC remains at a standstill amid power struggle
-`Jamaica` · Covered by 1 outlet
-
-May Pen Mayor Joel Williams has said that he would have no difficulty relinquishing the post if the court rules against him in a protracted leadership dispute that on Thursday thwarted another meeting of the Clarendon Municipal Corporation (CMC). Williams is insisting that until a ruling is handed down, he remains the mayor and is entitled to preside over the affairs of the local authority despite the People’s National Party’s (PNP) newly established majority. “The injunction has been extended, and they need to abide by that until the court gives its decision,” he said. (The Jamaica Gleaner)
+Doechii said she had permission to use Gotye's hit on "Anxiety." His lawsuit describes what the two sides offered instead. (AllHipHop)
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261211/clarendon-mc-remains-standstill-amid-power-struggle): Clarendon MC remains at a standstill amid power struggle
+- [AllHipHop](https://allhiphop.com/news/gotye-sues-doechii-anxiety-sample/): Gotye Sues Doechii For At Least $10 Million Over “Anxiety” Sample
+- [XXL](https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/): Doechii Sued by Gotye for $10 Million Over 'Anxiety' Sample
+
+
+## 5. Non-negotiable Christmas movies to add to your holiday watchlist
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/non-negotiable-christmas-movies-add-holiday-watchlist/): Non-negotiable Christmas movies to add to your holiday watchlist
+
+
+## 6. Market Bag: Sorrel $700, gungo $500 as Jamaicans prepare for Christmas
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/market-bag-sorrel-700-gungo-500-jamaicans-prepare-christmas/): Market Bag: Sorrel $700, gungo $500 as Jamaicans prepare for Christmas
+
+
+## 7. Financial difficulties linked to poorer sleep among students
+`Health & Medicine` · Covered by 2 outlets
+
+Students experiencing financial difficulties sleep less, are more likely to suffer from insomnia, and use sleeping medication more frequently than other students, according to a study from the Norwegian Institute of Public Health (NIPH) published in Sleep Epidemiology. (Medical Xpress)
+
+**Read it yourself:**
+- [ScienceDaily (Health & Medicine)](https://www.sciencedaily.com/releases/2026/12/261209235648.htm): Cannabis may be ruining your sleep without you even realizing it
+- [Medical Xpress](https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html): Financial difficulties linked to poorer sleep among students
+
+
+## 8. Charlotte dispensaries continue to push back against federal hemp ban while law enforcement supports it
+`Charlotte` · Covered by 1 outlet
+
+‘We have to wait and see how the market reacts to the sudden change’ (WBTV (CBS Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/12/charlotte-dispensaries-continue-push-back-against-federal-hemp-ban-while-law-enforcement-supports-it/): Charlotte dispensaries continue to push back against federal hemp ban while law enforcement supports it
 
 
 ---
-_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Newsweek, Positive News, Fierce Pharma_
+_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Positive News, Fierce Pharma_
