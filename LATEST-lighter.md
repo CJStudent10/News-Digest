@@ -1,85 +1,82 @@
-# The Lighter Brief: Evening edition
-_Friday, December 11, 2026 · 11:32 PM EST · 251 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Morning edition
+_Saturday, December 12, 2026 · 6:59 AM EST · 199 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Senate clears key hurdle to avert government shutdown
-`US Headlines` · Covered by 4 outlets
+## 1. Sunny Saturday gives way to rain Sunday
+`Charlotte` · Covered by 2 outlets
 
-The Senate advanced a House spending plan Friday that would keep the government funded into March. Why it matters: The 85-14 vote all but ensures Congress will avert another government shutdown ahead of Friday's midnight deadline. Eleven Democrats voted "no," along with three Republicans. Between the lines: Majority Leader John Thune (R-S.D.) fought hard to attach other major bipartisan priorities like the farm bill and National Defense Authorization Act to the spending measure. He lost to the will of the House. Speaker Mike Johnson (R-La.) managed to pass the "skinny" stopgap legislation… (Axios)
-
-**Read it yourself:**
-- [Newsweek](https://www.newsweek.com/senate-passes-spending-bill-to-delay-government-shutdown-12818691): Senate Passes Spending Bill to Delay Government Shutdown
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss): Senate passes funding bill to avert US government shutdown
-- [Axios](https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline): Senate clears key hurdle to avert government shutdown
-- [The Hill](https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-continuing-resolution-procedural-vote/): Senate takes first step to avoid shutdown, moves forward on House spending bill
-
-
-## 2. JCF urges caution on roads during Christmas season
-`Jamaica` `US Headlines` · Covered by 1 outlet
-
-
+Saturday offers sunshine and mild temperatures before a storm system brings rain and potential thunderstorms to the Carolinas on Sunday and Monday. (WCNC (NBC Charlotte))
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/jcf-urges-caution-roads-christmas-season/): JCF urges caution on roads during Christmas season
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/12/rain-thunderstorm-chances-return-charlotte-region-what-know/): Rain, thunderstorm chances to return to Charlotte region: What to know
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Sunny Saturday gives way to rain Sunday
 
 
-## 3. Detectives widen probe into death of 3-year-old Kazar Wolfe as JTA warns against ‘nine-day wonder’
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/detectives-widen-probe-death-3-year-old-kazar-wolfe-jta-warns-nine-day-wonder/): Detectives widen probe into death of 3-year-old Kazar Wolfe as JTA warns against ‘nine-day wonder’
-
-
-## 4. Gotye Sues Doechii For At Least $10 Million Over “Anxiety” Sample
-`Hip Hop & Celebrity` · Covered by 2 outlets
-
-Doechii said she had permission to use Gotye's hit on "Anxiety." His lawsuit describes what the two sides offered instead. (AllHipHop)
-
-**Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/gotye-sues-doechii-anxiety-sample/): Gotye Sues Doechii For At Least $10 Million Over “Anxiety” Sample
-- [XXL](https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/): Doechii Sued by Gotye for $10 Million Over 'Anxiety' Sample
-
-
-## 5. Non-negotiable Christmas movies to add to your holiday watchlist
-`Jamaica` `US Headlines` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/non-negotiable-christmas-movies-add-holiday-watchlist/): Non-negotiable Christmas movies to add to your holiday watchlist
-
-
-## 6. Market Bag: Sorrel $700, gungo $500 as Jamaicans prepare for Christmas
-`Jamaica` `US Headlines` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/11/market-bag-sorrel-700-gungo-500-jamaicans-prepare-christmas/): Market Bag: Sorrel $700, gungo $500 as Jamaicans prepare for Christmas
-
-
-## 7. Financial difficulties linked to poorer sleep among students
+## 2. CDC measles death tally now matches what's been reported by states
 `Health & Medicine` · Covered by 2 outlets
 
-Students experiencing financial difficulties sleep less, are more likely to suffer from insomnia, and use sleeping medication more frequently than other students, according to a study from the Norwegian Institute of Public Health (NIPH) published in Sleep Epidemiology. (Medical Xpress)
+The Centers for Disease Control and Prevention on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. The CDC posted that the current measles epidemic involves more than 7,800 confirmed cases, including 17 deaths. Earlier Friday, the agency was reporting 13 deaths. (Medical Xpress)
 
 **Read it yourself:**
-- [ScienceDaily (Health & Medicine)](https://www.sciencedaily.com/releases/2026/12/261209235648.htm): Cannabis may be ruining your sleep without you even realizing it
-- [Medical Xpress](https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html): Financial difficulties linked to poorer sleep among students
+- [Medical Xpress](https://medicalxpress.com/news/2026-12-cdc-measles-death-tally-states.html): CDC measles death tally now matches what's been reported by states
+- [The Hill](https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/): CDC updates measles death count to 17, matches state reporting
 
 
-## 8. Charlotte dispensaries continue to push back against federal hemp ban while law enforcement supports it
-`Charlotte` · Covered by 1 outlet
+## 3. $56-b MoBay bypass opens
+`Jamaica` · Covered by 1 outlet
 
-‘We have to wait and see how the market reacts to the sudden change’ (WBTV (CBS Charlotte))
+$56-b MoBay bypass opens (Jamaica Observer)
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/12/charlotte-dispensaries-continue-push-back-against-federal-hemp-ban-while-law-enforcement-supports-it/): Charlotte dispensaries continue to push back against federal hemp ban while law enforcement supports it
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/12/56-b-mobay-bypass-opens/): $56-b MoBay bypass opens
+
+
+## 4. Holness wants big-event venue for MoBay
+`Jamaica` · Covered by 1 outlet
+
+Holness wants big-event venue for MoBay (Jamaica Observer)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/12/holness-wants-big-event-venue-mobay/): Holness wants big-event venue for MoBay
+
+
+## 5. Strictly 2K honours Bogle and Ding Dong
+`Jamaica` · Covered by 1 outlet
+
+Strictly 2K honours Bogle and Ding Dong (Jamaica Observer)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/12/strictly-2k-honours-bogle-ding-dong/): Strictly 2K honours Bogle and Ding Dong
+
+
+## 6. Wendy’s Jamaica continues Christmas tradition with Wortley Home for Girls
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+Wendy’s Jamaica continues Christmas tradition with Wortley Home for Girls (Jamaica Observer)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/12/wendys-jamaica-continues-christmas-tradition-wortley-home-girls/): Wendy’s Jamaica continues Christmas tradition with Wortley Home for Girls
+
+
+## 7. NSWMA promises western Jamaica clean Christmas
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+NSWMA promises western Jamaica clean Christmas (Jamaica Observer)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/12/nswma-promises-western-jamaica-clean-christmas/): NSWMA promises western Jamaica clean Christmas
+
+
+## 8. Marlon Wayans Explains Why He Hasn’t Listened To The Tupac Tapes
+`Hip Hop & Celebrity` · Covered by 1 outlet
+
+Marlon Wayans remembers hearing Tupac's new songs on set and explains why he hasn't listened to the Angie Martinez tapes. (AllHipHop)
+
+**Read it yourself:**
+- [AllHipHop](https://allhiphop.com/news/marlon-wayans-tupac-tapes-angie-martinez/): Marlon Wayans Explains Why He Hasn’t Listened To The Tupac Tapes
 
 
 ---

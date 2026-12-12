@@ -1,0 +1,633 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-12T11:59:32.225301+00:00",
+  "local_time": "Saturday, December 12, 2026 · 6:59 AM EST",
+  "local_date": "Dec 12, 2026",
+  "slug": "2026-12-12-0659-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Millions of people are mourning the death of Punch the monkey. What about his life?",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "If you’ve been on the internet at all this past year, you probably came across Punch the monkey. Punch went viral in February when — after being abandoned by his mother and struggling to make friends with other macaque monkeys — he became attached to an Ikea stuffed animal at the Ichikawa City Zoo in […] (Vox)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Vox: “Millions of people are mourning the death of Punch the monkey. What about his life?” · Al Jazeera English: “Mourners pay tribute to Punch the lonely monkey in Japan”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “Tearful fans mourn death of Japan's beloved monkey Punch”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1” · New York Post: “Punch the Monkey mourned by fans leaving flowers and fruit at Japan zoo memorial”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tearful fans mourn death of Japan's beloved monkey Punch",
+          "url": "https://www.channelnewsasia.com/east-asia/japan-punch-monkey-death-fans-mourn-zoo-6711856",
+          "published": "2026-12-12T08:10:38+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "Millions of people are mourning the death of Punch the monkey. What about his life?",
+          "url": "https://www.vox.com/future-perfect/514224/punch-monkey-zoo-fiona-hippo",
+          "published": "2026-12-11T23:10:00+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+          "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+          "published": "2026-12-11T18:45:43+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
+          "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan",
+          "published": "2026-12-12T11:03:56+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Punch the Monkey mourned by fans leaving flowers and fruit at Japan zoo memorial",
+          "url": "https://nypost.com/2026/12/12/world-news/punch-the-monkey-mourned-by-fans-leaving-flowers-and-fruit-at-japan-zoo-memorial/",
+          "published": "2026-12-12T11:55:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Senate passes short-term spending bill to avert government shutdown – as it happened” · PBS NewsHour: “News Wrap: Senate moves forward on bill to avoid government shutdown” · Al Jazeera English: “US Senate passes bill to avert government shutdown, sending it to Trump”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Senate passes funding bill to avert US government shutdown” · Axios: “Senate clears key hurdle to avert government shutdown” · The Hill: “Live updates: Senate passes bill to avoid government shutdown”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T03:54:14+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "published": "2026-12-12T02:59:35+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate clears key hurdle to avert government shutdown",
+          "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
+          "published": "2026-12-11T18:07:37+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown",
+          "published": "2026-12-11T23:55:14+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: Senate passes bill to avoid government shutdown",
+          "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+          "published": "2026-12-12T02:04:57+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+          "published": "2026-12-12T07:47:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Huge blast at Serbian explosives factory injures at least 700 people",
+      "topics": [],
+      "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions.… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “A huge blast at a Serbian explosives factory causes fatalities and injures hundreds” · The Guardian (World): “Huge blast at Serbian explosives factory injures at least 700 people”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Several killed, over 1,000 hurt by blast at Serbian explosives factory” · Newsweek: “Video Shows Thick Smoke After Huge Explosion Rocks Serbian Weapons Factory” · BBC News (World): “'It's a catastrophe': Moment blast rips through Serbia explosives factory”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Series of blasts at Serbian defense facility cause deaths, 700 injured”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Several killed, over 1,000 hurt by blast at Serbian explosives factory",
+          "url": "https://www.dw.com/en/several-killed-over-1-000-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-12T10:11:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "published": "2026-12-12T09:18:01+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Series of blasts at Serbian defense facility cause deaths, 700 injured",
+          "url": "https://nypost.com/2026/12/12/world-news/serbia-explosion-rips-through-industrial-complex-near-belgrade/",
+          "published": "2026-12-12T06:56:29+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Video Shows Thick Smoke After Huge Explosion Rocks Serbian Weapons Factory",
+          "url": "https://www.newsweek.com/video-thick-smoke-explosion-serbian-weapons-factory-12819001",
+          "published": "2026-12-12T08:48:04+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "published": "2026-12-12T10:29:27+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T11:33:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Lionesses to also meet Columbia, Morocco in Group B Americans set to renew rivalry with Sweden Australia land Spain for opener in Group C A big week for women’s football content here on Big Website. (Are you allowed to say that in places that aren’t Football Daily?) We’ve released our annual list of the top 100 best female footballers in the world. The top five: Alexia Putellas (Spain), Khadija Shaw (Jamaica), Ewa Pajor (Poland), Patri Guijarro (Spain), Clàudia Pina (Spain). Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened” · NPR: “U.S. draw sets up Sweden showdown at 2027 Women's World Cup”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “FIFA Women's World Cup draw: USA face Sweden rematch”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+          "url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-11T18:36:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+          "published": "2026-12-11T18:33:02+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+          "published": "2026-12-11T22:05:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Maryland declares state of emergency as cyber-attacks affect government websites across US” · PBS NewsHour: “Maryland is 1st state to declare emergency over cyberattacks targeting government agencies”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Maryland Governor Declares State Of Emergency Over Cyberattacks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+          "published": "2026-12-12T03:13:27+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Maryland Governor Declares State Of Emergency Over Cyberattacks",
+          "url": "https://dailycaller.com/2026/12/11/wes-moore-maryland-state-of-emergency-cyberattacks-unemployment-portal",
+          "published": "2026-12-12T02:57:50+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
+          "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+          "published": "2026-12-11T21:34:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Two confirmed tornadoes leave trail of damage across Cleveland, York counties",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Families spent Friday cleaning up the damage, with some massive trees falling on homes and others missing houses by inches. Despite the destruction, no serious injuries were reported. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “EF-1 tornado touched down in York County amid severe storms, officials say” · WSOC-TV (ABC Charlotte): “NWS confirms EF1 tornadoes in Cleveland, York counties” · Queen City News (FOX 46): “Two confirmed tornadoes leave trail of damage across Cleveland, York counties” · WCNC (NBC Charlotte): “2 tornadoes confirmed in Cleveland, York counties during Thursday storms”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "EF-1 tornado touched down in York County amid severe storms, officials say",
+          "url": "https://www.wbtv.com/2026/12/11/ef-1-tornado-touched-down-tega-cay-amid-severe-storms-officials-say/",
+          "published": "2026-12-12T03:44:21+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NWS confirms EF1 tornadoes in Cleveland, York counties",
+          "url": "https://www.wsoctv.com/news/local/national-weather-service-survey-possible-tornado-damage-our-area/4CSNISF43ZDQJHVMZ77I46D3OY/",
+          "published": "2026-12-11T19:40:57+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Two confirmed tornadoes leave trail of damage across Cleveland, York counties",
+          "url": "https://www.qcnews.com/severe-weather/two-confirmed-tornadoes-leave-trail-of-damage-across-cleveland-york-counties/",
+          "published": "2026-12-11T21:32:23+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 tornadoes confirmed in Cleveland, York counties during Thursday storms",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599",
+          "published": "2026-12-11T20:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "3 dead, 1 injured in York County crash",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Three passengers died from injuries and the driver was taken to the hospital. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Queen City News (FOX 46): “3 dead, 1 injured in York County crash” · WCNC (NBC Charlotte): “3 people die in York County crash on I-77” · WSOC-TV (ABC Charlotte): “One dead after early Saturday morning crash, MEDIC says”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "3 dead, 1 injured in York County crash",
+          "url": "https://www.qcnews.com/news/u-s/york-county/3-dead-1-injured-in-york-county-crash/",
+          "published": "2026-12-11T23:13:18+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "3 people die in York County crash on I-77",
+          "url": "https://www.wcnc.com/article/traffic/deadly-york-county-crash-i-77/275-fe345eb4-cd78-49bb-aeb6-bbd8ecc16876",
+          "published": "2026-12-11T22:42:04+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One dead after early Saturday morning crash, MEDIC says",
+          "url": "https://www.wsoctv.com/news/local/one-dead-after-early-saturday-morning-crash-medic-says/ZPQITHNLRJD6PDPVOFAV4GNBJU/",
+          "published": "2026-12-12T11:52:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Ryanair data breach exposes personal details of 500,000 passengers",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BleepingComputer: “Ryanair data breach at payment provider impacts 500,000 passengers” · BBC News (World): “Ryanair and Jet2 hit by data breach on 575,000 passengers” · Deutsche Welle: “Ryanair data breach exposes personal details of 500,000 passengers”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "published": "2026-12-11T20:16:48+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T11:14:55+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+          "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-12T03:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a family court judge ruled Friday, leaving open the possibility that she could still go home before her trial. One of three juveniles allegedly involved in the violent attack at a subway station in Brooklyn last month that ended in the death of 42-year-old Jacky Jie Cai Liang, the girl stands accused of jumping a turnstile to board the train… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+          "published": "2026-12-12T01:03:36+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway",
+          "url": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway",
+          "published": "2026-12-12T00:55:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "College students rise up against chief justice's impeachment",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "Students at major universities are speaking out against the ruling party-led impeachment of Supreme Court Chief Justice Jo Hee-de, calling for the protection of judicial independence and separation of powers. Students from Korea University and Seoul National University have released public statements opposing the impeachment, after the National Assembly approved the motion citing Jo's alleged failure in protecting judicial authority during former President Yoon Suk Yeol's short-lived martial law (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) College students rise up against chief justice's impeachment” · The Korea Herald: “College students rise up against chief justice's impeachment”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) College students rise up against chief justice's impeachment",
+          "url": "https://en.yna.co.kr/view/AEN20261212001351315",
+          "published": "2026-12-12T11:04:25+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "College students rise up against chief justice's impeachment",
+          "url": "https://www.koreaherald.com/article/10967479",
+          "published": "2026-12-12T04:35:16+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “Jeffries vows aggressive action on AI safety in first 100 days of next Congress” (The Hill)",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
+          "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/",
+          "published": "2026-12-11T19:27:32+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 12,
+    "center": 20,
+    "right": 5
+  },
+  "stats": {
+    "articles": 391,
+    "stories_found": 302,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

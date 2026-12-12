@@ -1,0 +1,282 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-12T11:59:41.381716+00:00",
+  "local_time": "Saturday, December 12, 2026 · 6:59 AM EST",
+  "local_date": "Dec 12, 2026",
+  "slug": "2026-12-12-0659-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Sunny Saturday gives way to rain Sunday",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Saturday offers sunshine and mild temperatures before a storm system brings rain and potential thunderstorms to the Carolinas on Sunday and Monday. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rain, thunderstorm chances to return to Charlotte region: What to know",
+          "url": "https://www.wbtv.com/2026/12/12/rain-thunderstorm-chances-return-charlotte-region-what-know/",
+          "published": "2026-12-12T02:50:24+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sunny Saturday gives way to rain Sunday",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-12T05:03:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "CDC measles death tally now matches what's been reported by states",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "The Centers for Disease Control and Prevention on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. The CDC posted that the current measles epidemic involves more than 7,800 confirmed cases, including 17 deaths. Earlier Friday, the agency was reporting 13 deaths. (Medical Xpress)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CDC measles death tally now matches what's been reported by states",
+          "url": "https://medicalxpress.com/news/2026-12-cdc-measles-death-tally-states.html",
+          "published": "2026-12-12T10:00:04+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CDC updates measles death count to 17, matches state reporting",
+          "url": "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/",
+          "published": "2026-12-11T21:58:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "$56-b MoBay bypass opens",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "$56-b MoBay bypass opens (Jamaica Observer)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "$56-b MoBay bypass opens",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/56-b-mobay-bypass-opens/",
+          "published": "2026-12-12T05:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Holness wants big-event venue for MoBay",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Holness wants big-event venue for MoBay (Jamaica Observer)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Holness wants big-event venue for MoBay",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/holness-wants-big-event-venue-mobay/",
+          "published": "2026-12-12T05:28:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Strictly 2K honours Bogle and Ding Dong",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Strictly 2K honours Bogle and Ding Dong (Jamaica Observer)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strictly 2K honours Bogle and Ding Dong",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/strictly-2k-honours-bogle-ding-dong/",
+          "published": "2026-12-12T05:26:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Wendy’s Jamaica continues Christmas tradition with Wortley Home for Girls",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Wendy’s Jamaica continues Christmas tradition with Wortley Home for Girls (Jamaica Observer)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Wendy’s Jamaica continues Christmas tradition with Wortley Home for Girls",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/wendys-jamaica-continues-christmas-tradition-wortley-home-girls/",
+          "published": "2026-12-12T05:24:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "NSWMA promises western Jamaica clean Christmas",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "NSWMA promises western Jamaica clean Christmas (Jamaica Observer)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NSWMA promises western Jamaica clean Christmas",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/nswma-promises-western-jamaica-clean-christmas/",
+          "published": "2026-12-12T05:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Marlon Wayans Explains Why He Hasn’t Listened To The Tupac Tapes",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Marlon Wayans remembers hearing Tupac's new songs on set and explains why he hasn't listened to the Angie Martinez tapes. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Marlon Wayans Explains Why He Hasn’t Listened To The Tupac Tapes",
+          "url": "https://allhiphop.com/news/marlon-wayans-tupac-tapes-angie-martinez/",
+          "published": "2026-12-12T11:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 10,
+    "right": 0
+  },
+  "stats": {
+    "articles": 199,
+    "stories_found": 171,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
