@@ -1,164 +1,170 @@
-# My Daily Brief: Morning edition
-_Saturday, December 12, 2026 · 6:59 AM EST · 391 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Saturday, December 12, 2026 · 10:20 PM EST · 360 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 12 left · 20 center · 5 right
+**Sources linked in this edition:** 11 left · 23 center · 6 right
 
 ---
 
-## 1. Millions of people are mourning the death of Punch the monkey. What about his life?
-`Asia Business & Politics` · Covered by 5 outlets (L 2 · C 1 · R 2)
+## 1. More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway
+`Asia Business & Politics` · Covered by 7 outlets (L 3 · C 3 · R 1)
 
-If you’ve been on the internet at all this past year, you probably came across Punch the monkey. Punch went viral in February when — after being abandoned by his mother and struggling to make friends with other macaque monkeys — he became attached to an Ikea stuffed animal at the Ichikawa City Zoo in […] (Vox)
-
-**How it's being framed**
-- **Left:** Vox: “Millions of people are mourning the death of Punch the monkey. What about his life?” · Al Jazeera English: “Mourners pay tribute to Punch the lonely monkey in Japan”
-- **Center:** CNA (Channel NewsAsia): “Tearful fans mourn death of Japan's beloved monkey Punch”
-- **Right:** Fox News (World): “Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1” · New York Post: “Punch the Monkey mourned by fans leaving flowers and fruit at Japan zoo memorial”
-
-**Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/japan-punch-monkey-death-fans-mourn-zoo-6711856) (center): Tearful fans mourn death of Japan's beloved monkey Punch
-- [Vox](https://www.vox.com/future-perfect/514224/punch-monkey-zoo-fiona-hippo) (left): Millions of people are mourning the death of Punch the monkey. What about his life?
-- [Fox News (World)](https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1) (right): Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan) (lean-left): Mourners pay tribute to Punch the lonely monkey in Japan
-- [New York Post](https://nypost.com/2026/12/12/world-news/punch-the-monkey-mourned-by-fans-leaving-flowers-and-fruit-at-japan-zoo-memorial/) (lean-right): Punch the Monkey mourned by fans leaving flowers and fruit at Japan zoo memorial
-
-
-## 2. Senate passes short-term spending bill to avert government shutdown – as it happened
-`US Headlines` · Covered by 7 outlets (L 3 · C 4 · R 0)
-
-This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You… (The Guardian (US))
+Restaurants are also offering specials honoring the immigrant chef, with proceeds going to his family fundraiser More than 70 protests are under way across the US today in honor of Jacky Jie Cai Liang, the New York City chef whose fatal subway beating by teens has captured international attention. On many of their minds and signs: “Justice for Jacky”. “Justice should be for all,” said Lucy Lu, 67, who attended the New York rally with her daughter. “Asian communities should get better attention.” Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Senate passes short-term spending bill to avert government shutdown – as it happened” · PBS NewsHour: “News Wrap: Senate moves forward on bill to avoid government shutdown” · Al Jazeera English: “US Senate passes bill to avert government shutdown, sending it to Trump”
-- **Center:** BBC News (World): “Senate passes funding bill to avert US government shutdown” · Axios: “Senate clears key hurdle to avert government shutdown” · The Hill: “Live updates: Senate passes bill to avoid government shutdown”
+- **Left:** The Guardian (US): “More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway” · NPR: “Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway”
+- **Center:** BBC News (World): “Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US” · WSOC-TV (ABC Charlotte): “‘Justice for Jacky’: Dozens gather to remember chef brutally killed in NYC on Thanksgiving Eve” · The Hill: “Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year”
+- **Right:** Washington Examiner: “NYC subway victim’s family raises over $12 million”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss) (center): Senate passes funding bill to avert US government shutdown
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates) (lean-left): Senate passes short-term spending bill to avert government shutdown – as it happened
-- [Axios](https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline) (center): Senate clears key hurdle to avert government shutdown
-- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown) (lean-left): News Wrap: Senate moves forward on bill to avoid government shutdown
-- [The Hill](https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/) (center): Live updates: Senate passes bill to avoid government shutdown
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump) (lean-left): US Senate passes bill to avert government shutdown, sending it to Trump
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss) (center): Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang) (lean-left): More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway
+- [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/) (lean-right): NYC subway victim’s family raises over $12 million
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/justice-jacky-dozens-gather-remember-chef-brutally-killed-nyc-thanksgiving-eve/37HNIDEQWZCZ5JWE3WKVPFBZXU/) (center): ‘Justice for Jacky’: Dozens gather to remember chef brutally killed in NYC on Thanksgiving Eve
+- [NPR](https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally) (lean-left): Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway
+- [The Hill](https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/) (center): Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year
 
 
-## 3. Huge blast at Serbian explosives factory injures at least 700 people
-· Covered by 7 outlets (L 3 · C 3 · R 1)
+## 2. Why Congress keeps flirting with government shutdowns
+`US Headlines` · Covered by 8 outlets (L 2 · C 5 · R 1)
 
-Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions.… (The Guardian (World))
+Congress averted a shutdown Friday , kicking the government funding battle to the next Congress. Why it matters: Lawmakers' chronic reliance on short-term funding and growing polarization have left Americans stuck in a constant doom loop, fearing the government services they rely on may shut down. And there is no end in sight, with the incoming House and Senate Democratic majorities poised for a partisan face-off with President Trump during his final two years in office. The current deal funds the government into March, setting the stage for another showdown over funding in the early days of… (Axios)
 
 **How it's being framed**
-- **Left:** NPR: “A huge blast at a Serbian explosives factory causes fatalities and injures hundreds” · The Guardian (World): “Huge blast at Serbian explosives factory injures at least 700 people”
-- **Center:** Deutsche Welle: “Several killed, over 1,000 hurt by blast at Serbian explosives factory” · Newsweek: “Video Shows Thick Smoke After Huge Explosion Rocks Serbian Weapons Factory” · BBC News (World): “'It's a catastrophe': Moment blast rips through Serbia explosives factory”
-- **Right:** New York Post: “Series of blasts at Serbian defense facility cause deaths, 700 injured”
+- **Left:** Al Jazeera English: “Trump signs spending bill, averting last-minute government shutdown” · PBS NewsHour: “Trump signs bill that keeps the government open and averts shutdown”
+- **Center:** The Korea Herald: “Trump signs bill to avert government shutdown” · Axios: “Why Congress keeps flirting with government shutdowns” · The Hill: “Here’s why 14 senators voted ‘no’ on the House-backed government funding bill”
+- **Right:** Washington Examiner: “Trump signs funding bill preventing government shutdown”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/several-killed-over-1-000-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf) (center): Several killed, over 1,000 hurt by blast at Serbian explosives factory
-- [NPR](https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds) (lean-left): A huge blast at a Serbian explosives factory causes fatalities and injures hundreds
-- [New York Post](https://nypost.com/2026/12/12/world-news/serbia-explosion-rips-through-industrial-complex-near-belgrade/) (lean-right): Series of blasts at Serbian defense facility cause deaths, 700 injured
-- [Newsweek](https://www.newsweek.com/video-thick-smoke-explosion-serbian-weapons-factory-12819001) (center): Video Shows Thick Smoke After Huge Explosion Rocks Serbian Weapons Factory
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area) (lean-left): Huge blast at Serbian explosives factory injures at least 700 people
-- [BBC News (World)](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss) (center): 'It's a catastrophe': Moment blast rips through Serbia explosives factory
+- [The Korea Herald](https://www.koreaherald.com/article/10967722) (center): Trump signs bill to avert government shutdown
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown) (lean-left): Trump signs spending bill, averting last-minute government shutdown
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/) (lean-right): Trump signs funding bill preventing government shutdown
+- [Axios](https://www.axios.com/2026/12/12/why-government-shutdowns-keep-happening) (center): Why Congress keeps flirting with government shutdowns
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown) (lean-left): Trump signs bill that keeps the government open and averts shutdown
+- [The Hill](https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/) (center): Here’s why 14 senators voted ‘no’ on the House-backed government funding bill
 
 
-## 4. Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened
-`Korea` · Covered by 3 outlets (L 2 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+## 3. Vance to tell business leaders 'era of globalism is over'
+`US Headlines` `Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-Lionesses to also meet Columbia, Morocco in Group B Americans set to renew rivalry with Sweden Australia land Spain for opener in Group C A big week for women’s football content here on Big Website. (Are you allowed to say that in places that aren’t Football Daily?) We’ve released our annual list of the top 100 best female footballers in the world. The top five: Alexia Putellas (Spain), Khadija Shaw (Jamaica), Ewa Pajor (Poland), Patri Guijarro (Spain), Clàudia Pina (Spain). Continue reading... (The Guardian (US))
+DORAL, Florida (Reuters) -- US Vice President JD Vance proclaimed the end of globalism in an address to US industry executives in Florida on Saturday ahead of G20 leaders’ summit, citing bipartisan support for policies that put the United States first. "So let me say it loud and clear today: The era of globalism is over," Vance told the G20 Business Roundtable event. Vance, 42, offered his clearest vision yet earlier this month for a possible 2028 presidential campaign, presenting himself as US (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened” · NPR: “U.S. draw sets up Sweden showdown at 2027 Women's World Cup”
-- **Center:** Deutsche Welle: “FIFA Women's World Cup draw: USA face Sweden rematch”
+- **Left:** PBS NewsHour: “WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit”
+- **Center:** The Korea Herald: “Vance to tell business leaders 'era of globalism is over'” · The Hill: “Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’”
+- **Right:** Washington Examiner: “Vance knocks Mamdani in address to business leaders: ‘Selling retribution’”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf) (center): FIFA Women's World Cup draw: USA face Sweden rematch
-- [The Guardian (US)](https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates) (lean-left): Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened
-- [NPR](https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027) (lean-left): U.S. draw sets up Sweden showdown at 2027 Women's World Cup
+- [The Korea Herald](https://www.koreaherald.com/article/10967721) (center): Vance to tell business leaders 'era of globalism is over'
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit) (lean-left): WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4832756/vance-knocks-mamdani-address-business-leaders/) (lean-right): Vance knocks Mamdani in address to business leaders: ‘Selling retribution’
+- [The Hill](https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/) (center): Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’
 
 
-## 5. Maryland declares state of emergency as cyber-attacks affect government websites across US
-`AI & Cybersecurity` `US Headlines` · Covered by 3 outlets (L 2 · C 0 · R 1)
+## 4. Jack Harrison leads New England Revolution’s return to MLS Cup with 2-0 win over Charlotte
+`Charlotte Local` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading... (The Guardian (US))
+Former Leeds and Everton man assists twice in win Charlotte had a possible goal denied by VAR Revs will face Vancouver v St Louis winner New England Revolution edged closer to their dream of a first Major League Soccer championship on Saturday after defeating Charlotte FC to reach the MLS Cup final. First-half goals from Nigerian forward Alhassan Yusuf and United States international Peyton Miller were enough to send the Revs into the MLS Cup final for the sixth time. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Maryland declares state of emergency as cyber-attacks affect government websites across US” · PBS NewsHour: “Maryland is 1st state to declare emergency over cyberattacks targeting government agencies”
-- **Right:** The Daily Caller: “Maryland Governor Declares State Of Emergency Over Cyberattacks”
+- **Left:** The Guardian (US): “Jack Harrison leads New England Revolution’s return to MLS Cup with 2-0 win over Charlotte”
+- **Center:** WBTV (CBS Charlotte): “Charlotte FC falls to New England in Eastern Conference final, ending historic postseason run” · Queen City News (FOX 46): “Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final” · WCNC (NBC Charlotte): “Charlotte FC blanked in Eastern Conference Final defeat to New England”
 
 **Read it yourself:**
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore) (lean-left): Maryland declares state of emergency as cyber-attacks affect government websites across US
-- [The Daily Caller](https://dailycaller.com/2026/12/11/wes-moore-maryland-state-of-emergency-cyberattacks-unemployment-portal) (right): Maryland Governor Declares State Of Emergency Over Cyberattacks
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies) (lean-left): Maryland is 1st state to declare emergency over cyberattacks targeting government agencies
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/13/charlotte-falls-new-england-eastern-conference-final-ending-historic-postseason-run/) (center): Charlotte FC falls to New England in Eastern Conference final, ending historic postseason run
+- [The Guardian (US)](https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis) (lean-left): Jack Harrison leads New England Revolution’s return to MLS Cup with 2-0 win over Charlotte
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/yusuf-and-miller-score-goals-revolution-beat-charlotte-2-0-advance-to-mls-cup-final/) (center): Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/soccer/charlotte-fc/charlotte-fc-loses-eastern-conference-final-to-new-england/275-1410d604-35e6-4179-a555-95661295ebe3) (center): Charlotte FC blanked in Eastern Conference Final defeat to New England
 
 
-## 6. Two confirmed tornadoes leave trail of damage across Cleveland, York counties
+## 5. World leaders arrive in Miami for G20 summit hosted by an embattled Trump
+`US Headlines` `Asia Business & Politics` `AI & Cybersecurity` · Covered by 4 outlets (L 1 · C 3 · R 0)
+
+Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive before a summit at Trump National Doral Miami resort on Monday followed by a dinner at his… (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “World leaders arrive in Miami for G20 summit hosted by an embattled Trump”
+- **Center:** CNA (Channel NewsAsia): “Trump plans Vietnam trade agreement at G20 as India talks make progress” · CNBC: “Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit” · The Hill: “White House reports Trump will sign trade deal with Vietnam during G20 summit”
+
+**Read it yourself:**
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621) (center): Trump plans Vietnam trade agreement at G20 as India talks make progress
+- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump) (lean-left): World leaders arrive in Miami for G20 summit hosted by an embattled Trump
+- [CNBC](https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html) (center): Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit
+- [The Hill](https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/) (center): White House reports Trump will sign trade deal with Vietnam during G20 summit
+
+
+## 6. Brother of security guard killed at Milwaukee mosque: ‘That was my baby’
+`US Headlines` · Covered by 5 outlets (L 3 · C 0 · R 2)
+
+Ismael, whose last name was not given, says volunteer David Alston ‘was the best version of me’ On Friday morning, hours before a 19-year-old garbed in Nazi regalia sprayed gunfire outside a Milwaukee mosque, the volunteer security guard who was fatally shot had been with his older brother. David Alston – who was also referred to as Dawud, the Arabic version of his name – was a loving person, according to his brother, Ismael. Milwaukee police have praised him for thwarting the shooter from breaching the mosque. Continue reading... (The Guardian (US))
+
+**How it's being framed**
+- **Left:** NPR: “Milwaukee mosque leaders praise sacrifice of man killed by gunman” · The Guardian (US): “Brother of security guard killed at Milwaukee mosque: ‘That was my baby’” · Al Jazeera English: “Trump condemns Milwaukee mosque shooting”
+- **Right:** Reason: “Civilians Using Guns to Defend Against Multiple Shootings, Mosque Edition” · Washington Examiner: “Trump thanks ‘very brave’ security guard in Milwaukee mosque shooting: ‘We got a little bit lucky’”
+
+**Read it yourself:**
+- [NPR](https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman) (lean-left): Milwaukee mosque leaders praise sacrifice of man killed by gunman
+- [Reason](https://reason.com/volokh/2026/12/12/civilians-using-guns-to-defend-against-multiple-shootings-mosque-edition/) (lean-right): Civilians Using Guns to Defend Against Multiple Shootings, Mosque Edition
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed) (lean-left): Brother of security guard killed at Milwaukee mosque: ‘That was my baby’
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/) (lean-right): Trump thanks ‘very brave’ security guard in Milwaukee mosque shooting: ‘We got a little bit lucky’
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226) (lean-left): Trump condemns Milwaukee mosque shooting
+
+
+## 7. Deadly house fire under investigation in Union County
 `Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
 
-Families spent Friday cleaning up the damage, with some massive trees falling on homes and others missing houses by inches. Despite the destruction, no serious injuries were reported. (Queen City News (FOX 46))
+The woman’s name hasn’t been released, but neighbors tell Channel 9’s Glenn Counts she was a grandmother in her 90s and will be deeply missed. (WSOC-TV (ABC Charlotte))
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “EF-1 tornado touched down in York County amid severe storms, officials say” · WSOC-TV (ABC Charlotte): “NWS confirms EF1 tornadoes in Cleveland, York counties” · Queen City News (FOX 46): “Two confirmed tornadoes leave trail of damage across Cleveland, York counties” · WCNC (NBC Charlotte): “2 tornadoes confirmed in Cleveland, York counties during Thursday storms”
+- **Center:** WBTV (CBS Charlotte): “House fire in Union County leaves 1 dead, sheriff’s office says” · WSOC-TV (ABC Charlotte): “Deadly house fire under investigation in Union County” · WCNC (NBC Charlotte): “Union County house fire death under investigation by sheriff's office” · Queen City News (FOX 46): “Woman killed after house fire in Union County: Sheriff”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/11/ef-1-tornado-touched-down-tega-cay-amid-severe-storms-officials-say/) (center): EF-1 tornado touched down in York County amid severe storms, officials say
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/national-weather-service-survey-possible-tornado-damage-our-area/4CSNISF43ZDQJHVMZ77I46D3OY/) (center): NWS confirms EF1 tornadoes in Cleveland, York counties
-- [Queen City News (FOX 46)](https://www.qcnews.com/severe-weather/two-confirmed-tornadoes-leave-trail-of-damage-across-cleveland-york-counties/) (center): Two confirmed tornadoes leave trail of damage across Cleveland, York counties
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599) (center): 2 tornadoes confirmed in Cleveland, York counties during Thursday storms
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/12/house-fire-union-county-leaves-1-dead-sheriffs-office-says/) (center): House fire in Union County leaves 1 dead, sheriff’s office says
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/deadly-house-fire-under-investigation-union-county/ZM4UR5KNYBBX5GLHIMXMB6XOV4/) (center): Deadly house fire under investigation in Union County
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/union-county-house-fire-death-under-investigation-by-sheriffs-office/275-fa3d9c4a-bb09-4c94-befc-22cd2d1c232a) (center): Union County house fire death under investigation by sheriff's office
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/union-county/woman-killed-after-house-fire-in-union-county-sheriff/) (center): Woman killed after house fire in Union County: Sheriff
 
 
-## 7. 3 dead, 1 injured in York County crash
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
+## 8. Trump to host Xi for bilateral dinner after G20
+`Asia Business & Politics` `US Headlines` · Covered by 3 outlets (L 0 · C 2 · R 1)
 
-Three passengers died from injuries and the driver was taken to the hospital. (Queen City News (FOX 46))
+President Trump will host Chinese President Xi Jinping for a bilateral dinner after the Group of 20 (G20) summit in Florida on Tuesday evening, a White House official confirmed to The Hill Saturday. The two heads of state will dine together at Trump National Doral Miami, where the G20 is also holding its annual Leaders’… (The Hill)
 
 **How it's being framed**
-- **Center:** Queen City News (FOX 46): “3 dead, 1 injured in York County crash” · WCNC (NBC Charlotte): “3 people die in York County crash on I-77” · WSOC-TV (ABC Charlotte): “One dead after early Saturday morning crash, MEDIC says”
+- **Center:** Deutsche Welle: “G20 summit: US downplays expectations for Trump-Xi dinner” · The Hill: “Trump to host Xi for bilateral dinner after G20”
+- **Right:** New York Post: “Vladimir Putin will join G20 summit remotely — despite Zelensky not being invited”
 
 **Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/york-county/3-dead-1-injured-in-york-county-crash/) (center): 3 dead, 1 injured in York County crash
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/deadly-york-county-crash-i-77/275-fe345eb4-cd78-49bb-aeb6-bbd8ecc16876) (center): 3 people die in York County crash on I-77
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/one-dead-after-early-saturday-morning-crash-medic-says/ZPQITHNLRJD6PDPVOFAV4GNBJU/) (center): One dead after early Saturday morning crash, MEDIC says
+- [Deutsche Welle](https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf) (center): G20 summit: US downplays expectations for Trump-Xi dinner
+- [New York Post](https://nypost.com/2026/12/12/us-news/vladimir-putin-will-join-g20-summit-in-florida-despite-zelensky-not-being-invited/) (lean-right): Vladimir Putin will join G20 summit remotely — despite Zelensky not being invited
+- [The Hill](https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/) (center): Trump to host Xi for bilateral dinner after G20
 
 
-## 8. Ryanair data breach exposes personal details of 500,000 passengers
-`AI & Cybersecurity` · Covered by 3 outlets (L 0 · C 3 · R 0)
+## 9. Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains
+`AI & Cybersecurity` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches. (Deutsche Welle)
+MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share AI gains with their workers or risk a "revolution" against American wealth and power. "Super intelligence will cause productivity to explode," Vance says in remarks prepared for the Business Roundtable (BRT), made up of 250+ CEOs of the nation's biggest companies. "But if that boom in productivity isn't accompanied by an increase in workers' wages, we'll have a revolution on our hands." Why it matters: Vance, looking ahead to a possible 2028 presidential run, is aggressively… (Axios)
 
 **How it's being framed**
-- **Center:** BleepingComputer: “Ryanair data breach at payment provider impacts 500,000 passengers” · BBC News (World): “Ryanair and Jet2 hit by data breach on 575,000 passengers” · Deutsche Welle: “Ryanair data breach exposes personal details of 500,000 passengers”
+- **Left:** The Guardian (US): “JD Vance warns CEOs that growing economic inequality will lead to US socialism”
+- **Center:** Axios: “Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains”
 
 **Read it yourself:**
-- [BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/) (center): Ryanair data breach at payment provider impacts 500,000 passengers
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss) (center): Ryanair and Jet2 hit by data breach on 575,000 passengers
-- [Deutsche Welle](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf) (center): Ryanair data breach exposes personal details of 500,000 passengers
+- [Axios](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (center): Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits) (lean-left): JD Vance warns CEOs that growing economic inequality will lead to US socialism
 
 
-## 9. Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang
-`Asia Business & Politics` · Covered by 2 outlets (L 1 · C 0 · R 1)
+## 10. Hyundai, Kia's annual sales in India top 900,000 for 1st time
+`Korea` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a family court judge ruled Friday, leaving open the possibility that she could still go home before her trial. One of three juveniles allegedly involved in the violent attack at a subway station in Brooklyn last month that ended in the death of 42-year-old Jacky Jie Cai Liang, the girl stands accused of jumping a turnstile to board the train… (The Guardian (US))
+Hyundai Motor Group sold more than 900,000 vehicles in India in the first 11 months of this year, reaching the annual sales milestone for the first time since entering the market in 1996, industry data showed Sunday. The combined sales of Hyundai Motor Co. and Kia Corp. came to 900,245 units in the January-November period, beating the previous annual record of 857,111 units posted in 2023, according to the Society of Indian Automobile Manufacturers (SIAM). By model, Hyundai's Creta sport utility (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang”
-- **Right:** Fox News: “Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway”
+- **Center:** Yonhap News (English): “Hyundai, Kia's annual sales in India top 900,000 for 1st time” · The Korea Herald: “Hyundai, Kia's annual sales in India top 900,000 for 1st time”
 
 **Read it yourself:**
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack) (lean-left): Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang
-- [Fox News](https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway) (right): Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway
-
-
-## 10. College students rise up against chief justice's impeachment
-`Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-Students at major universities are speaking out against the ruling party-led impeachment of Supreme Court Chief Justice Jo Hee-de, calling for the protection of judicial independence and separation of powers. Students from Korea University and Seoul National University have released public statements opposing the impeachment, after the National Assembly approved the motion citing Jo's alleged failure in protecting judicial authority during former President Yoon Suk Yeol's short-lived martial law (The Korea Herald)
-
-**How it's being framed**
-- **Center:** Yonhap News (English): “(LEAD) College students rise up against chief justice's impeachment” · The Korea Herald: “College students rise up against chief justice's impeachment”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261212001351315) (center): (LEAD) College students rise up against chief justice's impeachment
-- [The Korea Herald](https://www.koreaherald.com/article/10967479) (center): College students rise up against chief justice's impeachment
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261213000600320) (center): Hyundai, Kia's annual sales in India top 900,000 for 1st time
+- [The Korea Herald](https://www.koreaherald.com/article/10967775) (center): Hyundai, Kia's annual sales in India top 900,000 for 1st time
 
 
 ---
@@ -167,5 +173,5 @@ Students at major universities are speaking out against the ruling party-led imp
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “Jeffries vows aggressive action on AI safety in first 100 days of next Congress” (The Hill)
-- [The Hill](https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/) (center): Jeffries vows aggressive action on AI safety in first 100 days of next Congress
+🆕 1 matching article(s), latest: “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers” (TechCrunch (AI))
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (center): Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers

@@ -1,0 +1,282 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-13T03:20:14.562475+00:00",
+  "local_time": "Saturday, December 12, 2026 · 10:20 PM EST",
+  "local_date": "Dec 12, 2026",
+  "slug": "2026-12-12-2220-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "FOXBOROUGH, MA (AP) -- Alhassan Yusuf and Peyton Miller each scored a goal; Matt Turner had three saves and the third-seeded New England Revolution beat No. 5 seed Charlotte FC 2-0 on Saturday night to win the Eastern Conference and advance to the MLS Cup championship for the sixth time in club history. New England [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final",
+          "url": "https://www.wbtv.com/2026/12/13/yusuf-miller-score-goals-revolution-beat-charlotte-2-0-advance-mls-cup-final/",
+          "published": "2026-12-13T02:03:23+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final",
+          "url": "https://www.qcnews.com/sports/charlotte-fc/yusuf-and-miller-score-goals-revolution-beat-charlotte-2-0-advance-to-mls-cup-final/",
+          "published": "2026-12-13T01:55:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Charlotte FC falls to New England in Eastern Conference final, ending historic postseason run",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "New England Revolution defeats Charlotte FC 2-0 on Saturday, Dec. 12 (WBTV (CBS Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC falls to New England in Eastern Conference final, ending historic postseason run",
+          "url": "https://www.wbtv.com/2026/12/13/charlotte-falls-new-england-eastern-conference-final-ending-historic-postseason-run/",
+          "published": "2026-12-13T01:54:42+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte FC blanked in Eastern Conference Final defeat to New England",
+          "url": "https://www.wcnc.com/article/sports/soccer/charlotte-fc/charlotte-fc-loses-eastern-conference-final-to-new-england/275-1410d604-35e6-4179-a555-95661295ebe3",
+          "published": "2026-12-13T01:45:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Bartlett warns against growth hysteresis as tourism shows strong rebound post-Melissa",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bartlett warns against growth hysteresis as tourism shows strong rebound post-Melissa",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/bartlett-warns-growth-hysteresis-tourism-shows-strong-rebound-post-melissa/",
+          "published": "2026-12-12T22:05:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Man City, Liverpool stumble in Arsenal pursuit",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man City, Liverpool stumble in Arsenal pursuit",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/man-city-liverpool-stumble-arsenal-pursuit/",
+          "published": "2026-12-12T21:38:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "WATCH: Lee scores brace as Proven beat Federal in Women’s Premier League",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "WATCH: Lee scores brace as Proven beat Federal in Women’s Premier League",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/watch-lee-scores-brace-proven-beat-federal-womens-premier-league/",
+          "published": "2026-12-12T21:32:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Bucky Ital addresses US immigration issues with ‘ICE’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bucky Ital addresses US immigration issues with ‘ICE’",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/bucky-ital-addresses-us-immigration-issues-ice/",
+          "published": "2026-12-12T21:18:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Children with disabilities get treats for Christmas",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Children with disabilities get treats for Christmas",
+          "url": "https://www.jamaicaobserver.com/2026/12/12/children-disabilities-get-treats-christmas/",
+          "published": "2026-12-12T20:21:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Luis Resto Regrets Passing On Gorillaz While Making Eminem’s Encore",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Luis Resto explains why he let a job with Gorillaz go while he and Eminem were still at work on the Detroit rapper's Encore. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Luis Resto Regrets Passing On Gorillaz While Making Eminem’s Encore",
+          "url": "https://allhiphop.com/news/luis-resto-gorillaz-eminem-encore/",
+          "published": "2026-12-13T03:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 10,
+    "right": 0
+  },
+  "stats": {
+    "articles": 169,
+    "stories_found": 138,
+    "sources_ok": 21,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Medical Xpress",
+      "Fierce Pharma"
+    ]
+  }
+}
