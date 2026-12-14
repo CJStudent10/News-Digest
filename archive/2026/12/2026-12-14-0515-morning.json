@@ -1,0 +1,686 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-14T10:15:21.814113+00:00",
+  "local_time": "Monday, December 14, 2026 · 5:15 AM EST",
+  "local_date": "Dec 14, 2026",
+  "slug": "2026-12-14-0515-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of G20 middle powers Australia, Canada, Germany and Mexico met with top tech CEOs including OpenAI’s Sam Altman, Anthropic’s Dario Amodei and Google’s Sundar Pichai on Sunday, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20” · Al Jazeera English: “G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “G20: World leaders double down on diplomacy before summit begins” · CNA (Channel NewsAsia): “What to expect from this week's G20 summit” · Newsweek: “Will Trump Profit From G20 Summit? List of Leaders Rejecting Doral Stays” · Yonhap News (English): “Lee arrives in Miami to attend G20 summit”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "G20: World leaders double down on diplomacy before summit begins",
+          "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T01:51:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+          "published": "2026-12-14T00:49:41+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What to expect from this week's G20 summit",
+          "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
+          "published": "2026-12-14T02:57:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+          "published": "2026-12-14T05:31:51+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Will Trump Profit From G20 Summit? List of Leaders Rejecting Doral Stays",
+          "url": "https://www.newsweek.com/will-trump-profit-from-g20-summit-list-of-leaders-rejecting-doral-stays-12814147",
+          "published": "2026-12-14T10:00:00+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee arrives in Miami to attend G20 summit",
+          "url": "https://en.yna.co.kr/view/AEN20261213001700315",
+          "published": "2026-12-13T22:28:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK” · Al Jazeera English: “UK accuses Russia of cyberattack on energy sector”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit” · CNBC: “UK says Russia ‘almost certainly’ behind energy cyberattack” · Deutsche Welle: “UK blames Russia for energy sector cyberattack, sanctions spy unit”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+          "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+          "published": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+          "published": "2026-12-14T07:41:12+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+          "published": "2026-12-14T10:08:57+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "UK accuses Russia of cyberattack on energy sector",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "published": "2026-12-14T09:54:45+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+          "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T08:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "India: Dozens feared trapped after deadly coal mine explosion",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Search underway for dozens trapped by India mine blast”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “Rescuers Battle Toxic Gas to Reach Dozens Trapped in India Mine” · BBC News (World): “Race to find survivors as dozens feared trapped in India coal mine” · Deutsche Welle: “India: Dozens feared trapped after deadly coal mine explosion” · CNA (Channel NewsAsia): “India coal mine explosion kills two and leaves at least 53 workers trapped”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rescuers Battle Toxic Gas to Reach Dozens Trapped in India Mine",
+          "url": "https://www.newsweek.com/india-mine-collapse-rescuers-battle-toxic-gas-to-reach-dozens-trapped-12821569",
+          "published": "2026-12-14T07:51:47+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Search underway for dozens trapped by India mine blast",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast",
+          "published": "2026-12-14T06:48:23+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T06:57:45+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "India: Dozens feared trapped after deadly coal mine explosion",
+          "url": "https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T10:06:00+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "India coal mine explosion kills two and leaves at least 53 workers trapped",
+          "url": "https://www.channelnewsasia.com/asia/india-coal-mine-explosion-west-bengal-6714236",
+          "published": "2026-12-14T06:54:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Dozens of people are thought to be trapped beneath the rubble. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “China earthquake kills at least 61 : Why Gansu region is so vulnerable” · The Guardian (World): “China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures” · NPR: “Earthquake in China kills at least 61 as rescuers search in freezing temperatures”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “At least 61 dead after earthquake hits northwestern China” · BBC News (World): “China earthquake kills 61 as rescuers search for survivors in freezing weather”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "At least 61 dead after earthquake hits northwestern China",
+          "url": "https://www.channelnewsasia.com/east-asia/dead-injured-earthquake-northwest-china-gansu-6713961",
+          "published": "2026-12-14T01:39:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+          "published": "2026-12-14T09:53:22+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T09:43:56+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "published": "2026-12-14T04:56:11+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "published": "2026-12-14T06:46:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+      "topics": [],
+      "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Meta users around world report problems accessing Instagram, Facebook and WhatsApp”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “WhatsApp, Instagram, Facebook Are Down for Users in Meta Outage” · BBC News (US & Canada): “Meta resolves outage after Instagram, Facebook and WhatsApp go down” · CNBC: “Meta outage disrupts Instagram, Facebook and WhatsApp”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Meta's Instagram, Facebook and WhatsApp hit by global service outage” · New York Post: “Meta’s Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 2
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "WhatsApp, Instagram, Facebook Are Down for Users in Meta Outage",
+          "url": "https://www.newsweek.com/whatsapp-instagram-facebook-are-down-for-users-in-meta-outage-12821528",
+          "published": "2026-12-14T06:46:26+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "published": "2026-12-14T09:35:13+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Meta's Instagram, Facebook and WhatsApp hit by global service outage",
+          "url": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage",
+          "published": "2026-12-14T05:51:09+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T09:52:15+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Meta’s Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
+          "url": "https://nypost.com/2026/12/14/us-news/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows/",
+          "published": "2026-12-14T06:09:52+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+          "published": "2026-12-14T06:41:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump is expected to meet in Miami on Sunday with Saudi Arabia's defense minister, Prince Khalid Bin Salman, who will urge him to ease tensions with Iran, a senior Saudi official told Axios. Why it matters: Saudi Crown Prince Mohammed bin Salman (MBS) was expected to attend the G20 summit in Miami on Monday, but canceled his trip due to escalating fighting with the Houthis in Yemen. Prince Khalid, the brother and close confidant of MBS, will deliver a message to Trump from the crown prince, the Saudi official said. Saudi Arabia is a key U.S. ally in the region. Despite periodic… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Trump ‘not happy’ with Houthi targeting of Saudi Arabia”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Scoop: Saudi defense minister lobbies Trump for deescalation in Iran” · The Hill: “Trump says he will meet with Saudi defense minister, Italy, France at G20 summit”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+          "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+          "published": "2026-12-14T01:48:59+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia",
+          "published": "2026-12-14T03:52:09+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+          "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+          "published": "2026-12-14T03:09:24+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
+          "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
+          "published": "2026-12-14T03:59:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "North Korea wants open trade, not open minds",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "North Korean leader Kim Jong-un needs a younger, more technologically skilled generation to modernize his country's economy. But the very changes needed to achieve that goal risk exposing young North Koreans to ideas his regime has spent decades trying to keep out. The threat no longer comes solely from South Korean pop culture. As Pyongyang deepens economic and strategic ties with China and Russia, even its closest allies could become sources of unwanted ideological influence. For Kim, the chal (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “North Korea wants open trade, not open minds”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Open Thread”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea wants open trade, not open minds",
+          "url": "https://www.koreaherald.com/article/10968920",
+          "published": "2026-12-14T06:10:30+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Open Thread",
+          "url": "https://reason.com/volokh/2026/12/14/open-thread-418/",
+          "published": "2026-12-14T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE, N.C. (AP) -- Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday. Tommy Tremble had five receptions for 87 yards and two touchdowns [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · WSOC-TV (ABC Charlotte): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · Queen City News (FOX 46): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · WCNC (NBC Charlotte): “Young, Hubbard continue climb up Panthers season-leader boards”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.wbtv.com/2026/12/14/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/",
+          "published": "2026-12-14T03:09:21+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/",
+          "published": "2026-12-13T21:53:59+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/bryce-young-chuba-hubbard-combine-for-7-tds-as-panthers-defeat-saints-52-35/",
+          "published": "2026-12-13T21:55:22+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Young, Hubbard continue climb up Panthers season-leader boards",
+          "url": "https://www.wcnc.com/article/sports/nfl/panthers/bryce-young-chuba-hubbard-continue-climb-up-panthers-season-leader-boards/275-625a2f01-c904-481b-969d-15949e63c611",
+          "published": "2026-12-14T04:03:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines",
+        "Charlotte Local"
+      ],
+      "summary": "Lutnick expected to come under intense grilling when he testifies before the Senate banking committee on Thursday The US commerce secretary, Howard Lutnick, is coming under increasing fire from senior Congress members including Republicans over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to come under intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. A prominent Republican figure on the committee, Thom Tillis from North Carolina, set the tone of the engagement when he said on… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+          "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
+          "published": "2026-12-13T22:51:40+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick",
+          "published": "2026-12-13T18:22:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Lee defies widespread opposition, appoints Han as interior minister",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "President Lee Jae Myung appointed Han Jun-ho as interior minister Monday despite mounting allegations of inflated credentials and a poll showing that only 17 percent of South Koreans considered him fit for the job. The appointment risks further denting Lee's already declining approval rating, as controversies over Han's professional integrity, racist remarks and possible misuse of parental leave have overshadowed debate over his policy capabilities. Lee appointed Han after the National Assembly' (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Lee defies widespread opposition, appoints Han as interior minister” · Yonhap News (English): “(2nd LD) Lee officially appoints new interior, culture ministers”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee defies widespread opposition, appoints Han as interior minister",
+          "url": "https://www.koreaherald.com/article/10968923",
+          "published": "2026-12-14T06:15:01+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) Lee officially appoints new interior, culture ministers",
+          "url": "https://en.yna.co.kr/view/AEN20261214006452315",
+          "published": "2026-12-14T07:37:33+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "2 matching article(s), latest: “Scoop: House Dems hit with early pressure for AI crackdown” (Axios)",
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Scoop: House Dems hit with early pressure for AI crackdown",
+          "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+          "published": "2026-12-14T10:00:04+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "published": "2026-12-13T19:33:17+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 26,
+    "right": 4
+  },
+  "stats": {
+    "articles": 429,
+    "stories_found": 293,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
