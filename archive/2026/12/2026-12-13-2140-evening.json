@@ -1,0 +1,625 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-14T02:40:36.050457+00:00",
+  "local_time": "Sunday, December 13, 2026 · 9:40 PM EST",
+  "local_date": "Dec 13, 2026",
+  "slug": "2026-12-13-2140-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Outgoing Rep. Dan Crenshaw (R-Texas) announced Sunday he doesn’t care what Vice President Vance says concerning the U.S. military campaign against Iran and its effect on November’s midterm elections, with Crenshaw backing President Trump’s defense of the war. “I like this administration’s foreign policy. Because I think the president is thinking long term, right? He… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Rep Crenshaw Argues Against Dems Leveraging Defense Authorization Package To Defund Iran War” · Washington Examiner: “Trump at war: The way forward in Iran”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms",
+          "url": "https://thehill.com/homenews/house/6277633-crenshaw-backs-trump-iran-policy/",
+          "published": "2026-12-13T20:30:44+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
+          "published": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Rep Crenshaw Argues Against Dems Leveraging Defense Authorization Package To Defund Iran War",
+          "url": "https://dailycaller.com/2026/12/13/dan-crenshaw-argues-against-congressional-democrats-defund-iran-war-national-defense-authorization-act-cbs-news-face-nation-margaret-brennan",
+          "published": "2026-12-13T22:53:28+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump at war: The way forward in Iran",
+          "url": "https://www.washingtonexaminer.com/premium/4826083/trump-at-war-way-forward-iran/",
+          "published": "2026-12-13T19:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive before a summit at Trump National Doral Miami resort on Monday, followed by a dinner at his… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit” · The Guardian (World): “Burnham hopes to confront Putin over Ukraine at G20 summit”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Trump's G20 to feature Putin on Zoom, dinner with Xi” · Deutsche Welle: “World leaders prepare for G20 summit in Miami” · BBC News (World): “Burnham will call out Putin if he joins G20 via video”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+          "url": "https://www.koreaherald.com/article/10967982",
+          "published": "2026-12-13T12:07:44+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "published": "2026-12-13T12:11:11+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "World leaders prepare for G20 summit in Miami",
+          "url": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T01:51:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+          "published": "2026-12-13T20:00:12+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T01:18:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Democrats choose Philadelphia to host the party's 2028 national convention",
+      "topics": [],
+      "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential pick will formally accept the nomination, will take place on 7-10 August at Xfinity Mobile Arena. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Democrats announce Philadelphia as pick for 2028 presidential convention” · The Guardian (US): “Democrats choose Philadelphia to host the party's 2028 national convention”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Philadelphia chosen to host 2028 Democratic National Convention”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight” · New York Post: “Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight” · Washington Examiner: “Democrats select Philadelphia for 2028 DNC”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Philadelphia chosen to host 2028 Democratic National Convention",
+          "url": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/",
+          "published": "2026-12-13T23:11:41+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+          "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention",
+          "published": "2026-12-14T00:50:50+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+          "url": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
+          "published": "2026-12-13T22:51:25+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
+          "published": "2026-12-13T23:55:24+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+          "url": "https://nypost.com/2026/12/13/us-news/democrats-pick-philadelphia-for-2028-convention-putting-battleground-pennsylvania-in-the-spotlight/",
+          "published": "2026-12-14T02:19:32+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Democrats select Philadelphia for 2028 DNC",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4833032/democrats-select-philadelphia-2028-dnc/",
+          "published": "2026-12-14T00:22:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "topics": [],
+      "summary": "Rescue operation continues as death toll rises to 14 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 14 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Serbia begins three days of mourning after deadly blast at explosives factory” · Al Jazeera English: “Satellite images show devastation of Serbia blast”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Serbian prosecutors probe deadly blast at explosives factory” · BBC News (World): “Serbia explosion death toll rises to 14 as thousands still displaced” · The Korea Herald: “Death toll from Serbian blasts rises to 13, government seeks cause”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Massive Blast At Explosives Factory Kills 13, Injures Over 1,700”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Serbian prosecutors probe deadly blast at explosives factory",
+          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-13T19:29:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+          "published": "2026-12-13T17:15:15+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Massive Blast At Explosives Factory Kills 13, Injures Over 1,700",
+          "url": "https://dailycaller.com/2026/12/13/serbia-prva-iskra-explosives-plant-blasts-kill-13-injure-1700",
+          "published": "2026-12-13T16:24:50+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T20:59:41+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Satellite images show devastation of Serbia blast",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast",
+          "published": "2026-12-14T00:23:46+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
+          "url": "https://www.koreaherald.com/article/10967986",
+          "published": "2026-12-13T12:13:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Mike Johnson says serving out term depends on where he can have ‘bigger influence’",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Outgoing House Speaker Mike Johnson (R-LA) said serving out his next term depends on where he can have a bigger influence, either inside or outside Congress. Within the past week, rumors have circulated about Johnson’s resignation after he lost the speakership in the midterm elections with Democrats taking majority control of the House. The Louisiana […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Johnson says House GOP ‘got it all done’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Mike Johnson says serving out term depends on where he can have ‘bigger influence’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Johnson says House GOP ‘got it all done’",
+          "url": "https://thehill.com/homenews/house/6277290-mike-johnson-reflects-gop-wins/",
+          "published": "2026-12-13T17:28:30+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+          "url": "https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress",
+          "published": "2026-12-13T18:23:41+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Mike Johnson says serving out term depends on where he can have ‘bigger influence’",
+          "url": "https://www.washingtonexaminer.com/news/house/4832980/mike-johnson-serve-full-term-influence-congress/",
+          "published": "2026-12-13T19:59:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines",
+        "Charlotte Local"
+      ],
+      "summary": "Lutnick expected to come under intense grilling when he testifies before the Senate banking committee on Thursday The US commerce secretary, Howard Lutnick, is coming under increasing fire from senior Congress members including Republicans over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to come under intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. A prominent Republican figure on the committee, Thom Tillis from North Carolina, set the tone of the engagement when he said on… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+          "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
+          "published": "2026-12-13T22:51:40+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick",
+          "published": "2026-12-13T18:22:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE, N.C. (AP) -- Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday. Tommy Tremble had five receptions for 87 yards and two touchdowns [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · Queen City News (FOX 46): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · WCNC (NBC Charlotte): “Young, Hubbard continue climb up Panthers season-leader boards in offensive onslaught”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/",
+          "published": "2026-12-13T21:53:59+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/bryce-young-chuba-hubbard-combine-for-7-tds-as-panthers-defeat-saints-52-35/",
+          "published": "2026-12-13T21:55:22+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Young, Hubbard continue climb up Panthers season-leader boards in offensive onslaught",
+          "url": "https://www.wcnc.com/article/sports/nfl/panthers/bryce-young-chuba-hubbard-continue-climb-up-panthers-season-leader-boards/275-625a2f01-c904-481b-969d-15949e63c611",
+          "published": "2026-12-14T01:47:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Seoul stocks open higher on Wall Street gains, falling oil prices",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Seoul stocks opened higher Monday, rebounding from sharp losses in the previous session, as US tech shares recovered and oil prices fell amid hopes for easing tensions in the Middle East. After opening 1.95 percent higher, the benchmark Korea Composite Stock Price Index extended its gains, rising 106.97 points, or 2.11 percent, to 5,171.29, as of 9:15 a.m. The index plunged 5.36 percent Friday amid renewed concerns over artificial intelligence investments and further monetary tightening in the U (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) Seoul stocks open higher on Wall Street gains, falling oil prices” · The Korea Herald: “Seoul stocks open higher on Wall Street gains, falling oil prices”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) Seoul stocks open higher on Wall Street gains, falling oil prices",
+          "url": "https://en.yna.co.kr/view/AEN20261214001551320",
+          "published": "2026-12-14T00:22:57+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Seoul stocks open higher on Wall Street gains, falling oil prices",
+          "url": "https://www.koreaherald.com/article/10968302",
+          "published": "2026-12-14T00:41:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Lexus launches RZ 500e electric SUV in S. Korea",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Lexus Korea said Monday it has launched the new RZ 500e luxury electric sport utility vehicle (SUV) in South Korea to expand its electric vehicle (EV) lineup. The launch follows the introduction of the first battery electric version of its flagship ES sedan in October. Introduced in South Korea in 2023, the RZ 500e is Lexus' first dedicated battery electric vehicle (BEV), built on Toyota Motor Corp.'s e-TNGA platform. The new RZ 500e features a 74.69-kilowatt-hour (kWh) lithium-ion battery, offe (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Lexus launches RZ 500e electric SUV in S. Korea” · The Korea Herald: “Lexus launches RZ 500e electric SUV in S. Korea”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lexus launches RZ 500e electric SUV in S. Korea",
+          "url": "https://en.yna.co.kr/view/AEN20261214002500320",
+          "published": "2026-12-14T00:25:05+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lexus launches RZ 500e electric SUV in S. Korea",
+          "url": "https://www.koreaherald.com/article/10968640",
+          "published": "2026-12-14T02:20:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Himes plans to ask for Rubio memo about Huang’s affair",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Rep. Jim Himes (D-Conn.), poised to take over the House Intelligence Committee, revealed Sunday he plans to ask for a memo from Secretary of State Marco Rubio that reportedly warned administration officials about Nvidia CEO Jensen Huang’s affair with an accused Chinese intelligence asset. “I get asked that question all the time, look, we’ll ask… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Newsweek: “What's in Marco Rubio's Secret Nvidia Memo Democrat Threatens to Subpoena?” · The Hill: “Himes plans to ask for Rubio memo about Huang’s affair”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What's in Marco Rubio's Secret Nvidia Memo Democrat Threatens to Subpoena?",
+          "url": "https://www.newsweek.com/whats-in-marco-rubios-secret-nvidia-memo-democrat-threatens-to-subpoena-12821171",
+          "published": "2026-12-14T00:42:10+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Himes plans to ask for Rubio memo about Huang’s affair",
+          "url": "https://thehill.com/homenews/house/6277381-himes-rubio-memo/",
+          "published": "2026-12-13T17:22:16+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “Claude users’ biggest request is AI safety” (TechCrunch (AI))",
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "published": "2026-12-13T19:33:17+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 9,
+    "center": 19,
+    "right": 7
+  },
+  "stats": {
+    "articles": 383,
+    "stories_found": 272,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

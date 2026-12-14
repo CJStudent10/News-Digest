@@ -1,171 +1,164 @@
-# My Daily Brief: Morning edition
-_Sunday, December 13, 2026 · 4:48 AM EST · 342 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Sunday, December 13, 2026 · 9:40 PM EST · 383 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 9 left · 23 center · 8 right
+**Sources linked in this edition:** 9 left · 19 center · 7 right
 
 ---
 
-## 1. More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway
-`Asia Business & Politics` · Covered by 8 outlets (L 3 · C 4 · R 1)
+## 1. Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms
+`US Headlines` · Covered by 4 outlets (L 1 · C 1 · R 2)
 
-Restaurants are also offering specials honoring the immigrant chef, with proceeds going to his family fundraiser More than 70 protests are under way across the US today in honor of Jacky Jie Cai Liang, the New York City chef whose fatal subway beating by teens has captured international attention. On many of their minds and signs: “Justice for Jacky”. “Justice should be for all,” said Lucy Lu, 67, who attended the New York rally with her daughter. “Asian communities should get better attention.” Continue reading... (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway” · NPR: “Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway”
-- **Center:** BBC News (World): “Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US” · WSOC-TV (ABC Charlotte): “‘Justice for Jacky’: Dozens gather to remember chef brutally killed in NYC on Thanksgiving Eve” · The Hill: “Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year”
-- **Right:** Washington Examiner: “NYC subway victim’s family raises over $12 million”
-
-**Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss) (center): Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang) (lean-left): More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway
-- [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/) (lean-right): NYC subway victim’s family raises over $12 million
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/justice-jacky-dozens-gather-remember-chef-brutally-killed-nyc-thanksgiving-eve/37HNIDEQWZCZ5JWE3WKVPFBZXU/) (center): ‘Justice for Jacky’: Dozens gather to remember chef brutally killed in NYC on Thanksgiving Eve
-- [NPR](https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally) (lean-left): Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway
-- [The Hill](https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/) (center): Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year
-
-
-## 2. Trump signs bill to avert government shutdown
-`US Headlines` · Covered by 7 outlets (L 1 · C 5 · R 1)
-
-WASHINGTON (Reuters) -- US President Donald Trump has signed a measure to head off a damaging government shutdown, the White House ⁠said on Saturday. The US Senate voted 82-14 on Friday night to approve the bill — which passed the House of Representatives earlier last week — after an hours-long delay brought ⁠on by Republican Senator Rick Scott of Florida, who unsuccessfully sought to attach legislation that would make daylight saving time permanent. The new law extends funding for federal agenc (The Korea Herald)
+Outgoing Rep. Dan Crenshaw (R-Texas) announced Sunday he doesn’t care what Vice President Vance says concerning the U.S. military campaign against Iran and its effect on November’s midterm elections, with Crenshaw backing President Trump’s defense of the war. “I like this administration’s foreign policy. Because I think the president is thinking long term, right? He… (The Hill)
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Trump signs bill that keeps the government open and averts shutdown”
-- **Center:** Newsweek: “What's Hidden in the Government Funding Bill Trump Just Signed” · BBC News (World): “Senate passes funding bill to avert US government shutdown” · The Korea Herald: “Trump signs bill to avert government shutdown” · The Hill: “Shutdown bill gives Trump control of U.S. Copyright Office”
-- **Right:** Washington Examiner: “Trump signs funding bill preventing government shutdown”
+- **Left:** Al Jazeera English: “Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’”
+- **Center:** The Hill: “Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms”
+- **Right:** The Daily Caller: “Rep Crenshaw Argues Against Dems Leveraging Defense Authorization Package To Defund Iran War” · Washington Examiner: “Trump at war: The way forward in Iran”
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/whats-hidden-in-the-government-funding-bill-trump-just-signed-12820136) (center): What's Hidden in the Government Funding Bill Trump Just Signed
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown) (lean-left): Trump signs bill that keeps the government open and averts shutdown
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/) (lean-right): Trump signs funding bill preventing government shutdown
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss) (center): Senate passes funding bill to avert US government shutdown
-- [The Korea Herald](https://www.koreaherald.com/article/10967722) (center): Trump signs bill to avert government shutdown
-- [The Hill](https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/) (center): Shutdown bill gives Trump control of U.S. Copyright Office
+- [The Hill](https://thehill.com/homenews/house/6277633-crenshaw-backs-trump-iran-policy/) (center): Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms
+- [Al Jazeera English](https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib) (lean-left): Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’
+- [The Daily Caller](https://dailycaller.com/2026/12/13/dan-crenshaw-argues-against-congressional-democrats-defund-iran-war-national-defense-authorization-act-cbs-news-face-nation-margaret-brennan) (right): Rep Crenshaw Argues Against Dems Leveraging Defense Authorization Package To Defund Iran War
+- [Washington Examiner](https://www.washingtonexaminer.com/premium/4826083/trump-at-war-way-forward-iran/) (lean-right): Trump at war: The way forward in Iran
 
 
-## 3. Vance to tell business leaders 'era of globalism is over'
-`US Headlines` `Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 2. Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit
+`US Headlines` · Covered by 5 outlets (L 2 · C 3 · R 0)
 
-DORAL, Florida (Reuters) -- US Vice President JD Vance proclaimed the end of globalism in an address to US industry executives in Florida on Saturday ahead of G20 leaders’ summit, citing bipartisan support for policies that put the United States first. "So let me say it loud and clear today: The era of globalism is over," Vance told the G20 Business Roundtable event. Vance, 42, offered his clearest vision yet earlier this month for a possible 2028 presidential campaign, presenting himself as US (The Korea Herald)
+US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive before a summit at Trump National Doral Miami resort on Monday, followed by a dinner at his… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit”
-- **Center:** The Korea Herald: “Vance to tell business leaders 'era of globalism is over'” · The Hill: “Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’”
-- **Right:** Washington Examiner: “Vance knocks Mamdani in address to business leaders: ‘Selling retribution’”
+- **Left:** The Guardian (US): “Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit” · The Guardian (World): “Burnham hopes to confront Putin over Ukraine at G20 summit”
+- **Center:** The Korea Herald: “Trump's G20 to feature Putin on Zoom, dinner with Xi” · Deutsche Welle: “World leaders prepare for G20 summit in Miami” · BBC News (World): “Burnham will call out Putin if he joins G20 via video”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10967721) (center): Vance to tell business leaders 'era of globalism is over'
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit) (lean-left): WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4832756/vance-knocks-mamdani-address-business-leaders/) (lean-right): Vance knocks Mamdani in address to business leaders: ‘Selling retribution’
-- [The Hill](https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/) (center): Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’
+- [The Korea Herald](https://www.koreaherald.com/article/10967982) (center): Trump's G20 to feature Putin on Zoom, dinner with Xi
+- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump) (lean-left): Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit
+- [Deutsche Welle](https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf) (center): World leaders prepare for G20 summit in Miami
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit) (lean-left): Burnham hopes to confront Putin over Ukraine at G20 summit
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss) (center): Burnham will call out Putin if he joins G20 via video
 
 
-## 4. Republicans stave off Democratic challenges in two Louisiana congressional runoffs
-`US Headlines` · Covered by 5 outlets (L 1 · C 1 · R 3)
+## 3. Democrats choose Philadelphia to host the party's 2028 national convention
+· Covered by 6 outlets (L 2 · C 1 · R 3)
 
-Two midterm races had remained undecided after no candidate won more than 50% of the vote in November Republican candidates have triumphed in two congressional runoff elections in Louisiana , staving off embarrassment in the deep red state and stopping the Democrats from adding to the blue wave they achieved in last month’s midterms. Gabe Firment and Blake Miguez won the Louisiana’s fifth and sixth congressional districts, respectively, defeating Democrats Patricia Moore and Chauna Banks in elections held because no candidate won an outright majority in the original poll on 3 November.… (The Guardian (US))
+Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential pick will formally accept the nomination, will take place on 7-10 August at Xfinity Mobile Arena. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Republicans stave off Democratic challenges in two Louisiana congressional runoffs”
-- **Center:** The Hill: “Republican wins Louisiana runoff for Letlow seat”
-- **Right:** Fox News: “GOP scores Trump country victory in remaining midterm race to pad new House minority posture” · New York Post: “Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking” · Washington Examiner: “Republican Gabe Firment wins Louisiana House runoff to succeed Letlow”
+- **Left:** Al Jazeera English: “Democrats announce Philadelphia as pick for 2028 presidential convention” · The Guardian (US): “Democrats choose Philadelphia to host the party's 2028 national convention”
+- **Center:** The Hill: “Philadelphia chosen to host 2028 Democratic National Convention”
+- **Right:** Fox News: “Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight” · New York Post: “Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight” · Washington Examiner: “Democrats select Philadelphia for 2028 DNC”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/) (center): Republican wins Louisiana runoff for Letlow seat
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections) (lean-left): Republicans stave off Democratic challenges in two Louisiana congressional runoffs
-- [Fox News](https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture) (right): GOP scores Trump country victory in remaining midterm race to pad new House minority posture
-- [New York Post](https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/) (lean-right): Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking
-- [Washington Examiner](https://www.washingtonexaminer.com/news/campaigns/congressional/4832045/gabe-firment-pat-moore-louisiana-house-runoff-result/) (lean-right): Republican Gabe Firment wins Louisiana House runoff to succeed Letlow
+- [The Hill](https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/) (center): Philadelphia chosen to host 2028 Democratic National Convention
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention) (lean-left): Democrats announce Philadelphia as pick for 2028 presidential convention
+- [Fox News](https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight) (right): Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028) (lean-left): Democrats choose Philadelphia to host the party's 2028 national convention
+- [New York Post](https://nypost.com/2026/12/13/us-news/democrats-pick-philadelphia-for-2028-convention-putting-battleground-pennsylvania-in-the-spotlight/) (lean-right): Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight
+- [Washington Examiner](https://www.washingtonexaminer.com/news/campaigns/presidential/4833032/democrats-select-philadelphia-2028-dnc/) (lean-right): Democrats select Philadelphia for 2028 DNC
 
 
-## 5. Thousands join Tel Aviv rallies for and against new Israeli government
-`Korea` · Covered by 3 outlets (L 1 · C 1 · R 1)
+## 4. Serbia begins three days of mourning after deadly blast at explosives factory
+· Covered by 6 outlets (L 2 · C 3 · R 1)
 
-TEL AVIV, Israel (AFP) -- Thousand of Israelis gathered in Tel Aviv on Saturday for rival rallies in support of and against the new government of Prime Minister Gadi Eisenkot, with ousted leader Benjamin Netanyahu calling for people to "make your voices heard." Netanyahu had called on his supporters to gather at Tel Aviv's Kaplan Street, a particularly symbolic choice given that in 2023 it saw some of Israel's largest-ever protests against his plan to weaken the independence of the judiciary. "I (The Korea Herald)
+Rescue operation continues as death toll rises to 14 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 14 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Israelis hold rallies for and against Eisenkot’s new government”
-- **Center:** The Korea Herald: “Thousands join Tel Aviv rallies for and against new Israeli government”
-- **Right:** Fox News: “Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'”
+- **Left:** The Guardian (World): “Serbia begins three days of mourning after deadly blast at explosives factory” · Al Jazeera English: “Satellite images show devastation of Serbia blast”
+- **Center:** Deutsche Welle: “Serbian prosecutors probe deadly blast at explosives factory” · BBC News (World): “Serbia explosion death toll rises to 14 as thousands still displaced” · The Korea Herald: “Death toll from Serbian blasts rises to 13, government seeks cause”
+- **Right:** The Daily Caller: “Massive Blast At Explosives Factory Kills 13, Injures Over 1,700”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10967804) (center): Thousands join Tel Aviv rallies for and against new Israeli government
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government) (lean-left): Israelis hold rallies for and against Eisenkot’s new government
-- [Fox News](https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return) (right): Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'
+- [Deutsche Welle](https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf) (center): Serbian prosecutors probe deadly blast at explosives factory
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory) (lean-left): Serbia begins three days of mourning after deadly blast at explosives factory
+- [The Daily Caller](https://dailycaller.com/2026/12/13/serbia-prva-iskra-explosives-plant-blasts-kill-13-injure-1700) (right): Massive Blast At Explosives Factory Kills 13, Injures Over 1,700
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss) (center): Serbia explosion death toll rises to 14 as thousands still displaced
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast) (lean-left): Satellite images show devastation of Serbia blast
+- [The Korea Herald](https://www.koreaherald.com/article/10967986) (center): Death toll from Serbian blasts rises to 13, government seeks cause
 
 
-## 6. JD Vance warns CEOs that growing economic inequality will lead to US socialism
-`US Headlines` `AI & Cybersecurity` · Covered by 3 outlets (L 2 · C 0 · R 1)
+## 5. Mike Johnson says serving out term depends on where he can have ‘bigger influence’
+`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
 
-US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity to advance”, warning that widening economic inequality would create socialism in the US, as part of his latest swerve towards populist messaging. “Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we’re going to get socialism,” Vance urged a group of Fortune 100… (The Guardian (US))
+Outgoing House Speaker Mike Johnson (R-LA) said serving out his next term depends on where he can have a bigger influence, either inside or outside Congress. Within the past week, rumors have circulated about Johnson’s resignation after he lost the speakership in the midterm elections with Democrats taking majority control of the House. The Louisiana […] (Washington Examiner)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “JD Vance warns CEOs that growing economic inequality will lead to US socialism” · Al Jazeera English: “Vance warns against the rise of socialism in US”
-- **Right:** Fox News: “Vance declares 'era of globalism is over,' challenges CEOs to put American workers first”
+- **Left:** PBS NewsHour: “Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress”
+- **Center:** The Hill: “Johnson says House GOP ‘got it all done’”
+- **Right:** Washington Examiner: “Mike Johnson says serving out term depends on where he can have ‘bigger influence’”
 
 **Read it yourself:**
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits) (lean-left): JD Vance warns CEOs that growing economic inequality will lead to US socialism
-- [Fox News](https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first) (right): Vance declares 'era of globalism is over,' challenges CEOs to put American workers first
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226) (lean-left): Vance warns against the rise of socialism in US
+- [The Hill](https://thehill.com/homenews/house/6277290-mike-johnson-reflects-gop-wins/) (center): Johnson says House GOP ‘got it all done’
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress) (lean-left): Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress
+- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4832980/mike-johnson-serve-full-term-influence-congress/) (lean-right): Mike Johnson says serving out term depends on where he can have ‘bigger influence’
 
 
-## 7. Vancouver Whitecaps to host MLS Cup againstNew England as relocation rumors swirl
-`Charlotte Local` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 6. US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` `Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
-Jack Harrison’s two assists lead Revs over Charlotte FC Brian White scores twice for Vancouver v St Louis Both clubs are seeking their first-ever MLS Cup title The Vancouver Whitecaps will host the New England Revolution in MLS Cup, after a pair of 2-0 wins from the sides in their respective Conference Finals on Saturday night. The Whitecaps moved on after an imperious performances at a rowdy BC Place, with Brian White scoring twice to end St Louis City’s season. Continue reading... (The Guardian (US))
+Lutnick expected to come under intense grilling when he testifies before the Senate banking committee on Thursday The US commerce secretary, Howard Lutnick, is coming under increasing fire from senior Congress members including Republicans over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to come under intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. A prominent Republican figure on the committee, Thom Tillis from North Carolina, set the tone of the engagement when he said on… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Vancouver Whitecaps to host MLS Cup againstNew England as relocation rumors swirl”
-- **Center:** WBTV (CBS Charlotte): “Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final” · Queen City News (FOX 46): “Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final”
+- **Left:** The Guardian (US): “US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’”
+- **Center:** The Hill: “Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/13/yusuf-miller-score-goals-revolution-beat-charlotte-2-0-advance-mls-cup-final/) (center): Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final
-- [The Guardian (US)](https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis) (lean-left): Vancouver Whitecaps to host MLS Cup againstNew England as relocation rumors swirl
-- [Queen City News (FOX 46)](https://www.qcnews.com/sports/charlotte-fc/yusuf-and-miller-score-goals-revolution-beat-charlotte-2-0-advance-to-mls-cup-final/) (center): Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final
+- [The Hill](https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/) (center): Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick) (lean-left): US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’
 
 
-## 8. Trump to host Xi for dinner at end of G20 summit
-`Asia Business & Politics` `US Headlines` · Covered by 5 outlets (L 0 · C 5 · R 0)
+## 7. Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-WASHINGTON (Reuters) -- US President Donald Trump will have dinner with Chinese President Xi Jinping Tuesday night at ‌the end of the Group of 20 summit in Miami, the White House said Saturday. Trump has been adamant about improving US-Chinese relations despite tensions over trade and semiconductor chips. The White House said Trump will host a small bilateral dinner ⁠Tuesday night at Trump National Doral Miami, the golf resort where the summit will take place on Monday and Tuesday. The dinner, a (The Korea Herald)
+CHARLOTTE, N.C. (AP) -- Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday. Tommy Tremble had five receptions for 87 yards and two touchdowns [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Center:** CNA (Channel NewsAsia): “Trump plans Vietnam trade agreement at G20 as India talks make progress” · Deutsche Welle: “G20 summit: US downplays expectations for Trump-Xi dinner” · CNBC: “Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit” · The Korea Herald: “Trump to host Xi for dinner at end of G20 summit” · The Hill: “Trump says Putin will join G20 via Zoom”
+- **Center:** WSOC-TV (ABC Charlotte): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · Queen City News (FOX 46): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · WCNC (NBC Charlotte): “Young, Hubbard continue climb up Panthers season-leader boards in offensive onslaught”
 
 **Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621) (center): Trump plans Vietnam trade agreement at G20 as India talks make progress
-- [Deutsche Welle](https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf) (center): G20 summit: US downplays expectations for Trump-Xi dinner
-- [CNBC](https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html) (center): Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit
-- [The Korea Herald](https://www.koreaherald.com/article/10967806) (center): Trump to host Xi for dinner at end of G20 summit
-- [The Hill](https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/) (center): Trump says Putin will join G20 via Zoom
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/) (center): Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
+- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/bryce-young-chuba-hubbard-combine-for-7-tds-as-panthers-defeat-saints-52-35/) (center): Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/nfl/panthers/bryce-young-chuba-hubbard-continue-climb-up-panthers-season-leader-boards/275-625a2f01-c904-481b-969d-15949e63c611) (center): Young, Hubbard continue climb up Panthers season-leader boards in offensive onslaught
 
 
-## 9. Deadly house fire under investigation in Union County
-`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+## 8. Seoul stocks open higher on Wall Street gains, falling oil prices
+`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-The woman’s name hasn’t been released, but neighbors tell Channel 9’s Glenn Counts she was a grandmother in her 90s and will be deeply missed. (WSOC-TV (ABC Charlotte))
+Seoul stocks opened higher Monday, rebounding from sharp losses in the previous session, as US tech shares recovered and oil prices fell amid hopes for easing tensions in the Middle East. After opening 1.95 percent higher, the benchmark Korea Composite Stock Price Index extended its gains, rising 106.97 points, or 2.11 percent, to 5,171.29, as of 9:15 a.m. The index plunged 5.36 percent Friday amid renewed concerns over artificial intelligence investments and further monetary tightening in the U (The Korea Herald)
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “House fire in Union County leaves 1 dead, sheriff’s office says” · WSOC-TV (ABC Charlotte): “Deadly house fire under investigation in Union County” · WCNC (NBC Charlotte): “Union County house fire death under investigation by sheriff's office” · Queen City News (FOX 46): “Woman killed after house fire in Union County: Sheriff”
+- **Center:** Yonhap News (English): “(LEAD) Seoul stocks open higher on Wall Street gains, falling oil prices” · The Korea Herald: “Seoul stocks open higher on Wall Street gains, falling oil prices”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/12/house-fire-union-county-leaves-1-dead-sheriffs-office-says/) (center): House fire in Union County leaves 1 dead, sheriff’s office says
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/deadly-house-fire-under-investigation-union-county/ZM4UR5KNYBBX5GLHIMXMB6XOV4/) (center): Deadly house fire under investigation in Union County
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/union-county-house-fire-death-under-investigation-by-sheriffs-office/275-fa3d9c4a-bb09-4c94-befc-22cd2d1c232a) (center): Union County house fire death under investigation by sheriff's office
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/union-county/woman-killed-after-house-fire-in-union-county-sheriff/) (center): Woman killed after house fire in Union County: Sheriff
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261214001551320) (center): (LEAD) Seoul stocks open higher on Wall Street gains, falling oil prices
+- [The Korea Herald](https://www.koreaherald.com/article/10968302) (center): Seoul stocks open higher on Wall Street gains, falling oil prices
 
 
-## 10. Naver readies Bird AI agent to defend its grip on Korean internet
-`AI & Cybersecurity` `Korea` · Covered by 1 outlet (L 0 · C 1 · R 0)
+## 9. Lexus launches RZ 500e electric SUV in S. Korea
+`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-Naver is preparing to launch its personal artificial intelligence agent, Bird, in the coming days, betting that its shopping, reservation and payment services can help it retain its hold on Korea's internet market, as more users turn to ChatGPT and Google's Gemini. Powered by Naver's HyperClova X model, Bird will reportedly be a standalone app that performs tasks on users' behalf, including on websites outside the Naver ecosystem. Local media reported Friday that the app could launch as early as (The Korea Herald)
+Lexus Korea said Monday it has launched the new RZ 500e luxury electric sport utility vehicle (SUV) in South Korea to expand its electric vehicle (EV) lineup. The launch follows the introduction of the first battery electric version of its flagship ES sedan in October. Introduced in South Korea in 2023, the RZ 500e is Lexus' first dedicated battery electric vehicle (BEV), built on Toyota Motor Corp.'s e-TNGA platform. The new RZ 500e features a 74.69-kilowatt-hour (kWh) lithium-ion battery, offe (The Korea Herald)
 
 **How it's being framed**
-- **Center:** The Korea Herald: “Naver readies Bird AI agent to defend its grip on Korean internet”
+- **Center:** Yonhap News (English): “Lexus launches RZ 500e electric SUV in S. Korea” · The Korea Herald: “Lexus launches RZ 500e electric SUV in S. Korea”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10967822) (center): Naver readies Bird AI agent to defend its grip on Korean internet
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261214002500320) (center): Lexus launches RZ 500e electric SUV in S. Korea
+- [The Korea Herald](https://www.koreaherald.com/article/10968640) (center): Lexus launches RZ 500e electric SUV in S. Korea
+
+
+## 10. Himes plans to ask for Rubio memo about Huang’s affair
+`AI & Cybersecurity` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+Rep. Jim Himes (D-Conn.), poised to take over the House Intelligence Committee, revealed Sunday he plans to ask for a memo from Secretary of State Marco Rubio that reportedly warned administration officials about Nvidia CEO Jensen Huang’s affair with an accused Chinese intelligence asset. “I get asked that question all the time, look, we’ll ask… (The Hill)
+
+**How it's being framed**
+- **Center:** Newsweek: “What's in Marco Rubio's Secret Nvidia Memo Democrat Threatens to Subpoena?” · The Hill: “Himes plans to ask for Rubio memo about Huang’s affair”
+
+**Read it yourself:**
+- [Newsweek](https://www.newsweek.com/whats-in-marco-rubios-secret-nvidia-memo-democrat-threatens-to-subpoena-12821171) (center): What's in Marco Rubio's Secret Nvidia Memo Democrat Threatens to Subpoena?
+- [The Hill](https://thehill.com/homenews/house/6277381-himes-rubio-memo/) (center): Himes plans to ask for Rubio memo about Huang’s affair
 
 
 ---
@@ -174,5 +167,5 @@ Naver is preparing to launch its personal artificial intelligence agent, Bird, i
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers” (TechCrunch (AI))
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (center): Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+🆕 1 matching article(s), latest: “Claude users’ biggest request is AI safety” (TechCrunch (AI))
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (center): Claude users’ biggest request is AI safety

@@ -1,0 +1,289 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-14T02:40:43.216276+00:00",
+  "local_time": "Sunday, December 13, 2026 · 9:40 PM EST",
+  "local_date": "Dec 13, 2026",
+  "slug": "2026-12-13-2140-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE, N.C. (AP) -- Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday. Tommy Tremble had five receptions for 87 yards and two touchdowns [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/",
+          "published": "2026-12-13T21:53:59+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/bryce-young-chuba-hubbard-combine-for-7-tds-as-panthers-defeat-saints-52-35/",
+          "published": "2026-12-13T21:55:22+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Young, Hubbard continue climb up Panthers season-leader boards in offensive onslaught",
+          "url": "https://www.wcnc.com/article/sports/nfl/panthers/bryce-young-chuba-hubbard-continue-climb-up-panthers-season-leader-boards/275-625a2f01-c904-481b-969d-15949e63c611",
+          "published": "2026-12-14T01:47:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Fitz-Henley encourages support for Staying Alive to See 2027 initiative",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Fitz-Henley encourages support for Staying Alive to See 2027 initiative",
+          "url": "https://www.jamaicaobserver.com/2026/12/13/fitz-henley-encourages-support-staying-alive-see-2027-initiative/",
+          "published": "2026-12-14T00:49:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Fringe Reggae Boyz suffer 4-0 defeat to youthful USA team in friendly",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Fringe Reggae Boyz suffer 4-0 defeat to youthful USA team in friendly",
+          "url": "https://www.jamaicaobserver.com/2026/12/13/fringe-reggae-boyz-suffer-4-0-defeat-youthful-usa-team-friendly/",
+          "published": "2026-12-13T23:43:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Portmore United, Mt Pleasant score wins in JPL",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Portmore United, Mt Pleasant score wins in JPL",
+          "url": "https://www.jamaicaobserver.com/2026/12/13/portmore-united-mt-pleasant-score-wins-jpl/",
+          "published": "2026-12-13T23:21:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Kiwanis, Fesco brighten West St Andrew with Health Fair",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kiwanis, Fesco brighten West St Andrew with Health Fair",
+          "url": "https://www.jamaicaobserver.com/2026/12/13/kiwanis-fesco-brighten-west-st-andrew-health-fair/",
+          "published": "2026-12-13T22:06:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Residents detail Constant Spring Road fire; employees say Christmas looks bleak",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Residents detail Constant Spring Road fire; employees say Christmas looks bleak",
+          "url": "https://www.jamaicaobserver.com/2026/12/13/residents-detail-constant-spring-road-fire-employees-say-christmas-looks-bleak/",
+          "published": "2026-12-13T21:41:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Charlotte Checkers parts ways with longtime organ player Jason Atkins",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The Charlotte Checkers have confirmed they have recently parted ways with longtime organ player and entertainer Jason Atkins, also known as Greazy Keyz. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte Checkers parts ways with longtime organ player Jason Atkins",
+          "url": "https://www.wsoctv.com/news/local/longtime-organ-player-jason-atkins-parts-ways-with-charlotte-checkers/BWBZIT7F4JCVTC6FDHJ3H7CMVA/",
+          "published": "2026-12-13T18:00:00+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte Checkers part ways with longtime organist due to a \"confidential personnel matter\"",
+          "url": "https://www.qcnews.com/reviews/br/sports-fitness-br/hockey-ice-skating-br/charlotte-checkers/charlotte-checkers-part-ways-with-longtime-organist-due-to-a-confidential-personnel-matter/",
+          "published": "2026-12-13T18:53:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Drake’s “Janice STFU” Accuser Adds “With Prejudice” To Second Dismissal Notice",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "GoodbyeCalev returns to the closed Drake copyright case with a second notice that differs from his October withdrawal. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Drake’s “Janice STFU” Accuser Adds “With Prejudice” To Second Dismissal Notice",
+          "url": "https://allhiphop.com/news/drake-janice-stfu-goodbyecalev-dismissal-notice-with-prejudice/",
+          "published": "2026-12-14T02:30:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 11,
+    "right": 0
+  },
+  "stats": {
+    "articles": 155,
+    "stories_found": 133,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
