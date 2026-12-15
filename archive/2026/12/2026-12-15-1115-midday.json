@@ -1,0 +1,635 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-15T16:15:41.934412+00:00",
+  "local_time": "Tuesday, December 15, 2026 · 11:15 AM EST",
+  "local_date": "Dec 15, 2026",
+  "slug": "2026-12-15-1115-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe Trump faces criticism for hosting G20 at his own resorts European leaders at G20 summit confront Vladimir Putin over Ukraine Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live” · Vox: “Why world leaders are visiting a Trump golf resort”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Western leaders denounce Putin over Ukraine at Trump's G20” · CNA (Channel NewsAsia): “Xi, Trump split on tariffs ahead of trade talks at G20 summit” · The Hill: “Watch: Trump hosts G20 banquet dinner at Mar-a-Lago”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Restoring Focus to G20”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 5,
+        "center": 6,
+        "right": 1
+      },
+      "n_outlets": 12,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
+          "url": "https://www.koreaherald.com/article/10970074",
+          "published": "2026-12-15T05:22:45+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "published": "2026-12-15T16:09:04+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Restoring Focus to G20",
+          "url": "https://reason.com/2026/12/15/restoring-focus-to-g20/",
+          "published": "2026-12-15T14:30:21+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+          "url": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
+          "published": "2026-12-14T23:49:00+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "Why world leaders are visiting a Trump golf resort",
+          "url": "https://www.vox.com/the-logoff-newsletter-trump/514352/g20-summit-trump-doral-miami-emoluments",
+          "published": "2026-12-14T22:45:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+          "published": "2026-12-15T01:06:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls. (NPR)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Can the US stop Nvidia's AI chips reaching China?” · BBC News (World): “Will the Nvidia scandal help rival chip makers?” · TechCrunch (AI): “Nvidia reportedly pauses AI chip shipments to China”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Can the US stop Nvidia's AI chips reaching China?",
+          "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-15T10:43:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "published": "2026-12-15T11:11:00+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T00:03:13+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "published": "2026-12-15T15:11:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "In our news wrap Monday, the Supreme Court is allowing Texas and Louisiana to continue requiring public schools to display the Ten Commandments in classrooms, a judge ruled that the 17-year-old charged in the fatal beating of a Chinese immigrant on the New York subway will be tried in adult court and a federal judge dismissed a criminal case against former FBI Director James Comey. (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “News Wrap: Supreme Court allows states to require Ten Commandments in classrooms”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “US Supreme Court allows laws requiring schools to display the Ten Commandments”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “A Notable Supreme Court Ruling on Digital Privacy”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:16:22+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+          "published": "2026-12-14T23:50:57+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "A Notable Supreme Court Ruling on Digital Privacy",
+          "url": "https://reason.com/2026/12/15/a-notable-supreme-court-ruling-on-digital-privacy/",
+          "published": "2026-12-15T12:00:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Judge tosses charges against James Comey",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A federal judge tossed the government's charges against former FBI director James Comey Monday, ruling prosecutors waited too long to bring charges over an alleged 2016 leak of classified information. Why it matters: The Justice Department has repeatedly tried unsuccessfully to prosecute Comey, one of several Trump foes the federal government has targeted. The case stemmed from allegations that Comey shared national defense information with a reporter through one or more co-conspirators in October 2016, while he was serving as FBI director . Driving the news: Prosecutors raced to file charges… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Judge dismisses classified leak case against ex-FBI director James Comey”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “US judge dismisses classified leak case against ex-FBI director James Comey” · CNBC: “Judge dismisses criminal leak case against James Comey” · BBC News (US & Canada): “Judge throws out classified leak case against former FBI boss James Comey” · Axios: “Judge tosses charges against James Comey”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.koreaherald.com/article/10970065",
+          "published": "2026-12-15T05:18:59+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+          "published": "2026-12-15T08:38:01+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+          "published": "2026-12-14T22:42:01+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge throws out classified leak case against former FBI boss James Comey",
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T02:06:56+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge tosses charges against James Comey",
+          "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+          "published": "2026-12-15T13:14:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners trapped deep in a coalmine in eastern India have complicated rescue efforts, more than 40 hours after an explosion cut off at least 50 miners and killed one, officials said on Tuesday. Rescue efforts had been hampered by hazardous conditions underground, damaged ventilation infrastructure ⁠and difficulties clearing debris from the mine’s ⁠roadways, officials overseeing the operation told ​Reuters on condition of… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Teams race to rescue at least 50 trapped miners after India coalmine blast” · NPR: “Rescuers in India race to reach dozens trapped underground after mine blast”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “Rescue teams struggle to reach 50 workers trapped in Indian coal mine” · BBC News (World): “Massive search operation after mine explosion in West Bengal”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
+          "url": "https://www.channelnewsasia.com/asia/rescue-teams-struggle-reach-50-workers-trapped-indian-coal-mine-6716656",
+          "published": "2026-12-15T03:52:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+          "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+          "published": "2026-12-15T14:29:54+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Massive search operation after mine explosion in West Bengal",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:15:07+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "published": "2026-12-15T13:58:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Charlotte residents want I-77 toll lane expansion to improve life beyond the highway",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Charlotte residents shared feedback Monday with four development teams competing to widen Interstate 77 South. The state plans to release its first draft of requirements for developers Friday. (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Charlotte residents want I-77 toll lane expansion to improve life beyond the highway”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “West Charlotte neighbors voice thoughts, concerns with possible I-77 expansion developers” · Queen City News (FOX 46): “West Charlotte residents weigh in on $300 million community benefits plan for I-77 expansion project”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "West Charlotte neighbors voice thoughts, concerns with possible I-77 expansion developers",
+          "url": "https://www.wbtv.com/2026/12/15/west-charlotte-neighbors-voice-thoughts-concerns-with-possible-i-77-expansion-developers/",
+          "published": "2026-12-15T04:02:46+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Charlotte residents want I-77 toll lane expansion to improve life beyond the highway",
+          "url": "https://www.wfae.org/i-77-toll-lanes/2026-12-15/charlotte-residents-want-i-77-toll-lane-expansion-to-improve-life-beyond-the-highway",
+          "published": "2026-12-15T13:28:17+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "West Charlotte residents weigh in on $300 million community benefits plan for I-77 expansion project",
+          "url": "https://www.qcnews.com/charlotte/west-charlotte-residents-weigh-in-on-300-million-community-benefits-plan-for-i-77-expansion-project/",
+          "published": "2026-12-14T22:57:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "New Israel government approves state inquiry into Oct. 7 failures",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Israel's new government on Monday unanimously approved the establishment of a state commission of inquiry into Hamas' Oct. 7, 2023 attack, after years of refusal to set up such a probe by former leader Benjamin Netanyahu. Prime Minister Gadi Eisenkot, an ex-general who brought together a broad right-to-left coalition to oust Netanyahu, had made establishing the independent inquiry a key campaign pledge. He has also made an early priority of repairing Israel's international image, which sank to n (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Israel launches Oct. 7 inquiry after years of Netanyahu resistance”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “New Israel government approves state inquiry into Oct. 7 failures” · Deutsche Welle: “Israel's new government approves inquiry into October 7 Hamas attacks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New Israel government approves state inquiry into Oct. 7 failures",
+          "url": "https://www.koreaherald.com/article/10970067",
+          "published": "2026-12-15T05:20:26+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+          "url": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance",
+          "published": "2026-12-14T23:45:28+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Israel's new government approves inquiry into October 7 Hamas attacks",
+          "url": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-15T06:26:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Korea's tax crackdown yields W3.2tr in cash, claims",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "South Korea's tax agency collected cash and secured claims worth about 3.2 trillion won ($2.4 billion) from high-value and habitual tax delinquents in the first 11 months of this year, uncovering assets including luxury watches and convertible bonds hidden in an apartment drawer. The National Tax Service said Tuesday the total rose from roughly 2.8 trillion won in the same period last year and exceeded the previous full-year tally of 2.95 trillion won. The total includes 51.9 billion won from in (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Korea's tax crackdown yields W3.2tr in cash, claims”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Free Beacon: “Democrats Roll out ‘Tax the Rich 2027’ ‘Menu’ of $6.5 Trillion in Tax Increases”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Korea's tax crackdown yields W3.2tr in cash, claims",
+          "url": "https://www.koreaherald.com/article/10970126",
+          "published": "2026-12-15T05:58:59+00:00"
+        },
+        {
+          "source": "Washington Free Beacon",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Democrats Roll out ‘Tax the Rich 2027’ ‘Menu’ of $6.5 Trillion in Tax Increases",
+          "url": "https://freebeacon.com/democrats/democrats-roll-out-tax-the-rich-2027-menu-of-6-5-trillion-in-tax-increases/",
+          "published": "2026-12-15T15:00:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors. (WBTV (CBS Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Charlotte Hornets beat Raptors for first winning streak since October”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+          "url": "https://www.wbtv.com/2026/12/15/brandon-miller-scores-23-hornets-beat-raptors-110-99-1st-win-streak-since-october/",
+          "published": "2026-12-15T04:45:25+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Charlotte Hornets beat Raptors for first winning streak since October",
+          "url": "https://www.wfae.org/sports/2026-12-15/charlotte-hornets-beat-raptors-for-first-winning-streak-since-october",
+          "published": "2026-12-15T13:29:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars (NPR)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores”"
+        },
+        {
+          "lean": "center",
+          "framing": "BleepingComputer: “Woolworths reports $180 million sales loss after cyberattacks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Woolworths reports $180 million sales loss after cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+          "published": "2026-12-15T11:14:19+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+          "published": "2026-12-15T09:30:15+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "2 matching article(s), latest: “OpenAI's Altman, Brockman try to shape DC's AI regulation push” (CNBC)",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+          "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+          "published": "2026-12-15T14:43:24+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "UN report warns of AI safety risk to children’s safety",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety",
+          "published": "2026-12-15T14:21:34+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 20,
+    "right": 3
+  },
+  "stats": {
+    "articles": 546,
+    "stories_found": 398,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
