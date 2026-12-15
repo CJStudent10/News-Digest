@@ -1,170 +1,175 @@
 # My Daily Brief: Morning edition
-_Monday, December 14, 2026 · 5:15 AM EST · 429 articles from 39 outlets · basic mode (outlet blurbs)_
+_Tuesday, December 15, 2026 · 3:58 AM EST · 574 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 11 left · 26 center · 4 right
+**Sources linked in this edition:** 12 left · 25 center · 7 right
 
 ---
 
-## 1. AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20
-`US Headlines` `AI & Cybersecurity` `Asia Business & Politics` · Covered by 6 outlets (L 2 · C 4 · R 0)
+## 1. Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts
+`US Headlines` `Asia Business & Politics` · Covered by 11 outlets (L 4 · C 5 · R 2)
 
-Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of G20 middle powers Australia, Canada, Germany and Mexico met with top tech CEOs including OpenAI’s Sam Altman, Anthropic’s Dario Amodei and Google’s Sundar Pichai on Sunday, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models. Continue reading... (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20” · Al Jazeera English: “G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?”
-- **Center:** Deutsche Welle: “G20: World leaders double down on diplomacy before summit begins” · CNA (Channel NewsAsia): “What to expect from this week's G20 summit” · Newsweek: “Will Trump Profit From G20 Summit? List of Leaders Rejecting Doral Stays” · Yonhap News (English): “Lee arrives in Miami to attend G20 summit”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf) (center): G20: World leaders double down on diplomacy before summit begins
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks) (lean-left): AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961) (center): What to expect from this week's G20 summit
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda) (lean-left): G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?
-- [Newsweek](https://www.newsweek.com/will-trump-profit-from-g20-summit-list-of-leaders-rejecting-doral-stays-12814147) (center): Will Trump Profit From G20 Summit? List of Leaders Rejecting Doral Stays
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261213001700315) (center): Lee arrives in Miami to attend G20 summit
-
-
-## 2. How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK
-`AI & Cybersecurity` · Covered by 5 outlets (L 2 · C 3 · R 0)
-
-Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when… (The Guardian (World))
+World leaders and their entourages are staying at Trump’s National Doral Resort and he hosted a dinner at Mar-a-Lago While any political gain for Donald Trump’s hosting of the G20 summit has yet to be calculated, in purely financial terms the US president is already up on the deal. Several attending world leaders, along with their entourages of dozens to hundreds of people, are staying at the Trump National Doral Resort, where the summit is taking place, and paying The Trump Organization for the privilege. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (World): “How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK” · Al Jazeera English: “UK accuses Russia of cyberattack on energy sector”
-- **Center:** The Record (Recorded Future News): “UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit” · CNBC: “UK says Russia ‘almost certainly’ behind energy cyberattack” · Deutsche Welle: “UK blames Russia for energy sector cyberattack, sanctions spy unit”
+- **Left:** The Guardian (US): “Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts” · The Guardian (World): “World leaders gather at Trump’s Mar-a-lago resort – as it happened”
+- **Center:** CNA (Channel NewsAsia): “Xi, Trump split on tariffs ahead of trade talks at G20 summit” · The Hill: “Watch: Melania Trump brings ‘Fostering the Future’ to G20 summit”
+- **Right:** New York Post: “Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago” · Washington Examiner: “World leaders take aim at Trump’s tariffs at G20 summit”
 
 **Read it yourself:**
-- [The Record (Recorded Future News)](https://therecord.media/uk-blames-fsb-for-energy-cyberattack) (center): UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict) (lean-left): How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK
-- [CNBC](https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html) (center): UK says Russia ‘almost certainly’ behind energy cyberattack
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector) (lean-left): UK accuses Russia of cyberattack on energy sector
-- [Deutsche Welle](https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf) (center): UK blames Russia for energy sector cyberattack, sanctions spy unit
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901) (center): Xi, Trump split on tariffs ahead of trade talks at G20 summit
+- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort) (lean-left): Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts
+- [New York Post](https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/) (lean-right): Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago
+- [The Hill](https://thehill.com/homenews/administration/6278618-watch-live-melania-trump-fostering-the-future-initiative-g20-summit-miami/) (center): Watch: Melania Trump brings ‘Fostering the Future’ to G20 summit
+- [The Guardian (World)](https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates) (lean-left): World leaders gather at Trump’s Mar-a-lago resort – as it happened
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4833410/world-leaders-take-aim-trump-tariffs-g20/) (lean-right): World leaders take aim at Trump’s tariffs at G20 summit
 
 
-## 3. India: Dozens feared trapped after deadly coal mine explosion
-`Asia Business & Politics` · Covered by 5 outlets (L 1 · C 4 · R 0)
+## 2. Judge tosses charges against James Comey
+`US Headlines` · Covered by 10 outlets (L 3 · C 5 · R 2)
 
-A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed. (Deutsche Welle)
+A federal judge tossed the government's charges against former FBI director James Comey Monday, ruling prosecutors waited too long to bring charges over an alleged 2016 leak of classified information. Why it matters: The Justice Department has repeatedly tried unsuccessfully to prosecute Comey, one of several Trump foes the federal government has targeted. The case stemmed from allegations that Comey shared national defense information with a reporter through one or more co-conspirators in October 2016, while he was serving as FBI director . Driving the news: Prosecutors raced to file charges… (Axios)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Search underway for dozens trapped by India mine blast”
-- **Center:** Newsweek: “Rescuers Battle Toxic Gas to Reach Dozens Trapped in India Mine” · BBC News (World): “Race to find survivors as dozens feared trapped in India coal mine” · Deutsche Welle: “India: Dozens feared trapped after deadly coal mine explosion” · CNA (Channel NewsAsia): “India coal mine explosion kills two and leaves at least 53 workers trapped”
+- **Left:** PBS NewsHour: “Judge dismisses classified leak case against former FBI director James Comey” · The Guardian (US): “Judge dismisses Trump officials’ classified leak charges against James Comey”
+- **Center:** The Korea Herald: “US judge dismisses classified leak case against ex-FBI director James Comey” · Axios: “Judge tosses charges against James Comey”
+- **Right:** Reason: “Classified Material Leaks Prosecution of FBI Ex-Director Jim Comey Thrown Out as Untimely” · The Daily Caller: “Trump-Appointed Judge Throws Out Comey Charge”
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/india-mine-collapse-rescuers-battle-toxic-gas-to-reach-dozens-trapped-12821569) (center): Rescuers Battle Toxic Gas to Reach Dozens Trapped in India Mine
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast) (lean-left): Search underway for dozens trapped by India mine blast
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss) (center): Race to find survivors as dozens feared trapped in India coal mine
-- [Deutsche Welle](https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-rdf) (center): India: Dozens feared trapped after deadly coal mine explosion
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/india-coal-mine-explosion-west-bengal-6714236) (center): India coal mine explosion kills two and leaves at least 53 workers trapped
+- [The Korea Herald](https://www.koreaherald.com/article/10970065) (center): US judge dismisses classified leak case against ex-FBI director James Comey
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey) (lean-left): Judge dismisses classified leak case against former FBI director James Comey
+- [Reason](https://reason.com/volokh/2026/12/14/classified-material-leaks-prosecution-of-fbi-ex-director-jim-comey-thrown-out-as-untimely/) (lean-right): Classified Material Leaks Prosecution of FBI Ex-Director Jim Comey Thrown Out as Untimely
+- [Axios](https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge) (center): Judge tosses charges against James Comey
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations) (lean-left): Judge dismisses Trump officials’ classified leak charges against James Comey
+- [The Daily Caller](https://dailycaller.com/2026/12/14/judge-throws-out-comey-charge) (right): Trump-Appointed Judge Throws Out Comey Charge
 
 
-## 4. China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures
-`Asia Business & Politics` · Covered by 5 outlets (L 3 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+## 3. Trump: Putin agrees to extend holiday ceasefire with Ukraine
+`US Headlines` · Covered by 8 outlets (L 2 · C 5 · R 1)
 
-The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Dozens of people are thought to be trapped beneath the rubble. Continue reading... (The Guardian (World))
+President Trump said Monday that Russian President Vladimir Putin has agreed to extend a holiday ceasefire with Ukraine to include Dec. 24-26 as requested by Trump and Ukrainian President Volodymyr Zelensky. Why it matters: The ceasefire will now span nine days, covering Christmas, New Year's and Orthodox Christmas. According to the Russian ministry of defense It will include the front lines and also long range strikes. Russia and Ukraine are expected later this week to do the biggest prisoner exchange since the start of the war, with more than 3,400 people expected to be released. Trump said… (Axios)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “China earthquake kills at least 61 : Why Gansu region is so vulnerable” · The Guardian (World): “China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures” · NPR: “Earthquake in China kills at least 61 as rescuers search in freezing temperatures”
-- **Center:** CNA (Channel NewsAsia): “At least 61 dead after earthquake hits northwestern China” · BBC News (World): “China earthquake kills 61 as rescuers search for survivors in freezing weather”
+- **Left:** PBS NewsHour: “Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard” · Al Jazeera English: “G20 summit opens with leaders divided on Ukraine war, international trade”
+- **Center:** The Korea Herald: “Western leaders denounce Putin over Ukraine at Trump's G20” · Axios: “Trump: Putin agrees to extend holiday ceasefire with Ukraine” · The Hill: “G20 members fire back at Putin, Lavrov: ‘You are not fighting Nazis’”
+- **Right:** Fox News (World): “Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20”
 
 **Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/dead-injured-earthquake-northwest-china-gansu-6713961) (center): At least 61 dead after earthquake hits northwestern China
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable) (lean-left): China earthquake kills at least 61 : Why Gansu region is so vulnerable
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss) (center): China earthquake kills 61 as rescuers search for survivors in freezing weather
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures) (lean-left): China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures
-- [NPR](https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china) (lean-left): Earthquake in China kills at least 61 as rescuers search in freezing temperatures
+- [The Korea Herald](https://www.koreaherald.com/article/10970074) (center): Western leaders denounce Putin over Ukraine at Trump's G20
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard) (lean-left): Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard
+- [Fox News (World)](https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20) (right): Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20
+- [Axios](https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump) (center): Trump: Putin agrees to extend holiday ceasefire with Ukraine
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade) (lean-left): G20 summit opens with leaders divided on Ukraine war, international trade
+- [The Hill](https://thehill.com/policy/international/6279745-g20-leaders-condemn-putin-war/) (center): G20 members fire back at Putin, Lavrov: ‘You are not fighting Nazis’
 
 
-## 5. Meta users around world report problems accessing Instagram, Facebook and WhatsApp
-· Covered by 7 outlets (L 1 · C 4 · R 2)
+## 4. Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools
+`US Headlines` · Covered by 7 outlets (L 3 · C 3 · R 1)
 
-Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading... (The Guardian (World))
+Laws requiring schools to display the Ten Commandments in Louisiana and Texas will stand after the Supreme Court declined to hear challenges to the mandates Monday. Why it matters: The move signals the Supreme Court is willing to let states defy its longstanding precedent on the separation of church and state, including when it struck down a nearly identical Kentucky law in 1980. Catch up quick: Louisiana became the first state in decades to require the Ten Commandments be displayed in schools and colleges receiving public funding when Gov. Jeff Landry signed the mandate in 2024. Civil rights… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Meta users around world report problems accessing Instagram, Facebook and WhatsApp”
-- **Center:** Newsweek: “WhatsApp, Instagram, Facebook Are Down for Users in Meta Outage” · BBC News (US & Canada): “Meta resolves outage after Instagram, Facebook and WhatsApp go down” · CNBC: “Meta outage disrupts Instagram, Facebook and WhatsApp”
-- **Right:** Fox Business: “Meta's Instagram, Facebook and WhatsApp hit by global service outage” · New York Post: “Meta’s Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows”
+- **Left:** The Guardian (US): “‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened” · PBS NewsHour: “News Wrap: Supreme Court allows states to require Ten Commandments in classrooms”
+- **Center:** BBC News (US & Canada): “US Supreme Court allows laws requiring schools to display the Ten Commandments” · Axios: “Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools” · The Hill: “Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand”
+- **Right:** Reason: “Vehicle Problems Send Ten Commandments Cases Off The Rails”
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/whatsapp-instagram-facebook-are-down-for-users-in-meta-outage-12821528) (center): WhatsApp, Instagram, Facebook Are Down for Users in Meta Outage
-- [The Guardian (World)](https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia) (lean-left): Meta users around world report problems accessing Instagram, Facebook and WhatsApp
-- [Fox Business](https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage) (lean-right): Meta's Instagram, Facebook and WhatsApp hit by global service outage
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss) (center): Meta resolves outage after Instagram, Facebook and WhatsApp go down
-- [New York Post](https://nypost.com/2026/12/14/us-news/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows/) (lean-right): Meta’s Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows
-- [CNBC](https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html) (center): Meta outage disrupts Instagram, Facebook and WhatsApp
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss) (center): US Supreme Court allows laws requiring schools to display the Ten Commandments
+- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates) (lean-left): ‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened
+- [Reason](https://reason.com/volokh/2026/12/14/vehicle-problems-send-ten-commandments-cases-off-the-rails/) (lean-right): Vehicle Problems Send Ten Commandments Cases Off The Rails
+- [Axios](https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana) (center): Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools
+- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms) (lean-left): News Wrap: Supreme Court allows states to require Ten Commandments in classrooms
+- [The Hill](https://thehill.com/homenews/education/6278670-supreme-court-ten-commandments-classrooms-texas/) (center): Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand
 
 
-## 6. Scoop: Saudi defense minister lobbies Trump for deescalation in Iran
-`US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 5. OpenAI claims ChatGPT will use your computer faster than you can with Skydive
+`AI & Cybersecurity` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-President Trump is expected to meet in Miami on Sunday with Saudi Arabia's defense minister, Prince Khalid Bin Salman, who will urge him to ease tensions with Iran, a senior Saudi official told Axios. Why it matters: Saudi Crown Prince Mohammed bin Salman (MBS) was expected to attend the G20 summit in Miami on Monday, but canceled his trip due to escalating fighting with the Houthis in Yemen. Prince Khalid, the brother and close confidant of MBS, will deliver a message to Trump from the crown prince, the Saudi official said. Saudi Arabia is a key U.S. ally in the region. Despite periodic… (Axios)
+OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […] (The Verge)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Trump ‘not happy’ with Houthi targeting of Saudi Arabia”
-- **Center:** Axios: “Scoop: Saudi defense minister lobbies Trump for deescalation in Iran” · The Hill: “Trump says he will meet with Saudi defense minister, Italy, France at G20 summit”
-- **Right:** Fox News: “Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes”
+- **Left:** The Verge: “OpenAI claims ChatGPT will use your computer faster than you can with Skydive” · Al Jazeera English: “OpenAI launches AI tool allowing users to control their computer by voice”
+- **Center:** TechCrunch (AI): “OpenAI’s Skydive offers high-speed voice-controlled computer use” · CNBC: “OpenAI rolls out AI that lets users control a computer by talking to it”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran) (center): Scoop: Saudi defense minister lobbies Trump for deescalation in Iran
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia) (lean-left): Trump ‘not happy’ with Houthi targeting of Saudi Arabia
-- [Fox News](https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes) (right): Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes
-- [The Hill](https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/) (center): Trump says he will meet with Saudi defense minister, Italy, France at G20 summit
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) (center): OpenAI’s Skydive offers high-speed voice-controlled computer use
+- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) (lean-left): OpenAI claims ChatGPT will use your computer faster than you can with Skydive
+- [CNBC](https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html) (center): OpenAI rolls out AI that lets users control a computer by talking to it
+- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice) (lean-left): OpenAI launches AI tool allowing users to control their computer by voice
 
 
-## 7. North Korea wants open trade, not open minds
-`Korea` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
+## 6. Gemini AI is getting a Muse-like agentic makeover
+`AI & Cybersecurity` `Korea` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-North Korean leader Kim Jong-un needs a younger, more technologically skilled generation to modernize his country's economy. But the very changes needed to achieve that goal risk exposing young North Koreans to ideas his regime has spent decades trying to keep out. The threat no longer comes solely from South Korean pop culture. As Pyongyang deepens economic and strategic ties with China and Russia, even its closest allies could become sources of unwanted ideological influence. For Kim, the chal (The Korea Herald)
+Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […] (The Verge)
 
 **How it's being framed**
-- **Center:** The Korea Herald: “North Korea wants open trade, not open minds”
-- **Right:** Reason: “Open Thread”
+- **Left:** The Verge: “Gemini AI is getting a Muse-like agentic makeover”
+- **Center:** CNBC: “Google overhauls its Gemini AI agent to better compete with Muse and Dots” · TechCrunch (AI): “Google’s new Gemini agent takes on Muse and Instinct” · Ars Technica: “The free Gemini Agent begins rolling out in Gemini app today”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10968920) (center): North Korea wants open trade, not open minds
-- [Reason](https://reason.com/volokh/2026/12/14/open-thread-418/) (lean-right): Open Thread
+- [CNBC](https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html) (center): Google overhauls its Gemini AI agent to better compete with Muse and Dots
+- [The Verge](https://www.theverge.com/tech/1055733/google-gemini-ai-agent) (lean-left): Gemini AI is getting a Muse-like agentic makeover
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (center): Google’s new Gemini agent takes on Muse and Instinct
+- [Ars Technica](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/) (center): The free Gemini Agent begins rolling out in Gemini app today
 
 
-## 8. Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
+## 7. India and US sign interim trade deal, eye $500 billion target by 2030
+`Asia Business & Politics` `US Headlines` · Covered by 3 outlets (L 1 · C 2 · R 0)
+
+India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest. (Deutsche Welle)
+
+**How it's being framed**
+- **Left:** Al Jazeera English: “India and US sign $500bn trade deal”
+- **Center:** Deutsche Welle: “India and US sign interim trade deal, eye $500 billion target by 2030” · CNBC: “Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways”
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf) (center): India and US sign interim trade deal, eye $500 billion target by 2030
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal) (lean-left): India and US sign $500bn trade deal
+- [CNBC](https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html) (center): Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways
+
+
+## 8. North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting
+`Korea` · Covered by 2 outlets (L 0 · C 1 · R 1)
+
+North Korea will propose decisive steps to expand its nuclear forces at a December Workers' Party meeting, official Kim Jong Sik said. (New York Post)
+
+**How it's being framed**
+- **Center:** Yonhap News (English): “N. Korea says S. Korea-U.S. NCG meeting provided 'impetus' to advance nuclear activities”
+- **Right:** New York Post: “North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261215000700315) (center): N. Korea says S. Korea-U.S. NCG meeting provided 'impetus' to advance nuclear activities
+- [New York Post](https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/) (lean-right): North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting
+
+
+## 9. Charlotte council delays vote on citywide AC mandate
 `Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
 
-CHARLOTTE, N.C. (AP) -- Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday. Tommy Tremble had five receptions for 87 yards and two touchdowns [...] (Queen City News (FOX 46))
+CHARLOTTE (QUEEN CITY NEWS) -- A majority of Charlotte City Council members voted to take no action on a proposed citywide residential air conditioning requirement during their business meeting Monday evening. City staff was asking council to require both rented and owner-occupied units to have AC in at least two rooms from May through Septembers, [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · WSOC-TV (ABC Charlotte): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · Queen City News (FOX 46): “Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35” · WCNC (NBC Charlotte): “Young, Hubbard continue climb up Panthers season-leader boards”
+- **Center:** WBTV (CBS Charlotte): “Charlotte City Council defers vote on air conditioning requirements for homes” · WSOC-TV (ABC Charlotte): “Charlotte City Council to vote on proposed AC mandate” · Queen City News (FOX 46): “Charlotte council delays vote on citywide AC mandate” · WCNC (NBC Charlotte): “Charlotte City Council delays vote on proposal to require air conditioning in homes”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/14/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/) (center): Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/) (center): Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
-- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/bryce-young-chuba-hubbard-combine-for-7-tds-as-panthers-defeat-saints-52-35/) (center): Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/nfl/panthers/bryce-young-chuba-hubbard-continue-climb-up-panthers-season-leader-boards/275-625a2f01-c904-481b-969d-15949e63c611) (center): Young, Hubbard continue climb up Panthers season-leader boards
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/15/charlotte-city-council-defers-vote-air-conditioning-requirements-homes/) (center): Charlotte City Council defers vote on air conditioning requirements for homes
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-city-council-vote-proposed-ac-mandate/WMWHHW4XMNED3OWTW7QRP3JMQY/) (center): Charlotte City Council to vote on proposed AC mandate
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-city-council/charlotte-council-delays-vote-on-citywide-ac-mandate/) (center): Charlotte council delays vote on citywide AC mandate
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/politics/charlotte-city-council-delays-vote-on-proposal-to-require-air-conditioning-in-homes/275-fb111536-8c1c-4d4e-823a-2c7297cb3dd3) (center): Charlotte City Council delays vote on proposal to require air conditioning in homes
 
 
-## 9. US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` `Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 10. Billboard company agrees to replant tree line in Plaza Midwood
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Lutnick expected to come under intense grilling when he testifies before the Senate banking committee on Thursday The US commerce secretary, Howard Lutnick, is coming under increasing fire from senior Congress members including Republicans over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to come under intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. A prominent Republican figure on the committee, Thom Tillis from North Carolina, set the tone of the engagement when he said on… (The Guardian (US))
+CHARLOTTE (QUEEN CITY NEWS) -- A billboard company accused of illegally cutting down protected trees in Charlotte's Plaza Midwood neighborhood has agreed to replant the natural buffer. According to Sustain Charlotte, a local nonprofit, Adams Outdoor Advertising will replant the trees along Independence Boulevard at its own expense. That agreement was apparently secured during a [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’”
-- **Center:** The Hill: “Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’”
+- **Center:** WSOC-TV (ABC Charlotte): “Billboard company agrees to replant trees after NCDOT revokes permit” · Queen City News (FOX 46): “Billboard company agrees to replant tree line in Plaza Midwood” · WCNC (NBC Charlotte): “Billboard company agrees to replant trees after controversial clearing in east Charlotte”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/) (center): Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick) (lean-left): US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’
-
-
-## 10. Lee defies widespread opposition, appoints Han as interior minister
-`Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-President Lee Jae Myung appointed Han Jun-ho as interior minister Monday despite mounting allegations of inflated credentials and a poll showing that only 17 percent of South Koreans considered him fit for the job. The appointment risks further denting Lee's already declining approval rating, as controversies over Han's professional integrity, racist remarks and possible misuse of parental leave have overshadowed debate over his policy capabilities. Lee appointed Han after the National Assembly' (The Korea Herald)
-
-**How it's being framed**
-- **Center:** The Korea Herald: “Lee defies widespread opposition, appoints Han as interior minister” · Yonhap News (English): “(2nd LD) Lee officially appoints new interior, culture ministers”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10968923) (center): Lee defies widespread opposition, appoints Han as interior minister
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261214006452315) (center): (2nd LD) Lee officially appoints new interior, culture ministers
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/billboard-company-agrees-replant-trees-after-ncdot-revokes-permit/YILLCX2L6JGC7M2BSZ5XBLMUZ4/) (center): Billboard company agrees to replant trees after NCDOT revokes permit
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/billboard-company-agrees-to-replant-tree-line-in-plaza-midwood/) (center): Billboard company agrees to replant tree line in Plaza Midwood
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/billboard-company-agrees-to-replant-trees-after-controversial-clearing-in-east-charlotte/275-e14dc268-f30d-48d3-aeef-c667ed70dac6) (center): Billboard company agrees to replant trees after controversial clearing in east Charlotte
 
 
 ---
@@ -173,6 +178,4 @@ President Lee Jae Myung appointed Han Jun-ho as interior minister Monday despite
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 2 matching article(s), latest: “Scoop: House Dems hit with early pressure for AI crackdown” (Axios)
-- [Axios](https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze) (center): Scoop: House Dems hit with early pressure for AI crackdown
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (center): Claude users’ biggest request is AI safety
+No matching coverage this edition.

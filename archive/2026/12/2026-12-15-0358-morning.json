@@ -1,0 +1,699 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-15T08:58:05.646273+00:00",
+  "local_time": "Tuesday, December 15, 2026 · 3:58 AM EST",
+  "local_date": "Dec 15, 2026",
+  "slug": "2026-12-15-0358-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "World leaders and their entourages are staying at Trump’s National Doral Resort and he hosted a dinner at Mar-a-Lago While any political gain for Donald Trump’s hosting of the G20 summit has yet to be calculated, in purely financial terms the US president is already up on the deal. Several attending world leaders, along with their entourages of dozens to hundreds of people, are staying at the Trump National Doral Resort, where the summit is taking place, and paying The Trump Organization for the privilege. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts” · The Guardian (World): “World leaders gather at Trump’s Mar-a-lago resort – as it happened”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “Xi, Trump split on tariffs ahead of trade talks at G20 summit” · The Hill: “Watch: Melania Trump brings ‘Fostering the Future’ to G20 summit”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago” · Washington Examiner: “World leaders take aim at Trump’s tariffs at G20 summit”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 11,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+          "url": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
+          "published": "2026-12-14T23:49:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
+          "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
+          "published": "2026-12-14T20:56:03+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago",
+          "url": "https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/",
+          "published": "2026-12-15T04:16:14+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Melania Trump brings ‘Fostering the Future’ to G20 summit",
+          "url": "https://thehill.com/homenews/administration/6278618-watch-live-melania-trump-fostering-the-future-initiative-g20-summit-miami/",
+          "published": "2026-12-14T16:25:04+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+          "published": "2026-12-15T06:07:03+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "World leaders take aim at Trump’s tariffs at G20 summit",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4833410/world-leaders-take-aim-trump-tariffs-g20/",
+          "published": "2026-12-15T00:31:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Judge tosses charges against James Comey",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A federal judge tossed the government's charges against former FBI director James Comey Monday, ruling prosecutors waited too long to bring charges over an alleged 2016 leak of classified information. Why it matters: The Justice Department has repeatedly tried unsuccessfully to prosecute Comey, one of several Trump foes the federal government has targeted. The case stemmed from allegations that Comey shared national defense information with a reporter through one or more co-conspirators in October 2016, while he was serving as FBI director . Driving the news: Prosecutors raced to file charges… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Judge dismisses classified leak case against former FBI director James Comey” · The Guardian (US): “Judge dismisses Trump officials’ classified leak charges against James Comey”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “US judge dismisses classified leak case against ex-FBI director James Comey” · Axios: “Judge tosses charges against James Comey”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Classified Material Leaks Prosecution of FBI Ex-Director Jim Comey Thrown Out as Untimely” · The Daily Caller: “Trump-Appointed Judge Throws Out Comey Charge”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 10,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.koreaherald.com/article/10970065",
+          "published": "2026-12-15T05:18:59+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Judge dismisses classified leak case against former FBI director James Comey",
+          "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+          "published": "2026-12-14T21:12:34+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Classified Material Leaks Prosecution of FBI Ex-Director Jim Comey Thrown Out as Untimely",
+          "url": "https://reason.com/volokh/2026/12/14/classified-material-leaks-prosecution-of-fbi-ex-director-jim-comey-thrown-out-as-untimely/",
+          "published": "2026-12-14T21:43:17+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge tosses charges against James Comey",
+          "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+          "published": "2026-12-14T21:23:58+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Judge dismisses Trump officials’ classified leak charges against James Comey",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
+          "published": "2026-12-14T22:09:26+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump-Appointed Judge Throws Out Comey Charge",
+          "url": "https://dailycaller.com/2026/12/14/judge-throws-out-comey-charge",
+          "published": "2026-12-14T21:18:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump said Monday that Russian President Vladimir Putin has agreed to extend a holiday ceasefire with Ukraine to include Dec. 24-26 as requested by Trump and Ukrainian President Volodymyr Zelensky. Why it matters: The ceasefire will now span nine days, covering Christmas, New Year's and Orthodox Christmas. According to the Russian ministry of defense It will include the front lines and also long range strikes. Russia and Ukraine are expected later this week to do the biggest prisoner exchange since the start of the war, with more than 3,400 people expected to be released. Trump said… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard” · Al Jazeera English: “G20 summit opens with leaders divided on Ukraine war, international trade”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Western leaders denounce Putin over Ukraine at Trump's G20” · Axios: “Trump: Putin agrees to extend holiday ceasefire with Ukraine” · The Hill: “G20 members fire back at Putin, Lavrov: ‘You are not fighting Nazis’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
+          "url": "https://www.koreaherald.com/article/10970074",
+          "published": "2026-12-15T05:22:45+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
+          "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
+          "published": "2026-12-14T21:41:43+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+          "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+          "published": "2026-12-14T20:25:31+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+          "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+          "published": "2026-12-14T17:25:20+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
+          "published": "2026-12-15T05:57:44+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "G20 members fire back at Putin, Lavrov: ‘You are not fighting Nazis’",
+          "url": "https://thehill.com/policy/international/6279745-g20-leaders-condemn-putin-war/",
+          "published": "2026-12-14T21:32:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Laws requiring schools to display the Ten Commandments in Louisiana and Texas will stand after the Supreme Court declined to hear challenges to the mandates Monday. Why it matters: The move signals the Supreme Court is willing to let states defy its longstanding precedent on the separation of church and state, including when it struck down a nearly identical Kentucky law in 1980. Catch up quick: Louisiana became the first state in decades to require the Ten Commandments be displayed in schools and colleges receiving public funding when Gov. Jeff Landry signed the mandate in 2024. Civil rights… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened” · PBS NewsHour: “News Wrap: Supreme Court allows states to require Ten Commandments in classrooms”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “US Supreme Court allows laws requiring schools to display the Ten Commandments” · Axios: “Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools” · The Hill: “Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Vehicle Problems Send Ten Commandments Cases Off The Rails”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:16:22+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+          "published": "2026-12-15T00:35:00+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Vehicle Problems Send Ten Commandments Cases Off The Rails",
+          "url": "https://reason.com/volokh/2026/12/14/vehicle-problems-send-ten-commandments-cases-off-the-rails/",
+          "published": "2026-12-14T18:03:32+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+          "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana",
+          "published": "2026-12-14T16:27:56+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+          "published": "2026-12-14T23:50:57+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand",
+          "url": "https://thehill.com/homenews/education/6278670-supreme-court-ten-commandments-classrooms-texas/",
+          "published": "2026-12-14T15:28:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “OpenAI claims ChatGPT will use your computer faster than you can with Skydive” · Al Jazeera English: “OpenAI launches AI tool allowing users to control their computer by voice”"
+        },
+        {
+          "lean": "center",
+          "framing": "TechCrunch (AI): “OpenAI’s Skydive offers high-speed voice-controlled computer use” · CNBC: “OpenAI rolls out AI that lets users control a computer by talking to it”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "published": "2026-12-14T19:38:11+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "published": "2026-12-14T19:00:00+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+          "published": "2026-12-14T20:12:47+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+          "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+          "published": "2026-12-15T02:58:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Gemini AI is getting a Muse-like agentic makeover",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Gemini AI is getting a Muse-like agentic makeover”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Google overhauls its Gemini AI agent to better compete with Muse and Dots” · TechCrunch (AI): “Google’s new Gemini agent takes on Muse and Instinct” · Ars Technica: “The free Gemini Agent begins rolling out in Gemini app today”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+          "published": "2026-12-14T19:41:38+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "published": "2026-12-14T17:00:00+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "published": "2026-12-14T17:00:00+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "published": "2026-12-14T17:00:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "India and US sign interim trade deal, eye $500 billion target by 2030",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “India and US sign $500bn trade deal”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “India and US sign interim trade deal, eye $500 billion target by 2030” · CNBC: “Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "India and US sign interim trade deal, eye $500 billion target by 2030",
+          "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-15T06:46:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "India and US sign $500bn trade deal",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal",
+          "published": "2026-12-15T04:58:19+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+          "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+          "published": "2026-12-15T08:33:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "North Korea will propose decisive steps to expand its nuclear forces at a December Workers' Party meeting, official Kim Jong Sik said. (New York Post)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “N. Korea says S. Korea-U.S. NCG meeting provided 'impetus' to advance nuclear activities”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "N. Korea says S. Korea-U.S. NCG meeting provided 'impetus' to advance nuclear activities",
+          "url": "https://en.yna.co.kr/view/AEN20261215000700315",
+          "published": "2026-12-14T21:42:45+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting",
+          "url": "https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/",
+          "published": "2026-12-15T08:37:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Charlotte council delays vote on citywide AC mandate",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- A majority of Charlotte City Council members voted to take no action on a proposed citywide residential air conditioning requirement during their business meeting Monday evening. City staff was asking council to require both rented and owner-occupied units to have AC in at least two rooms from May through Septembers, [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Charlotte City Council defers vote on air conditioning requirements for homes” · WSOC-TV (ABC Charlotte): “Charlotte City Council to vote on proposed AC mandate” · Queen City News (FOX 46): “Charlotte council delays vote on citywide AC mandate” · WCNC (NBC Charlotte): “Charlotte City Council delays vote on proposal to require air conditioning in homes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council defers vote on air conditioning requirements for homes",
+          "url": "https://www.wbtv.com/2026/12/15/charlotte-city-council-defers-vote-air-conditioning-requirements-homes/",
+          "published": "2026-12-15T04:25:56+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council to vote on proposed AC mandate",
+          "url": "https://www.wsoctv.com/news/local/charlotte-city-council-vote-proposed-ac-mandate/WMWHHW4XMNED3OWTW7QRP3JMQY/",
+          "published": "2026-12-14T23:08:51+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte council delays vote on citywide AC mandate",
+          "url": "https://www.qcnews.com/news/charlotte-city-council/charlotte-council-delays-vote-on-citywide-ac-mandate/",
+          "published": "2026-12-15T03:40:44+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council delays vote on proposal to require air conditioning in homes",
+          "url": "https://www.wcnc.com/article/news/politics/charlotte-city-council-delays-vote-on-proposal-to-require-air-conditioning-in-homes/275-fb111536-8c1c-4d4e-823a-2c7297cb3dd3",
+          "published": "2026-12-15T04:24:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Billboard company agrees to replant tree line in Plaza Midwood",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- A billboard company accused of illegally cutting down protected trees in Charlotte's Plaza Midwood neighborhood has agreed to replant the natural buffer. According to Sustain Charlotte, a local nonprofit, Adams Outdoor Advertising will replant the trees along Independence Boulevard at its own expense. That agreement was apparently secured during a [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Billboard company agrees to replant trees after NCDOT revokes permit” · Queen City News (FOX 46): “Billboard company agrees to replant tree line in Plaza Midwood” · WCNC (NBC Charlotte): “Billboard company agrees to replant trees after controversial clearing in east Charlotte”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard company agrees to replant trees after NCDOT revokes permit",
+          "url": "https://www.wsoctv.com/news/local/billboard-company-agrees-replant-trees-after-ncdot-revokes-permit/YILLCX2L6JGC7M2BSZ5XBLMUZ4/",
+          "published": "2026-12-15T03:34:17+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard company agrees to replant tree line in Plaza Midwood",
+          "url": "https://www.qcnews.com/charlotte/billboard-company-agrees-to-replant-tree-line-in-plaza-midwood/",
+          "published": "2026-12-14T21:00:58+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard company agrees to replant trees after controversial clearing in east Charlotte",
+          "url": "https://www.wcnc.com/article/news/local/billboard-company-agrees-to-replant-trees-after-controversial-clearing-in-east-charlotte/275-e14dc268-f30d-48d3-aeef-c667ed70dac6",
+          "published": "2026-12-14T22:03:08+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 12,
+    "center": 25,
+    "right": 7
+  },
+  "stats": {
+    "articles": 574,
+    "stories_found": 400,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-15T08:58:13.724719+00:00",
+  "local_time": "Tuesday, December 15, 2026 · 3:58 AM EST",
+  "local_date": "Dec 15, 2026",
+  "slug": "2026-12-15-0358-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Judge tosses charges against James Comey",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A federal judge tossed the government's charges against former FBI director James Comey Monday, ruling prosecutors waited too long to bring charges over an alleged 2016 leak of classified information. Why it matters: The Justice Department has repeatedly tried unsuccessfully to prosecute Comey, one of several Trump foes the federal government has targeted. The case stemmed from allegations that Comey shared national defense information with a reporter through one or more co-conspirators in October 2016, while he was serving as FBI director . Driving the news: Prosecutors raced to file charges… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge throws out classified leak case against former FBI boss James Comey",
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T02:06:56+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+          "published": "2026-12-15T08:38:01+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge tosses charges against James Comey",
+          "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+          "published": "2026-12-14T21:23:58+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Federal judge halts prosecution of Comey on leak charges, citing statute of limitations",
+          "url": "https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/",
+          "published": "2026-12-14T21:15:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Charlotte council delays vote on citywide AC mandate",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- A majority of Charlotte City Council members voted to take no action on a proposed citywide residential air conditioning requirement during their business meeting Monday evening. City staff was asking council to require both rented and owner-occupied units to have AC in at least two rooms from May through Septembers, [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council defers vote on air conditioning requirements for homes",
+          "url": "https://www.wbtv.com/2026/12/15/charlotte-city-council-defers-vote-air-conditioning-requirements-homes/",
+          "published": "2026-12-15T04:25:56+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council to vote on proposed AC mandate",
+          "url": "https://www.wsoctv.com/news/local/charlotte-city-council-vote-proposed-ac-mandate/WMWHHW4XMNED3OWTW7QRP3JMQY/",
+          "published": "2026-12-14T23:08:51+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte council delays vote on citywide AC mandate",
+          "url": "https://www.qcnews.com/news/charlotte-city-council/charlotte-council-delays-vote-on-citywide-ac-mandate/",
+          "published": "2026-12-15T03:40:44+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council delays vote on proposal to require air conditioning in homes",
+          "url": "https://www.wcnc.com/article/news/politics/charlotte-city-council-delays-vote-on-proposal-to-require-air-conditioning-in-homes/275-fb111536-8c1c-4d4e-823a-2c7297cb3dd3",
+          "published": "2026-12-15T04:24:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Laws requiring schools to display the Ten Commandments in Louisiana and Texas will stand after the Supreme Court declined to hear challenges to the mandates Monday. Why it matters: The move signals the Supreme Court is willing to let states defy its longstanding precedent on the separation of church and state, including when it struck down a nearly identical Kentucky law in 1980. Catch up quick: Louisiana became the first state in decades to require the Ten Commandments be displayed in schools and colleges receiving public funding when Gov. Jeff Landry signed the mandate in 2024. Civil rights… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:16:22+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "published": "2026-12-14T22:01:23+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+          "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana",
+          "published": "2026-12-14T16:27:56+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand",
+          "url": "https://thehill.com/homenews/education/6278670-supreme-court-ten-commandments-classrooms-texas/",
+          "published": "2026-12-14T15:28:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Bobby Fray: Substance, colour, class",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Robert ‘Bobby’ Fray, regarded as one of Jamaica’s most outstanding journalists, sports commentators and analysts, has died. He was 77. Bobby, as he was known to almost everyone, worked at Radio Jamaica, The Jamaica Record and Television Jamaica. He was also renowned for his commentary at ‘Champs’, becoming the voice of the National Stadium. His broadcasting repertoire extended beyond news reporting to cricket, football and athletics commentary. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bobby Fray: Substance, colour, class",
+          "url": "http://jamaica-gleaner.com/article/news/20261215/bobby-fray-substance-colour-class",
+          "published": "2026-12-15T06:10:15+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bobby Fray’s passing a significant loss to Jamaican sport, says JAAA",
+          "url": "https://www.jamaicaobserver.com/2026/12/14/bobby-frays-passing-significant-loss-jamaican-sport-says-jaaa/",
+          "published": "2026-12-14T16:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Billboard company agrees to replant tree line in Plaza Midwood",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- A billboard company accused of illegally cutting down protected trees in Charlotte's Plaza Midwood neighborhood has agreed to replant the natural buffer. According to Sustain Charlotte, a local nonprofit, Adams Outdoor Advertising will replant the trees along Independence Boulevard at its own expense. That agreement was apparently secured during a [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard company agrees to replant trees after NCDOT revokes permit",
+          "url": "https://www.wsoctv.com/news/local/billboard-company-agrees-replant-trees-after-ncdot-revokes-permit/YILLCX2L6JGC7M2BSZ5XBLMUZ4/",
+          "published": "2026-12-15T03:34:17+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard company agrees to replant tree line in Plaza Midwood",
+          "url": "https://www.qcnews.com/charlotte/billboard-company-agrees-to-replant-tree-line-in-plaza-midwood/",
+          "published": "2026-12-14T21:00:58+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard company agrees to replant trees after controversial clearing in east Charlotte",
+          "url": "https://www.wcnc.com/article/news/local/billboard-company-agrees-to-replant-trees-after-controversial-clearing-in-east-charlotte/275-e14dc268-f30d-48d3-aeef-c667ed70dac6",
+          "published": "2026-12-14T22:03:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump on Monday night is scheduled to host world leaders for a dinner at Mar-a-Lago during the Group of 20 (G20) summit, which is taking place at Trump National Doral Miami. The day started with the traditional “family photo,” which notably included Chinese President Xi Jinping, Russian Foreign Minister Sergey Lavrov and some leaders… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump Accused of Falling Asleep Again at G20 Summit",
+          "url": "https://www.newsweek.com/trump-accused-falling-asleep-again-g20-summit-12825506",
+          "published": "2026-12-15T07:41:02+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "G20 opens in Miami. See what Trump laid out for world leaders.",
+          "url": "https://www.wbtv.com/2026/12/15/g20-opens-miami-see-what-trump-laid-out-world-leaders/",
+          "published": "2026-12-15T00:07:14+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T21:38:18+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+          "published": "2026-12-15T01:06:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+          "url": "https://www.wbtv.com/2026/12/15/brandon-miller-scores-23-hornets-beat-raptors-110-99-1st-win-streak-since-october/",
+          "published": "2026-12-15T04:45:25+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+          "url": "https://www.wsoctv.com/news/local/brandon-miller-scores-23-hornets-beat-raptors-110-99-1st-win-streak-since-october/X66VB47QUFEYLFNFMLO5FDTFJU/",
+          "published": "2026-12-15T03:19:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Ennis: Sabotage claims cannot be based on rumours",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Arguing that Prime Minister Dr Andrew Holness’ utterances about saboteurs in the public sector were causing public servants to feel “demoralised”, Jamaica Confederation of Trade Unions (JCTU) President St Patrice Ennis is urging the head of Government to present cogent evidence of such activities so that such persons can face due process. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ennis: Sabotage claims cannot be based on rumours",
+          "url": "http://jamaica-gleaner.com/article/news/20261215/ennis-sabotage-claims-cannot-be-based-rumours",
+          "published": "2026-12-15T06:10:28+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 22,
+    "right": 0
+  },
+  "stats": {
+    "articles": 253,
+    "stories_found": 207,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

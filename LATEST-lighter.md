@@ -1,84 +1,96 @@
 # The Lighter Brief: Morning edition
-_Monday, December 14, 2026 · 5:15 AM EST · 143 articles from 22 outlets · basic mode (outlet blurbs)_
+_Tuesday, December 15, 2026 · 3:58 AM EST · 253 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
+## 1. Judge tosses charges against James Comey
+`US Headlines` · Covered by 4 outlets
+
+A federal judge tossed the government's charges against former FBI director James Comey Monday, ruling prosecutors waited too long to bring charges over an alleged 2016 leak of classified information. Why it matters: The Justice Department has repeatedly tried unsuccessfully to prosecute Comey, one of several Trump foes the federal government has targeted. The case stemmed from allegations that Comey shared national defense information with a reporter through one or more co-conspirators in October 2016, while he was serving as FBI director . Driving the news: Prosecutors raced to file charges… (Axios)
+
+**Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss): Judge throws out classified leak case against former FBI boss James Comey
+- [NPR](https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey): Judge dismisses classified leak case against ex-FBI director James Comey
+- [Axios](https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge): Judge tosses charges against James Comey
+- [The Hill](https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/): Federal judge halts prosecution of Comey on leak charges, citing statute of limitations
+
+
+## 2. Charlotte council delays vote on citywide AC mandate
 `Charlotte` · Covered by 4 outlets
 
-CHARLOTTE, N.C. (AP) -- Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday. Tommy Tremble had five receptions for 87 yards and two touchdowns [...] (Queen City News (FOX 46))
+CHARLOTTE (QUEEN CITY NEWS) -- A majority of Charlotte City Council members voted to take no action on a proposed citywide residential air conditioning requirement during their business meeting Monday evening. City staff was asking council to require both rented and owner-occupied units to have AC in at least two rooms from May through Septembers, [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/14/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/): Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/): Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
-- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/bryce-young-chuba-hubbard-combine-for-7-tds-as-panthers-defeat-saints-52-35/): Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/nfl/panthers/bryce-young-chuba-hubbard-continue-climb-up-panthers-season-leader-boards/275-625a2f01-c904-481b-969d-15949e63c611): Young, Hubbard continue climb up Panthers season-leader boards
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/15/charlotte-city-council-defers-vote-air-conditioning-requirements-homes/): Charlotte City Council defers vote on air conditioning requirements for homes
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-city-council-vote-proposed-ac-mandate/WMWHHW4XMNED3OWTW7QRP3JMQY/): Charlotte City Council to vote on proposed AC mandate
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-city-council/charlotte-council-delays-vote-on-citywide-ac-mandate/): Charlotte council delays vote on citywide AC mandate
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/politics/charlotte-city-council-delays-vote-on-proposal-to-require-air-conditioning-in-homes/275-fb111536-8c1c-4d4e-823a-2c7297cb3dd3): Charlotte City Council delays vote on proposal to require air conditioning in homes
 
 
-## 2. US reportedly offers Cuban leaders exile as military threats mount
-`Jamaica` `US Headlines` · Covered by 1 outlet
+## 3. Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools
+`US Headlines` · Covered by 4 outlets
 
-US President Donald Trump has downplayed reports that his administration is considering military action to overthrow Cuba’s communist government before the end of the year, even as tensions between Washington and Havana continue to escalate. Speaking to reporters on Saturday at Palm Beach International Airport in Florida, Trump said his administration was “not thinking about that quite yet, but Cuba’s in dire trouble.” (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261214/us-reportedly-offers-cuban-leaders-exile-military-threats-mount): US reportedly offers Cuban leaders exile as military threats mount
-
-
-## 3. Azan loses appeal against security, property firms after robbery
-`Jamaica` `Cute Animals` · Covered by 1 outlet
-
-Businessman Gassan Azan has suffered another legal defeat after the Court of Appeal rejected his bid to hold a property company and a security firm liable for injuries he sustained during an armed robbery in downtown Kingston in 2008. Azan was stabbed and slashed several times by an unidentified attacker who attempted to rob him of $700,000 he was carrying in a bag to deposit at the Bank of Nova Scotia’s Scotia Centre branch. He was also bitten three times by a security dog that intervened during the attack. (The Jamaica Gleaner)
+Laws requiring schools to display the Ten Commandments in Louisiana and Texas will stand after the Supreme Court declined to hear challenges to the mandates Monday. Why it matters: The move signals the Supreme Court is willing to let states defy its longstanding precedent on the separation of church and state, including when it struck down a nearly identical Kentucky law in 1980. Catch up quick: Louisiana became the first state in decades to require the Ten Commandments be displayed in schools and colleges receiving public funding when Gov. Jeff Landry signed the mandate in 2024. Civil rights… (Axios)
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261214/azan-loses-appeal-against-security-property-firms-after-robbery): Azan loses appeal against security, property firms after robbery
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss): US Supreme Court allows laws requiring schools to display the Ten Commandments
+- [NPR](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments): Supreme Court leaves in place laws requiring Ten Commandments in public schools
+- [Axios](https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana): Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools
+- [The Hill](https://thehill.com/homenews/education/6278670-supreme-court-ten-commandments-classrooms-texas/): Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand
 
 
-## 4. Byfield wants employers, HEART to help unlock jobs for deaf graduates
-`Jamaica` · Covered by 1 outlet
+## 4. Bobby Fray: Substance, colour, class
+`Jamaica` · Covered by 2 outlets
 
-Despite rising numbers of deaf and hard-of-hearing Jamaicans earning university and college qualifications, many are finding that a degree is no guarantee of employment as several barriers continue to shut them out of the labour market, asserts one stakeholder. Porsha Byfield, principal of the May Pen Unit for the Deaf, says the struggle to secure meaningful work has become a painful reality for an increasing number of such graduates, exposing a deep disconnect between educational achievement and economic inclusion. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261214/byfield-wants-employers-heart-help-unlock-jobs-deaf-graduates): Byfield wants employers, HEART to help unlock jobs for deaf graduates
-
-
-## 5. St James teachers salute Paul Adams
-`Jamaica` `US Headlines` · Covered by 1 outlet
-
-WESTERN BUREAU: Last Tuesday, Paul Adams turned up at the Jamaica Teachers’ Association (JTA) regional office in Montego Bay, St James, to participate in an event honouring educators, only to discover that he was the person being recognised for his exemplary service to education. In addition to soaking up the accolades that came his way, the retired Adams, who served two terms as JTA president, could not resist the opportunity to use the occasion to make yet another appeal for greater support for Jamaica’s children, particularly those from the poorest households. (The Jamaica Gleaner)
+Robert ‘Bobby’ Fray, regarded as one of Jamaica’s most outstanding journalists, sports commentators and analysts, has died. He was 77. Bobby, as he was known to almost everyone, worked at Radio Jamaica, The Jamaica Record and Television Jamaica. He was also renowned for his commentary at ‘Champs’, becoming the voice of the National Stadium. His broadcasting repertoire extended beyond news reporting to cricket, football and athletics commentary. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261214/st-james-teachers-salute-paul-adams): St James teachers salute Paul Adams
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261215/bobby-fray-substance-colour-class): Bobby Fray: Substance, colour, class
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/14/bobby-frays-passing-significant-loss-jamaican-sport-says-jaaa/): Bobby Fray’s passing a significant loss to Jamaican sport, says JAAA
 
 
-## 6. PM expresses regret at lingering Melissa hardship for second Christmas
-`Jamaica` `US Headlines` · Covered by 1 outlet
+## 5. Billboard company agrees to replant tree line in Plaza Midwood
+`Charlotte` · Covered by 3 outlets
 
-WESTERN BUREAU: More than a year after Hurricane Melissa laid waste to sections of western Jamaica, thousands of families are still grappling with the consequences of the disaster, with some facing a second Christmas without the comfort and security of the homes they once occupied. With Christmas Day less than two weeks away, Prime Minister Dr Andrew Holness has acknowledged that the recovery remains incomplete, even as the Government races to distribute 90 per cent of the grants under its ROOFS programme before December 25. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261214/pm-expresses-regret-lingering-melissa-hardship-second-christmas): PM expresses regret at lingering Melissa hardship for second Christmas
-
-
-## 7. Blake urges Jamaica to fill envoy post in Washington
-`Jamaica` · Covered by 1 outlet
-
-The Jamaican Government is being urged to move swiftly to fill the post of ambassador to the United States, which has remained vacant for the past six months. Ambassador Byron Blake, former deputy permanent representative of Jamaica to the United Nations, said the country is at a disadvantage while the position remains unoccupied. “Even when you have good staffing, without an ambassador, you are at a definite disadvantage, and in a time like this when there is so much happening, you are really at a disadvantage not having an ambassador,” Blake told The Gleaner. (The Jamaica Gleaner)
+CHARLOTTE (QUEEN CITY NEWS) -- A billboard company accused of illegally cutting down protected trees in Charlotte's Plaza Midwood neighborhood has agreed to replant the natural buffer. According to Sustain Charlotte, a local nonprofit, Adams Outdoor Advertising will replant the trees along Independence Boulevard at its own expense. That agreement was apparently secured during a [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261214/blake-urges-jamaica-fill-envoy-post-washington): Blake urges Jamaica to fill envoy post in Washington
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/billboard-company-agrees-replant-trees-after-ncdot-revokes-permit/YILLCX2L6JGC7M2BSZ5XBLMUZ4/): Billboard company agrees to replant trees after NCDOT revokes permit
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/billboard-company-agrees-to-replant-tree-line-in-plaza-midwood/): Billboard company agrees to replant tree line in Plaza Midwood
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/billboard-company-agrees-to-replant-trees-after-controversial-clearing-in-east-charlotte/275-e14dc268-f30d-48d3-aeef-c667ed70dac6): Billboard company agrees to replant trees after controversial clearing in east Charlotte
 
 
-## 8. Charlotte leaders split over proposed AC ordinance mandate
+## 6. Watch: Trump hosts G20 banquet dinner at Mar-a-Lago
+`US Headlines` · Covered by 4 outlets
+
+President Trump on Monday night is scheduled to host world leaders for a dinner at Mar-a-Lago during the Group of 20 (G20) summit, which is taking place at Trump National Doral Miami. The day started with the traditional “family photo,” which notably included Chinese President Xi Jinping, Russian Foreign Minister Sergey Lavrov and some leaders… (The Hill)
+
+**Read it yourself:**
+- [Newsweek](https://www.newsweek.com/trump-accused-falling-asleep-again-g20-summit-12825506): Trump Accused of Falling Asleep Again at G20 Summit
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/15/g20-opens-miami-see-what-trump-laid-out-world-leaders/): G20 opens in Miami. See what Trump laid out for world leaders.
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss): Diplomacy and Trump branding collide at G20 summit
+- [The Hill](https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/): Watch: Trump hosts G20 banquet dinner at Mar-a-Lago
+
+
+## 7. Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October
 `Charlotte` · Covered by 2 outlets
 
-CHARLOTTE (QUEEN CITY NEWS) -- Should landlords and homeowners be required to have air conditioning during the summer months? That question will be before Charlotte City Council Monday night. Council is being asked to update an ordinance that would require both rented and owner-occupied residences to have at least two rooms that are at 80 [...] (Queen City News (FOX 46))
+Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night. (WSOC-TV (ABC Charlotte))
 
 **Read it yourself:**
-- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/charlotte-city-council-to-consider-citywide-ac-mandate/): Charlotte leaders split over proposed AC ordinance mandate
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/city-of-charlotte-proposed-air-conditioning-changes/275-eaf4b79d-7f9c-423d-b02e-42e2d0f03cee): What to know about the City of Charlotte's proposed Air Conditioning changes come 2027
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/15/brandon-miller-scores-23-hornets-beat-raptors-110-99-1st-win-streak-since-october/): Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/brandon-miller-scores-23-hornets-beat-raptors-110-99-1st-win-streak-since-october/X66VB47QUFEYLFNFMLO5FDTFJU/): Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October
+
+
+## 8. Ennis: Sabotage claims cannot be based on rumours
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+Arguing that Prime Minister Dr Andrew Holness’ utterances about saboteurs in the public sector were causing public servants to feel “demoralised”, Jamaica Confederation of Trade Unions (JCTU) President St Patrice Ennis is urging the head of Government to present cogent evidence of such activities so that such persons can face due process. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261215/ennis-sabotage-claims-cannot-be-based-rumours): Ennis: Sabotage claims cannot be based on rumours
 
 
 ---
