@@ -1,0 +1,712 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-16T09:58:13.098610+00:00",
+  "local_time": "Wednesday, December 16, 2026 · 4:58 AM EST",
+  "local_date": "Dec 16, 2026",
+  "slug": "2026-12-16-0458-morning",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+      "topics": [],
+      "summary": "The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say shot and killed Alex Pretti in January. Why it matters: The state-level charges against agent Jesus Ochoa set the stage for a public reckoning over Pretti's killing as federal officials continue to withhold key evidence in the case from state and local investigators. The charges are also likely to tee up a bitter legal battle over the limits of federal agents' authority. Flashback: Agents shot and killed Pretti after he came to another demonstrator's aid during a South… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Minnesota prosecutors charge federal agent with murder of Alex Pretti” · Vox: “Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “US: ICE agent who killed Alex Pretti charged with murder” · Axios: “Minnesota prosecutors charge federal agent in Alex Pretti's killing” · The Hill: “Minnesota brings charges against officer for fatal shooting of Alex Pretti”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Border Patrol Agent Charged With Murder In Killing Of Alex Pretti”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 6,
+        "right": 1
+      },
+      "n_outlets": 10,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US: ICE agent who killed Alex Pretti charged with murder",
+          "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-16T05:47:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+          "published": "2026-12-15T22:18:24+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti",
+          "url": "https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och",
+          "published": "2026-12-15T21:07:55+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+          "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+          "published": "2026-12-15T20:05:05+00:00"
+        },
+        {
+          "source": "Vox",
+          "lean": "left",
+          "bucket": "left",
+          "title": "Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds",
+          "url": "https://www.vox.com/politics/514486/supreme-court-alex-pretti-murder-jesus-ochoa",
+          "published": "2026-12-15T21:55:19+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Minnesota brings charges against officer for fatal shooting of Alex Pretti",
+          "url": "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
+          "published": "2026-12-15T20:05:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Watch: Trump gives remarks as G20 summit wraps up",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence. The press conference comes after the first day of meetings included criticism of Russian President Vladimir Putin over the… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “WATCH: Trump holds news conference at G20 summit” · NPR: “Takeaways from the Trump-hosted G20 summit”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Why Trump's G20 press conference remarks matter for Ukraine” · The Hill: “Watch: Trump gives remarks as G20 summit wraps up”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “President Trump declares America 'undisputed leader of the world' as G20 summit concludes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T02:42:29+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH: Trump holds news conference at G20 summit",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-holds-news-conference-at-g20-summit",
+          "published": "2026-12-15T20:52:37+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+          "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+          "published": "2026-12-16T00:35:55+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: Trump gives remarks as G20 summit wraps up",
+          "url": "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/",
+          "published": "2026-12-15T19:27:40+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Takeaways from the Trump-hosted G20 summit",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "published": "2026-12-15T17:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "House GOP revolt tanks bid to advance defense policy bill",
+      "topics": [
+        "US Headlines",
+        "Charlotte Local"
+      ],
+      "summary": "Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks, imperiling its passage before the end of the year. Why it matters: Congress has passed the National Defense Authorization Act on a bipartisan basis for 65 consecutive years, a streak that is now in jeopardy. Four Republicans, Reps. Tim Burchett (R-Tenn.), Warren Davidson (R-Ohio), Thomas Massie (R-Ky.) and Victoria Spartz (R-Ind.), voted with all Democrats to defeat a so-called rule that would have opened debate on the legislation. The House is scheduled to be in… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “House GOP revolt tanks bid to advance defense policy bill” · The Hill: “These 4 Republicans tanked defense policy bill on House floor”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “House’s Attempt To Advance Major Defense Bill Fails”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House GOP revolt tanks bid to advance defense policy bill",
+          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+          "published": "2026-12-15T22:20:58+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+          "published": "2026-12-15T23:23:42+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "House’s Attempt To Advance Major Defense Bill Fails",
+          "url": "https://dailycaller.com/2026/12/15/rule-vote-ndaa-fails-four-republicans",
+          "published": "2026-12-15T22:30:13+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "These 4 Republicans tanked defense policy bill on House floor",
+          "url": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/",
+          "published": "2026-12-16T00:05:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "US House passes college sports bill capping international athletes at 20%",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed a revised version of a college sports bill late on Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules governing athlete compensation and transfers. The bill, known as the Protect College Sports Act, passed in a 218-205 vote as some Democrats joined the Republican majority, less than a… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US House passes college sports bill capping international athletes at 20%”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “List of House Republicans Who Voted Against Trump-Backed College Sports Act” · The Hill: “College sports bill narrowly clears key House hurdle”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks” · Washington Examiner: “House sends Trump-backed college sports overhaul back to Senate”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "List of House Republicans Who Voted Against Trump-Backed College Sports Act",
+          "url": "https://www.newsweek.com/list-of-house-republicans-who-voted-against-trump-backed-college-sports-act-12829420",
+          "published": "2026-12-16T04:25:24+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US House passes college sports bill capping international athletes at 20%",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
+          "published": "2026-12-16T02:16:08+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
+          "url": "https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks",
+          "published": "2026-12-16T02:35:29+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "College sports bill narrowly clears key House hurdle",
+          "url": "https://thehill.com/homenews/house/6283316-house-passes-pcsa-procedural-rule/",
+          "published": "2026-12-15T22:21:45+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "House sends Trump-backed college sports overhaul back to Senate",
+          "url": "https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/",
+          "published": "2026-12-16T02:55:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Federal grand jury declined to indict James Comey over alleged leak",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Decision came days before federal judge dismissed charge ex-FBI director authorized disclosure of classified material A federal grand jury declined to return an indictment last week against former FBI director James Comey, a prosecutor told a judge on Tuesday. The decision on Friday came days before a federal judge dismissed an unusual charging document that had accused Comey, a foe of Donald Trump, of authorizing a disclosure of classified information to a reporter 10 years ago. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Grand jury refused to indict Comey in classified leak case, prosecutor says” · The Guardian (US): “Federal grand jury declined to indict James Comey over alleged leak”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Grand jury rejected Comey indictment in classified leak case”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “The Dismissed Espionage Act Charges Against James Comey Stemmed From Trump's Personal Vendetta”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Grand jury rejected Comey indictment in classified leak case",
+          "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+          "published": "2026-12-16T02:24:49+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+          "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+          "published": "2026-12-16T00:38:30+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "The Dismissed Espionage Act Charges Against James Comey Stemmed From Trump's Personal Vendetta",
+          "url": "https://reason.com/2026/12/16/the-dismissed-espionage-act-charges-against-james-comey-stemmed-from-trumps-personal-vendetta/",
+          "published": "2026-12-16T05:01:22+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal grand jury declined to indict James Comey over alleged leak",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+          "published": "2026-12-15T23:40:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "North Korea fired multiple projectiles, including close-range ballistic missiles, toward the Yellow Sea on Wednesday, the South Korean military said, ahead of a planned summit between President Lee Jae Myung and US President Donald Trump this week. The Joint Chiefs of Staff said it detected the missiles launched from the Jongju area of North Phyongan Province at around 4:20 p.m., without providing further details. The missiles launched were believed to be a KN-23 type missile. CRBMs refer to bal (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS” · The Korea Herald: “N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “North Korea launches unidentified projectile toward sea, South Korea says”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
+          "url": "https://en.yna.co.kr/view/AEN20261209009151315",
+          "published": "2026-12-16T09:35:58+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "North Korea launches unidentified projectile toward sea, South Korea says",
+          "url": "https://nypost.com/2026/12/16/world-news/north-korea-launches-unidentified-projectile-toward-sea-south-korea-says/",
+          "published": "2026-12-16T09:51:01+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
+          "url": "https://www.koreaherald.com/article/10971836",
+          "published": "2026-12-16T09:50:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "'Avengers: Doomsday' is out in Korea. Here's what you need to know",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Korean moviegoers got to see Marvel's most crowded team-up before anyone else in the world, and the hype shows no sign of slowing down. \"Avengers: Doomsday\" opened here Wednesday, two days ahead of North America, in what Walt Disney Company Korea called the film's first release anywhere. Going into opening day, the movie had already sold just under 1.6 million tickets in presales alone, or nearly 8 in 10 of all advance tickets booked nationwide at the time, according to the state-run Korean Film (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Of course the Avengers sat down with Kai Cenat”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “'Avengers: Doomsday' is out in Korea. Here's what you need to know” · BBC News (World): “Avengers Doomsday: Reviews pan Marvel's hyped reunion”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "'Avengers: Doomsday' is out in Korea. Here's what you need to know",
+          "url": "https://www.koreaherald.com/article/10971504",
+          "published": "2026-12-16T06:07:03+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Of course the Avengers sat down with Kai Cenat",
+          "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+          "published": "2026-12-15T19:00:00+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T04:54:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "LG’s 116-inch Micro RGB TV brings finer color detail",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "LG Electronics on Wednesday unveiled a 116-inch TV that adds cyan to the standard red, green and blue backlight to better distinguish subtle shades between blue and green. The TV will be on display at LG’s showcase in Las Vegas ahead of CES 2027. The new model, the LG Quad Color Micro RGB AI, pairs its four-color backlight with a matching filter system called Quad Color Enhancer. LG said the TV’s color performance is up to 130 percent of the BT.2020 reference gamut. The individual LED chips are (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Sky blue is the future of LG’s RGB LED TVs”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “LG’s 116-inch Micro RGB TV brings finer color detail” · Yonhap News (English): “LG Electronics to unveil 4-color micro RGB TV at CES 2027”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "LG’s 116-inch Micro RGB TV brings finer color detail",
+          "url": "https://www.koreaherald.com/article/10971472",
+          "published": "2026-12-16T05:50:25+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Sky blue is the future of LG’s RGB LED TVs",
+          "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+          "published": "2026-12-16T01:00:00+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "LG Electronics to unveil 4-color micro RGB TV at CES 2027",
+          "url": "https://en.yna.co.kr/view/AEN20261216003600320",
+          "published": "2026-12-16T01:00:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "2 dead, 2 injured in shooting involving vehicle that crashed into West Ashley Kohl’s",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Two people are dead, and two others are seriously injured after a shooting at a shopping center in West Ashley on Tuesday. (WBTV (CBS Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “2 dead, 2 injured in shooting involving vehicle that crashed into West Ashley Kohl’s” · The Hill: “1 dead, 3 injured in South Carolina shopping center shooting: Police”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “2 killed, 2 seriously injured in Charleston shopping center shooting”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 dead, 2 injured in shooting involving vehicle that crashed into West Ashley Kohl’s",
+          "url": "https://www.wbtv.com/2026/12/15/shooting-reported-west-ashley-shopping-center/",
+          "published": "2026-12-16T09:22:46+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "2 killed, 2 seriously injured in Charleston shopping center shooting",
+          "url": "https://nypost.com/2026/12/16/us-news/south-carolina-shopping-center-shooting-kills-2-injures-2-in-charleston/",
+          "published": "2026-12-16T09:47:27+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1 dead, 3 injured in South Carolina shopping center shooting: Police",
+          "url": "https://thehill.com/homenews/state-watch/6282956-at-least-1-dead-3-injured-in-south-carolina-shopping-center-shooting-police/",
+          "published": "2026-12-15T20:44:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "President Donald Trump defended his support of scandal-plagued Nvidia CEO Jensen Huang on Tuesday, saying the tech giant could go work for China “if you treat him badly enough.” During a press conference at the G20 summit in Miami, Trump was asked by reporters about his support for Huang given that Nvidia’s stock had fallen […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "CNBC: “Nvidia’s Huang admitted to affairs with more foreign nationals, sources say” · The Hill: “Jensen Huang admitted to sex with more foreign women: Report”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "published": "2026-12-16T07:25:17+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4835528/trump-jensen-huang-china/",
+          "published": "2026-12-16T00:30:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jensen Huang admitted to sex with more foreign women: Report",
+          "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+          "published": "2026-12-16T02:09:45+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "5 matching article(s), latest: “Trump closes G20 summit saying Putin wants a deal, but Zelensky does not” (BBC News (World))",
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T09:49:23+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance",
+          "published": "2026-12-16T08:17:07+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+          "published": "2026-12-16T05:06:20+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "published": "2026-12-15T23:55:24+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "published": "2026-12-15T19:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 20,
+    "right": 9
+  },
+  "stats": {
+    "articles": 610,
+    "stories_found": 429,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

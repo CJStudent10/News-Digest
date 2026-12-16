@@ -1,5 +1,5 @@
 # The Lighter Brief: Morning edition
-_Wednesday, December 16, 2026 · 12:15 AM EST · 284 articles from 22 outlets · basic mode (outlet blurbs)_
+_Wednesday, December 16, 2026 · 4:58 AM EST · 257 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
@@ -17,72 +17,69 @@ President Trump is set to sit for a deposition Jan. 19 in his $10 billion defama
 - [The Hill](https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/): Trump to sit for January deposition in $10B BBC defamation case
 
 
-## 2. Charlotte business leaders to discuss region's economic future at annual outlook event
-`Charlotte` · Covered by 3 outlets
+## 2. FDA approves first-of-its-kind blood test that can detect multiple cancers
+`Health & Medicine` · Covered by 2 outlets
 
-Bank of America, Duke Energy and Carolina Panthers leaders are among those expected to take part in the annual Charlotte Regional Business Alliance event. (WCNC (NBC Charlotte))
+The Food and Drug Administration (FDA) on Tuesday announced it has approved a first-of-its-kind blood test that can detect dozens of different cancers, including those for which there are no recommended screening options. The agency granted approval to Galleri, a multi-cancer prescription test developed by the biotechnology company GRAIL. According to the company, the single… (The Hill)
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/): FDA approves first-of-its-kind blood test that can detect multiple cancers
+- [NPR Health](https://www.npr.org/2026/12/16/nx-s1-6080114/fda-approves-new-cancer-blood-test): FDA approves new cancer blood test
+
+
+## 3. Sentencing delay for cop who took inmate home
+`Jamaica` · Covered by 1 outlet
+
+Corporal Ricardo Rose’s sentencing hearing has been pushed back to January 15 after proceedings in the Kingston and St Andrew Parish Court were aborted on Monday due to the unavailability of his character witness. Rose, who pleaded guilty to misconduct in public office in October, was scheduled to return to court for his attorney, Orville Morgan, to make submissions in mitigation before Parish Judge Alwayne Smith. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261216/sentencing-delay-cop-who-took-inmate-home): Sentencing delay for cop who took inmate home
+
+
+## 4. FID eyes cop’s assets after $3.5m cocaine bust
+`Jamaica` · Covered by 1 outlet
+
+The Financial Investigations Division (FID) has served a notice on Inspector Martin Walker, signalling its intention to seize the cop’s assets if he is convicted of cocaine-related charges, stemming from the discovery of more than 12 pounds of cocaine in his motor vehicle earlier this year. Walker, a 31-year veteran of the Jamaica Constabulary Force, was served with the commitment notice as he appeared in the Kingston and St Andrew Parish Court on Monday, where his $2-million bail was extended. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261216/fid-eyes-cops-assets-after-35m-cocaine-bust): FID eyes cop’s assets after $3.5m cocaine bust
+
+
+## 5. Bureau wants spyware, stalking, economic abuse sanctioned under domestic violence law
+`Jamaica` · Covered by 1 outlet
+
+The Bureau of Gender Affairs and its parent ministry are pushing for the expansion of the definition of domestic violence to include physical, sexual, psychological, emotional, and economic abuse. According to the Bureau, the definition should also include coercive control and intimidation; stalking and harassment; and technology-facilitated abuse such as spyware, tracking, threats by phone, or social media and non-consensual sharing of intimate images. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261216/bureau-wants-spyware-stalking-economic-abuse-sanctioned-under-domestic): Bureau wants spyware, stalking, economic abuse sanctioned under domestic violence law
+
+
+## 6. Cabbie hit with several charges in Beryllium heist
+`Jamaica` · Covered by 1 outlet
+
+The police have filed almost a dozen criminal charges against a taxi operator who they allege was one of the five thugs involved in the multimillion-dollar robbery of a Beryllium cash-in-transit vehicle last month. New details have also emerged about the November 9 heist inside a busy commercial plaza in Liguanea, St Andrew, including the wild gunfight that erupted between the armed guards and their attackers. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261216/cabbie-hit-several-charges-beryllium-heist): Cabbie hit with several charges in Beryllium heist
+
+
+## 7. SYSTEM FAILURE
+`Jamaica` `Health & Medicine` · Covered by 1 outlet
+
+Attorney-at-law Bert Samuels believes Jamaica will continue to fall short of international standards when the United Nations Human Rights Committee (UNHRC) next evaluates the country in 2034 unless there is a complete overhaul of the correctional system to address overcrowding and improve conditions for people in state custody. In a 16-page report released in November, the UNHRC raised concerns about overcrowding in prisons, lengthy pre-trial detention, and the security and treatment of people in State custody. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261216/system-failure): SYSTEM FAILURE
+
+
+## 8. What’s next for Charlotte? David Tepper, business leaders weigh AI, population growth and city’s future
+`Charlotte` · Covered by 2 outlets
+
+“I don’t think people in Charlotte realize how special Charlotte is,” Tepper said. (WBTV (CBS Charlotte))
 
 **Read it yourself:**
 - [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/16/whats-next-charlotte-david-tepper-business-leaders-weigh-ai-population-growth-citys-future/): What’s next for Charlotte? David Tepper, business leaders weigh AI, population growth and city’s future
 - [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/david-tepper-shares-vision-charlottes-future-embraces-ai/3LTUZ4O4ENCHVJIGLWYAGJ5YVM/): David Tepper shares vision for Charlotte’s future, embraces AI
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/money/economy/charlotte-business-leaders-to-discuss-economic-future-at-annual-outlook-event/275-0de1b33f-3a25-4091-8c6e-efdf24e721d4): Charlotte business leaders to discuss region's economic future at annual outlook event
-
-
-## 3. Supreme Court refuses Washington wrestler’s emergency request over state’s transgender athletes policy
-`US Headlines` · Covered by 2 outlets
-
-The Supreme Court on Tuesday sided against a high school wrestler in Washington state who wanted to avoid competing against transgender girls after she says she was sexually assaulted. Stephanie Brown and her daughter, identified in court filings as K.M.K. because she is a minor, had turned to the justices after lower courts rejected their arguments. … (The Hill)
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/): Supreme Court refuses Washington wrestler’s emergency request over state’s transgender athletes policy
-- [NPR](https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state): Supreme Court denies Washington teen's request to ban trans athletes in school sports
-
-
-## 4. Jamaican businesses expand global reach through UK-funded trade programme
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/15/jamaican-businesses-expand-global-reach-uk-funded-trade-programme/): Jamaican businesses expand global reach through UK-funded trade programme
-
-
-## 5. Cuba announces presidential pardon for over 700 prisoners
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/15/cuba-announces-presidential-pardon-700-prisoners/): Cuba announces presidential pardon for over 700 prisoners
-
-
-## 6. House GOP revolt tanks bid to advance defense policy bill
-`Charlotte` `US Headlines` · Covered by 2 outlets
-
-Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks, imperiling its passage before the end of the year. Why it matters: Congress has passed the National Defense Authorization Act on a bipartisan basis for 65 consecutive years, a streak that is now in jeopardy. Four Republicans, Reps. Tim Burchett (R-Tenn.), Warren Davidson (R-Ohio), Thomas Massie (R-Ky.) and Victoria Spartz (R-Ind.), voted with all Democrats to defeat a so-called rule that would have opened debate on the legislation. The House is scheduled to be in… (Axios)
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt): House GOP revolt tanks bid to advance defense policy bill
-- [The Hill](https://thehill.com/homenews/house/6280846-watch-live-house-republicans-press-conference-lame-duck-session-final-week/): Watch: House Republicans make remarks as clock ticks on year-end agenda
-
-
-## 7. Jealousy-fuelled dispute at bar leaves Westmoreland man dead
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/15/jealousy-fuelled-disput-bar-leaves-westmoreland-man-dead/): Jealousy-fuelled dispute at bar leaves Westmoreland man dead
-
-
-## 8. YNW Melly “Greatly Relieved” as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial
-`Hip Hop & Celebrity` · Covered by 2 outlets
-
-“While this is a significant development, our position remains unchanged: [Melly] is innocent,” the rapper’s lawyers say (VIBE)
-
-**Read it yourself:**
-- [VIBE](https://www.vibe.com/news/national/ynw-melly-death-penalty-double-murder-retrial-1235207117/): YNW Melly “Greatly Relieved” as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial
-- [XXL](https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/): YNW Melly Sees Death Penalty Dropped Before Double-Murder Retrial
 
 
 ---

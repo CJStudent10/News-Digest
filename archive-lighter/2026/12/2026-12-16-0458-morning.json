@@ -1,0 +1,305 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-16T09:58:20.253617+00:00",
+  "local_time": "Wednesday, December 16, 2026 · 4:58 AM EST",
+  "local_date": "Dec 16, 2026",
+  "slug": "2026-12-16-0458-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump to sit for deposition in BBC case next month",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump is set to sit for a deposition Jan. 19 in his $10 billion defamation lawsuit against the BBC. The big picture: Trump's legal offensive against the media could put a sitting president in the unusual position of answering questions under oath from a news organization's lawyers. Driving the news: U.S. District Judge Jeffrey Kuntz's order filed Tuesday scheduled the deposition for Jan. 19 and 20, starting at 10am and lasting for seven hours \"on the record\" split between the two days. The two sides notified the court that they had agreed on the date in proceedings held Tuesday. The… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T18:22:58+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "published": "2026-12-15T22:37:17+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump to sit for deposition in BBC case next month",
+          "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+          "published": "2026-12-15T18:48:54+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump to sit for January deposition in $10B BBC defamation case",
+          "url": "https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/",
+          "published": "2026-12-15T17:52:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "The Food and Drug Administration (FDA) on Tuesday announced it has approved a first-of-its-kind blood test that can detect dozens of different cancers, including those for which there are no recommended screening options. The agency granted approval to Galleri, a multi-cancer prescription test developed by the biotechnology company GRAIL. According to the company, the single… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+          "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
+          "published": "2026-12-15T20:37:09+00:00"
+        },
+        {
+          "source": "NPR Health",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "FDA approves new cancer blood test",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080114/fda-approves-new-cancer-blood-test",
+          "published": "2026-12-16T09:09:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Sentencing delay for cop who took inmate home",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Corporal Ricardo Rose’s sentencing hearing has been pushed back to January 15 after proceedings in the Kingston and St Andrew Parish Court were aborted on Monday due to the unavailability of his character witness. Rose, who pleaded guilty to misconduct in public office in October, was scheduled to return to court for his attorney, Orville Morgan, to make submissions in mitigation before Parish Judge Alwayne Smith. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sentencing delay for cop who took inmate home",
+          "url": "http://jamaica-gleaner.com/article/news/20261216/sentencing-delay-cop-who-took-inmate-home",
+          "published": "2026-12-16T06:07:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "FID eyes cop’s assets after $3.5m cocaine bust",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Financial Investigations Division (FID) has served a notice on Inspector Martin Walker, signalling its intention to seize the cop’s assets if he is convicted of cocaine-related charges, stemming from the discovery of more than 12 pounds of cocaine in his motor vehicle earlier this year. Walker, a 31-year veteran of the Jamaica Constabulary Force, was served with the commitment notice as he appeared in the Kingston and St Andrew Parish Court on Monday, where his $2-million bail was extended. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FID eyes cop’s assets after $3.5m cocaine bust",
+          "url": "http://jamaica-gleaner.com/article/news/20261216/fid-eyes-cops-assets-after-35m-cocaine-bust",
+          "published": "2026-12-16T06:07:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Bureau wants spyware, stalking, economic abuse sanctioned under domestic violence law",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Bureau of Gender Affairs and its parent ministry are pushing for the expansion of the definition of domestic violence to include physical, sexual, psychological, emotional, and economic abuse. According to the Bureau, the definition should also include coercive control and intimidation; stalking and harassment; and technology-facilitated abuse such as spyware, tracking, threats by phone, or social media and non-consensual sharing of intimate images. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bureau wants spyware, stalking, economic abuse sanctioned under domestic violence law",
+          "url": "http://jamaica-gleaner.com/article/news/20261216/bureau-wants-spyware-stalking-economic-abuse-sanctioned-under-domestic",
+          "published": "2026-12-16T06:07:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Cabbie hit with several charges in Beryllium heist",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The police have filed almost a dozen criminal charges against a taxi operator who they allege was one of the five thugs involved in the multimillion-dollar robbery of a Beryllium cash-in-transit vehicle last month. New details have also emerged about the November 9 heist inside a busy commercial plaza in Liguanea, St Andrew, including the wild gunfight that erupted between the armed guards and their attackers. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cabbie hit with several charges in Beryllium heist",
+          "url": "http://jamaica-gleaner.com/article/news/20261216/cabbie-hit-several-charges-beryllium-heist",
+          "published": "2026-12-16T06:07:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "SYSTEM FAILURE",
+      "topics": [
+        "Jamaica",
+        "Health & Medicine"
+      ],
+      "summary": "Attorney-at-law Bert Samuels believes Jamaica will continue to fall short of international standards when the United Nations Human Rights Committee (UNHRC) next evaluates the country in 2034 unless there is a complete overhaul of the correctional system to address overcrowding and improve conditions for people in state custody. In a 16-page report released in November, the UNHRC raised concerns about overcrowding in prisons, lengthy pre-trial detention, and the security and treatment of people in State custody. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SYSTEM FAILURE",
+          "url": "http://jamaica-gleaner.com/article/news/20261216/system-failure",
+          "published": "2026-12-16T06:06:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "What’s next for Charlotte? David Tepper, business leaders weigh AI, population growth and city’s future",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "“I don’t think people in Charlotte realize how special Charlotte is,” Tepper said. (WBTV (CBS Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What’s next for Charlotte? David Tepper, business leaders weigh AI, population growth and city’s future",
+          "url": "https://www.wbtv.com/2026/12/16/whats-next-charlotte-david-tepper-business-leaders-weigh-ai-population-growth-citys-future/",
+          "published": "2026-12-16T00:09:14+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "David Tepper shares vision for Charlotte’s future, embraces AI",
+          "url": "https://www.wsoctv.com/news/local/david-tepper-shares-vision-charlottes-future-embraces-ai/3LTUZ4O4ENCHVJIGLWYAGJ5YVM/",
+          "published": "2026-12-15T22:58:49+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 11,
+    "right": 0
+  },
+  "stats": {
+    "articles": 257,
+    "stories_found": 213,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
