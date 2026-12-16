@@ -1,0 +1,329 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Morning",
+  "generated_at": "2026-12-16T05:15:05.260980+00:00",
+  "local_time": "Wednesday, December 16, 2026 · 12:15 AM EST",
+  "local_date": "Dec 16, 2026",
+  "slug": "2026-12-16-0015-morning",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump to sit for deposition in BBC case next month",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump is set to sit for a deposition Jan. 19 in his $10 billion defamation lawsuit against the BBC. The big picture: Trump's legal offensive against the media could put a sitting president in the unusual position of answering questions under oath from a news organization's lawyers. Driving the news: U.S. District Judge Jeffrey Kuntz's order filed Tuesday scheduled the deposition for Jan. 19 and 20, starting at 10am and lasting for seven hours \"on the record\" split between the two days. The two sides notified the court that they had agreed on the date in proceedings held Tuesday. The… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T18:22:58+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "published": "2026-12-15T22:37:17+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump to sit for deposition in BBC case next month",
+          "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+          "published": "2026-12-15T18:48:54+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump to sit for January deposition in $10B BBC defamation case",
+          "url": "https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/",
+          "published": "2026-12-15T17:52:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Charlotte business leaders to discuss region's economic future at annual outlook event",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Bank of America, Duke Energy and Carolina Panthers leaders are among those expected to take part in the annual Charlotte Regional Business Alliance event. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What’s next for Charlotte? David Tepper, business leaders weigh AI, population growth and city’s future",
+          "url": "https://www.wbtv.com/2026/12/16/whats-next-charlotte-david-tepper-business-leaders-weigh-ai-population-growth-citys-future/",
+          "published": "2026-12-16T00:09:14+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "David Tepper shares vision for Charlotte’s future, embraces AI",
+          "url": "https://www.wsoctv.com/news/local/david-tepper-shares-vision-charlottes-future-embraces-ai/3LTUZ4O4ENCHVJIGLWYAGJ5YVM/",
+          "published": "2026-12-15T22:58:49+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte business leaders to discuss region's economic future at annual outlook event",
+          "url": "https://www.wcnc.com/article/money/economy/charlotte-business-leaders-to-discuss-economic-future-at-annual-outlook-event/275-0de1b33f-3a25-4091-8c6e-efdf24e721d4",
+          "published": "2026-12-15T11:57:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Supreme Court refuses Washington wrestler’s emergency request over state’s transgender athletes policy",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Supreme Court on Tuesday sided against a high school wrestler in Washington state who wanted to avoid competing against transgender girls after she says she was sexually assaulted. Stephanie Brown and her daughter, identified in court filings as K.M.K. because she is a minor, had turned to the justices after lower courts rejected their arguments. … (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court refuses Washington wrestler’s emergency request over state’s transgender athletes policy",
+          "url": "https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/",
+          "published": "2026-12-15T23:57:12+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "published": "2026-12-16T02:03:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Jamaican businesses expand global reach through UK-funded trade programme",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jamaican businesses expand global reach through UK-funded trade programme",
+          "url": "https://www.jamaicaobserver.com/2026/12/15/jamaican-businesses-expand-global-reach-uk-funded-trade-programme/",
+          "published": "2026-12-16T02:33:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Cuba announces presidential pardon for over 700 prisoners",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuba announces presidential pardon for over 700 prisoners",
+          "url": "https://www.jamaicaobserver.com/2026/12/15/cuba-announces-presidential-pardon-700-prisoners/",
+          "published": "2026-12-16T02:12:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "House GOP revolt tanks bid to advance defense policy bill",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks, imperiling its passage before the end of the year. Why it matters: Congress has passed the National Defense Authorization Act on a bipartisan basis for 65 consecutive years, a streak that is now in jeopardy. Four Republicans, Reps. Tim Burchett (R-Tenn.), Warren Davidson (R-Ohio), Thomas Massie (R-Ky.) and Victoria Spartz (R-Ind.), voted with all Democrats to defeat a so-called rule that would have opened debate on the legislation. The House is scheduled to be in… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House GOP revolt tanks bid to advance defense policy bill",
+          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+          "published": "2026-12-15T22:20:58+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch: House Republicans make remarks as clock ticks on year-end agenda",
+          "url": "https://thehill.com/homenews/house/6280846-watch-live-house-republicans-press-conference-lame-duck-session-final-week/",
+          "published": "2026-12-15T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Jealousy-fuelled dispute at bar leaves Westmoreland man dead",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jealousy-fuelled dispute at bar leaves Westmoreland man dead",
+          "url": "https://www.jamaicaobserver.com/2026/12/15/jealousy-fuelled-disput-bar-leaves-westmoreland-man-dead/",
+          "published": "2026-12-16T01:31:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "YNW Melly “Greatly Relieved” as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "“While this is a significant development, our position remains unchanged: [Melly] is innocent,” the rapper’s lawyers say (VIBE)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "YNW Melly “Greatly Relieved” as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
+          "url": "https://www.vibe.com/news/national/ynw-melly-death-penalty-double-murder-retrial-1235207117/",
+          "published": "2026-12-15T15:30:49+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "YNW Melly Sees Death Penalty Dropped Before Double-Murder Retrial",
+          "url": "https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/",
+          "published": "2026-12-15T21:24:14+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 14,
+    "right": 0
+  },
+  "stats": {
+    "articles": 284,
+    "stories_found": 239,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
