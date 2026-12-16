@@ -1,0 +1,711 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-16T20:26:10.111148+00:00",
+  "local_time": "Wednesday, December 16, 2026 · 3:26 PM EST",
+  "local_date": "Dec 16, 2026",
+  "slug": "2026-12-16-1526-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models. Why it matters : The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control. State of play: The lawsuit, filed in Rhode Island, represents an escalation in the fight to control AI at a time when federal, state and national security officials are scrambling to rein in the technology. Who's targeted : U.S. AI… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks” · Al Jazeera English: “US states seek moratorium on AI development without safeguards”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “States sue AI giants to halt development of new models” · Axios: “States sue OpenAI, Anthropic, other labs to halt frontier AI development” · The Hill: “States sue to stop advanced AI development”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "States sue AI giants to halt development of new models",
+          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+          "published": "2026-12-16T18:54:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+          "published": "2026-12-16T13:00:03+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power",
+          "url": "https://www.foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power",
+          "published": "2026-12-16T17:00:22+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+          "published": "2026-12-16T19:25:04+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US states seek moratorium on AI development without safeguards",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+          "published": "2026-12-16T15:55:41+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "States sue to stop advanced AI development",
+          "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+          "published": "2026-12-16T15:49:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Supreme Court will hear the Justice Department's appeal in President Trump's bid to overturn the $83.3 million defamation judgment he was ordered to pay to writer E. Jean Carroll. Why it matters: The decision could let Trump avoid paying out one of his most expensive legal defeats and will again raise questions about the limits of presidential immunity and what counts as an official statement made in office. Driving the news: The court granted the Justice Department's petition in an order list released Wednesday. The DOJ is asking to replace Trump as the defendant under the Westfall Act… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Supreme court to review $83m verdict that Trump defamed E Jean Carroll” · PBS NewsHour: “Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case” · Deutsche Welle: “US Supreme Court to hear Trump appeal in E. Jean Carroll case” · Axios: “SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment” · The Hill: “Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 6,
+        "right": 0
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+          "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+          "published": "2026-12-16T17:18:16+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
+          "published": "2026-12-16T16:03:46+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-16T19:34:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump",
+          "published": "2026-12-16T16:26:24+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "published": "2026-12-16T16:57:20+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict",
+          "url": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+          "published": "2026-12-16T15:02:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Over $200m worth of stolen Nvidia chips found in two trucks in California” · PBS NewsHour: “Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “$200 million worth of Nvidia chips found in stolen tractor-trailers in California”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle” · The Daily Caller: “Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+          "published": "2026-12-16T17:52:01+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "published": "2026-12-16T18:58:28+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle",
+          "url": "https://www.foxbusiness.com/fox-news-tech/california-police-recover-200m-stolen-nvidia-chips-charge-two-men",
+          "published": "2026-12-16T13:03:26+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips",
+          "url": "https://www.pbs.org/newshour/nation/police-pursuing-a-fleeing-tractor-trailer-discover-an-estimated-200-million-in-stolen-nvidia-chips",
+          "published": "2026-12-16T15:56:41+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips",
+          "url": "https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california",
+          "published": "2026-12-16T19:19:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Google scraps plan to force schools to allow AI summaries to use search” · PBS NewsHour: “Google says it will allow schools using its search tool to opt out of AI in an FTC settlement”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Google to allow schools to use tools without opting into AI after FTC settlement” · Ars Technica: “Google’s hard stance on AI search in schools just cost it $1 billion” · TechCrunch (AI): “Google will let schools switch off AI in Search after $1B FTC settlement” · The Hill: “Google settles with FTC, will let schools opt out of AI mode”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google to allow schools to use tools without opting into AI after FTC settlement",
+          "url": "https://www.wsoctv.com/news/trending/google-allow-schools-use-search-without-opting-into-ai-after-ftc-settlement/JPKZD3SL65DT3BIQMZBQ24TD6M/",
+          "published": "2026-12-16T18:43:07+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "published": "2026-12-16T18:20:59+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "published": "2026-12-16T17:49:10+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Google says it will allow schools using its search tool to opt out of AI in an FTC settlement",
+          "url": "https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement",
+          "published": "2026-12-16T17:53:24+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "published": "2026-12-16T17:39:53+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google settles with FTC, will let schools opt out of AI mode",
+          "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+          "published": "2026-12-16T19:28:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "New York Attorney General Letitia James is starting an investigation into the knowledge Nvidia’s executives had about CEO Jensen Huang’s affair with a suspected spy from China. The attorney general’s office issued a subpoena in November to Nvidia seeking information about what the company’s board and executives knew about Huang’s extramarital affair with Alice Huang […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “New York AG probes Nvidia board on CEO’s affair”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Nvidia’s Huang admitted to affairs with more foreign nationals, sources say” · The Hill: “New York attorney general opens probe into Nvidia scandal”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Letitia James opens New York investigation into Nvidia and Jensen Huang scandal”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "published": "2026-12-16T12:55:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "New York AG probes Nvidia board on CEO’s affair",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair",
+          "published": "2026-12-16T19:24:52+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
+          "url": "https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/",
+          "published": "2026-12-16T19:31:07+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New York attorney general opens probe into Nvidia scandal",
+          "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+          "published": "2026-12-16T18:12:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Trump told Xi US ‘willing to export more chips to China,’ Beijing says",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "President Trump told Chinese President Xi Jinping that the U.S. is “willing to export more chips” to China, according to a readout from China’s Ministry of Foreign Affairs. Trump and Xi had dinner together Tuesday at Trump National Doral Miami after the Group of 20 summit had wrapped up. The summit was their fourth time… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “China's Xi Jinping says Trump told him the U.S. could export more computing chips to China”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “China, US agree to cooperate on chips in Xi-Trump talks” · CNBC: “Trump tells Xi U.S. is willing to export more chips to China, Xinhua says” · Ars Technica: “China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips” · The Hill: “Trump told Xi US ‘willing to export more chips to China,’ Beijing says”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China, US agree to cooperate on chips in Xi-Trump talks",
+          "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-cooperation-6719536",
+          "published": "2026-12-16T04:33:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+          "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
+          "published": "2026-12-16T15:23:42+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "published": "2026-12-16T07:58:06+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+          "published": "2026-12-16T15:14:56+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump told Xi US ‘willing to export more chips to China,’ Beijing says",
+          "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/",
+          "published": "2026-12-16T16:00:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "2 people killed in Lincoln County plane crash identified",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Troopers have identified the two people killed in a plane crash in Lincoln County Wednesday morning as James W. Westmoreland, 78, of Griffin, Georgia, and Georgia M. Rummage, 77, of Denver, North Carolina. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “2 people killed in Lincoln County plane crash identified” · WBTV (CBS Charlotte): “Federal investigators looking into deadly plane crash in Lincoln County” · WCNC (NBC Charlotte): “Troopers identify victims in deadly Lincoln County plane crash” · Queen City News (FOX 46): “78-year-old pilot, 77-year-old passenger identified in fatal Lincoln County plane crash”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 people killed in Lincoln County plane crash identified",
+          "url": "https://www.wsoctv.com/news/local/officials-search-overdue-plane-lincoln-county/Q5TZFJTSG5CBHITH5JPBRW4EJA/",
+          "published": "2026-12-16T19:39:44+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Federal investigators looking into deadly plane crash in Lincoln County",
+          "url": "https://www.wbtv.com/2026/12/16/federal-investigators-review-deadly-plane-crash-lincoln-county/",
+          "published": "2026-12-16T14:23:58+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Troopers identify victims in deadly Lincoln County plane crash",
+          "url": "https://www.wcnc.com/article/news/local/missing-plane-lincoln-county-north-carolina/275-7d144d8e-4e72-4408-8769-91ee4aa5b49a",
+          "published": "2026-12-16T15:30:02+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "78-year-old pilot, 77-year-old passenger identified in fatal Lincoln County plane crash",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/lincoln-county/missing-plane-found-near-lincoln-county-regional-airport/",
+          "published": "2026-12-16T12:50:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Gastonia's CaroMont Health Park gets new operator, collegiate baseball league",
+      "topics": [
+        "Charlotte Local",
+        "US Headlines"
+      ],
+      "summary": "The agreement follows the Gastonia Ghost Peppers' shutdown after three seasons and is expected to bring year-round entertainment to the ballpark. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Appalachian League baseball team relocates to Gastonia”"
+        },
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “Gastonia's CaroMont Health Park gets new operator, collegiate baseball league”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gastonia's CaroMont Health Park gets new operator, collegiate baseball league",
+          "url": "https://www.wcnc.com/article/sports/baseball/caromont-health-park-boyd-sports-baseball-gastonia-north-carolina-appalachian-league/275-beca0bcb-24d2-4188-9798-f868583ae58e",
+          "published": "2026-12-16T16:30:01+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Appalachian League baseball team relocates to Gastonia",
+          "url": "https://www.wfae.org/charlotte-area/2026-12-16/appalachian-league-baseball-team-relocates-to-gastonia",
+          "published": "2026-12-16T18:23:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Russia, Ukraine swap 500 POWs in first part of 'largest' exchange",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "KYIV, Ukraine (AFP) -- Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, both sides said, the first part of a major swap dubbed the \"largest\" of the almost five-year war. The prisoner swap, the first stage of which was due to take place over Tuesday and Wednesday, was brokered during direct negotiations between the warring sides in November. Russian human rights commissioner Yana Lantratova and Ukrainian counterpart Dmytro Lubinets greeted each other in Belarus ahead of the swap (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Ukraine: US hails record prisoner swap as Russia's strikes continue” · BBC News (World): “US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap” · The Korea Herald: “Russia, Ukraine swap 500 POWs in first part of 'largest' exchange”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-16T11:26:00+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T14:22:58+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Russia, Ukraine swap 500 POWs in first part of 'largest' exchange",
+          "url": "https://www.koreaherald.com/article/10971369",
+          "published": "2026-12-16T04:52:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Lutnick calls on Financial Times to retract Samsung stake story",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick demanded an immediate retraction of a Financial Times article alleging that he asked South Korea for a 15 percent American stake in Samsung. “The Fake News is now insulting the entire world,” Lutnick wrote in a social platform X post Wednesday. “The Financial Times should immediately issue a retraction of this… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message” · The Hill: “Lutnick calls on Financial Times to retract Samsung stake story”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message",
+          "url": "https://en.yna.co.kr/view/AEN20261217000200315",
+          "published": "2026-12-16T16:22:20+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick calls on Financial Times to retract Samsung stake story",
+          "url": "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/",
+          "published": "2026-12-16T19:57:37+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "3 matching article(s), latest: “Jeffries lays out ‘AI Bill of Rights’ as Democrats jockey over technology’s jurisdiction” (The Hill)",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jeffries lays out ‘AI Bill of Rights’ as Democrats jockey over technology’s jurisdiction",
+          "url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+          "published": "2026-12-16T18:33:35+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "4 states sue AI companies seeking stronger safety measures",
+          "url": "https://www.wsoctv.com/news/trending/4-states-sue-ai-companies-seeking-stronger-safety-measures/77YNXJYBIZHMJJVHMYT6REDKXA/",
+          "published": "2026-12-16T14:01:25+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T10:02:36+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 28,
+    "right": 4
+  },
+  "stats": {
+    "articles": 586,
+    "stories_found": 451,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

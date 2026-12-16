@@ -1,173 +1,172 @@
-# My Daily Brief: Morning edition
-_Wednesday, December 16, 2026 · 4:58 AM EST · 610 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Midday edition
+_Wednesday, December 16, 2026 · 3:26 PM EST · 586 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 10 left · 20 center · 9 right
+**Sources linked in this edition:** 11 left · 28 center · 4 right
 
 ---
 
-## 1. Minnesota prosecutors charge federal agent in Alex Pretti's killing
-· Covered by 10 outlets (L 3 · C 6 · R 1)
+## 1. States sue OpenAI, Anthropic, other labs to halt frontier AI development
+`AI & Cybersecurity` `Asia Business & Politics` · Covered by 8 outlets (L 2 · C 5 · R 1)
 
-The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say shot and killed Alex Pretti in January. Why it matters: The state-level charges against agent Jesus Ochoa set the stage for a public reckoning over Pretti's killing as federal officials continue to withhold key evidence in the case from state and local investigators. The charges are also likely to tee up a bitter legal battle over the limits of federal agents' authority. Flashback: Agents shot and killed Pretti after he came to another demonstrator's aid during a South… (Axios)
+Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models. Why it matters : The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control. State of play: The lawsuit, filed in Rhode Island, represents an escalation in the fight to control AI at a time when federal, state and national security officials are scrambling to rein in the technology. Who's targeted : U.S. AI… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Minnesota prosecutors charge federal agent with murder of Alex Pretti” · Vox: “Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds”
-- **Center:** Deutsche Welle: “US: ICE agent who killed Alex Pretti charged with murder” · Axios: “Minnesota prosecutors charge federal agent in Alex Pretti's killing” · The Hill: “Minnesota brings charges against officer for fatal shooting of Alex Pretti”
-- **Right:** The Daily Caller: “Border Patrol Agent Charged With Murder In Killing Of Alex Pretti”
+- **Left:** NPR: “States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks” · Al Jazeera English: “US states seek moratorium on AI development without safeguards”
+- **Center:** The Record (Recorded Future News): “States sue AI giants to halt development of new models” · Axios: “States sue OpenAI, Anthropic, other labs to halt frontier AI development” · The Hill: “States sue to stop advanced AI development”
+- **Right:** Fox Business: “Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf) (center): US: ICE agent who killed Alex Pretti charged with murder
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder) (lean-left): Minnesota prosecutors charge federal agent with murder of Alex Pretti
-- [The Daily Caller](https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och) (right): Border Patrol Agent Charged With Murder In Killing Of Alex Pretti
-- [Axios](https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge) (center): Minnesota prosecutors charge federal agent in Alex Pretti's killing
-- [Vox](https://www.vox.com/politics/514486/supreme-court-alex-pretti-murder-jesus-ochoa) (left): Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds
-- [The Hill](https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/) (center): Minnesota brings charges against officer for fatal shooting of Alex Pretti
+- [The Record (Recorded Future News)](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models) (center): States sue AI giants to halt development of new models
+- [NPR](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic) (lean-left): States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks
+- [Fox Business](https://www.foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power) (lean-right): Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power
+- [Axios](https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai) (center): States sue OpenAI, Anthropic, other labs to halt frontier AI development
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards) (lean-left): US states seek moratorium on AI development without safeguards
+- [The Hill](https://thehill.com/policy/technology/6284603-states-sue-ai-companies/) (center): States sue to stop advanced AI development
 
 
-## 2. Watch: Trump gives remarks as G20 summit wraps up
-`US Headlines` `Asia Business & Politics` · Covered by 5 outlets (L 2 · C 2 · R 1)
+## 2. SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment
+`US Headlines` · Covered by 8 outlets (L 2 · C 6 · R 0)
 
-President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence. The press conference comes after the first day of meetings included criticism of Russian President Vladimir Putin over the… (The Hill)
+The Supreme Court will hear the Justice Department's appeal in President Trump's bid to overturn the $83.3 million defamation judgment he was ordered to pay to writer E. Jean Carroll. Why it matters: The decision could let Trump avoid paying out one of his most expensive legal defeats and will again raise questions about the limits of presidential immunity and what counts as an official statement made in office. Driving the news: The court granted the Justice Department's petition in an order list released Wednesday. The DOJ is asking to replace Trump as the defendant under the Westfall Act… (Axios)
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “WATCH: Trump holds news conference at G20 summit” · NPR: “Takeaways from the Trump-hosted G20 summit”
-- **Center:** BBC News (World): “Why Trump's G20 press conference remarks matter for Ukraine” · The Hill: “Watch: Trump gives remarks as G20 summit wraps up”
-- **Right:** Fox News: “President Trump declares America 'undisputed leader of the world' as G20 summit concludes”
+- **Left:** The Guardian (US): “Supreme court to review $83m verdict that Trump defamed E Jean Carroll” · PBS NewsHour: “Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump”
+- **Center:** CNBC: “Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case” · Deutsche Welle: “US Supreme Court to hear Trump appeal in E. Jean Carroll case” · Axios: “SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment” · The Hill: “Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss) (center): Why Trump's G20 press conference remarks matter for Ukraine
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-live-trump-holds-news-conference-at-g20-summit) (lean-left): WATCH: Trump holds news conference at G20 summit
-- [Fox News](https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes) (right): President Trump declares America 'undisputed leader of the world' as G20 summit concludes
-- [The Hill](https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/) (center): Watch: Trump gives remarks as G20 summit wraps up
-- [NPR](https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways) (lean-left): Takeaways from the Trump-hosted G20 summit
+- [CNBC](https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html) (center): Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review) (lean-left): Supreme court to review $83m verdict that Trump defamed E Jean Carroll
+- [Deutsche Welle](https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf) (center): US Supreme Court to hear Trump appeal in E. Jean Carroll case
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump) (lean-left): Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump
+- [Axios](https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal) (center): SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment
+- [The Hill](https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/) (center): Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict
 
 
-## 3. House GOP revolt tanks bid to advance defense policy bill
-`US Headlines` `Charlotte Local` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 3. Over $200m worth of stolen Nvidia chips found in two trucks in California
+`AI & Cybersecurity` `US Headlines` · Covered by 5 outlets (L 2 · C 1 · R 2)
 
-Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks, imperiling its passage before the end of the year. Why it matters: Congress has passed the National Defense Authorization Act on a bipartisan basis for 65 consecutive years, a streak that is now in jeopardy. Four Republicans, Reps. Tim Burchett (R-Tenn.), Warren Davidson (R-Ohio), Thomas Massie (R-Ky.) and Victoria Spartz (R-Ind.), voted with all Democrats to defeat a so-called rule that would have opened debate on the legislation. The House is scheduled to be in… (Axios)
+Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on”
-- **Center:** Axios: “House GOP revolt tanks bid to advance defense policy bill” · The Hill: “These 4 Republicans tanked defense policy bill on House floor”
-- **Right:** The Daily Caller: “House’s Attempt To Advance Major Defense Bill Fails”
+- **Left:** The Guardian (US): “Over $200m worth of stolen Nvidia chips found in two trucks in California” · PBS NewsHour: “Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips”
+- **Center:** CNBC: “$200 million worth of Nvidia chips found in stolen tractor-trailers in California”
+- **Right:** Fox Business: “Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle” · The Daily Caller: “Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt) (center): House GOP revolt tanks bid to advance defense policy bill
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran) (lean-left): $1.14tn defense bill fails to pass House after group of Republicans refuses to sign on
-- [The Daily Caller](https://dailycaller.com/2026/12/15/rule-vote-ndaa-fails-four-republicans) (right): House’s Attempt To Advance Major Defense Bill Fails
-- [The Hill](https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/) (center): These 4 Republicans tanked defense policy bill on House floor
+- [CNBC](https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (center): $200 million worth of Nvidia chips found in stolen tractor-trailers in California
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california) (lean-left): Over $200m worth of stolen Nvidia chips found in two trucks in California
+- [Fox Business](https://www.foxbusiness.com/fox-news-tech/california-police-recover-200m-stolen-nvidia-chips-charge-two-men) (lean-right): Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/police-pursuing-a-fleeing-tractor-trailer-discover-an-estimated-200-million-in-stolen-nvidia-chips) (lean-left): Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips
+- [The Daily Caller](https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california) (right): Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips
 
 
-## 4. US House passes college sports bill capping international athletes at 20%
-`US Headlines` · Covered by 5 outlets (L 1 · C 2 · R 2)
+## 4. Google scraps plan to force schools to allow AI summaries to use search
+`AI & Cybersecurity` · Covered by 6 outlets (L 2 · C 4 · R 0)
 
-Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed a revised version of a college sports bill late on Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules governing athlete compensation and transfers. The bill, known as the Protect College Sports Act, passed in a 218-205 vote as some Democrats joined the Republican majority, less than a… (The Guardian (US))
+Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators "choose a version of Search that does not have […] (The Verge)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “US House passes college sports bill capping international athletes at 20%”
-- **Center:** Newsweek: “List of House Republicans Who Voted Against Trump-Backed College Sports Act” · The Hill: “College sports bill narrowly clears key House hurdle”
-- **Right:** Fox News: “Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks” · Washington Examiner: “House sends Trump-backed college sports overhaul back to Senate”
+- **Left:** The Verge: “Google scraps plan to force schools to allow AI summaries to use search” · PBS NewsHour: “Google says it will allow schools using its search tool to opt out of AI in an FTC settlement”
+- **Center:** WSOC-TV (ABC Charlotte): “Google to allow schools to use tools without opting into AI after FTC settlement” · Ars Technica: “Google’s hard stance on AI search in schools just cost it $1 billion” · TechCrunch (AI): “Google will let schools switch off AI in Search after $1B FTC settlement” · The Hill: “Google settles with FTC, will let schools opt out of AI mode”
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/list-of-house-republicans-who-voted-against-trump-backed-college-sports-act-12829420) (center): List of House Republicans Who Voted Against Trump-Backed College Sports Act
-- [The Guardian (US)](https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports) (lean-left): US House passes college sports bill capping international athletes at 20%
-- [Fox News](https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks) (right): Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks
-- [The Hill](https://thehill.com/homenews/house/6283316-house-passes-pcsa-procedural-rule/) (center): College sports bill narrowly clears key House hurdle
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/) (lean-right): House sends Trump-backed college sports overhaul back to Senate
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/google-allow-schools-use-search-without-opting-into-ai-after-ftc-settlement/JPKZD3SL65DT3BIQMZBQ24TD6M/) (center): Google to allow schools to use tools without opting into AI after FTC settlement
+- [The Verge](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc) (lean-left): Google scraps plan to force schools to allow AI summaries to use search
+- [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/) (center): Google’s hard stance on AI search in schools just cost it $1 billion
+- [PBS NewsHour](https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement) (lean-left): Google says it will allow schools using its search tool to opt out of AI in an FTC settlement
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/) (center): Google will let schools switch off AI in Search after $1B FTC settlement
+- [The Hill](https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/) (center): Google settles with FTC, will let schools opt out of AI mode
 
 
-## 5. Federal grand jury declined to indict James Comey over alleged leak
-`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
+## 5. Letitia James opens New York investigation into Nvidia and Jensen Huang scandal
+`AI & Cybersecurity` `Asia Business & Politics` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-Decision came days before federal judge dismissed charge ex-FBI director authorized disclosure of classified material A federal grand jury declined to return an indictment last week against former FBI director James Comey, a prosecutor told a judge on Tuesday. The decision on Friday came days before a federal judge dismissed an unusual charging document that had accused Comey, a foe of Donald Trump, of authorizing a disclosure of classified information to a reporter 10 years ago. Continue reading... (The Guardian (US))
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Grand jury refused to indict Comey in classified leak case, prosecutor says” · The Guardian (US): “Federal grand jury declined to indict James Comey over alleged leak”
-- **Center:** The Hill: “Grand jury rejected Comey indictment in classified leak case”
-- **Right:** Reason: “The Dismissed Espionage Act Charges Against James Comey Stemmed From Trump's Personal Vendetta”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/) (center): Grand jury rejected Comey indictment in classified leak case
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says) (lean-left): Grand jury refused to indict Comey in classified leak case, prosecutor says
-- [Reason](https://reason.com/2026/12/16/the-dismissed-espionage-act-charges-against-james-comey-stemmed-from-trumps-personal-vendetta/) (lean-right): The Dismissed Espionage Act Charges Against James Comey Stemmed From Trump's Personal Vendetta
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury) (lean-left): Federal grand jury declined to indict James Comey over alleged leak
-
-
-## 6. N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS
-`Korea` · Covered by 3 outlets (L 0 · C 2 · R 1)
-
-North Korea fired multiple projectiles, including close-range ballistic missiles, toward the Yellow Sea on Wednesday, the South Korean military said, ahead of a planned summit between President Lee Jae Myung and US President Donald Trump this week. The Joint Chiefs of Staff said it detected the missiles launched from the Jongju area of North Phyongan Province at around 4:20 p.m., without providing further details. The missiles launched were believed to be a KN-23 type missile. CRBMs refer to bal (The Korea Herald)
+New York Attorney General Letitia James is starting an investigation into the knowledge Nvidia’s executives had about CEO Jensen Huang’s affair with a suspected spy from China. The attorney general’s office issued a subpoena in November to Nvidia seeking information about what the company’s board and executives knew about Huang’s extramarital affair with Alice Huang […] (Washington Examiner)
 
 **How it's being framed**
-- **Center:** Yonhap News (English): “(LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS” · The Korea Herald: “N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS”
-- **Right:** New York Post: “North Korea launches unidentified projectile toward sea, South Korea says”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261209009151315) (center): (LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS
-- [New York Post](https://nypost.com/2026/12/16/world-news/north-korea-launches-unidentified-projectile-toward-sea-south-korea-says/) (lean-right): North Korea launches unidentified projectile toward sea, South Korea says
-- [The Korea Herald](https://www.koreaherald.com/article/10971836) (center): N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS
-
-
-## 7. 'Avengers: Doomsday' is out in Korea. Here's what you need to know
-`Korea` · Covered by 3 outlets (L 1 · C 2 · R 0)
-
-Korean moviegoers got to see Marvel's most crowded team-up before anyone else in the world, and the hype shows no sign of slowing down. "Avengers: Doomsday" opened here Wednesday, two days ahead of North America, in what Walt Disney Company Korea called the film's first release anywhere. Going into opening day, the movie had already sold just under 1.6 million tickets in presales alone, or nearly 8 in 10 of all advance tickets booked nationwide at the time, according to the state-run Korean Film (The Korea Herald)
-
-**How it's being framed**
-- **Left:** The Verge: “Of course the Avengers sat down with Kai Cenat”
-- **Center:** The Korea Herald: “'Avengers: Doomsday' is out in Korea. Here's what you need to know” · BBC News (World): “Avengers Doomsday: Reviews pan Marvel's hyped reunion”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10971504) (center): 'Avengers: Doomsday' is out in Korea. Here's what you need to know
-- [The Verge](https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers) (lean-left): Of course the Avengers sat down with Kai Cenat
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss) (center): Avengers Doomsday: Reviews pan Marvel's hyped reunion
-
-
-## 8. LG’s 116-inch Micro RGB TV brings finer color detail
-`AI & Cybersecurity` `Korea` · Covered by 3 outlets (L 1 · C 2 · R 0)
-
-LG Electronics on Wednesday unveiled a 116-inch TV that adds cyan to the standard red, green and blue backlight to better distinguish subtle shades between blue and green. The TV will be on display at LG’s showcase in Las Vegas ahead of CES 2027. The new model, the LG Quad Color Micro RGB AI, pairs its four-color backlight with a matching filter system called Quad Color Enhancer. LG said the TV’s color performance is up to 130 percent of the BT.2020 reference gamut. The individual LED chips are (The Korea Herald)
-
-**How it's being framed**
-- **Left:** The Verge: “Sky blue is the future of LG’s RGB LED TVs”
-- **Center:** The Korea Herald: “LG’s 116-inch Micro RGB TV brings finer color detail” · Yonhap News (English): “LG Electronics to unveil 4-color micro RGB TV at CES 2027”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10971472) (center): LG’s 116-inch Micro RGB TV brings finer color detail
-- [The Verge](https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027) (lean-left): Sky blue is the future of LG’s RGB LED TVs
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261216003600320) (center): LG Electronics to unveil 4-color micro RGB TV at CES 2027
-
-
-## 9. 2 dead, 2 injured in shooting involving vehicle that crashed into West Ashley Kohl’s
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 2 · R 1)
-
-Two people are dead, and two others are seriously injured after a shooting at a shopping center in West Ashley on Tuesday. (WBTV (CBS Charlotte))
-
-**How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “2 dead, 2 injured in shooting involving vehicle that crashed into West Ashley Kohl’s” · The Hill: “1 dead, 3 injured in South Carolina shopping center shooting: Police”
-- **Right:** New York Post: “2 killed, 2 seriously injured in Charleston shopping center shooting”
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/15/shooting-reported-west-ashley-shopping-center/) (center): 2 dead, 2 injured in shooting involving vehicle that crashed into West Ashley Kohl’s
-- [New York Post](https://nypost.com/2026/12/16/us-news/south-carolina-shopping-center-shooting-kills-2-injures-2-in-charleston/) (lean-right): 2 killed, 2 seriously injured in Charleston shopping center shooting
-- [The Hill](https://thehill.com/homenews/state-watch/6282956-at-least-1-dead-3-injured-in-south-carolina-shopping-center-shooting-police/) (center): 1 dead, 3 injured in South Carolina shopping center shooting: Police
-
-
-## 10. Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 3 outlets (L 0 · C 2 · R 1)
-
-President Donald Trump defended his support of scandal-plagued Nvidia CEO Jensen Huang on Tuesday, saying the tech giant could go work for China “if you treat him badly enough.” During a press conference at the G20 summit in Miami, Trump was asked by reporters about his support for Huang given that Nvidia’s stock had fallen […] (Washington Examiner)
-
-**How it's being framed**
-- **Center:** CNBC: “Nvidia’s Huang admitted to affairs with more foreign nationals, sources say” · The Hill: “Jensen Huang admitted to sex with more foreign women: Report”
-- **Right:** Washington Examiner: “Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’”
+- **Left:** Al Jazeera English: “New York AG probes Nvidia board on CEO’s affair”
+- **Center:** CNBC: “Nvidia’s Huang admitted to affairs with more foreign nationals, sources say” · The Hill: “New York attorney general opens probe into Nvidia scandal”
+- **Right:** Washington Examiner: “Letitia James opens New York investigation into Nvidia and Jensen Huang scandal”
 
 **Read it yourself:**
 - [CNBC](https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html) (center): Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4835528/trump-jensen-huang-china/) (lean-right): Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’
-- [The Hill](https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/) (center): Jensen Huang admitted to sex with more foreign women: Report
+- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair) (lean-left): New York AG probes Nvidia board on CEO’s affair
+- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/) (lean-right): Letitia James opens New York investigation into Nvidia and Jensen Huang scandal
+- [The Hill](https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/) (center): New York attorney general opens probe into Nvidia scandal
+
+
+## 6. Trump told Xi US ‘willing to export more chips to China,’ Beijing says
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 5 outlets (L 1 · C 4 · R 0)
+
+President Trump told Chinese President Xi Jinping that the U.S. is “willing to export more chips” to China, according to a readout from China’s Ministry of Foreign Affairs. Trump and Xi had dinner together Tuesday at Trump National Doral Miami after the Group of 20 summit had wrapped up. The summit was their fourth time… (The Hill)
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “China's Xi Jinping says Trump told him the U.S. could export more computing chips to China”
+- **Center:** CNA (Channel NewsAsia): “China, US agree to cooperate on chips in Xi-Trump talks” · CNBC: “Trump tells Xi U.S. is willing to export more chips to China, Xinhua says” · Ars Technica: “China says Donald Trump and Xi Jinping agreed to "cooperate" on chips” · The Hill: “Trump told Xi US ‘willing to export more chips to China,’ Beijing says”
+
+**Read it yourself:**
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-cooperation-6719536) (center): China, US agree to cooperate on chips in Xi-Trump talks
+- [PBS NewsHour](https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china) (lean-left): China's Xi Jinping says Trump told him the U.S. could export more computing chips to China
+- [CNBC](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) (center): Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
+- [Ars Technica](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/) (center): China says Donald Trump and Xi Jinping agreed to "cooperate" on chips
+- [The Hill](https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/) (center): Trump told Xi US ‘willing to export more chips to China,’ Beijing says
+
+
+## 7. 2 people killed in Lincoln County plane crash identified
+`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+
+Troopers have identified the two people killed in a plane crash in Lincoln County Wednesday morning as James W. Westmoreland, 78, of Griffin, Georgia, and Georgia M. Rummage, 77, of Denver, North Carolina. (WSOC-TV (ABC Charlotte))
+
+**How it's being framed**
+- **Center:** WSOC-TV (ABC Charlotte): “2 people killed in Lincoln County plane crash identified” · WBTV (CBS Charlotte): “Federal investigators looking into deadly plane crash in Lincoln County” · WCNC (NBC Charlotte): “Troopers identify victims in deadly Lincoln County plane crash” · Queen City News (FOX 46): “78-year-old pilot, 77-year-old passenger identified in fatal Lincoln County plane crash”
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/officials-search-overdue-plane-lincoln-county/Q5TZFJTSG5CBHITH5JPBRW4EJA/) (center): 2 people killed in Lincoln County plane crash identified
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/16/federal-investigators-review-deadly-plane-crash-lincoln-county/) (center): Federal investigators looking into deadly plane crash in Lincoln County
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/missing-plane-lincoln-county-north-carolina/275-7d144d8e-4e72-4408-8769-91ee4aa5b49a) (center): Troopers identify victims in deadly Lincoln County plane crash
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/lincoln-county/missing-plane-found-near-lincoln-county-regional-airport/) (center): 78-year-old pilot, 77-year-old passenger identified in fatal Lincoln County plane crash
+
+
+## 8. Gastonia's CaroMont Health Park gets new operator, collegiate baseball league
+`Charlotte Local` `US Headlines` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+The agreement follows the Gastonia Ghost Peppers' shutdown after three seasons and is expected to bring year-round entertainment to the ballpark. (WCNC (NBC Charlotte))
+
+**How it's being framed**
+- **Left:** WFAE (Charlotte NPR): “Appalachian League baseball team relocates to Gastonia”
+- **Center:** WCNC (NBC Charlotte): “Gastonia's CaroMont Health Park gets new operator, collegiate baseball league”
+
+**Read it yourself:**
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/sports/baseball/caromont-health-park-boyd-sports-baseball-gastonia-north-carolina-appalachian-league/275-beca0bcb-24d2-4188-9798-f868583ae58e) (center): Gastonia's CaroMont Health Park gets new operator, collegiate baseball league
+- [WFAE (Charlotte NPR)](https://www.wfae.org/charlotte-area/2026-12-16/appalachian-league-baseball-team-relocates-to-gastonia) (lean-left): Appalachian League baseball team relocates to Gastonia
+
+
+## 9. Russia, Ukraine swap 500 POWs in first part of 'largest' exchange
+`Korea` · Covered by 3 outlets (L 0 · C 3 · R 0)
+
+KYIV, Ukraine (AFP) -- Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, both sides said, the first part of a major swap dubbed the "largest" of the almost five-year war. The prisoner swap, the first stage of which was due to take place over Tuesday and Wednesday, was brokered during direct negotiations between the warring sides in November. Russian human rights commissioner Yana Lantratova and Ukrainian counterpart Dmytro Lubinets greeted each other in Belarus ahead of the swap (The Korea Herald)
+
+**How it's being framed**
+- **Center:** Deutsche Welle: “Ukraine: US hails record prisoner swap as Russia's strikes continue” · BBC News (World): “US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap” · The Korea Herald: “Russia, Ukraine swap 500 POWs in first part of 'largest' exchange”
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf) (center): Ukraine: US hails record prisoner swap as Russia's strikes continue
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss) (center): US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap
+- [The Korea Herald](https://www.koreaherald.com/article/10971369) (center): Russia, Ukraine swap 500 POWs in first part of 'largest' exchange
+
+
+## 10. Lutnick calls on Financial Times to retract Samsung stake story
+`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+Commerce Secretary Howard Lutnick demanded an immediate retraction of a Financial Times article alleging that he asked South Korea for a 15 percent American stake in Samsung. “The Fake News is now insulting the entire world,” Lutnick wrote in a social platform X post Wednesday. “The Financial Times should immediately issue a retraction of this… (The Hill)
+
+**How it's being framed**
+- **Center:** Yonhap News (English): “Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message” · The Hill: “Lutnick calls on Financial Times to retract Samsung stake story”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261217000200315) (center): Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message
+- [The Hill](https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/) (center): Lutnick calls on Financial Times to retract Samsung stake story
 
 
 ---
@@ -176,9 +175,7 @@ President Donald Trump defended his support of scandal-plagued Nvidia CEO Jensen
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 5 matching article(s), latest: “Trump closes G20 summit saying Putin wants a deal, but Zelensky does not” (BBC News (World))
+🆕 3 matching article(s), latest: “Jeffries lays out ‘AI Bill of Rights’ as Democrats jockey over technology’s jurisdiction” (The Hill)
+- [The Hill](https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/) (center): Jeffries lays out ‘AI Bill of Rights’ as Democrats jockey over technology’s jurisdiction
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/4-states-sue-ai-companies-seeking-stronger-safety-measures/77YNXJYBIZHMJJVHMYT6REDKXA/) (center): 4 states sue AI companies seeking stronger safety measures
 - [BBC News (World)](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss) (center): Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance) (lean-left): Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china) (lean-left): Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20
-- [PBS NewsHour](https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display) (lean-left): G20 ends with divisions over Russia and Ukraine war on full display
-- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) (lean-left): AI is getting smarter — and better at hiding what it’s up to
