@@ -1,0 +1,686 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-17T17:20:56.824815+00:00",
+  "local_time": "Thursday, December 17, 2026 · 12:20 PM EST",
+  "local_date": "Dec 17, 2026",
+  "slug": "2026-12-17-1220-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump's Epstein veto overridden by House",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The House voted Thursday to override President Trump's veto of legislation aimed at forcing his administration to release more files on convicted sex offender Jeffrey Epstein. Why it matters: It's a rare bipartisan rebuke of Trump that puts the full Congress on the brink of overriding one of his vetoes for the first time in his second term. The House voted 415-5 to override the veto. Republican Reps. Chuck Edwards (N.C.), Clay Higgins (La.) Tom McClintock (Calif.), Andy Ogles (Tenn.) and John Rutherford (Fla.) voted \"no.\" Driving the news: Trump vetoed the measure late Wednesday evening just… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “House overrides Trump’s veto of Epstein bill – live” · PBS NewsHour: “Trump vetoes 2nd Epstein files bill, daring Congress to override him”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Trump's Epstein veto overridden by House” · The Hill: “Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Here are the five House Republicans who voted against overriding Trump’s Epstein veto” · Fox News: “House votes to override Trump veto of Epstein files bill, sends measure to Senate”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 6,
+        "right": 4
+      },
+      "n_outlets": 13,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump's Epstein veto overridden by House",
+          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+          "published": "2026-12-17T16:08:29+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "House overrides Trump’s veto of Epstein bill – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+          "published": "2026-12-17T16:56:16+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Here are the five House Republicans who voted against overriding Trump’s Epstein veto",
+          "url": "https://www.washingtonexaminer.com/news/house/4837769/five-house-republicans-who-voted-against-overriding-trump-epstein-veto/",
+          "published": "2026-12-17T17:02:56+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
+          "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+          "published": "2026-12-17T17:19:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+          "url": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
+          "published": "2026-12-17T14:40:25+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+          "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
+          "published": "2026-12-17T15:43:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Lutnick stands ground, blasts media in heated Nvidia hearing",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick engaged in a fiery back-and-forth with senators Thursday as they demanded answers to allegations that he delayed action to curb suspected Nvidia chip smuggling to China. Why it matters: Lutnick is fighting for his political life amid intense — and bipartisan — criticism of how he's overseen export controls and how American tech companies do business with China. Lutnick, who has repeatedly denied any wrongdoing, continues to insist his department did not delay action on controls because Nvidia placed Megaspeed , the company accused of diverting chips, on its… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live” · PBS NewsHour: “Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China”"
+        },
+        {
+          "lean": "center",
+          "framing": "TechCrunch (AI): “Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’” · Axios: “Lutnick stands ground, blasts media in heated Nvidia hearing” · The Hill: “Watch live: Lutnick faces Senate grilling over US chip exports”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Lutnick suicide bombs the Trump administration and Nvidia in last-ditch attempt to save his job”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "published": "2026-12-17T14:30:22+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates",
+          "published": "2026-12-17T16:58:56+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Lutnick suicide bombs the Trump administration and Nvidia in last-ditch attempt to save his job",
+          "url": "https://www.washingtonexaminer.com/opinion/4837831/howard-lutnick-trump-administration-nvidia-defense/",
+          "published": "2026-12-17T17:09:40+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick stands ground, blasts media in heated Nvidia hearing",
+          "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+          "published": "2026-12-17T16:43:18+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+          "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+          "published": "2026-12-17T14:12:52+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch live: Lutnick faces Senate grilling over US chip exports",
+          "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+          "published": "2026-12-17T13:57:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid” · NPR: “Philippine senators find Sara Duterte guilty of having unexplained wealth”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Philippine senators remove Vice President Sara Duterte from office over unexplained wealth” · Deutsche Welle: “Philippine Senate ousts VP Sara Duterte from office” · CNA (Channel NewsAsia): “Marcos to name new Philippine vice president after Sara Duterte impeachment verdict” · BBC News (Asia): “Philippines' Sara Duterte has been impeached - what happens next?”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "url": "https://www.koreaherald.com/article/10973269",
+          "published": "2026-12-17T11:04:08+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "published": "2026-12-17T15:09:39+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Philippine Senate ousts VP Sara Duterte from office",
+          "url": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-17T09:14:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "published": "2026-12-17T10:22:33+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Marcos to name new Philippine vice president after Sara Duterte impeachment verdict",
+          "url": "https://www.channelnewsasia.com/asia/marcos-name-new-philippine-vice-president-after-sara-duterte-impeachment-verdict-6723146",
+          "published": "2026-12-17T12:06:00+00:00"
+        },
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+          "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T12:42:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick defended Nvidia CEO Jensen Huang, saying he did not believe the tech executive knew Megaspeed was involved in smuggling advanced American chips to China. During Thursday’s Senate banking committee hearing, Sen. Cynthia Lummis (R-WY) asked Lutnick whether he believed Huang knew Megaspeed, the company at which Huang’s paramour was an executive, […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal” · PBS NewsHour: “WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted",
+          "url": "https://thehill.com/homenews/administration/6287604-lutnick-expects-alice-huang-indictment/",
+          "published": "2026-12-17T15:28:15+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal",
+          "published": "2026-12-17T15:30:49+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837862/lutnick-doesnt-believe-jensen-huang-thought-megaspeed-smuggling-chips/",
+          "published": "2026-12-17T17:10:46+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
+          "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon",
+          "published": "2026-12-17T14:46:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Why Trump said he vetoed the Epstein files bill",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump said he vetoed a bill calling for more Epstein files releases because it was \"old, yesterday's news\" and he did not want the country to fall into an \"Epstein Trap.\" Why it matters: The extraordinary 1,553-word statement sets the president up on a collision course with the Congress that overwhelmingly passed the bill. What he's saying: Trump's middle-of-the-night veto statement rejects the bill as unnecessary, unconstitutional, and a waste of Justice Department resources. He said he would be open to signing a bill with protections for various people — and one that would allow… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law” · PBS NewsHour: “Read Trump's full statement on vetoing the 2nd Epstein files release bill”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “What's in the new Epstein bill and why is Trump trying to block it?” · Deutsche Welle: “US President Donald Trump vetoes Epstein files bill” · Axios: “Why Trump said he vetoed the Epstein files bill” · The Hill: “Trump vetoes Epstein files bill at the last minute”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T10:59:20+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+          "published": "2026-12-17T04:53:54+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US President Donald Trump vetoes Epstein files bill",
+          "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-17T07:06:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
+          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+          "published": "2026-12-17T15:59:59+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Trump said he vetoed the Epstein files bill",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
+          "published": "2026-12-17T16:40:33+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump vetoes Epstein files bill at the last minute",
+          "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+          "published": "2026-12-17T14:08:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling (The Hacker News)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hacker News: “Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations” · The Record (Recorded Future News): “Google agrees to $1 billion fine for requiring AI search for children” · BleepingComputer: “FTC seeks $1 billion Google settlement over children’s Gemini privacy”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Google agrees to allow schools to turn off AI features in $1B settlement”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hacker News",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+          "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+          "published": "2026-12-17T11:30:39+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Google agrees to allow schools to turn off AI features in $1B settlement",
+          "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement",
+          "published": "2026-12-17T02:49:50+00:00"
+        },
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google agrees to $1 billion fine for requiring AI search for children",
+          "url": "https://therecord.media/google-ai-overview-ftc",
+          "published": "2026-12-17T14:30:00+00:00"
+        },
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+          "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+          "published": "2026-12-17T15:29:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "topics": [
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents. (Al Jazeera English)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “ICC issues arrest warrants for two Venezuelan officials over alleged crimes”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Arrest warrants sought for 3 NEC officials over alleged alteration of voting records”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Arrest warrants sought for 3 NEC officials over alleged alteration of voting records",
+          "url": "https://en.yna.co.kr/view/AEN20261217009500315",
+          "published": "2026-12-17T08:12:42+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
+          "published": "2026-12-17T16:51:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Hanwha expands data center business with AI, urban projects",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "Hanwha Corp.’s Engineering & Construction Division is expanding its data center business with projects ranging from a defense AI facility in Changwon, South Gyeongsang Province, to an urban data center that will use direct current to distribute power. The division has completed 10 data center projects since 2004, including the KT Gangnam IDC, Shinhan Financial Group Integrated Data Center, Kakao Data Center Ansan and Samsung SDS Dongtan Data Center. Its experience spans projects it developed its (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Hanwha expands data center business with AI, urban projects”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Should Government Restrict Data Centers?”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hanwha expands data center business with AI, urban projects",
+          "url": "https://www.koreaherald.com/article/10973166",
+          "published": "2026-12-17T08:50:05+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Should Government Restrict Data Centers?",
+          "url": "https://reason.com/podcast/2026/12/17/should-government-restrict-data-centers/",
+          "published": "2026-12-17T15:45:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Looking for something to do this weekend? Here’s what’s happening around Charlotte. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20” · WBTV (CBS Charlotte): “9 things to do in Charlotte this weekend: Dec. 18-20, 2026”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20",
+          "url": "https://www.wsoctv.com/news/local/your704-weekender-heres-whats-happening-charlotte-dec-18-20/D4L3JXAAW5CXZO62RV3W5FHVQY/",
+          "published": "2026-12-17T17:12:19+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "9 things to do in Charlotte this weekend: Dec. 18-20, 2026",
+          "url": "https://www.wbtv.com/2026/12/17/9-things-do-charlotte-this-weekend-dec-18-20-2026/",
+          "published": "2026-12-17T14:42:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Parents demand independent audit after mold found at Mooresville school",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Parents at Coddle Creek Elementary School called for an independent audit and more transparency during a news conference Thursday morning, demanding more information about mold testing results and plans to recheck the school in the future. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Parents demand independent audit after mold found at Mooresville school” · WCNC (NBC Charlotte): “Coddle Creek parents hold meeting to push for answers about school's mold response”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Parents demand independent audit after mold found at Mooresville school",
+          "url": "https://www.wsoctv.com/news/local/parents-demand-independent-audit-after-mold-found-mooresville-school/2ZXMKVCBBBBYNMBTNF7HHZJ5D4/",
+          "published": "2026-12-17T17:02:23+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Coddle Creek parents hold meeting to push for answers about school's mold response",
+          "url": "https://www.wcnc.com/article/news/education/coddle-creek-parents-presser/275-740ceeb3-1b76-4333-b04b-84c6eb08dde2",
+          "published": "2026-12-17T13:36:02+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "2 matching article(s), latest: “Frontier labs aren’t opening up AI chatbots for user safety testing” (TechCrunch (AI))",
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "published": "2026-12-17T15:21:16+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published": "2026-12-17T00:21:58+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 23,
+    "right": 6
+  },
+  "stats": {
+    "articles": 557,
+    "stories_found": 411,
+    "sources_ok": 38,
+    "sources_total": 39,
+    "failed": [
+      "Newsweek"
+    ]
+  }
+}

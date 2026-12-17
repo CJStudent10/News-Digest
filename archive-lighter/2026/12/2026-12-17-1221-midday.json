@@ -1,0 +1,355 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-17T17:21:04.096539+00:00",
+  "local_time": "Thursday, December 17, 2026 · 12:21 PM EST",
+  "local_date": "Dec 17, 2026",
+  "slug": "2026-12-17-1221-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump's Epstein veto overridden by House",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The House voted Thursday to override President Trump's veto of legislation aimed at forcing his administration to release more files on convicted sex offender Jeffrey Epstein. Why it matters: It's a rare bipartisan rebuke of Trump that puts the full Congress on the brink of overriding one of his vetoes for the first time in his second term. The House voted 415-5 to override the veto. Republican Reps. Chuck Edwards (N.C.), Clay Higgins (La.) Tom McClintock (Calif.), Andy Ogles (Tenn.) and John Rutherford (Fla.) voted \"no.\" Driving the news: Trump vetoed the measure late Wednesday evening just… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 6,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Plies Calls Out President Trump & His Supporters After Epstein Files Veto",
+          "url": "https://allhiphop.com/news/plies-trump-voters-epstein-files-veto/",
+          "published": "2026-12-17T16:15:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "published": "2026-12-17T12:13:24+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump's Epstein veto overridden by House",
+          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+          "published": "2026-12-17T16:08:29+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
+          "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+          "published": "2026-12-17T17:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Senate Republicans sharpen their knives for Lutnick",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick , his allies and enemies have been burning up the phone lines ahead of Thursday's blockbuster Senate hearing on Nvidia's chip sales. Why it matters: Republicans have tied themselves in knots for two years defending President Trump's controversial Cabinet picks. Lutnick won't receive that courtesy at the hearing — and he knows it. In an 11th-hour attempt to shape the hearing, both the Treasury and Commerce camps have been trying to work the refs, GOP Senate sources tell Axios. It's clear Republicans want answers from Lutnick — in writing and under oath. They… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T02:23:09+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+          "published": "2026-12-17T10:00:00+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate Republicans sharpen their knives for Lutnick",
+          "url": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+          "published": "2026-12-17T10:47:19+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Watch live: Lutnick faces Senate grilling over US chip exports",
+          "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+          "published": "2026-12-17T13:57:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Two vacancies to fill - Discussions to be held on ‘Debo’ Crawford’s replacements as councillor and deputy mayor",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "WESTERN BUREAU: Montego Bay Mayor Richard Vernon says discussions will be held with the Ministry of Local Government to determine when a replacement is to be decided for the late Dwight ‘Debo’ Crawford, as councillor for the Spring Garden division in the St James Municipal Corporation (StJMC). Speaking during a press conference at the StJMC building in Montego Bay yesterday, Vernon said the selection of a new deputy mayor to replace Crawford, who held the position at the time of his death, would be left to his fellow councillors. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Who will replace Debo? Mayor Vernon says talks will be held to fill vacant deputy mayor spot",
+          "url": "https://www.jamaicaobserver.com/2026/12/17/will-replace-debo-mayor-vernon-says-talks-will-held-fill-vacant-deputy-mayor-spot/",
+          "published": "2026-12-17T15:00:42+00:00"
+        },
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Two vacancies to fill - Discussions to be held on ‘Debo’ Crawford’s replacements as councillor and deputy mayor",
+          "url": "http://jamaica-gleaner.com/article/news/20261217/two-vacancies-fill-discussions-be-held-debo-crawfords-replacements-councillor",
+          "published": "2026-12-17T06:09:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Looking for something to do this weekend? Here’s what’s happening around Charlotte. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20",
+          "url": "https://www.wsoctv.com/news/local/your704-weekender-heres-whats-happening-charlotte-dec-18-20/D4L3JXAAW5CXZO62RV3W5FHVQY/",
+          "published": "2026-12-17T17:12:19+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "9 things to do in Charlotte this weekend: Dec. 18-20, 2026",
+          "url": "https://www.wbtv.com/2026/12/17/9-things-do-charlotte-this-weekend-dec-18-20-2026/",
+          "published": "2026-12-17T14:42:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Parents demand independent audit after mold found at Mooresville school",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Parents at Coddle Creek Elementary School called for an independent audit and more transparency during a news conference Thursday morning, demanding more information about mold testing results and plans to recheck the school in the future. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Parents demand independent audit after mold found at Mooresville school",
+          "url": "https://www.wsoctv.com/news/local/parents-demand-independent-audit-after-mold-found-mooresville-school/2ZXMKVCBBBBYNMBTNF7HHZJ5D4/",
+          "published": "2026-12-17T17:02:23+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Coddle Creek parents hold meeting to push for answers about school's mold response",
+          "url": "https://www.wcnc.com/article/news/education/coddle-creek-parents-presser/275-740ceeb3-1b76-4333-b04b-84c6eb08dde2",
+          "published": "2026-12-17T13:36:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "This is partner content. From Kehlani’s career-defining “Folded” to Bruno Mars’ “I Just Might,” Drake and Don Toliver’s chart-topping hits and the surprise return of classics, we look back at the songs that reached No. 1 on the Hot R&B/Hip-Hop Songs chart in 2026, presented by Lexus. Tetris Kelly: From fan favorites and highly anticipated […] (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News",
+          "url": "https://www.billboard.com/video/number-1-songs-hot-rb-hip-hop-songs-chart-2026/",
+          "published": "2026-12-17T16:25:49+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Two catchy songs, one familiar tune and a $10m dispute",
+          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T01:51:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "ITA to reopen Falmouth Service Hub with limited services on January 4",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "ITA to reopen Falmouth Service Hub with limited services on January 4",
+          "url": "https://www.jamaicaobserver.com/2026/12/17/ita-reopen-falmouth-service-hub-limited-services-january-4/",
+          "published": "2026-12-17T17:08:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Floyd Mayweather Jr. Sues 50 Cent for “Maliciously” Posting His Passport on Instagram",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "The rapper allegedly shared the unredacted passport and a private letter from the IRS on his account with 38.7 million followers last week (VIBE)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Floyd Mayweather Sues 50 Cent for Posting His IRS Document",
+          "url": "https://www.xxlmag.com/floyd-mayweather-sues-50-cent-irs-document-passport/",
+          "published": "2026-12-17T01:04:14+00:00"
+        },
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Floyd Mayweather Jr. Sues 50 Cent for “Maliciously” Posting His Passport on Instagram",
+          "url": "https://www.vibe.com/news/entertainment/floyd-mayweather-jr-sues-50-cent-passport-online-1235207350/",
+          "published": "2026-12-17T15:15:07+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 232,
+    "stories_found": 187,
+    "sources_ok": 21,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Newsweek",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
