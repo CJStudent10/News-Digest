@@ -1,0 +1,732 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-17T02:51:08.495792+00:00",
+  "local_time": "Wednesday, December 16, 2026 · 9:51 PM EST",
+  "local_date": "Dec 16, 2026",
+  "slug": "2026-12-16-2151-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models. Why it matters : The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control. State of play: The lawsuit, filed in Rhode Island, represents an escalation in the fight to control AI at a time when federal, state and national security officials are scrambling to rein in the technology. Who's targeted : U.S. AI… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “States sue AI giants to halt development of new models” · TechCrunch (AI): “State AGs say they don’t need new laws to rein in frontier AI” · CNBC: “Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns” · Axios: “States sue OpenAI, Anthropic, other labs to halt frontier AI development” · The Hill: “States sue to stop advanced AI development”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 6,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "States sue AI giants to halt development of new models",
+          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+          "published": "2026-12-16T18:54:00+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power",
+          "url": "https://www.foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power",
+          "published": "2026-12-16T17:00:22+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "published": "2026-12-16T20:48:54+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "published": "2026-12-16T19:15:44+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+          "published": "2026-12-16T19:25:04+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "States sue to stop advanced AI development",
+          "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+          "published": "2026-12-16T15:49:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Google says it will let schools turn off its AI features following a $1B settlement” · The Verge: “Google scraps plan to force schools to allow AI summaries to use search” · Al Jazeera English: “Google agrees to $1bn settlement over AI use in schools”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Google to pay record $1bn over 'pushing' AI tools on children and schools” · TechCrunch (AI): “Google will let schools switch off AI in Search after $1B FTC settlement” · The Hill: “Google settles with FTC, will let schools opt out of AI mode”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T21:15:58+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+          "published": "2026-12-16T22:01:42+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "published": "2026-12-16T17:39:53+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "published": "2026-12-16T18:20:59+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google settles with FTC, will let schools opt out of AI mode",
+          "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+          "published": "2026-12-16T19:28:40+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Google agrees to $1bn settlement over AI use in schools",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
+          "published": "2026-12-16T21:48:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Over $200m worth of stolen Nvidia chips found in two trucks in California”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “$200 million worth of Nvidia chips found in stolen tractor-trailers in California” · The Hill: “California authorities recover $200M in stolen Nvidia chips”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle” · The Daily Caller: “Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+          "published": "2026-12-16T23:11:24+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "published": "2026-12-16T18:58:28+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle",
+          "url": "https://www.foxbusiness.com/fox-news-tech/california-police-recover-200m-stolen-nvidia-chips-charge-two-men",
+          "published": "2026-12-16T13:03:26+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "California authorities recover $200M in stolen Nvidia chips",
+          "url": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/",
+          "published": "2026-12-16T21:07:15+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips",
+          "url": "https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california",
+          "published": "2026-12-16T19:19:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Supreme Court will hear the Justice Department's appeal in President Trump's bid to overturn the $83.3 million defamation judgment he was ordered to pay to writer E. Jean Carroll. Why it matters: The decision could let Trump avoid paying out one of his most expensive legal defeats and will again raise questions about the limits of presidential immunity and what counts as an official statement made in office. Driving the news: The court granted the Justice Department's petition in an order list released Wednesday. The DOJ is asking to replace Trump as the defendant under the Westfall Act… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment” · Al Jazeera English: “US Supreme Court to review DOJ push to shield Trump from defamation verdict” · NPR: “Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “US Supreme Court to hear Trump appeal in E. Jean Carroll case” · Axios: “SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment” · The Hill: “Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-16T19:34:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+          "published": "2026-12-16T23:50:12+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "published": "2026-12-16T16:57:20+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict",
+          "published": "2026-12-16T20:59:38+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict",
+          "url": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+          "published": "2026-12-16T15:02:12+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+          "published": "2026-12-16T21:52:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Pirro outlines probe of major banks over political debanking",
+      "topics": [
+        "US Headlines",
+        "Charlotte Local"
+      ],
+      "summary": "Jeanine Pirro, the U.S. attorney for the District of Columbia, will speak Wednesday about her office’s investigation into allegations that major banks closed customers’ accounts for political reasons. Prosecutors have subpoenaed JPMorgan Chase, Bank of America and Wells Fargo, seeking records on customers whose accounts were closed and explanations for those decisions, The Wall Street… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Durham's M&F Bank merges with S.C.-based Optus Bank, creating the largest Black-owned bank in the U.S.”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken” · The Hill: “Pirro outlines probe of major banks over political debanking”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “DOJ debanking probe finds top US banks denied services based on Americans' political, religious views”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+          "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+          "published": "2026-12-16T23:48:39+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Durham's M&F Bank merges with S.C.-based Optus Bank, creating the largest Black-owned bank in the U.S.",
+          "url": "https://www.wfae.org/2026-12-16/durham-m-f-bank-merger-optus-bank-largest-black-owned-bank",
+          "published": "2026-12-16T22:22:43+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "DOJ debanking probe finds top US banks denied services based on Americans' political, religious views",
+          "url": "https://www.foxbusiness.com/politics/doj-debanking-probe-finds-top-us-banks-denied-services-based-americans-political-religious-views",
+          "published": "2026-12-16T16:32:35+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pirro outlines probe of major banks over political debanking",
+          "url": "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/",
+          "published": "2026-12-16T15:30:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Lutnick threatens lawyer with ‘cease & desist’ for comments on Nvidia scandal",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick is demanding a lawyer who claimed to be his personal counsel retract any statements issued to the media ahead of the secretary’s testimony before a Senate committee Thursday. In a letter to Y. David Scharf, an attorney with Morrison Cohen in New York, attorneys for Lutnick wrote that statements Scharf made… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “The key questions US Commerce Secretary Lutnick could face over Nvidia scandal” · CNBC: “Howard Lutnick will testify Thursday. He's already started answering questions” · The Hill: “Lutnick threatens lawyer with ‘cease & desist’ for comments on Nvidia scandal”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T02:23:09+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+          "published": "2026-12-16T20:48:11+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+          "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+          "published": "2026-12-16T21:15:47+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick threatens lawyer with ‘cease & desist’ for comments on Nvidia scandal",
+          "url": "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/",
+          "published": "2026-12-16T16:41:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Trump signals openness to AI cooperation with China after dinner with Xi",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing where the administration is expected to receive bipartisan criticism. Nick Schifrin discussed more with Dan Blumenthal. (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Trump signals openness to AI cooperation with China after dinner with Xi”"
+        },
+        {
+          "lean": "center",
+          "framing": "Ars Technica: “China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips” · The Hill: “Trump told Xi US ‘willing to export more chips to China,’ Beijing says”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+          "published": "2026-12-16T15:14:56+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+          "url": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
+          "published": "2026-12-16T23:45:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump told Xi US ‘willing to export more chips to China,’ Beijing says",
+          "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/",
+          "published": "2026-12-16T16:00:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "US Commerce Secretary Howard Lutnick on Wednesday denied a media report that he had requested a 15 percent stake in Samsung Electronics Co. and shared a message attributed to his South Korean counterpart also rejecting the report. In a post on X, Lutnick shared what he said was a message from South Korean Industry Minister Kim Jung-kwan rejecting the Financial Times' report alleging that he had made the request during a phone call with South Korean President Lee Jae Myung in August last year. \"T (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message” · CNBC: “U.S. and South Korean officials reject claims Washington wanted a piece of Samsung” · The Korea Herald: “Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message” · The Hill: “Lutnick calls on Financial Times to retract Samsung stake story”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message",
+          "url": "https://en.yna.co.kr/view/AEN20261217000200315",
+          "published": "2026-12-16T16:22:20+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+          "published": "2026-12-17T01:34:16+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message",
+          "url": "https://www.koreaherald.com/article/10972128",
+          "published": "2026-12-17T00:07:51+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick calls on Financial Times to retract Samsung stake story",
+          "url": "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/",
+          "published": "2026-12-16T19:57:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Charlotte leaders raise alarms over plans to host Military World Games",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- A major sporting event set to be held in and around Charlotte next Summer is at serious risk of being called off. Charlotte leaders argue organizers behind the Military World Summer Games are at least a year behind in planning. \"What I wanted to do today was stress the possibility [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “‘Our backs are up against the wall:’ Charlotte City Council still concerned about lack of plans for Military World Games” · WSOC-TV (ABC Charlotte): “Charlotte leaders raise security concerns over Military World Games” · Queen City News (FOX 46): “Charlotte leaders raise alarms over plans to host Military World Games” · WCNC (NBC Charlotte): “Charlotte safety committee calls special meeting on Military World Games concerns as event approaches”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Our backs are up against the wall:’ Charlotte City Council still concerned about lack of plans for Military World Games",
+          "url": "https://www.wbtv.com/2026/12/16/our-backs-are-up-against-wall-charlotte-city-council-still-concerned-about-lack-concrete-plans-military-world-games/",
+          "published": "2026-12-16T23:47:04+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte leaders raise security concerns over Military World Games",
+          "url": "https://www.wsoctv.com/news/local/safety-committee-discuss-plans-2027-military-world-games/K4DSBO7YT5F3LIZFXRWIJG2IWM/",
+          "published": "2026-12-16T22:26:49+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte leaders raise alarms over plans to host Military World Games",
+          "url": "https://www.qcnews.com/charlotte/charlotte-leaders-raise-alarms-over-plans-to-host-military-world-games/",
+          "published": "2026-12-16T21:28:25+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte safety committee calls special meeting on Military World Games concerns as event approaches",
+          "url": "https://www.wcnc.com/article/news/local/charlotte-safety-committee-special-meeting-2027-military-world-games/275-fc48520a-dcdb-42a7-bb09-3abc53af9669",
+          "published": "2026-12-16T21:09:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "6 caught cheating with smart devices barred from taking CSAT for 10 yrs",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "The education ministry said Thursday it has decided to bar six test-takers caught using smart devices to cheat during this year's college entrance exam from taking the annual test for the next 10 years, amid the government's ongoing battle against artificial intelligence-assisted cheating. The six individuals were among the 475 cheating cases found in last month's College Scholastic Ability Test, a high-stakes state exam that largely determines students' college admission prospects. The 10-year (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “6 caught cheating with smart devices barred from taking CSAT for 10 yrs” · The Korea Herald: “6 caught cheating with smart devices barred from taking CSAT for 10 yrs”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "6 caught cheating with smart devices barred from taking CSAT for 10 yrs",
+          "url": "https://en.yna.co.kr/view/AEN20261217003400315",
+          "published": "2026-12-17T02:32:00+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "6 caught cheating with smart devices barred from taking CSAT for 10 yrs",
+          "url": "https://www.koreaherald.com/article/10972570",
+          "published": "2026-12-17T02:38:19+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "5 matching article(s), latest: “Microsoft and Amazon join Trump's voluntary AI safety pact” (CNBC)",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "published": "2026-12-17T01:22:57+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published": "2026-12-17T00:21:58+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Commentary: The big AI safety risk we’re ignoring",
+          "url": "https://www.channelnewsasia.com/commentary/us-china-ai-race-win-safety-risk-slow-down-6720226",
+          "published": "2026-12-16T21:59:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jeffries lays out ‘AI Bill of Rights’ as Democrats jockey over technology’s jurisdiction",
+          "url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+          "published": "2026-12-16T18:33:35+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T10:02:36+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 30,
+    "right": 4
+  },
+  "stats": {
+    "articles": 634,
+    "stories_found": 459,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

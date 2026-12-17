@@ -1,88 +1,88 @@
-# The Lighter Brief: Midday edition
-_Wednesday, December 16, 2026 · 3:26 PM EST · 277 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Wednesday, December 16, 2026 · 9:51 PM EST · 303 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Good News in History, December 16
-`Cute Animals` `Jamaica` · Covered by 2 outlets
+## 1. Charlotte leaders raise alarms over plans to host Military World Games
+`Charlotte` · Covered by 4 outlets
 
-1,493 years ago today, Emperor Justinian I of Byzantium, did Europe’s posterity a great favor and ordered the compiling of all Roman juridical writings from the beginning of the Empire into 50 books. Preserved to this day thanks to monastic manuscripts and called the Digest or Pandects, it is simply one of Humanity’s most extraordinary […] The post Good News in History, December 16 appeared first on Good News Network . (Good News Network)
-
-**Read it yourself:**
-- [Good News Network](https://www.goodnewsnetwork.org/events061216/): Good News in History, December 16
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/wednesday-december-16-2026/): Wednesday, December 16, 2026
-
-
-## 2. ‘Debo’ Crawford’s life a blueprint for leaders, says Holness
-`Jamaica` `US Headlines` · Covered by 2 outlets
-
-WESTERN BUREAU: Prime Minister Dr Andrew Holness says the life of late Montego Bay Deputy Mayor Dwight ‘Debo’ Crawford provides a lesson for political leaders on how to remain loyal to their parties without allowing partisan interests to overshadow their obligations to the public. And if the composition of the gathering at Tuesday’s thanksgiving service was anything to go by, Crawford had successfully bridged many of the divides that characterise Jamaican politics and society. (The Jamaica Gleaner)
+CHARLOTTE (QUEEN CITY NEWS) -- A major sporting event set to be held in and around Charlotte next Summer is at serious risk of being called off. Charlotte leaders argue organizers behind the Military World Summer Games are at least a year behind in planning. "What I wanted to do today was stress the possibility [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261216/debo-crawfords-life-blueprint-leaders-says-holness): ‘Debo’ Crawford’s life a blueprint for leaders, says Holness
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/call-debo/): ‘Call Debo’
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/safety-committee-discuss-plans-2027-military-world-games/K4DSBO7YT5F3LIZFXRWIJG2IWM/): Charlotte leaders raise security concerns over Military World Games
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/16/our-backs-are-up-against-wall-charlotte-city-council-still-concerned-about-lack-concrete-plans-military-world-games/): ‘Our backs are up against the wall:’ Charlotte City Council still concerned about lack of plans for Military World Games
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/charlotte-leaders-raise-alarms-over-plans-to-host-military-world-games/): Charlotte leaders raise alarms over plans to host Military World Games
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/charlotte-safety-committee-special-meeting-2027-military-world-games/275-fc48520a-dcdb-42a7-bb09-3abc53af9669): Charlotte safety committee calls special meeting on Military World Games concerns as event approaches
 
 
-## 3. Former Kannapolis Police officer charged for alleged computer misuse
-`Charlotte` · Covered by 2 outlets
-
-The North Carolina State Bureau of Investigation is arresting a former Kannapolis Police officer for alleged misuse of a criminal justice computer system. Agents announced Gaspar Ruiz was taken into custody Tuesday. (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/former-kannapolis-police-officer-charged-with-unauthorized-computer-access/7MFUQMK5FFDU5MIQCJI2OKK3ZM/): Former Kannapolis police officer charged with unauthorized computer access
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/cabarrus-county/former-kannpolis-police-officer-charged-for-alleged-computer-misuse/): Former Kannapolis Police officer charged for alleged computer misuse
-
-
-## 4. Doechii’s Label TDE Responds to Gotye’s Lawsuit, Says They Didn’t Know Payments Weren’t Made
-`Hip Hop & Celebrity` · Covered by 2 outlets
+## 2. Doechii’s Label TDE Responds to Gotye’s Lawsuit, Says They Didn’t Know Payments Weren’t Made
+`Hip Hop & Celebrity` · Covered by 3 outlets
 
 "Only after reading the complaint did TDE and Doechii learn that Capitol Records had failed to make those payments," the statement reads (VIBE)
 
 **Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss): Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample
 - [VIBE](https://www.vibe.com/music/music-news/doechii-label-tde-responds-gotye-lawsuit-1235207178/): Doechii’s Label TDE Responds to Gotye’s Lawsuit, Says They Didn’t Know Payments Weren’t Made
 - [XXL](https://www.xxlmag.com/doechii-label-tde-says-capitol-records-failed-gotye-payment/): Doechii’s Label TDE Insists Capitol Records Failed to Pay Gotye
 
 
-## 5. Eminem Earns Fourth Diamond Album As Recovery Hits 10 Million Units
+## 3. House Ethics recommends censuring pardoned Democrat Henry Cuellar
+`US Headlines` · Covered by 3 outlets
+
+The House Ethics Committee found "substantial reason to believe" that Rep. Henry Cuellar (D-Texas) violated House rules by accepting more than $600,000 in gifts from foreign entities in the form of payments to his wife. Why it matters: Cuellar could still face punishment from his congressional colleagues over the same conduct for which President Trump pardoned him last year. Trump granted Cuellar a "full and unconditional PARDON" last year after he was indicted in 2024 on conspiracy and bribery charges, which he denies. An Ethics investigative subcommittee recommended the censure and fine… (Axios)
+
+**Read it yourself:**
+- [Axios](https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon): House Ethics recommends censuring pardoned Democrat Henry Cuellar
+- [NPR](https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee): Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House
+- [The Hill](https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/): Ethics panel finds Cuellar violated House rules in accepting foreign payments
+
+
+## 4. 50 Cent Taunts Floyd Mayweather Over Instagram Privacy Lawsuit
 `Hip Hop & Celebrity` · Covered by 2 outlets
 
-Eminem's 2010 release reaches 10 million certified U.S. units as the RIAA counts more than 400 million across his catalog. (AllHipHop)
+50 Cent takes aim at Floyd Mayweather's finances again as their feud over a December Instagram post lands in federal court. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/eminem-earns-fourth-diamond-album-as-recovery-hits-10-million-units/): Eminem Earns Fourth Diamond Album As Recovery Hits 10 Million Units
-- [XXL](https://www.xxlmag.com/eminem-riaa-400-million-certified-units-recovery-album-diamond/): Eminem Hits 400 Million RIAA-Certified Units and New Diamond LP
+- [XXL](https://www.xxlmag.com/floyd-mayweather-sues-50-cent-irs-document-passport/): Floyd Mayweather Sues 50 Cent for Posting His IRS Document
+- [AllHipHop](https://allhiphop.com/news/50-cent-responds-floyd-mayweather-privacy-lawsuit/): 50 Cent Taunts Floyd Mayweather Over Instagram Privacy Lawsuit
 
 
-## 6. States sue OpenAI, Anthropic, other labs to halt frontier AI development
-· Covered by 5 outlets
-
-Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models. Why it matters : The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control. State of play: The lawsuit, filed in Rhode Island, represents an escalation in the fight to control AI at a time when federal, state and national security officials are scrambling to rein in the technology. Who's targeted : U.S. AI… (Axios)
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/4-states-sue-ai-companies-seeking-stronger-safety-measures/77YNXJYBIZHMJJVHMYT6REDKXA/): 4 states sue AI companies seeking stronger safety measures
-- [NPR](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic): States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks
-- [Axios](https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai): States sue OpenAI, Anthropic, other labs to halt frontier AI development
-- [The Hill](https://thehill.com/policy/technology/6284603-states-sue-ai-companies/): States sue to stop advanced AI development
-
-
-## 7. Vaz, Holness express condolences, call for safe road use after Mammee Bay crash
+## 5. Fyah George shoots for the moon
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/vaz-holness-express-condolences-call-safe-road-use-mammee-bay-crash/): Vaz, Holness express condolences, call for safe road use after Mammee Bay crash
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/fyah-george-shoots-moon/): Fyah George shoots for the moon
 
 
-## 8. Jamaica’s Brianna Foster finishes in 6th position at Miss Earth
+## 6. Holness orders probe into shelter delays as January deadline looms
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/jamaicas-brianna-foster-finishes-6th-position-miss-earth/): Jamaica’s Brianna Foster finishes in 6th position at Miss Earth
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/holness-orders-probe-shelter-delays-january-deadline-looms/): Holness orders probe into shelter delays as January deadline looms
+
+
+## 7. Annual inflation falls 3.0 per cent in November, says STATIN
+`Jamaica` `US Headlines` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/annual-inflation-falls-3-0-per-cent-november-says-statin/): Annual inflation falls 3.0 per cent in November, says STATIN
+
+
+## 8. Spanish police break up trafficking ring hiding cocaine in fake onions
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/16/spanish-police-break-trafficking-ring-hiding-cocaine-fake-onions/): Spanish police break up trafficking ring hiding cocaine in fake onions
 
 
 ---
