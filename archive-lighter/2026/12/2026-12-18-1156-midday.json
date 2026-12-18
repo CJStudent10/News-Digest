@@ -1,0 +1,296 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-18T16:56:43.211862+00:00",
+  "local_time": "Friday, December 18, 2026 · 11:56 AM EST",
+  "local_date": "Dec 18, 2026",
+  "slug": "2026-12-18-1156-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The singer and his mother, Lynn Harless, both discuss the incident for the first time in the episode available now on Apple TV. (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
+          "url": "https://www.billboard.com/culture/tv-film/justin-timberlake-childhood-abuse-episode-3-docuseries-1236409992/",
+          "published": "2026-12-18T14:33:31+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Justin Timberlake reveals he was sexually abused at age 3",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/justin-timberlake-reveals-sexually-abused-age-3/",
+          "published": "2026-12-18T15:32:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Senate voted overwhelmingly on Friday to pass a five-year, $1.4 trillion reauthorization of farm programs that also would delay the implementation of cuts to the Supplemental Nutrition Assistance Program (SNAP) for two years. The Senate voted 88 to 9 to pass the sprawling 1,370-page bill and send it to President Trump’s desk. Trump, who… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+          "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/",
+          "published": "2026-12-18T15:48:14+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "published": "2026-12-18T15:53:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley Act, a piece of legislation the president signed after returning to the White House last year, Rep. Thomas Massie (R-Ky.) explained Thursday. The new law gives state attorneys general “unfettered access”… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+          "url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
+          "published": "2026-12-18T02:13:12+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "published": "2026-12-18T15:26:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 19, 2026 | Billboard Latin",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Fuerza Regida’s new album, Pisteando Con La Regida, Vol. 4, grabs the group several spots in the top 10, but is it enough to take the top spot from Karol G? Narrator: Fuerza Regida is flying, thanks to its new album, Pisteando Con La Regida, Vol. 4. Here’s the Billboard Hot Latin Songs top 10 […] (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The 25 Best R&B Songs of 2026",
+          "url": "https://www.vibe.com/lists/best-rnb-songs-2026/",
+          "published": "2026-12-18T14:00:00+00:00"
+        },
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 19, 2026 | Billboard Latin",
+          "url": "https://www.billboard.com/video/hot-latin-songs-top-10-countdown-december-19-2026/",
+          "published": "2026-12-18T14:40:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Fortinet urges Jamaican businesses to prepare for the next era of cybersecurity",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Fortinet urges Jamaican businesses to prepare for the next era of cybersecurity",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/fortinet-urges-jamaican-businesses-prepare-next-era-cybersecurity/",
+          "published": "2026-12-18T16:10:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "JC, Browns Town High set for Under-16 All-Island clash",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "JC, Browns Town High set for Under-16 All-Island clash",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/jc-browns-town-high-set-16-island-clash/",
+          "published": "2026-12-18T14:57:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Petrojam pumps further $1m to support MoBay type-five clinic",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Petrojam pumps further $1m to support MoBay type-five clinic",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/petrojam-pumps-1m-support-mobay-type-five-clinic/",
+          "published": "2026-12-18T14:55:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "YNW Melly Judge Rejects Bid To Bring Back Evidence From Four Warrants",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "A detective knew a judge had limited earlier searches in YNW Melly's case but left that ruling out of four new applications. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "YNW Melly Judge Rejects Bid To Bring Back Evidence From Four Warrants",
+          "url": "https://allhiphop.com/news/ynw-melly-judge-rejects-bid-to-bring-back-evidence-from-four-warrants/",
+          "published": "2026-12-18T16:45:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 10,
+    "right": 0
+  },
+  "stats": {
+    "articles": 229,
+    "stories_found": 210,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

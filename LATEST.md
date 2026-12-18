@@ -1,171 +1,165 @@
-# My Daily Brief: Evening edition
-_Thursday, December 17, 2026 · 8:48 PM EST · 615 articles from 38 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Midday edition
+_Friday, December 18, 2026 · 11:56 AM EST · 536 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 12 left · 19 center · 9 right
+**Sources linked in this edition:** 13 left · 18 center · 5 right
 
 ---
 
-## 1. Epstein files fight enters a new phase after Trump's veto defeat
-`US Headlines` · Covered by 15 outlets (L 4 · C 8 · R 3)
+## 1. US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk
+`US Headlines` · Covered by 7 outlets (L 3 · C 1 · R 3)
 
-The fight over releasing more Epstein files is moving from Congress to the courts, as survivors seek additional privacy protections and the Trump administration weighs legal action to the newly enacted law. The big picture: Congress overwhelmingly voted to override Trump's veto of the second Epstein Transparency Act on Thursday, but further litigation could dictate how quickly, and how many, of the files are released. Driving the news: Shortly after Congress overrode Trump's veto, three Epstein survivors filed a lawsuit on behalf of the rest of the victims seeking stronger privacy protections… (Axios)
+Farm, Food, and National Security Act is one of Congress’s last actions before Democrats take control in new year The US Senate passed a multibillion-dollar farm bill to aid farmers who have been suffering economic losses for several years due to global conflicts, the climate crisis, rising inflation and Donald Trump’s tariff policy . In one of its final legislative acts before the new Democratic-majority Congress takes office, the Senate voted 88-9 to send the bill, already passed by the House , to Trump’s desk. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Congress pushes back against Trump, overriding his Epstein files veto” · The Guardian (US): “Epstein files showdown: Trump’s attempt to block release overruled – The Latest”
-- **Center:** Axios: “Epstein files fight enters a new phase after Trump's veto defeat” · The Hill: “Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill”
-- **Right:** Washington Examiner: “Can Trump block the release of more Epstein files after the veto override?” · Reason: “Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'”
+- **Left:** PBS NewsHour: “Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump” · NPR: “Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts” · The Guardian (World): “US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk”
+- **Center:** The Hill: “Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030”
+- **Right:** New York Post: “Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B” · Washington Examiner: “Farm bill heads to Trump’s desk after bipartisan Senate vote”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims) (center): Epstein files fight enters a new phase after Trump's veto defeat
+- [The Hill](https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/) (center): Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump) (lean-left): Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump
+- [New York Post](https://nypost.com/2026/12/18/us-news/senate-passes-farm-bill-delaying-trumps-snap-cost-shift-to-states-saving-new-york-2-3b/) (lean-right): Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B
+- [NPR](https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts) (lean-left): Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
+- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4839017/farm-bill-passes-senate-trump-2026/) (lean-right): Farm bill heads to Trump’s desk after bipartisan Senate vote
+- [The Guardian (World)](https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill) (lean-left): US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk
+
+
+## 2. Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live
+`US Headlines` · Covered by 6 outlets (L 3 · C 2 · R 1)
+
+Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it… (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live” · PBS NewsHour: “Congress pushes back against Trump, overriding his Epstein files veto” · NPR: “Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing”
+- **Center:** BBC News (US & Canada): “Trump says he has 'nothing to hide' after Congress overrides Epstein files veto” · The Hill: “Tulsi Gabbard backs override of Trump’s Epstein veto”
+- **Right:** Fox News: “DeSantis flamed after weighing in on Trump’s Epstein files veto”
+
+**Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss) (center): Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
+- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates) (lean-left): Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live
+- [Fox News](https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto) (right): DeSantis flamed after weighing in on Trump’s Epstein files veto
+- [The Hill](https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/) (center): Tulsi Gabbard backs override of Trump’s Epstein veto
 - [PBS NewsHour](https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto) (lean-left): Congress pushes back against Trump, overriding his Epstein files veto
-- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4838679/can-trump-block-release-more-epstein-files-veto-override/) (lean-right): Can Trump block the release of more Epstein files after the veto override?
-- [The Hill](https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/) (center): Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill
-- [The Guardian (US)](https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest) (lean-left): Epstein files showdown: Trump’s attempt to block release overruled – The Latest
-- [Reason](https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/) (lean-right): Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'
+- [NPR](https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony) (lean-left): Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
 
 
-## 2. Senate Republicans sharpen their knives for Lutnick
-`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 12 outlets (L 4 · C 7 · R 1)
+## 3. Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 5 outlets (L 2 · C 3 · R 0)
 
-Commerce Secretary Howard Lutnick , his allies and enemies have been burning up the phone lines ahead of Thursday's blockbuster Senate hearing on Nvidia's chip sales. Why it matters: Republicans have tied themselves in knots for two years defending President Trump's controversial Cabinet picks. Lutnick won't receive that courtesy at the hearing — and he knows it. In an 11th-hour attempt to shape the hearing, both the Treasury and Commerce camps have been trying to work the refs, GOP Senate sources tell Axios. It's clear Republicans want answers from Lutnick — in writing and under oath. They… (Axios)
+Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company The US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia ’s vaunted AI chips. Howard Lutnick, a former Wall Street executive, went on the defensive as committee members questioned the 65-year-old billionaire on how China was able to obtain access to the chipmaker’s wares. Senators likewise pressed Lutnick on his relationship with Nvidia’s CEO, Jensen Huang, why the commerce department delayed tighter… (The Guardian (Asia-Pacific))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “US commerce secretary faces furious bipartisan grilling over Nvidia chips in China” · PBS NewsHour: “Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China”
-- **Center:** TechCrunch (AI): “Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’” · Axios: “Senate Republicans sharpen their knives for Lutnick” · The Hill: “Lutnick faces Senate grilling over US chip exports”
-- **Right:** Washington Examiner: “Trump says he doesn’t think Lutnick needs a pardon over Nvidia”
+- **Left:** The Guardian (Asia-Pacific): “Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips” · PBS NewsHour: “Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China”
+- **Center:** CNBC: “What’s next for Nvidia after Lutnick’s grilling in Congress” · BBC News (US & Canada): “Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing” · The Hill: “GOP senators express irritation with Lutnick blame-shifting on Nvidia chips”
 
 **Read it yourself:**
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/) (center): Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia) (lean-left): US commerce secretary faces furious bipartisan grilling over Nvidia chips in China
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4838588/trump-does-not-think-howard-lutnick-needs-pardon-nvidia/) (lean-right): Trump says he doesn’t think Lutnick needs a pardon over Nvidia
-- [Axios](https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia) (center): Senate Republicans sharpen their knives for Lutnick
+- [CNBC](https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html) (center): What’s next for Nvidia after Lutnick’s grilling in Congress
+- [The Guardian (Asia-Pacific)](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia) (lean-left): Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss) (center): Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
 - [PBS NewsHour](https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china) (lean-left): Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China
-- [The Hill](https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/) (center): Lutnick faces Senate grilling over US chip exports
+- [The Hill](https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/) (center): GOP senators express irritation with Lutnick blame-shifting on Nvidia chips
 
 
-## 3. Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
-`US Headlines` `Asia Business & Politics` · Covered by 7 outlets (L 2 · C 5 · R 0)
+## 4. India coalmine explosion kills 42 as toxic gases impede rescue mission
+`Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading... (The Guardian (World))
-
-**How it's being framed**
-- **Left:** The Guardian (World): “Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid” · NPR: “Philippine senators find Sara Duterte guilty of having unexplained wealth”
-- **Center:** The Korea Herald: “Philippine senators remove Vice President Sara Duterte from office over unexplained wealth” · Deutsche Welle: “Philippine Senate ousts VP Sara Duterte from office” · CNA (Channel NewsAsia): “Marcos to name new Philippine vice president after Sara Duterte impeachment verdict” · BBC News (Asia): “Philippines' Sara Duterte has been impeached - what happens next?”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10973269) (center): Philippine senators remove Vice President Sara Duterte from office over unexplained wealth
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid) (lean-left): Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
-- [Deutsche Welle](https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-rdf) (center): Philippine Senate ousts VP Sara Duterte from office
-- [NPR](https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial) (lean-left): Philippine senators find Sara Duterte guilty of having unexplained wealth
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/marcos-name-new-philippine-vice-president-after-sara-duterte-impeachment-verdict-6723146) (center): Marcos to name new Philippine vice president after Sara Duterte impeachment verdict
-- [BBC News (Asia)](https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss) (center): Philippines' Sara Duterte has been impeached - what happens next?
-
-
-## 4. 15-year-old girl arrested in Jacky Liang murder released by family court judge
-`Asia Business & Politics` · Covered by 4 outlets (L 1 · C 1 · R 2)
-
-A family court judge in New York City released the 15-year-old girl arrested in the murder case of Brooklyn chef Jie Cai “Jacky” Liang, who was beaten to death on a subway platform. Prosecutors accuse the teenage girl from Connecticut of being involved in the initial confrontation with Liang, but say she was not involved […] (Washington Examiner)
+Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai”
-- **Center:** BBC News (US & Canada): “Judge orders release of girl, 15, arrested after fatal New York subway attack”
-- **Right:** The Daily Caller: “Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother’s Custody” · Washington Examiner: “15-year-old girl arrested in Jacky Liang murder released by family court judge”
+- **Left:** The Guardian (World): “India coalmine explosion kills 42 as toxic gases impede rescue mission”
+- **Center:** CNA (Channel NewsAsia): “India coal mine blast kills 42, few hopes left for trapped workers” · Deutsche Welle: “India news: West Bengal coal mine blast toll rises to 42”
+- **Right:** New York Post: “Death toll rises in India coal mine explosion as rescue teams search for survivors”
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss) (center): Judge orders release of girl, 15, arrested after fatal New York subway attack
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai) (lean-left): Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai
-- [The Daily Caller](https://dailycaller.com/2026/12/17/judge-releases-15-years-old-girl-jacky-liang-subway-beating-case) (right): Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother’s Custody
-- [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4838856/15-year-old-jacky-liang-murder-released-family-court/) (lean-right): 15-year-old girl arrested in Jacky Liang murder released by family court judge
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976) (center): India coal mine blast kills 42, few hopes left for trapped workers
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission) (lean-left): India coalmine explosion kills 42 as toxic gases impede rescue mission
+- [New York Post](https://nypost.com/2026/12/18/world-news/india-coal-mine-explosion-rises-to-42-as-rescue-teams-resume-search-for-survivors/) (lean-right): Death toll rises in India coal mine explosion as rescue teams search for survivors
+- [Deutsche Welle](https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf) (center): India news: West Bengal coal mine blast toll rises to 42
 
 
-## 5. US to ban Chinese car sales until at least 2042 if Trump signs bill into law
-`Asia Business & Politics` `US Headlines` `Korea` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+## 5. Trump Jr. defends Vance’s populist turn at Turning Point’s AmericaFest
+`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
+
+Donald Trump Jr. appeared to defend Vice President Vance’s populist rhetoric Thursday during Turning Point USA’s annual AmericaFest gathering. “Someone can actually be completely thrilled that you’ve secured the southern border but still be terrified about the cost of their health insurance,” Trump Jr. told attendees. “And if you’re a conservative, and you actually say… (The Hill)
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party” · NPR: “The organization Charlie Kirk founded looks to a post-Trump future”
+- **Center:** The Hill: “Trump Jr. defends Vance’s populist turn at Turning Point’s AmericaFest”
+- **Right:** Fox News: “Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest”
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/homenews/administration/6290104-donald-trump-jr-jd-vance-populism-turning-point-usa/) (center): Trump Jr. defends Vance’s populist turn at Turning Point’s AmericaFest
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party) (lean-left): Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party
+- [Fox News](https://www.foxnews.com/media/conservative-icon-dennis-prager-delivers-staunch-defense-israel-turning-point-usa-americafest) (right): Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest
+- [NPR](https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future) (lean-left): The organization Charlie Kirk founded looks to a post-Trump future
+
+
+## 6. US to ban Chinese car sales until at least 2042 if Trump signs bill into law
+`Asia Business & Politics` `US Headlines` `Korea` · Covered by 3 outlets (L 2 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
 Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant ⁠US auto legislation ⁠in decades ​to President Donald Trump. The bill would ban the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “US to ban Chinese car sales until at least 2042 if Trump signs bill into law” · Al Jazeera English: “US House votes to approve Chinese car ban, sends to Trump”
-- **Center:** BBC News (US & Canada): “US lawmakers vote to ban Chinese vehicle sales until 2042” · The Hill: “Lawmakers pass 15-year ban on Chinese cars”
+- **Left:** PBS NewsHour: “Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers” · The Guardian (US): “US to ban Chinese car sales until at least 2042 if Trump signs bill into law”
+- **Center:** Deutsche Welle: “US Congress votes overwhelmingly to ban Chinese cars”
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss) (center): US lawmakers vote to ban Chinese vehicle sales until 2042
+- [Deutsche Welle](https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf) (center): US Congress votes overwhelmingly to ban Chinese cars
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers) (lean-left): Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers
 - [The Guardian (US)](https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act) (lean-left): US to ban Chinese car sales until at least 2042 if Trump signs bill into law
-- [The Hill](https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/) (center): Lawmakers pass 15-year ban on Chinese cars
-- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump) (lean-left): US House votes to approve Chinese car ban, sends to Trump
 
 
-## 6. Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace
-`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
-
-PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housing Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern from Buckingham Palace over his commitment to abolish the House of Lords. The proposal to replace parliament’s upper chamber with a senate of the nations and regions was among a raft of measures in his long-awaited 10-year plan, which he said would provide “a clear direction” for the UK. A national care service that will be, like the NHS,… (The Guardian (World))
-
-**How it's being framed**
-- **Left:** The Guardian (World): “Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace”
-- **Center:** Deutsche Welle: “UK PM Andy Burnham vows to abolish the House of Lords”
-- **Right:** Reason: “British Prime Minister Andy Burnham Wants To Abolish the House of Lords”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf) (center): UK PM Andy Burnham vows to abolish the House of Lords
-- [The Guardian (World)](https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace) (lean-left): Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace
-- [Reason](https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/) (lean-right): British Prime Minister Andy Burnham Wants To Abolish the House of Lords
-
-
-## 7. Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations
-`US Headlines` · Covered by 4 outlets (L 2 · C 0 · R 2)
-
-Outgoing Rep. Andy Ogles (R-TN) has been referred to the Justice Department by the House Ethics Committee after the panel found “substantial” evidence of possible violations of federal criminal law. The committee said it found evidence that Ogles inflated his campaign fundraising numbers during his 2022 bid to persuade donors and party committees to contribute […] (Washington Examiner)
-
-**How it's being framed**
-- **Left:** Al Jazeera English: “Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds” · PBS NewsHour: “Rep. Andy Ogles referred for possible prosecution by House ethics panel”
-- **Right:** The Daily Caller: “House Ethics Committee Makes Criminal Referral Against Andy Ogles For ‘Potential’ Criminal Law Violations” · Washington Examiner: “Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations”
-
-**Read it yourself:**
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds) (lean-left): Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
-- [The Daily Caller](https://dailycaller.com/2026/12/17/house-ethics-committee-andy-ogles-campaign-finance-criminal-referral) (right): House Ethics Committee Makes Criminal Referral Against Andy Ogles For ‘Potential’ Criminal Law Violations
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel) (lean-left): Rep. Andy Ogles referred for possible prosecution by House ethics panel
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4838733/ethics-panel-refers-andy-ogles-to-justice-department-over-possible-campaign-finance-violations/) (lean-right): Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations
-
-
-## 8. Hanwha expands data center business with AI, urban projects
-`AI & Cybersecurity` `Korea` · Covered by 2 outlets (L 0 · C 1 · R 1)
-
-Hanwha Corp.’s Engineering & Construction Division is expanding its data center business with projects ranging from a defense AI facility in Changwon, South Gyeongsang Province, to an urban data center that will use direct current to distribute power. The division has completed 10 data center projects since 2004, including the KT Gangnam IDC, Shinhan Financial Group Integrated Data Center, Kakao Data Center Ansan and Samsung SDS Dongtan Data Center. Its experience spans projects it developed its (The Korea Herald)
-
-**How it's being framed**
-- **Center:** The Korea Herald: “Hanwha expands data center business with AI, urban projects”
-- **Right:** Reason: “Should Government Restrict Data Centers?”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10973166) (center): Hanwha expands data center business with AI, urban projects
-- [Reason](https://reason.com/podcast/2026/12/17/should-government-restrict-data-centers/) (lean-right): Should Government Restrict Data Centers?
-
-
-## 9. Charlotte braces for a chilly weekend with sunshine most of the weekend.
+## 7. One year after fatal plane crash, Biffle family's holiday giving tradition lives on
 `Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Charlotte braces for a classic mid-December chill as temperatures dip to 30° tonight, with a crisp Friday morning ahead. Expect highs around 53° with sunshine. (WCNC (NBC Charlotte))
+IREDELL COUNTY, N.C. (QUEEN CITY NEWS) -- Friday marks one year since a plane crash near Statesville killed former NASCAR driver Greg Biffle and six others. As the holiday season is well underway, the Biffle family’s legacy of giving is continuing through the Biffle Family Legacy Impact Fund. The fund, overseen by Greg’s niece, Jordyn [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “FORECAST: Charlotte expects light rain tonight followed by a mild weekend” · WCNC (NBC Charlotte): “Charlotte braces for a chilly weekend with sunshine most of the weekend.” · Queen City News (FOX 46): “Carolinas face cold temps and dry skies through the weekend”
+- **Center:** WBTV (CBS Charlotte): “1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash” · Queen City News (FOX 46): “One year after fatal plane crash, Biffle family's holiday giving tradition lives on” · WCNC (NBC Charlotte): “One year after Greg Biffle's death, his niece continues his legacy of giving”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-charlotte-expects-light-rain-tonight-followed-by-mild-weekend/QWZTIKTXZBBKPAM5RJBW4MJHEU/) (center): FORECAST: Charlotte expects light rain tonight followed by a mild weekend
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550) (center): Charlotte braces for a chilly weekend with sunshine most of the weekend.
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/chilly-thursday-in-charlotte-ahead-of-cool-weekend/) (center): Carolinas face cold temps and dry skies through the weekend
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/1-year-later-ex-nascar-driver-greg-biffle-6-others-killed-fiery-north-carolina-plane-crash/) (center): 1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/statesville/one-year-after-fatal-plane-crash-biffle-familys-holiday-giving-tradition-lives-on/) (center): One year after fatal plane crash, Biffle family's holiday giving tradition lives on
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/greg-biffle-niece-carries-on-legacy-of-philanthropy/275-a746ce1f-f088-4896-9729-61b3b65ca845) (center): One year after Greg Biffle's death, his niece continues his legacy of giving
 
 
-## 10. Dan Bishop resigns from US attorney role in North Carolina without explanation
-`Charlotte Local` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
+## 8. Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues
+`Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-Dan Bishop, a U.S. district attorney who oversaw investigations into President Trump’s unsubstantiated 2020 election fraud claims, announced Thursday he is stepping down after more than a year in the role. “Yesterday I stepped down as United States Attorney for the Middle District of North Carolina,” Bishop wrote in a social platform X post Thursday.… (The Hill)
+South Korean President Lee Jae Myung was scheduled to hold a summit with US President Donald Trump later Friday to discuss a range of pending security issues, including Seoul's push to develop nuclear-powered submarines. The summit will be held from 4 p.m. (local time) at the Mar-a-Lago resort, marking the first time for the US president to host an Asian leader at his exclusive resort since he began his second term. At the top of the agenda are likely to be key bilateral security issues, includi (The Korea Herald)
 
 **How it's being framed**
-- **Center:** The Hill: “Dan Bishop resigns from US attorney role in North Carolina without explanation” · Queen City News (FOX 46): “Former Charlotte congressman Dan Bishop resigns as US attorney”
+- **Center:** Yonhap News (English): “Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues” · The Korea Herald: “Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/) (center): Dan Bishop resigns from US attorney role in North Carolina without explanation
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/former-charlotte-congressman-dan-bishop-resigns-as-us-attorney/) (center): Former Charlotte congressman Dan Bishop resigns as US attorney
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261218000500315) (center): Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues
+- [The Korea Herald](https://www.koreaherald.com/article/10974473) (center): Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues
+
+
+## 9. Google launches Gemini Helium AI model that can cut coding costs
+`AI & Cybersecurity` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said. (CNBC)
+
+**How it's being framed**
+- **Center:** CNBC: “Google launches Gemini Helium AI model that can cut coding costs” · Ars Technica: “Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen”
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html) (center): Google launches Gemini Helium AI model that can cut coding costs
+- [Ars Technica](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/) (center): Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen
+
+
+## 10. Panthers make notable field change for this weekend’s game in Charlotte
+`Charlotte Local` · Covered by 1 outlet (L 0 · C 1 · R 0)
+
+Bank of America Stadium will have blue end zones for the first time. (WBTV (CBS Charlotte))
+
+**How it's being framed**
+- **Center:** WBTV (CBS Charlotte): “Panthers make notable field change for this weekend’s game in Charlotte”
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/panthers-make-notable-field-change-this-weekends-game-charlotte/) (center): Panthers make notable field change for this weekend’s game in Charlotte
 
 
 ---
@@ -174,9 +168,5 @@ Dan Bishop, a U.S. district attorney who oversaw investigations into President T
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 2 matching article(s), latest: “House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda” (Reason)
-- [Reason](https://reason.com/2026/12/17/house-democrats-ai-bill-of-rights-previews-a-heavy-handed-regulatory-agenda/) (lean-right): House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/) (center): Frontier labs aren’t opening up AI chatbots for user safety testing
-
----
-_Feeds that failed this run: Newsweek_
+🆕 1 matching article(s), latest: “Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century” (Fox News)
+- [Fox News](https://www.foxnews.com/politics/kevin-mccarthy-warns-democrat-led-congress-restricting-ai-development-hands-china-next-century) (right): Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century
