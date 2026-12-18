@@ -1,47 +1,47 @@
-# My Daily Brief: Midday edition
-_Thursday, December 17, 2026 · 12:20 PM EST · 557 articles from 38 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Thursday, December 17, 2026 · 8:48 PM EST · 615 articles from 38 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 11 left · 23 center · 6 right
+**Sources linked in this edition:** 12 left · 19 center · 9 right
 
 ---
 
-## 1. Trump's Epstein veto overridden by House
-`US Headlines` · Covered by 13 outlets (L 3 · C 6 · R 4)
+## 1. Epstein files fight enters a new phase after Trump's veto defeat
+`US Headlines` · Covered by 15 outlets (L 4 · C 8 · R 3)
 
-The House voted Thursday to override President Trump's veto of legislation aimed at forcing his administration to release more files on convicted sex offender Jeffrey Epstein. Why it matters: It's a rare bipartisan rebuke of Trump that puts the full Congress on the brink of overriding one of his vetoes for the first time in his second term. The House voted 415-5 to override the veto. Republican Reps. Chuck Edwards (N.C.), Clay Higgins (La.) Tom McClintock (Calif.), Andy Ogles (Tenn.) and John Rutherford (Fla.) voted "no." Driving the news: Trump vetoed the measure late Wednesday evening just… (Axios)
+The fight over releasing more Epstein files is moving from Congress to the courts, as survivors seek additional privacy protections and the Trump administration weighs legal action to the newly enacted law. The big picture: Congress overwhelmingly voted to override Trump's veto of the second Epstein Transparency Act on Thursday, but further litigation could dictate how quickly, and how many, of the files are released. Driving the news: Shortly after Congress overrode Trump's veto, three Epstein survivors filed a lawsuit on behalf of the rest of the victims seeking stronger privacy protections… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “House overrides Trump’s veto of Epstein bill – live” · PBS NewsHour: “Trump vetoes 2nd Epstein files bill, daring Congress to override him”
-- **Center:** Axios: “Trump's Epstein veto overridden by House” · The Hill: “Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats”
-- **Right:** Washington Examiner: “Here are the five House Republicans who voted against overriding Trump’s Epstein veto” · Fox News: “House votes to override Trump veto of Epstein files bill, sends measure to Senate”
+- **Left:** PBS NewsHour: “Congress pushes back against Trump, overriding his Epstein files veto” · The Guardian (US): “Epstein files showdown: Trump’s attempt to block release overruled – The Latest”
+- **Center:** Axios: “Epstein files fight enters a new phase after Trump's veto defeat” · The Hill: “Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill”
+- **Right:** Washington Examiner: “Can Trump block the release of more Epstein files after the veto override?” · Reason: “Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress) (center): Trump's Epstein veto overridden by House
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates) (lean-left): House overrides Trump’s veto of Epstein bill – live
-- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4837769/five-house-republicans-who-voted-against-overriding-trump-epstein-veto/) (lean-right): Here are the five House Republicans who voted against overriding Trump’s Epstein veto
-- [The Hill](https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/) (center): Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him) (lean-left): Trump vetoes 2nd Epstein files bill, daring Congress to override him
-- [Fox News](https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate) (right): House votes to override Trump veto of Epstein files bill, sends measure to Senate
+- [Axios](https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims) (center): Epstein files fight enters a new phase after Trump's veto defeat
+- [PBS NewsHour](https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto) (lean-left): Congress pushes back against Trump, overriding his Epstein files veto
+- [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4838679/can-trump-block-release-more-epstein-files-veto-override/) (lean-right): Can Trump block the release of more Epstein files after the veto override?
+- [The Hill](https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/) (center): Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill
+- [The Guardian (US)](https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest) (lean-left): Epstein files showdown: Trump’s attempt to block release overruled – The Latest
+- [Reason](https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/) (lean-right): Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'
 
 
-## 2. Lutnick stands ground, blasts media in heated Nvidia hearing
-`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 8 outlets (L 3 · C 4 · R 1)
+## 2. Senate Republicans sharpen their knives for Lutnick
+`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 12 outlets (L 4 · C 7 · R 1)
 
-Commerce Secretary Howard Lutnick engaged in a fiery back-and-forth with senators Thursday as they demanded answers to allegations that he delayed action to curb suspected Nvidia chip smuggling to China. Why it matters: Lutnick is fighting for his political life amid intense — and bipartisan — criticism of how he's overseen export controls and how American tech companies do business with China. Lutnick, who has repeatedly denied any wrongdoing, continues to insist his department did not delay action on controls because Nvidia placed Megaspeed , the company accused of diverting chips, on its… (Axios)
+Commerce Secretary Howard Lutnick , his allies and enemies have been burning up the phone lines ahead of Thursday's blockbuster Senate hearing on Nvidia's chip sales. Why it matters: Republicans have tied themselves in knots for two years defending President Trump's controversial Cabinet picks. Lutnick won't receive that courtesy at the hearing — and he knows it. In an 11th-hour attempt to shape the hearing, both the Treasury and Commerce camps have been trying to work the refs, GOP Senate sources tell Axios. It's clear Republicans want answers from Lutnick — in writing and under oath. They… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live” · PBS NewsHour: “Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China”
-- **Center:** TechCrunch (AI): “Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’” · Axios: “Lutnick stands ground, blasts media in heated Nvidia hearing” · The Hill: “Watch live: Lutnick faces Senate grilling over US chip exports”
-- **Right:** Washington Examiner: “Lutnick suicide bombs the Trump administration and Nvidia in last-ditch attempt to save his job”
+- **Left:** The Guardian (US): “US commerce secretary faces furious bipartisan grilling over Nvidia chips in China” · PBS NewsHour: “Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China”
+- **Center:** TechCrunch (AI): “Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’” · Axios: “Senate Republicans sharpen their knives for Lutnick” · The Hill: “Lutnick faces Senate grilling over US chip exports”
+- **Right:** Washington Examiner: “Trump says he doesn’t think Lutnick needs a pardon over Nvidia”
 
 **Read it yourself:**
 - [TechCrunch (AI)](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/) (center): Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates) (lean-left): Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live
-- [Washington Examiner](https://www.washingtonexaminer.com/opinion/4837831/howard-lutnick-trump-administration-nvidia-defense/) (lean-right): Lutnick suicide bombs the Trump administration and Nvidia in last-ditch attempt to save his job
-- [Axios](https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick) (center): Lutnick stands ground, blasts media in heated Nvidia hearing
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china) (lean-left): Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China
-- [The Hill](https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/) (center): Watch live: Lutnick faces Senate grilling over US chip exports
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia) (lean-left): US commerce secretary faces furious bipartisan grilling over Nvidia chips in China
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4838588/trump-does-not-think-howard-lutnick-needs-pardon-nvidia/) (lean-right): Trump says he doesn’t think Lutnick needs a pardon over Nvidia
+- [Axios](https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia) (center): Senate Republicans sharpen their knives for Lutnick
+- [PBS NewsHour](https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china) (lean-left): Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China
+- [The Hill](https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/) (center): Lutnick faces Senate grilling over US chip exports
 
 
 ## 3. Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
@@ -62,69 +62,69 @@ Thousands of riot police deployed as opposing groups gather for verdict against 
 - [BBC News (Asia)](https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss) (center): Philippines' Sara Duterte has been impeached - what happens next?
 
 
-## 4. Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
+## 4. 15-year-old girl arrested in Jacky Liang murder released by family court judge
+`Asia Business & Politics` · Covered by 4 outlets (L 1 · C 1 · R 2)
 
-Commerce Secretary Howard Lutnick defended Nvidia CEO Jensen Huang, saying he did not believe the tech executive knew Megaspeed was involved in smuggling advanced American chips to China. During Thursday’s Senate banking committee hearing, Sen. Cynthia Lummis (R-WY) asked Lutnick whether he believed Huang knew Megaspeed, the company at which Huang’s paramour was an executive, […] (Washington Examiner)
-
-**How it's being framed**
-- **Left:** Al Jazeera English: “Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal” · PBS NewsHour: “WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'”
-- **Center:** The Hill: “Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted”
-- **Right:** Washington Examiner: “Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6287604-lutnick-expects-alice-huang-indictment/) (center): Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted
-- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal) (lean-left): Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4837862/lutnick-doesnt-believe-jensen-huang-thought-megaspeed-smuggling-chips/) (lean-right): Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon) (lean-left): WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'
-
-
-## 5. Why Trump said he vetoed the Epstein files bill
-`US Headlines` · Covered by 6 outlets (L 2 · C 4 · R 0)
-
-President Trump said he vetoed a bill calling for more Epstein files releases because it was "old, yesterday's news" and he did not want the country to fall into an "Epstein Trap." Why it matters: The extraordinary 1,553-word statement sets the president up on a collision course with the Congress that overwhelmingly passed the bill. What he's saying: Trump's middle-of-the-night veto statement rejects the bill as unnecessary, unconstitutional, and a waste of Justice Department resources. He said he would be open to signing a bill with protections for various people — and one that would allow… (Axios)
+A family court judge in New York City released the 15-year-old girl arrested in the murder case of Brooklyn chef Jie Cai “Jacky” Liang, who was beaten to death on a subway platform. Prosecutors accuse the teenage girl from Connecticut of being involved in the initial confrontation with Liang, but say she was not involved […] (Washington Examiner)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law” · PBS NewsHour: “Read Trump's full statement on vetoing the 2nd Epstein files release bill”
-- **Center:** BBC News (World): “What's in the new Epstein bill and why is Trump trying to block it?” · Deutsche Welle: “US President Donald Trump vetoes Epstein files bill” · Axios: “Why Trump said he vetoed the Epstein files bill” · The Hill: “Trump vetoes Epstein files bill at the last minute”
+- **Left:** PBS NewsHour: “Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai”
+- **Center:** BBC News (US & Canada): “Judge orders release of girl, 15, arrested after fatal New York subway attack”
+- **Right:** The Daily Caller: “Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother’s Custody” · Washington Examiner: “15-year-old girl arrested in Jacky Liang murder released by family court judge”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss) (center): What's in the new Epstein bill and why is Trump trying to block it?
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto) (lean-left): Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law
-- [Deutsche Welle](https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf) (center): US President Donald Trump vetoes Epstein files bill
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill) (lean-left): Read Trump's full statement on vetoing the 2nd Epstein files release bill
-- [Axios](https://www.axios.com/2026/12/17/trump-epstein-veto-statement) (center): Why Trump said he vetoed the Epstein files bill
-- [The Hill](https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/) (center): Trump vetoes Epstein files bill at the last minute
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss) (center): Judge orders release of girl, 15, arrested after fatal New York subway attack
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai) (lean-left): Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai
+- [The Daily Caller](https://dailycaller.com/2026/12/17/judge-releases-15-years-old-girl-jacky-liang-subway-beating-case) (right): Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother’s Custody
+- [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4838856/15-year-old-jacky-liang-murder-released-family-court/) (lean-right): 15-year-old girl arrested in Jacky Liang murder released by family court judge
 
 
-## 6. Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations
-`AI & Cybersecurity` · Covered by 4 outlets (L 0 · C 3 · R 1)
+## 5. US to ban Chinese car sales until at least 2042 if Trump signs bill into law
+`Asia Business & Politics` `US Headlines` `Korea` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling (The Hacker News)
+Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant ⁠US auto legislation ⁠in decades ​to President Donald Trump. The bill would ban the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Center:** The Hacker News: “Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations” · The Record (Recorded Future News): “Google agrees to $1 billion fine for requiring AI search for children” · BleepingComputer: “FTC seeks $1 billion Google settlement over children’s Gemini privacy”
-- **Right:** Fox Business: “Google agrees to allow schools to turn off AI features in $1B settlement”
+- **Left:** The Guardian (US): “US to ban Chinese car sales until at least 2042 if Trump signs bill into law” · Al Jazeera English: “US House votes to approve Chinese car ban, sends to Trump”
+- **Center:** BBC News (US & Canada): “US lawmakers vote to ban Chinese vehicle sales until 2042” · The Hill: “Lawmakers pass 15-year ban on Chinese cars”
 
 **Read it yourself:**
-- [The Hacker News](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html) (center): Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations
-- [Fox Business](https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement) (lean-right): Google agrees to allow schools to turn off AI features in $1B settlement
-- [The Record (Recorded Future News)](https://therecord.media/google-ai-overview-ftc) (center): Google agrees to $1 billion fine for requiring AI search for children
-- [BleepingComputer](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/) (center): FTC seeks $1 billion Google settlement over children’s Gemini privacy
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss) (center): US lawmakers vote to ban Chinese vehicle sales until 2042
+- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act) (lean-left): US to ban Chinese car sales until at least 2042 if Trump signs bill into law
+- [The Hill](https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/) (center): Lawmakers pass 15-year ban on Chinese cars
+- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump) (lean-left): US House votes to approve Chinese car ban, sends to Trump
 
 
-## 7. ICC issues arrest warrants for two Venezuelan officials over alleged crimes
-`US Headlines` `Korea` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 6. Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace
+`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
 
-Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents. (Al Jazeera English)
+PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housing Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern from Buckingham Palace over his commitment to abolish the House of Lords. The proposal to replace parliament’s upper chamber with a senate of the nations and regions was among a raft of measures in his long-awaited 10-year plan, which he said would provide “a clear direction” for the UK. A national care service that will be, like the NHS,… (The Guardian (World))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “ICC issues arrest warrants for two Venezuelan officials over alleged crimes”
-- **Center:** Yonhap News (English): “Arrest warrants sought for 3 NEC officials over alleged alteration of voting records”
+- **Left:** The Guardian (World): “Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace”
+- **Center:** Deutsche Welle: “UK PM Andy Burnham vows to abolish the House of Lords”
+- **Right:** Reason: “British Prime Minister Andy Burnham Wants To Abolish the House of Lords”
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261217009500315) (center): Arrest warrants sought for 3 NEC officials over alleged alteration of voting records
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes) (lean-left): ICC issues arrest warrants for two Venezuelan officials over alleged crimes
+- [Deutsche Welle](https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf) (center): UK PM Andy Burnham vows to abolish the House of Lords
+- [The Guardian (World)](https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace) (lean-left): Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace
+- [Reason](https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/) (lean-right): British Prime Minister Andy Burnham Wants To Abolish the House of Lords
+
+
+## 7. Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations
+`US Headlines` · Covered by 4 outlets (L 2 · C 0 · R 2)
+
+Outgoing Rep. Andy Ogles (R-TN) has been referred to the Justice Department by the House Ethics Committee after the panel found “substantial” evidence of possible violations of federal criminal law. The committee said it found evidence that Ogles inflated his campaign fundraising numbers during his 2022 bid to persuade donors and party committees to contribute […] (Washington Examiner)
+
+**How it's being framed**
+- **Left:** Al Jazeera English: “Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds” · PBS NewsHour: “Rep. Andy Ogles referred for possible prosecution by House ethics panel”
+- **Right:** The Daily Caller: “House Ethics Committee Makes Criminal Referral Against Andy Ogles For ‘Potential’ Criminal Law Violations” · Washington Examiner: “Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations”
+
+**Read it yourself:**
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds) (lean-left): Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
+- [The Daily Caller](https://dailycaller.com/2026/12/17/house-ethics-committee-andy-ogles-campaign-finance-criminal-referral) (right): House Ethics Committee Makes Criminal Referral Against Andy Ogles For ‘Potential’ Criminal Law Violations
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel) (lean-left): Rep. Andy Ogles referred for possible prosecution by House ethics panel
+- [Washington Examiner](https://www.washingtonexaminer.com/news/house/4838733/ethics-panel-refers-andy-ogles-to-justice-department-over-possible-campaign-finance-violations/) (lean-right): Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations
 
 
 ## 8. Hanwha expands data center business with AI, urban projects
@@ -141,30 +141,31 @@ Hanwha Corp.’s Engineering & Construction Division is expanding its data cente
 - [Reason](https://reason.com/podcast/2026/12/17/should-government-restrict-data-centers/) (lean-right): Should Government Restrict Data Centers?
 
 
-## 9. Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
+## 9. Charlotte braces for a chilly weekend with sunshine most of the weekend.
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
 
-Looking for something to do this weekend? Here’s what’s happening around Charlotte. (WSOC-TV (ABC Charlotte))
-
-**How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20” · WBTV (CBS Charlotte): “9 things to do in Charlotte this weekend: Dec. 18-20, 2026”
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/your704-weekender-heres-whats-happening-charlotte-dec-18-20/D4L3JXAAW5CXZO62RV3W5FHVQY/) (center): Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/17/9-things-do-charlotte-this-weekend-dec-18-20-2026/) (center): 9 things to do in Charlotte this weekend: Dec. 18-20, 2026
-
-
-## 10. Parents demand independent audit after mold found at Mooresville school
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-Parents at Coddle Creek Elementary School called for an independent audit and more transparency during a news conference Thursday morning, demanding more information about mold testing results and plans to recheck the school in the future. (WSOC-TV (ABC Charlotte))
+Charlotte braces for a classic mid-December chill as temperatures dip to 30° tonight, with a crisp Friday morning ahead. Expect highs around 53° with sunshine. (WCNC (NBC Charlotte))
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “Parents demand independent audit after mold found at Mooresville school” · WCNC (NBC Charlotte): “Coddle Creek parents hold meeting to push for answers about school's mold response”
+- **Center:** WSOC-TV (ABC Charlotte): “FORECAST: Charlotte expects light rain tonight followed by a mild weekend” · WCNC (NBC Charlotte): “Charlotte braces for a chilly weekend with sunshine most of the weekend.” · Queen City News (FOX 46): “Carolinas face cold temps and dry skies through the weekend”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/parents-demand-independent-audit-after-mold-found-mooresville-school/2ZXMKVCBBBBYNMBTNF7HHZJ5D4/) (center): Parents demand independent audit after mold found at Mooresville school
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/coddle-creek-parents-presser/275-740ceeb3-1b76-4333-b04b-84c6eb08dde2) (center): Coddle Creek parents hold meeting to push for answers about school's mold response
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-charlotte-expects-light-rain-tonight-followed-by-mild-weekend/QWZTIKTXZBBKPAM5RJBW4MJHEU/) (center): FORECAST: Charlotte expects light rain tonight followed by a mild weekend
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550) (center): Charlotte braces for a chilly weekend with sunshine most of the weekend.
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/chilly-thursday-in-charlotte-ahead-of-cool-weekend/) (center): Carolinas face cold temps and dry skies through the weekend
+
+
+## 10. Dan Bishop resigns from US attorney role in North Carolina without explanation
+`Charlotte Local` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+Dan Bishop, a U.S. district attorney who oversaw investigations into President Trump’s unsubstantiated 2020 election fraud claims, announced Thursday he is stepping down after more than a year in the role. “Yesterday I stepped down as United States Attorney for the Middle District of North Carolina,” Bishop wrote in a social platform X post Thursday.… (The Hill)
+
+**How it's being framed**
+- **Center:** The Hill: “Dan Bishop resigns from US attorney role in North Carolina without explanation” · Queen City News (FOX 46): “Former Charlotte congressman Dan Bishop resigns as US attorney”
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/) (center): Dan Bishop resigns from US attorney role in North Carolina without explanation
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/former-charlotte-congressman-dan-bishop-resigns-as-us-attorney/) (center): Former Charlotte congressman Dan Bishop resigns as US attorney
 
 
 ---
@@ -173,9 +174,9 @@ Parents at Coddle Creek Elementary School called for an independent audit and mo
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 2 matching article(s), latest: “Frontier labs aren’t opening up AI chatbots for user safety testing” (TechCrunch (AI))
+🆕 2 matching article(s), latest: “House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda” (Reason)
+- [Reason](https://reason.com/2026/12/17/house-democrats-ai-bill-of-rights-previews-a-heavy-handed-regulatory-agenda/) (lean-right): House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda
 - [TechCrunch (AI)](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/) (center): Frontier labs aren’t opening up AI chatbots for user safety testing
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (center): Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
 
 ---
 _Feeds that failed this run: Newsweek_

@@ -1,0 +1,324 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-18T01:48:48.166841+00:00",
+  "local_time": "Thursday, December 17, 2026 · 8:48 PM EST",
+  "local_date": "Dec 17, 2026",
+  "slug": "2026-12-17-2048-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Commerce Secretary Howard Lutnick attempted to deflect blame Thursday as senators pressed him over allegations that he delayed action to curb suspected Nvidia chip smuggling to China. Why it matters: Lutnick is fighting for his political life amid intense bipartisan criticism of his leadership — and senators are signaling that their investigation into the Trump administration's handling of chip export controls is far from over. Driving the news: Lutnick, who has repeatedly denied wrongdoing, continued to point fingers at other administration officials and former President Biden while… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "See what Lutnick knew about Megaspeed chips, and when he knew it",
+          "url": "https://www.wbtv.com/2026/12/17/see-what-lutnick-knew-about-megaspeed-chips-when-he-knew-it/",
+          "published": "2026-12-17T22:24:51+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+          "published": "2026-12-17T18:25:13+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing",
+          "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+          "published": "2026-12-17T18:11:54+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lutnick faces Senate grilling over US chip exports",
+          "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+          "published": "2026-12-17T13:57:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Immune cells already abundant in the liver could become an off-the-shelf cancer treatment",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "Liver cancer is one of the deadliest cancers worldwide, and while immunotherapies have transformed care for several other cancers, responses in liver cancer patients have been inconsistent and often limited. Part of the challenge is the tumor's surroundings: Tumors can recruit certain immune cells and reprogram them to protect the cancer rather than attack it. (Medical Xpress)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Immune cells already abundant in the liver could become an off-the-shelf cancer treatment",
+          "url": "https://medicalxpress.com/news/2026-12-immune-cells-abundant-liver-shelf.html",
+          "published": "2026-12-17T20:40:04+00:00"
+        },
+        {
+          "source": "NPR Health",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
+          "published": "2026-12-17T23:28:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Dan Bishop, a U.S. district attorney who oversaw investigations into President Trump’s unsubstantiated 2020 election fraud claims, announced Thursday he is stepping down after more than a year in the role. “Yesterday I stepped down as United States Attorney for the Middle District of North Carolina,” Bishop wrote in a social platform X post Thursday.… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+          "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/",
+          "published": "2026-12-18T00:35:11+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Former Charlotte congressman Dan Bishop resigns as US attorney",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/former-charlotte-congressman-dan-bishop-resigns-as-us-attorney/",
+          "published": "2026-12-17T22:50:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Suspect in teen sextortion case seeks to withdraw guilty plea",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A man who pleaded guilty in a sextortion scheme that led to the death of a South Carolina teenager now wants to withdraw his guilty plea. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Suspect in teen sextortion case seeks to withdraw guilty plea",
+          "url": "https://www.wsoctv.com/news/local/suspect-teen-sextortion-case-seeks-withdraw-guilty-plea/IPW6Z57Z75CFXLWOMKBZR6T74U/",
+          "published": "2026-12-17T22:17:39+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Guilty plea in Rock Hill teen's deadly sextortion case now in question",
+          "url": "https://www.qcnews.com/news/u-s/york-county/guilty-plea-in-rock-hill-teens-deadly-sextortion-case-now-in-question/",
+          "published": "2026-12-18T00:12:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Animate Jamaica goes physical",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Animate Jamaica goes physical",
+          "url": "https://www.jamaicaobserver.com/2026/12/17/animate-jamaica-goes-physical/",
+          "published": "2026-12-18T01:07:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "US reconnaissance flights near Cuba increased in 2026 — Cuban military",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US reconnaissance flights near Cuba increased in 2026 — Cuban military",
+          "url": "https://www.jamaicaobserver.com/2026/12/17/us-reconnaissance-flights-near-cuba-increased-2026-cuban-military/",
+          "published": "2026-12-18T00:52:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "5 Things We Learned From Drake’s Christmas Stake Livestream",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "Drizzy and Stake gave away $500,000 with the holiday season in full swing. (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "5 Things We Learned From Drake’s Christmas Stake Livestream",
+          "url": "https://www.billboard.com/lists/drake-christmas-stream-future/",
+          "published": "2026-12-17T22:13:36+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Future Makes Surprise Appearance on Drake’s Stakemas Livestream",
+          "url": "https://www.xxlmag.com/future-surprise-appearance-drake-livestream/",
+          "published": "2026-12-17T16:01:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "How Dis Mek? Christmas ham",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How Dis Mek? Christmas ham",
+          "url": "https://www.jamaicaobserver.com/2026/12/17/dis-mek-christmas-ham/",
+          "published": "2026-12-17T23:31:46+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 279,
+    "stories_found": 216,
+    "sources_ok": 21,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Newsweek",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

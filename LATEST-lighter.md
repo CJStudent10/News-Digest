@@ -1,91 +1,87 @@
-# The Lighter Brief: Midday edition
-_Thursday, December 17, 2026 · 12:21 PM EST · 232 articles from 21 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Thursday, December 17, 2026 · 8:48 PM EST · 279 articles from 21 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Trump's Epstein veto overridden by House
-`US Headlines` · Covered by 7 outlets
+## 1. Lutnick goes toe-to-toe with senators in contentious Nvidia hearing
+`US Headlines` · Covered by 5 outlets
 
-The House voted Thursday to override President Trump's veto of legislation aimed at forcing his administration to release more files on convicted sex offender Jeffrey Epstein. Why it matters: It's a rare bipartisan rebuke of Trump that puts the full Congress on the brink of overriding one of his vetoes for the first time in his second term. The House voted 415-5 to override the veto. Republican Reps. Chuck Edwards (N.C.), Clay Higgins (La.) Tom McClintock (Calif.), Andy Ogles (Tenn.) and John Rutherford (Fla.) voted "no." Driving the news: Trump vetoed the measure late Wednesday evening just… (Axios)
-
-**Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/plies-trump-voters-epstein-files-veto/): Plies Calls Out President Trump & His Supporters After Epstein Files Veto
-- [NPR](https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick): Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-- [Axios](https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress): Trump's Epstein veto overridden by House
-- [The Hill](https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/): Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats
-
-
-## 2. Senate Republicans sharpen their knives for Lutnick
-`US Headlines` · Covered by 4 outlets
-
-Commerce Secretary Howard Lutnick , his allies and enemies have been burning up the phone lines ahead of Thursday's blockbuster Senate hearing on Nvidia's chip sales. Why it matters: Republicans have tied themselves in knots for two years defending President Trump's controversial Cabinet picks. Lutnick won't receive that courtesy at the hearing — and he knows it. In an 11th-hour attempt to shape the hearing, both the Treasury and Commerce camps have been trying to work the refs, GOP Senate sources tell Axios. It's clear Republicans want answers from Lutnick — in writing and under oath. They… (Axios)
+Commerce Secretary Howard Lutnick attempted to deflect blame Thursday as senators pressed him over allegations that he delayed action to curb suspected Nvidia chip smuggling to China. Why it matters: Lutnick is fighting for his political life amid intense bipartisan criticism of his leadership — and senators are signaling that their investigation into the Trump administration's handling of chip export controls is far from over. Driving the news: Lutnick, who has repeatedly denied wrongdoing, continued to point fingers at other administration officials and former President Biden while… (Axios)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss): The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
-- [NPR](https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia): WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal
-- [Axios](https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia): Senate Republicans sharpen their knives for Lutnick
-- [The Hill](https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/): Watch live: Lutnick faces Senate grilling over US chip exports
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/17/see-what-lutnick-knew-about-megaspeed-chips-when-he-knew-it/): See what Lutnick knew about Megaspeed chips, and when he knew it
+- [NPR](https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia): In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia
+- [Axios](https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick): Lutnick goes toe-to-toe with senators in contentious Nvidia hearing
+- [The Hill](https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/): Lutnick faces Senate grilling over US chip exports
 
 
-## 3. Two vacancies to fill - Discussions to be held on ‘Debo’ Crawford’s replacements as councillor and deputy mayor
-`Jamaica` · Covered by 2 outlets
+## 2. Immune cells already abundant in the liver could become an off-the-shelf cancer treatment
+`Health & Medicine` · Covered by 2 outlets
 
-WESTERN BUREAU: Montego Bay Mayor Richard Vernon says discussions will be held with the Ministry of Local Government to determine when a replacement is to be decided for the late Dwight ‘Debo’ Crawford, as councillor for the Spring Garden division in the St James Municipal Corporation (StJMC). Speaking during a press conference at the StJMC building in Montego Bay yesterday, Vernon said the selection of a new deputy mayor to replace Crawford, who held the position at the time of his death, would be left to his fellow councillors. (The Jamaica Gleaner)
+Liver cancer is one of the deadliest cancers worldwide, and while immunotherapies have transformed care for several other cancers, responses in liver cancer patients have been inconsistent and often limited. Part of the challenge is the tumor's surroundings: Tumors can recruit certain immune cells and reprogram them to protect the cancer rather than attack it. (Medical Xpress)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/17/will-replace-debo-mayor-vernon-says-talks-will-held-fill-vacant-deputy-mayor-spot/): Who will replace Debo? Mayor Vernon says talks will be held to fill vacant deputy mayor spot
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261217/two-vacancies-fill-discussions-be-held-debo-crawfords-replacements-councillor): Two vacancies to fill - Discussions to be held on ‘Debo’ Crawford’s replacements as councillor and deputy mayor
+- [Medical Xpress](https://medicalxpress.com/news/2026-12-immune-cells-abundant-liver-shelf.html): Immune cells already abundant in the liver could become an off-the-shelf cancer treatment
+- [NPR Health](https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment): Why a military healthcare program is denying histotripsy, a new liver tumor treatment
 
 
-## 4. Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20
+## 3. Dan Bishop resigns from US attorney role in North Carolina without explanation
 `Charlotte` `US Headlines` · Covered by 2 outlets
 
-Looking for something to do this weekend? Here’s what’s happening around Charlotte. (WSOC-TV (ABC Charlotte))
+Dan Bishop, a U.S. district attorney who oversaw investigations into President Trump’s unsubstantiated 2020 election fraud claims, announced Thursday he is stepping down after more than a year in the role. “Yesterday I stepped down as United States Attorney for the Middle District of North Carolina,” Bishop wrote in a social platform X post Thursday.… (The Hill)
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/your704-weekender-heres-whats-happening-charlotte-dec-18-20/D4L3JXAAW5CXZO62RV3W5FHVQY/): Your704 Weekender: Here’s what’s happening in Charlotte Dec 18-20
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/17/9-things-do-charlotte-this-weekend-dec-18-20-2026/): 9 things to do in Charlotte this weekend: Dec. 18-20, 2026
+- [The Hill](https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/): Dan Bishop resigns from US attorney role in North Carolina without explanation
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/former-charlotte-congressman-dan-bishop-resigns-as-us-attorney/): Former Charlotte congressman Dan Bishop resigns as US attorney
 
 
-## 5. Parents demand independent audit after mold found at Mooresville school
+## 4. Suspect in teen sextortion case seeks to withdraw guilty plea
 `Charlotte` · Covered by 2 outlets
 
-Parents at Coddle Creek Elementary School called for an independent audit and more transparency during a news conference Thursday morning, demanding more information about mold testing results and plans to recheck the school in the future. (WSOC-TV (ABC Charlotte))
+A man who pleaded guilty in a sextortion scheme that led to the death of a South Carolina teenager now wants to withdraw his guilty plea. (WSOC-TV (ABC Charlotte))
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/parents-demand-independent-audit-after-mold-found-mooresville-school/2ZXMKVCBBBBYNMBTNF7HHZJ5D4/): Parents demand independent audit after mold found at Mooresville school
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/coddle-creek-parents-presser/275-740ceeb3-1b76-4333-b04b-84c6eb08dde2): Coddle Creek parents hold meeting to push for answers about school's mold response
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/suspect-teen-sextortion-case-seeks-withdraw-guilty-plea/IPW6Z57Z75CFXLWOMKBZR6T74U/): Suspect in teen sextortion case seeks to withdraw guilty plea
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/york-county/guilty-plea-in-rock-hill-teens-deadly-sextortion-case-now-in-question/): Guilty plea in Rock Hill teen's deadly sextortion case now in question
 
 
-## 6. Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News
-`Hip Hop & Celebrity` · Covered by 2 outlets
+## 5. Animate Jamaica goes physical
+`Jamaica` · Covered by 1 outlet
 
-This is partner content. From Kehlani’s career-defining “Folded” to Bruno Mars’ “I Just Might,” Drake and Don Toliver’s chart-topping hits and the surprise return of classics, we look back at the songs that reached No. 1 on the Hot R&B/Hip-Hop Songs chart in 2026, presented by Lexus. Tetris Kelly: From fan favorites and highly anticipated […] (Billboard)
+
 
 **Read it yourself:**
-- [Billboard](https://www.billboard.com/video/number-1-songs-hot-rb-hip-hop-songs-chart-2026/): Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss): Two catchy songs, one familiar tune and a $10m dispute
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/17/animate-jamaica-goes-physical/): Animate Jamaica goes physical
 
 
-## 7. ITA to reopen Falmouth Service Hub with limited services on January 4
+## 6. US reconnaissance flights near Cuba increased in 2026 — Cuban military
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/17/us-reconnaissance-flights-near-cuba-increased-2026-cuban-military/): US reconnaissance flights near Cuba increased in 2026 — Cuban military
+
+
+## 7. 5 Things We Learned From Drake’s Christmas Stake Livestream
+`Hip Hop & Celebrity` `US Headlines` · Covered by 2 outlets
+
+Drizzy and Stake gave away $500,000 with the holiday season in full swing. (Billboard)
+
+**Read it yourself:**
+- [Billboard](https://www.billboard.com/lists/drake-christmas-stream-future/): 5 Things We Learned From Drake’s Christmas Stake Livestream
+- [XXL](https://www.xxlmag.com/future-surprise-appearance-drake-livestream/): Future Makes Surprise Appearance on Drake’s Stakemas Livestream
+
+
+## 8. How Dis Mek? Christmas ham
 `Jamaica` `US Headlines` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/17/ita-reopen-falmouth-service-hub-limited-services-january-4/): ITA to reopen Falmouth Service Hub with limited services on January 4
-
-
-## 8. Floyd Mayweather Jr. Sues 50 Cent for “Maliciously” Posting His Passport on Instagram
-`Hip Hop & Celebrity` · Covered by 2 outlets
-
-The rapper allegedly shared the unredacted passport and a private letter from the IRS on his account with 38.7 million followers last week (VIBE)
-
-**Read it yourself:**
-- [XXL](https://www.xxlmag.com/floyd-mayweather-sues-50-cent-irs-document-passport/): Floyd Mayweather Sues 50 Cent for Posting His IRS Document
-- [VIBE](https://www.vibe.com/news/entertainment/floyd-mayweather-jr-sues-50-cent-passport-online-1235207350/): Floyd Mayweather Jr. Sues 50 Cent for “Maliciously” Posting His Passport on Instagram
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/17/dis-mek-christmas-ham/): How Dis Mek? Christmas ham
 
 
 ---
