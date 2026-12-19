@@ -1,0 +1,274 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-19T16:04:05.985034+00:00",
+  "local_time": "Saturday, December 19, 2026 · 11:04 AM EST",
+  "local_date": "Dec 19, 2026",
+  "slug": "2026-12-19-1104-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\" Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found that 10 resigned and cited explicit safety or governance concerns, eight left to pursue independent safety work and three… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+          "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+          "published": "2026-12-19T15:05:51+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "published": "2026-12-19T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Gov’t intensifying pushback against criminals, Fitz-Henley urges support for Staying Alive to See 2027 initiative",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gov’t intensifying pushback against criminals, Fitz-Henley urges support for Staying Alive to See 2027 initiative",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/govt-intensifying-pushback-criminals-fitz-henley-urges-support-staying-alive-see-2027-initiative/",
+          "published": "2026-12-19T15:36:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Scott, Oakley added to nominees for National Sportsman and Sportswoman awards",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Scott, Oakley added to nominees for National Sportsman and Sportswoman awards",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/scott-oakley-added-nominees-national-sportsman-sportswoman-awards/",
+          "published": "2026-12-19T14:30:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "25 Days of Christmas: What do Jamaicans love most about the festive season?",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "25 Days of Christmas: What do Jamaicans love most about the festive season?",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/25-days-christmas-jamaicans-love-festive-season/",
+          "published": "2026-12-19T14:01:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Merl Grove showdown",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Principal of Merl Grove High School Dr Marjorie Fullerton has been suspended by the school board, effective December 17. Fullerton’s suspension is the latest development in long-running tensions between the St Andrew-based institution’s principal and its school board. It comes just a month after teachers protested against her leadership and eight months after she returned to the post following a successful challenge of her 2022 dismissal. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Merl Grove showdown",
+          "url": "http://jamaica-gleaner.com/article/news/20261219/merl-grove-showdown",
+          "published": "2026-12-19T06:10:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Guard gets 27 months for Beryllium betrayal",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "A former Beryllium security guard who claimed he was forced to steal approximately $15 million from his employer is to spend nearly 13 more months in prison. Eugene Greene, 43, who appeared fretful, was yesterday sentenced to 27 months’ imprisonment but will serve 12 months and 28 days after receiving credit for time already spent in custody. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Guard gets 27 months for Beryllium betrayal",
+          "url": "http://jamaica-gleaner.com/article/news/20261219/guard-gets-27-months-beryllium-betrayal",
+          "published": "2026-12-19T06:06:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "1K Phew Brings Christmas Toys And Free Skating To Decatur’s Golden Glide",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "1K Phew brings his Seven Trumpets toy drive to Golden Glide, where Decatur families can spend Saturday afternoon on skates. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1K Phew Brings Christmas Toys And Free Skating To Decatur’s Golden Glide",
+          "url": "https://allhiphop.com/news/1k-phew-decatur-seven-trumpets-toy-drive-golden-glide/",
+          "published": "2026-12-19T15:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Baltimore Kids Perform The Song They Made With Brent Faiyaz",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Baltimore kids performed \"Chasing Dreams\" for Brent Faiyaz at the club where they recorded it with him over the summer. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Baltimore Kids Perform The Song They Made With Brent Faiyaz",
+          "url": "https://allhiphop.com/news/brent-faiyaz-baltimore-kids-perform-song-christmas/",
+          "published": "2026-12-19T15:30:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 8,
+    "right": 0
+  },
+  "stats": {
+    "articles": 167,
+    "stories_found": 157,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

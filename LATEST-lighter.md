@@ -1,88 +1,81 @@
-# The Lighter Brief: Evening edition
-_Friday, December 18, 2026 · 8:42 PM EST · 259 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Saturday, December 19, 2026 · 11:04 AM EST · 167 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. House Ethics refers Cory Mills to DOJ after sweeping misconduct probe
-`Health & Medicine` `US Headlines` · Covered by 3 outlets
+## 1. "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
+`Health & Medicine` · Covered by 2 outlets
 
-The House Ethics Committee on Friday referred outgoing Rep. Cory Mills (R-Fla.) to the Justice Department for a potential criminal investigation following a sweeping probe into his finances, foreign travel and treatment of women. Why it matters: Mills, who lost his primary in August, could face criminal consequences after he leaves Congress in January. Congressional investigators said they uncovered a "wide range of misconduct" spanning Mills' congressional career, political campaigns and personal life. The bipartisan panel opted against pursuing formal House sanctions, given Mills' imminent… (Axios)
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct): House Ethics refers Cory Mills to DOJ after sweeping misconduct probe
-- [NPR](https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash): Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct
-- [The Hill](https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/): Ethics panel refers Cory Mills to DOJ over mystery cash, finds ‘significant misconduct’
-
-
-## 2. Trump’s Epstein veto incurs steep political cost, deepens suspicions
-`US Headlines` · Covered by 4 outlets
-
-President Trump’s dramatic veto of the Epstein Files Transparency Act II has put him at odds with the vast majority of his party and fueled suspicion that the president has something to hide — without any obvious benefits. Republicans quickly and overwhelmingly overrode his veto in the House and Senate on Thursday, issuing a sharp… (The Hill)
+About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an "AI Chernobyl." Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found that 10 resigned and cited explicit safety or governance concerns, eight left to pursue independent safety work and three… (Axios)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss): Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
-- [NPR](https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override): In the fight over the Epstein files, Thomas Massie gets the last word over Trump
-- [Newsweek](https://www.newsweek.com/jd-vance-faces-gop-wrath-over-trump-epstein-veto-before-americafest-speech-12841696): JD Vance Faces GOP Wrath Over Trump Epstein Veto Before AmericaFest Speech
-- [The Hill](https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/): Trump’s Epstein veto incurs steep political cost, deepens suspicions
+- [Axios](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain): "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
+- [NPR](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety): Former employees say OpenAI and Anthropic prioritized winning over safety
 
 
-## 3. New Music Friday: 50 Hip-Hop and R&B Releases You Need on Your Playlist
-`Hip Hop & Celebrity` · Covered by 2 outlets
+## 2. Gov’t intensifying pushback against criminals, Fitz-Henley urges support for Staying Alive to See 2027 initiative
+`Jamaica` · Covered by 1 outlet
 
-YoungBoy Never Broke Again, Vybz Kartel, Snoop Dogg, Jeezy and Metro Boomin, Mariah The Scientist, and more artists unleash new tunes (VIBE)
+
 
 **Read it yourself:**
-- [VIBE](https://www.vibe.com/lists/new-music-friday-50-hip-hop-rb-releases-need-your-playlist-10/): New Music Friday: 50 Hip-Hop and R&B Releases You Need on Your Playlist
-- [Billboard](https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/): From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/19/govt-intensifying-pushback-criminals-fitz-henley-urges-support-staying-alive-see-2027-initiative/): Gov’t intensifying pushback against criminals, Fitz-Henley urges support for Staying Alive to See 2027 initiative
 
 
-## 4. Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays
-`Hip Hop & Celebrity` · Covered by 2 outlets
+## 3. Scott, Oakley added to nominees for National Sportsman and Sportswoman awards
+`Jamaica` · Covered by 1 outlet
 
-"Our creative processes for the film were fundamentally different," the pgLang duo stated. (Billboard)
+
 
 **Read it yourself:**
-- [Billboard](https://www.billboard.com/culture/tv-film/kendrick-lamar-dave-free-exit-movie-south-park-creators-1236410533/): Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays
-- [XXL](https://www.xxlmag.com/kendrick-lamar-leaves-south-park-creators-comedy-film/): Kendrick Lamar Leaves South Park Creators' Comedy Film - Report
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/19/scott-oakley-added-nominees-national-sportsman-sportswoman-awards/): Scott, Oakley added to nominees for National Sportsman and Sportswoman awards
 
 
-## 5. Family, food and fun: Jamaicans reveal their Christmas traditions
+## 4. 25 Days of Christmas: What do Jamaicans love most about the festive season?
 `Jamaica` `US Headlines` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/18/family-food-fun-jamaicans-reveal-christmas-traditions/): Family, food and fun: Jamaicans reveal their Christmas traditions
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/19/25-days-christmas-jamaicans-love-festive-season/): 25 Days of Christmas: What do Jamaicans love most about the festive season?
 
 
-## 6. ‘Only Burchell delivered more than me in St James after Melissa’, Bernard declares
+## 5. Merl Grove showdown
 `Jamaica` · Covered by 1 outlet
 
-
+Principal of Merl Grove High School Dr Marjorie Fullerton has been suspended by the school board, effective December 17. Fullerton’s suspension is the latest development in long-running tensions between the St Andrew-based institution’s principal and its school board. It comes just a month after teachers protested against her leadership and eight months after she returned to the post following a successful challenge of her 2022 dismissal. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/18/burchell-delivered-st-james-melissa-bernard-declares/): ‘Only Burchell delivered more than me in St James after Melissa’, Bernard declares
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261219/merl-grove-showdown): Merl Grove showdown
 
 
-## 7. JFB warns parents against unsafe Christians toys
+## 6. Guard gets 27 months for Beryllium betrayal
 `Jamaica` · Covered by 1 outlet
 
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/18/jfb-warns-parents-unsafe-christians-toys/): JFB warns parents against unsafe Christians toys
-
-
-## 8. Wintry mix possible in Carolinas this weekend; rain and storms midweek
-`Charlotte` · Covered by 2 outlets
-
-A potential wintry mix kicks off the weekend for the North Carolina Piedmont and eastern Upstate South Carolina. It clears later, giving way to sunny weather. (WCNC (NBC Charlotte))
+A former Beryllium security guard who claimed he was forced to steal approximately $15 million from his employer is to spend nearly 13 more months in prison. Eugene Greene, 43, who appeared fretful, was yesterday sentenced to 27 months’ imprisonment but will serve 12 months and 28 days after receiving credit for time already spent in custody. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/rain-snow-mix-possible-across-charlotte-region-start-weekend/): Rain, snow mix possible across Charlotte region to start weekend
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Wintry mix possible in Carolinas this weekend; rain and storms midweek
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261219/guard-gets-27-months-beryllium-betrayal): Guard gets 27 months for Beryllium betrayal
+
+
+## 7. 1K Phew Brings Christmas Toys And Free Skating To Decatur’s Golden Glide
+`Hip Hop & Celebrity` `US Headlines` · Covered by 1 outlet
+
+1K Phew brings his Seven Trumpets toy drive to Golden Glide, where Decatur families can spend Saturday afternoon on skates. (AllHipHop)
+
+**Read it yourself:**
+- [AllHipHop](https://allhiphop.com/news/1k-phew-decatur-seven-trumpets-toy-drive-golden-glide/): 1K Phew Brings Christmas Toys And Free Skating To Decatur’s Golden Glide
+
+
+## 8. Baltimore Kids Perform The Song They Made With Brent Faiyaz
+`Hip Hop & Celebrity` · Covered by 1 outlet
+
+Baltimore kids performed "Chasing Dreams" for Brent Faiyaz at the club where they recorded it with him over the summer. (AllHipHop)
+
+**Read it yourself:**
+- [AllHipHop](https://allhiphop.com/news/brent-faiyaz-baltimore-kids-perform-song-christmas/): Baltimore Kids Perform The Song They Made With Brent Faiyaz
 
 
 ---

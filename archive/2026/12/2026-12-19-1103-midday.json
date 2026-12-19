@@ -1,0 +1,586 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-19T16:03:57.863120+00:00",
+  "local_time": "Saturday, December 19, 2026 · 11:03 AM EST",
+  "local_date": "Dec 19, 2026",
+  "slug": "2026-12-19-1103-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump tells South Korean president US troops will be pulled unless trade deficit reduced” · PBS NewsHour: “Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Lee, Trump seek to reset ties, but trade deficit casts long shadow” · Yonhap News (English): “(2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'” · Deutsche Welle: “Trump eyes talks with North Korea's Kim Jong Un 'next year'”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Trump threatens to pull US troops from South Korea over trade and military costs”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Lee, Trump seek to reset ties, but trade deficit casts long shadow",
+          "url": "https://www.koreaherald.com/article/10974787",
+          "published": "2026-12-19T07:25:00+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published": "2026-12-19T01:17:07+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+          "published": "2026-12-19T04:56:30+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'",
+          "url": "https://en.yna.co.kr/view/AEN20261219001352315",
+          "published": "2026-12-18T22:54:05+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+          "published": "2026-12-18T22:33:47+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-19T09:22:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The U.S. soldier who allegedly made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicolás Maduro was found guilty of wire fraud on Friday. A federal jury in Manhattan delivered the guilty verdict against U.S. Special Forces soldier Gannon Ken Van Dyke but acquitted him of four other charges, the Associated Press… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela” · Al Jazeera English: “US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal” · Deutsche Welle: “US soldier convicted of fraud for Polymarket bets on Maduro's capture” · CNBC: “U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid” · The Hill: “US soldier who bet $400K on Maduro’s capture found guilty of wire fraud”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:12:39+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+          "published": "2026-12-19T00:13:48+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-19T01:54:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others",
+          "published": "2026-12-19T15:11:18+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+          "published": "2026-12-19T04:28:46+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
+          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+          "published": "2026-12-19T01:30:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "China 'Dune' premiere canceled amid rumored costume furor",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "The Chinese premiere of the new \"Dune\" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Newsweek: “Dune's Dalai Lama Reference Explained As Screenings Canceled In China” · BBC News (World): “Dune distributor apologises for costume designer's comments after China premiere cancelled” · Deutsche Welle: “China 'Dune' premiere canceled amid rumored costume furor”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “China pulls ‘Dune’ screening after reported connection to Dalai Lama spotted in new film”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Dune's Dalai Lama Reference Explained As Screenings Canceled In China",
+          "url": "https://www.newsweek.com/dunes-dalai-lama-reference-explained-as-screenings-canceled-in-china-12842513",
+          "published": "2026-12-19T12:59:12+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "China pulls ‘Dune’ screening after reported connection to Dalai Lama spotted in new film",
+          "url": "https://nypost.com/2026/12/19/world-news/china-pulls-dune-screenings-in-reported-dalai-lama-furore/",
+          "published": "2026-12-19T16:02:59+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T12:37:58+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China 'Dune' premiere canceled amid rumored costume furor",
+          "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-19T08:53:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "1 unconscious, 5 seriously injured after hotel fire in Daejeon",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "A fire broke out at a hotel in the central city of Daejeon on Saturday, leaving one woman unconscious and five others seriously injured, officials said. The fire broke out around 8:30 a.m. in the six-story building and was put out some 50 minutes later by local fire authorities. Police and fire officials tentatively attributed the cause to an electric heater inside a second-floor room but planned to identify the exact source through a joint inspection next week. A woman in her 30s was found in c (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Three die in Derry house fire”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) 1 unconscious, 5 seriously injured after hotel fire in Daejeon” · The Korea Herald: “1 unconscious, 5 seriously injured after hotel fire in Daejeon”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) 1 unconscious, 5 seriously injured after hotel fire in Daejeon",
+          "url": "https://en.yna.co.kr/view/AEN20261219002151315",
+          "published": "2026-12-19T04:33:06+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Three die in Derry house fire",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+          "published": "2026-12-19T14:48:23+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1 unconscious, 5 seriously injured after hotel fire in Daejeon",
+          "url": "https://www.koreaherald.com/article/10974712",
+          "published": "2026-12-19T05:13:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "The security nightmare hiding inside OpenAI's Skydive",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare. Rather than showing up at your bank or employer as an AI employee asking for access, Skydive shows up as you. In Axios tests, it navigated an online banking portal, bought products on Amazon and accessed New York Times articles, gliding through websites that have fought to curb bot activity. Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among the apps and websites… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “ChatGPT’s Skydive voice control is now on Windows”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “The security nightmare hiding inside OpenAI's Skydive”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The security nightmare hiding inside OpenAI's Skydive",
+          "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+          "published": "2026-12-19T15:07:24+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "published": "2026-12-18T23:04:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\" Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found that 10 resigned and cited explicit safety or governance concerns, eight left to pursue independent safety work and three… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Former employees say OpenAI and Anthropic prioritized winning over safety”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+          "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+          "published": "2026-12-19T15:05:51+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "published": "2026-12-19T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "The year AI got better, and the backlash got worse",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “The year AI got better, and the backlash got worse”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Will the AI companion era make us better or worse people?”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Will the AI companion era make us better or worse people?",
+          "url": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/",
+          "published": "2026-12-19T14:00:00+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "published": "2026-12-19T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Man killed in head-on crash in Ashe County",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "A 64-year-old man died Friday after his SUV crossed the road and hit another vehicle head-on on Old N.C. Highway 16. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “One killed, another injured after head-on crash in Ashe County” · WCNC (NBC Charlotte): “Man killed in head-on crash in Ashe County” · Queen City News (FOX 46): “Ashe County man dies after hitting woman and child in head-on crash: Troopers”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One killed, another injured after head-on crash in Ashe County",
+          "url": "https://www.wsoctv.com/news/local/one-killed-another-injured-after-head-on-crash-ashe-county/25W5JQVZN5HIDK4KY3A5GVI34Q/",
+          "published": "2026-12-19T15:20:15+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man killed in head-on crash in Ashe County",
+          "url": "https://www.wcnc.com/article/news/local/head-on-crash-ashe-county-1-killed/275-c0026647-96a7-4274-9569-e7fdfc68437c",
+          "published": "2026-12-19T15:15:48+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ashe County man dies after hitting woman and child in head-on crash: Troopers",
+          "url": "https://www.qcnews.com/news/local-news/ashe-county-man-dies-after-hitting-woman-and-child-in-head-on-crash-troopers/",
+          "published": "2026-12-19T13:04:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "BTS expresses condolences over killing of Chinese man in New York",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "K-pop supergroup BTS on Saturday expressed its condolences over the killing of a Chinese man by two teenagers in New York. The group wrote in a social media post that it extends its \"deepest condolences to those who lost their loved one,\" referring to Jacky Liang, who died earlier this month after being severely beaten by the 12-year-old and 17-year-old boys at a subway station. \"Nobody's life should be taken away by indiscriminate violence,\" the septet wrote. \"Our hearts join all who are grievi (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “BTS expresses condolences over killing of Chinese man in New York” · The Korea Herald: “BTS expresses condolences over killing of Chinese man in New York”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "BTS expresses condolences over killing of Chinese man in New York",
+          "url": "https://en.yna.co.kr/view/AEN20261219003500315",
+          "published": "2026-12-19T07:24:59+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "BTS expresses condolences over killing of Chinese man in New York",
+          "url": "https://www.koreaherald.com/article/10974838",
+          "published": "2026-12-19T09:59:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Parents fight to save Gaston County elementary school",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Parents are fighting to save Tryon Elementary School in Bessemer City after learning the school was left off two proposed redistricting maps for next year. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Indoor air quality testing scheduled for Coddle Creek Elementary School: What to know” · WSOC-TV (ABC Charlotte): “Parents fight to save Gaston County elementary school”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Indoor air quality testing scheduled for Coddle Creek Elementary School: What to know",
+          "url": "https://www.wbtv.com/2026/12/18/indoor-air-quality-testing-scheduled-coddle-creek-elementary-school-what-know/",
+          "published": "2026-12-19T04:40:13+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Parents fight to save Gaston County elementary school",
+          "url": "https://www.wsoctv.com/news/local/parents-fight-save-gaston-county-elementary-school/O735ERCMGVGTVGCEHZFCFCOHPQ/",
+          "published": "2026-12-18T22:47:12+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 8,
+    "center": 22,
+    "right": 2
+  },
+  "stats": {
+    "articles": 349,
+    "stories_found": 277,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
