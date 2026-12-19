@@ -1,0 +1,330 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-19T01:42:37.479630+00:00",
+  "local_time": "Friday, December 18, 2026 · 8:42 PM EST",
+  "local_date": "Dec 18, 2026",
+  "slug": "2026-12-18-2042-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+      "topics": [
+        "Health & Medicine",
+        "US Headlines"
+      ],
+      "summary": "The House Ethics Committee on Friday referred outgoing Rep. Cory Mills (R-Fla.) to the Justice Department for a potential criminal investigation following a sweeping probe into his finances, foreign travel and treatment of women. Why it matters: Mills, who lost his primary in August, could face criminal consequences after he leaves Congress in January. Congressional investigators said they uncovered a \"wide range of misconduct\" spanning Mills' congressional career, political campaigns and personal life. The bipartisan panel opted against pursuing formal House sanctions, given Mills' imminent… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+          "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
+          "published": "2026-12-18T15:48:06+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "published": "2026-12-18T23:47:40+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ethics panel refers Cory Mills to DOJ over mystery cash, finds ‘significant misconduct’",
+          "url": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
+          "published": "2026-12-18T16:07:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump’s Epstein veto incurs steep political cost, deepens suspicions",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump’s dramatic veto of the Epstein Files Transparency Act II has put him at odds with the vast majority of his party and fueled suspicion that the president has something to hide — without any obvious benefits. Republicans quickly and overwhelmingly overrode his veto in the House and Senate on Thursday, issuing a sharp… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:43:38+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "published": "2026-12-18T15:26:52+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "JD Vance Faces GOP Wrath Over Trump Epstein Veto Before AmericaFest Speech",
+          "url": "https://www.newsweek.com/jd-vance-faces-gop-wrath-over-trump-epstein-veto-before-americafest-speech-12841696",
+          "published": "2026-12-19T00:02:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump’s Epstein veto incurs steep political cost, deepens suspicions",
+          "url": "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/",
+          "published": "2026-12-18T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "New Music Friday: 50 Hip-Hop and R&B Releases You Need on Your Playlist",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "YoungBoy Never Broke Again, Vybz Kartel, Snoop Dogg, Jeezy and Metro Boomin, Mariah The Scientist, and more artists unleash new tunes (VIBE)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New Music Friday: 50 Hip-Hop and R&B Releases You Need on Your Playlist",
+          "url": "https://www.vibe.com/lists/new-music-friday-50-hip-hop-rb-releases-need-your-playlist-10/",
+          "published": "2026-12-18T21:15:15+00:00"
+        },
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
+          "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
+          "published": "2026-12-19T00:45:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "\"Our creative processes for the film were fundamentally different,\" the pgLang duo stated. (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays",
+          "url": "https://www.billboard.com/culture/tv-film/kendrick-lamar-dave-free-exit-movie-south-park-creators-1236410533/",
+          "published": "2026-12-18T22:45:41+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kendrick Lamar Leaves South Park Creators' Comedy Film - Report",
+          "url": "https://www.xxlmag.com/kendrick-lamar-leaves-south-park-creators-comedy-film/",
+          "published": "2026-12-19T00:26:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Family, food and fun: Jamaicans reveal their Christmas traditions",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Family, food and fun: Jamaicans reveal their Christmas traditions",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/family-food-fun-jamaicans-reveal-christmas-traditions/",
+          "published": "2026-12-19T01:01:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "‘Only Burchell delivered more than me in St James after Melissa’, Bernard declares",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Only Burchell delivered more than me in St James after Melissa’, Bernard declares",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/burchell-delivered-st-james-melissa-bernard-declares/",
+          "published": "2026-12-19T00:47:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "JFB warns parents against unsafe Christians toys",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "JFB warns parents against unsafe Christians toys",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/jfb-warns-parents-unsafe-christians-toys/",
+          "published": "2026-12-19T00:06:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Wintry mix possible in Carolinas this weekend; rain and storms midweek",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A potential wintry mix kicks off the weekend for the North Carolina Piedmont and eastern Upstate South Carolina. It clears later, giving way to sunny weather. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rain, snow mix possible across Charlotte region to start weekend",
+          "url": "https://www.wbtv.com/2026/12/18/rain-snow-mix-possible-across-charlotte-region-start-weekend/",
+          "published": "2026-12-18T18:12:03+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Wintry mix possible in Carolinas this weekend; rain and storms midweek",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-18T22:09:19+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 14,
+    "right": 0
+  },
+  "stats": {
+    "articles": 259,
+    "stories_found": 226,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

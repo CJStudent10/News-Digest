@@ -1,165 +1,173 @@
-# My Daily Brief: Midday edition
-_Friday, December 18, 2026 · 11:56 AM EST · 536 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Friday, December 18, 2026 · 8:42 PM EST · 545 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 13 left · 18 center · 5 right
+**Sources linked in this edition:** 10 left · 26 center · 6 right
 
 ---
 
-## 1. US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk
-`US Headlines` · Covered by 7 outlets (L 3 · C 1 · R 3)
+## 1. Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live
+`US Headlines` · Covered by 8 outlets (L 3 · C 4 · R 1)
 
-Farm, Food, and National Security Act is one of Congress’s last actions before Democrats take control in new year The US Senate passed a multibillion-dollar farm bill to aid farmers who have been suffering economic losses for several years due to global conflicts, the climate crisis, rising inflation and Donald Trump’s tariff policy . In one of its final legislative acts before the new Democratic-majority Congress takes office, the Senate voted 88-9 to send the bill, already passed by the House , to Trump’s desk. Continue reading... (The Guardian (World))
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump” · NPR: “Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts” · The Guardian (World): “US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk”
-- **Center:** The Hill: “Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030”
-- **Right:** New York Post: “Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B” · Washington Examiner: “Farm bill heads to Trump’s desk after bipartisan Senate vote”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/) (center): Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump) (lean-left): Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump
-- [New York Post](https://nypost.com/2026/12/18/us-news/senate-passes-farm-bill-delaying-trumps-snap-cost-shift-to-states-saving-new-york-2-3b/) (lean-right): Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B
-- [NPR](https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts) (lean-left): Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4839017/farm-bill-passes-senate-trump-2026/) (lean-right): Farm bill heads to Trump’s desk after bipartisan Senate vote
-- [The Guardian (World)](https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill) (lean-left): US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk
-
-
-## 2. Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live
-`US Headlines` · Covered by 6 outlets (L 3 · C 2 · R 1)
-
-Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it… (The Guardian (US))
+President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live” · PBS NewsHour: “Congress pushes back against Trump, overriding his Epstein files veto” · NPR: “Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing”
-- **Center:** BBC News (US & Canada): “Trump says he has 'nothing to hide' after Congress overrides Epstein files veto” · The Hill: “Tulsi Gabbard backs override of Trump’s Epstein veto”
-- **Right:** Fox News: “DeSantis flamed after weighing in on Trump’s Epstein files veto”
+- **Left:** The Guardian (US): “Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live” · PBS NewsHour: “Brooks and Capehart the political consequences of Trump's Epstein files veto”
+- **Center:** Deutsche Welle: “What will happen to Epstein files after Congress overrides Trump veto?” · BBC News (US & Canada): “Trump says he has 'nothing to hide' after Congress overrides Epstein files veto” · The Hill: “Trump says lawmakers called him to apologize for overriding veto on Epstein bill”
+- **Right:** Washington Examiner: “Trump claims Republicans called to apologize for overriding Epstein veto”
 
 **Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf) (center): What will happen to Epstein files after Congress overrides Trump veto?
+- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates) (lean-left): Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4840108/trump-republicans-apologized-epstein-veto/) (lean-right): Trump claims Republicans called to apologize for overriding Epstein veto
 - [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss) (center): Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates) (lean-left): Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live
-- [Fox News](https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto) (right): DeSantis flamed after weighing in on Trump’s Epstein files veto
-- [The Hill](https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/) (center): Tulsi Gabbard backs override of Trump’s Epstein veto
-- [PBS NewsHour](https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto) (lean-left): Congress pushes back against Trump, overriding his Epstein files veto
-- [NPR](https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony) (lean-left): Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
+- [PBS NewsHour](https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto) (lean-left): Brooks and Capehart the political consequences of Trump's Epstein files veto
+- [The Hill](https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/) (center): Trump says lawmakers called him to apologize for overriding veto on Epstein bill
 
 
-## 3. Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips
-`AI & Cybersecurity` `US Headlines` `Asia Business & Politics` · Covered by 5 outlets (L 2 · C 3 · R 0)
+## 2. Commerce Department adds dozens of foreign companies to blacklist
+`Asia Business & Politics` `AI & Cybersecurity` `US Headlines` · Covered by 5 outlets (L 1 · C 4 · R 0)
 
-Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company The US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia ’s vaunted AI chips. Howard Lutnick, a former Wall Street executive, went on the defensive as committee members questioned the 65-year-old billionaire on how China was able to obtain access to the chipmaker’s wares. Senators likewise pressed Lutnick on his relationship with Nvidia’s CEO, Jensen Huang, why the commerce department delayed tighter… (The Guardian (Asia-Pacific))
+The Commerce Department took steps on Friday to impose sweeping export restrictions on 47 foreign entities, signaling a broader crackdown on chip smuggling amid mounting criticism of its enforcement efforts. Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan grilling before the Senate Banking Committee over why he failed to prevent Singaporean firm Megaspeed from allegedly smuggling AI chips to China. Zoom in: The department added the additional organizations to its Entity List, which legally blocks them from getting products like Nvidia's most… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (Asia-Pacific): “Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips” · PBS NewsHour: “Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China”
-- **Center:** CNBC: “What’s next for Nvidia after Lutnick’s grilling in Congress” · BBC News (US & Canada): “Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing” · The Hill: “GOP senators express irritation with Lutnick blame-shifting on Nvidia chips”
+- **Left:** Al Jazeera English: “US adds 47 entities to trade blacklist, including Megaspeed subsidiary”
+- **Center:** CNBC: “Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing” · CNA (Channel NewsAsia): “US blacklists Megaspeed Indonesia, a cloud provider at centre of Nvidia scandal” · Axios: “Commerce Department adds dozens of foreign companies to blacklist” · The Hill: “Commerce Department blacklists dozens of foreign firms, including Megaspeed unit”
 
 **Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html) (center): What’s next for Nvidia after Lutnick’s grilling in Congress
-- [The Guardian (Asia-Pacific)](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia) (lean-left): Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss) (center): Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
-- [PBS NewsHour](https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china) (lean-left): Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China
+- [CNBC](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (center): Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing
+- [Al Jazeera English](https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary) (lean-left): US adds 47 entities to trade blacklist, including Megaspeed subsidiary
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436) (center): US blacklists Megaspeed Indonesia, a cloud provider at centre of Nvidia scandal
+- [Axios](https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick) (center): Commerce Department adds dozens of foreign companies to blacklist
+- [The Hill](https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/) (center): Commerce Department blacklists dozens of foreign firms, including Megaspeed unit
+
+
+## 3. Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing
+· Covered by 8 outlets (L 3 · C 4 · R 1)
+
+Luigi Mangione was sentenced to over 35 years in prison Friday after pleading guilty to stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson , multiple outlets reported. The big picture: U.S. District Judge Margaret Garnett's sentence closes at least one chapter of the lengthy saga sparked by the killing of the health care executive and the days-long manhunt that captured the country's attention. The sentence was handed down in Mangione's federal case. His state murder trial is still to come. Driving the news: Mangione apologized in court Friday, saying per The New York… (Axios)
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Luigi Mangione’s sentencing marks end of two-year saga that shocked America” · PBS NewsHour: “News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing”
+- **Center:** Deutsche Welle: “Luigi Mangione sentenced to 35 years over healthcare CEO killing” · BBC News (World): “Emotional testimony and an apology: Inside Luigi Mangione’s sentencing” · Axios: “Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing”
+- **Right:** The Daily Caller: “Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO”
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf) (center): Luigi Mangione sentenced to 35 years over healthcare CEO killing
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson) (lean-left): Luigi Mangione’s sentencing marks end of two-year saga that shocked America
+- [The Daily Caller](https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years) (right): Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO
+- [BBC News (World)](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss) (center): Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
+- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing) (lean-left): News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing
+- [Axios](https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing) (center): Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing
+
+
+## 4. Trump tells South Korean president US troops will be pulled unless trade deficit reduced
+`Korea` `US Headlines` · Covered by 4 outlets (L 3 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+
+In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use… (The Guardian (US))
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Trump tells South Korean president US troops will be pulled unless trade deficit reduced” · PBS NewsHour: “Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached” · Al Jazeera English: “Trump threatens to pull US troops in meeting with South Korean leader”
+- **Center:** The Korea Herald: “‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit”
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10974551) (center): ‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit
+- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced) (lean-left): Trump tells South Korean president US troops will be pulled unless trade deficit reduced
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached) (lean-left): Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached
+- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader) (lean-left): Trump threatens to pull US troops in meeting with South Korean leader
+
+
+## 5. House Ethics refers Cory Mills to DOJ after sweeping misconduct probe
+`US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
+
+The House Ethics Committee on Friday referred outgoing Rep. Cory Mills (R-Fla.) to the Justice Department for a potential criminal investigation following a sweeping probe into his finances, foreign travel and treatment of women. Why it matters: Mills, who lost his primary in August, could face criminal consequences after he leaves Congress in January. Congressional investigators said they uncovered a "wide range of misconduct" spanning Mills' congressional career, political campaigns and personal life. The bipartisan panel opted against pursuing formal House sanctions, given Mills' imminent… (Axios)
+
+**How it's being framed**
+- **Left:** NPR: “Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct”
+- **Center:** Axios: “House Ethics refers Cory Mills to DOJ after sweeping misconduct probe” · The Hill: “Ethics panel refers Cory Mills to DOJ over mystery cash, finds ‘significant misconduct’”
+- **Right:** The Daily Caller: “Scandal-Plagued Congressman Cory Mills Could Now Face DOJ Prosecution”
+
+**Read it yourself:**
+- [Axios](https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct) (center): House Ethics refers Cory Mills to DOJ after sweeping misconduct probe
+- [NPR](https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash) (lean-left): Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct
+- [The Daily Caller](https://dailycaller.com/2026/12/18/cory-mills-doj-prosecution-cash-unknown-source) (right): Scandal-Plagued Congressman Cory Mills Could Now Face DOJ Prosecution
+- [The Hill](https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/) (center): Ethics panel refers Cory Mills to DOJ over mystery cash, finds ‘significant misconduct’
+
+
+## 6. What North Korea's first Kim Jong-il memorial in five years signals
+`Korea` `US Headlines` · Covered by 3 outlets (L 0 · C 2 · R 1)
+
+North Korea held a national memorial ceremony Thursday to mark the 15th anniversary of former leader Kim Jong-il's death, with his son, current leader Kim Jong-un, in attendance, state media reported Friday. This year's ceremony placed greater emphasis on national development under Kim Jong-un's leadership, in what appeared to be an effort to highlight his rule and rally public support ahead of a year-end party meeting. Previous anniversaries focused on Kim Jong-il's achievements, including the (The Korea Herald)
+
+**How it's being framed**
+- **Center:** The Korea Herald: “What North Korea's first Kim Jong-il memorial in five years signals” · Yonhap News (English): “(2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'”
+- **Right:** Washington Examiner: “Trump says he will meet with North Korea’s Kim Jong Un in 2027”
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10974306) (center): What North Korea's first Kim Jong-il memorial in five years signals
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/) (lean-right): Trump says he will meet with North Korea’s Kim Jong Un in 2027
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261219001352315) (center): (2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'
+
+
+## 7. Jury convicts US soldier for Polymarket insider trading on Maduro raid
+· Covered by 6 outlets (L 1 · C 4 · R 1)
+
+A federal jury on Friday convicted U.S. Army Special Forces Master Sgt. Gannon Ken Van Dyke on one charge and acquitted him of several others, in a split verdict related to accusations that he engaged in illegal insider trading on Polymarket. Van Dyke professed innocence throughout the trial, which considered allegations that the soldier used […] (Washington Examiner)
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela”
+- **Center:** BBC News (World): “US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster” · Newsweek: “Soldier Who Won $400K on Maduro Convicted in High-Profile Betting Case” · CNBC: “U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid” · The Hill: “US soldier who bet $400K on Maduro’s capture found guilty of wire fraud”
+- **Right:** Washington Examiner: “Jury convicts US soldier for Polymarket insider trading on Maduro raid”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss) (center): US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela) (lean-left): U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela
+- [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/) (lean-right): Jury convicts US soldier for Polymarket insider trading on Maduro raid
+- [Newsweek](https://www.newsweek.com/soldier-who-won-400k-on-maduro-convicted-in-high-profile-betting-case-12842086) (center): Soldier Who Won $400K on Maduro Convicted in High-Profile Betting Case
+- [CNBC](https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html) (center): U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid
+- [The Hill](https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/) (center): US soldier who bet $400K on Maduro’s capture found guilty of wire fraud
+
+
+## 8. GOP senators express irritation with Lutnick blame-shifting on Nvidia chips
+`US Headlines` `AI & Cybersecurity` `Asia Business & Politics` · Covered by 3 outlets (L 0 · C 2 · R 1)
+
+Embattled Commerce Secretary Howard Lutnick’s standing with congressional Republicans sank lower Thursday after he tried to shift blame for the smuggling of advanced Nvidia chips onto Treasury Secretary Scott Bessent and other senior Trump officials. GOP senators say they plan to bring Bessent, U.S. Trade Representative Jamieson Greer and possibly other officials before the Senate… (The Hill)
+
+**How it's being framed**
+- **Center:** CNBC: “Prediction market odds of Lutnick leaving Commerce fall after Senate hearing” · The Hill: “GOP senators express irritation with Lutnick blame-shifting on Nvidia chips”
+- **Right:** Fox News: “An audience of one: How Lutnick's Senate testimony played with President Trump”
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html) (center): Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
+- [Fox News](https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump) (right): An audience of one: How Lutnick's Senate testimony played with President Trump
 - [The Hill](https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/) (center): GOP senators express irritation with Lutnick blame-shifting on Nvidia chips
 
 
-## 4. India coalmine explosion kills 42 as toxic gases impede rescue mission
-`Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
-
-Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading... (The Guardian (World))
-
-**How it's being framed**
-- **Left:** The Guardian (World): “India coalmine explosion kills 42 as toxic gases impede rescue mission”
-- **Center:** CNA (Channel NewsAsia): “India coal mine blast kills 42, few hopes left for trapped workers” · Deutsche Welle: “India news: West Bengal coal mine blast toll rises to 42”
-- **Right:** New York Post: “Death toll rises in India coal mine explosion as rescue teams search for survivors”
-
-**Read it yourself:**
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976) (center): India coal mine blast kills 42, few hopes left for trapped workers
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission) (lean-left): India coalmine explosion kills 42 as toxic gases impede rescue mission
-- [New York Post](https://nypost.com/2026/12/18/world-news/india-coal-mine-explosion-rises-to-42-as-rescue-teams-resume-search-for-survivors/) (lean-right): Death toll rises in India coal mine explosion as rescue teams search for survivors
-- [Deutsche Welle](https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf) (center): India news: West Bengal coal mine blast toll rises to 42
-
-
-## 5. Trump Jr. defends Vance’s populist turn at Turning Point’s AmericaFest
-`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
-
-Donald Trump Jr. appeared to defend Vice President Vance’s populist rhetoric Thursday during Turning Point USA’s annual AmericaFest gathering. “Someone can actually be completely thrilled that you’ve secured the southern border but still be terrified about the cost of their health insurance,” Trump Jr. told attendees. “And if you’re a conservative, and you actually say… (The Hill)
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party” · NPR: “The organization Charlie Kirk founded looks to a post-Trump future”
-- **Center:** The Hill: “Trump Jr. defends Vance’s populist turn at Turning Point’s AmericaFest”
-- **Right:** Fox News: “Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6290104-donald-trump-jr-jd-vance-populism-turning-point-usa/) (center): Trump Jr. defends Vance’s populist turn at Turning Point’s AmericaFest
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party) (lean-left): Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party
-- [Fox News](https://www.foxnews.com/media/conservative-icon-dennis-prager-delivers-staunch-defense-israel-turning-point-usa-americafest) (right): Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest
-- [NPR](https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future) (lean-left): The organization Charlie Kirk founded looks to a post-Trump future
-
-
-## 6. US to ban Chinese car sales until at least 2042 if Trump signs bill into law
-`Asia Business & Politics` `US Headlines` `Korea` · Covered by 3 outlets (L 2 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
-
-Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant ⁠US auto legislation ⁠in decades ​to President Donald Trump. The bill would ban the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea. Continue reading... (The Guardian (US))
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers” · The Guardian (US): “US to ban Chinese car sales until at least 2042 if Trump signs bill into law”
-- **Center:** Deutsche Welle: “US Congress votes overwhelmingly to ban Chinese cars”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf) (center): US Congress votes overwhelmingly to ban Chinese cars
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers) (lean-left): Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers
-- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act) (lean-left): US to ban Chinese car sales until at least 2042 if Trump signs bill into law
-
-
-## 7. One year after fatal plane crash, Biffle family's holiday giving tradition lives on
+## 9. 2 seriously hurt in north Charlotte shooting
 `Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
+
+Two people were hurt Friday in a shooting in north Charlotte, MEDIC said. (WSOC-TV (ABC Charlotte))
+
+**How it's being framed**
+- **Center:** WBTV (CBS Charlotte): “2 badly hurt in double shooting at Charlotte apartments” · WSOC-TV (ABC Charlotte): “2 seriously hurt in north Charlotte shooting” · WCNC (NBC Charlotte): “2 seriously hurt in University City shooting, Medic says”
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/2-badly-hurt-double-shooting-charlotte-apartments/) (center): 2 badly hurt in double shooting at Charlotte apartments
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/2-hurt-north-charlotte-shooting/H4SO3WKVZBFPTCIYZE3MPL5OYQ/) (center): 2 seriously hurt in north Charlotte shooting
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/northeast-charlotte-shooting-two-injured/275-fb9933f1-29e7-40c9-bd72-fdb4156d4105) (center): 2 seriously hurt in University City shooting, Medic says
+
+
+## 10. One year after fatal plane crash, Biffle family's holiday giving tradition lives on
+`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
 IREDELL COUNTY, N.C. (QUEEN CITY NEWS) -- Friday marks one year since a plane crash near Statesville killed former NASCAR driver Greg Biffle and six others. As the holiday season is well underway, the Biffle family’s legacy of giving is continuing through the Biffle Family Legacy Impact Fund. The fund, overseen by Greg’s niece, Jordyn [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash” · Queen City News (FOX 46): “One year after fatal plane crash, Biffle family's holiday giving tradition lives on” · WCNC (NBC Charlotte): “One year after Greg Biffle's death, his niece continues his legacy of giving”
+- **Center:** Queen City News (FOX 46): “One year after fatal plane crash, Biffle family's holiday giving tradition lives on” · WCNC (NBC Charlotte): “One year after Greg Biffle's death, his niece continues his legacy of giving”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/1-year-later-ex-nascar-driver-greg-biffle-6-others-killed-fiery-north-carolina-plane-crash/) (center): 1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash
 - [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/iredell-county/statesville/one-year-after-fatal-plane-crash-biffle-familys-holiday-giving-tradition-lives-on/) (center): One year after fatal plane crash, Biffle family's holiday giving tradition lives on
 - [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/greg-biffle-niece-carries-on-legacy-of-philanthropy/275-a746ce1f-f088-4896-9729-61b3b65ca845) (center): One year after Greg Biffle's death, his niece continues his legacy of giving
-
-
-## 8. Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues
-`Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-South Korean President Lee Jae Myung was scheduled to hold a summit with US President Donald Trump later Friday to discuss a range of pending security issues, including Seoul's push to develop nuclear-powered submarines. The summit will be held from 4 p.m. (local time) at the Mar-a-Lago resort, marking the first time for the US president to host an Asian leader at his exclusive resort since he began his second term. At the top of the agenda are likely to be key bilateral security issues, includi (The Korea Herald)
-
-**How it's being framed**
-- **Center:** Yonhap News (English): “Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues” · The Korea Herald: “Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261218000500315) (center): Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues
-- [The Korea Herald](https://www.koreaherald.com/article/10974473) (center): Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues
-
-
-## 9. Google launches Gemini Helium AI model that can cut coding costs
-`AI & Cybersecurity` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said. (CNBC)
-
-**How it's being framed**
-- **Center:** CNBC: “Google launches Gemini Helium AI model that can cut coding costs” · Ars Technica: “Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen”
-
-**Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html) (center): Google launches Gemini Helium AI model that can cut coding costs
-- [Ars Technica](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/) (center): Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen
-
-
-## 10. Panthers make notable field change for this weekend’s game in Charlotte
-`Charlotte Local` · Covered by 1 outlet (L 0 · C 1 · R 0)
-
-Bank of America Stadium will have blue end zones for the first time. (WBTV (CBS Charlotte))
-
-**How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Panthers make notable field change for this weekend’s game in Charlotte”
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/panthers-make-notable-field-change-this-weekends-game-charlotte/) (center): Panthers make notable field change for this weekend’s game in Charlotte
 
 
 ---
@@ -168,5 +176,4 @@ Bank of America Stadium will have blue end zones for the first time. (WBTV (CBS 
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century” (Fox News)
-- [Fox News](https://www.foxnews.com/politics/kevin-mccarthy-warns-democrat-led-congress-restricting-ai-development-hands-china-next-century) (right): Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century
+No matching coverage this edition.
