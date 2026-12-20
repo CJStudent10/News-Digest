@@ -1,0 +1,314 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-20T16:20:51.140183+00:00",
+  "local_time": "Sunday, December 20, 2026 · 11:20 AM EST",
+  "local_date": "Dec 20, 2026",
+  "slug": "2026-12-20-1120-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Congress approves explosive changes for college sports",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "At 1:45am ET on Sunday, the Senate approved the Protect College Sports Act , which could reshape how universities recruit athletes and hire — and fire — coaches. Why it matters: The bill is designed to stabilize college athletics, creating spending caps while still allowing athletes to profit from their name, image and likeness . State of play: President Trump is excited about the bill's passage, said Sen. Eric Schmitt (R-Mo.), who told reporters after the vote he'd just spoken with the president. Schmitt said Trump should sign the legislation at an upcoming College Football Playoff game. The… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate Passes Major College Sports Changes: How Every Senator Voted",
+          "url": "https://www.newsweek.com/sports/senate-college-sports-bill-vote-how-every-senator-voted-12843884",
+          "published": "2026-12-20T16:10:44+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+          "published": "2026-12-20T08:27:10+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Congress approves explosive changes for college sports",
+          "url": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
+          "published": "2026-12-20T12:28:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate passes landmark college sports bill, sending it to Trump",
+          "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+          "published": "2026-12-20T06:48:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Sunny with highs in the 50s Sunday ahead of midweek rain and thunderstorms across the Carolinas",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "(PINPOINT WEATHER) -- Good evening and happy Saturday! After the brief period of snow this morning, sunshine returned, followed by chilly temperatures. The clear skies will continue tonight with milder temperatures Sunday afternoon and even warmer temperatures to start next week. The middle of the week will be dominated by heavy rain and thunderstorms as [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Cold start, chilly but sunny day",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-cold-start-chilly-sunny-day/7SO4DJIOBJA5JD57QOIWZMFHK4/",
+          "published": "2026-12-20T12:18:56+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sunny with highs in the 50s Sunday ahead of midweek rain and thunderstorms across the Carolinas",
+          "url": "https://www.qcnews.com/weather/weather-forecast/sunny-with-highs-in-the-50s-sunday-ahead-of-midweek-rain-and-thunderstorms-across-the-carolinas/",
+          "published": "2026-12-20T03:23:58+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clear and cold tonight and a chilly but dry Sunday",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-20T12:39:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Southeast Christmas travel disrupted by large storm system next week",
+      "topics": [
+        "US Headlines",
+        "Charlotte"
+      ],
+      "summary": "A significant storm system is expected to hit the Southeast midweek, bringing heavy rain and gusty winds to the Carolinas during peak holiday travel. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Heavy rain could impact Christmas Eve travel in the Carolinas: What we’re tracking",
+          "url": "https://www.wbtv.com/2026/12/20/first-alert-heavy-rain-could-impact-christmas-eve-travel-carolinas/",
+          "published": "2026-12-20T14:18:06+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Southeast Christmas travel disrupted by large storm system next week",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/heavy-rain-storms-christmas-eve-travel-impacts-severe-weather-flooding/275-dadb2e50-2209-4aba-98e6-af44dfc6e14c",
+          "published": "2026-12-20T12:39:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "France holds teens on terror charges over suspected plot against hard-left",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "France holds teens on terror charges over suspected plot against hard-left",
+          "url": "https://www.jamaicaobserver.com/2026/12/20/france-holds-teens-terror-charges-suspected-plot-hard-left/",
+          "published": "2026-12-20T14:58:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Eyes across campus - Drone, motorbike patrols boost UWI security",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Security at The University of the West Indies’ (UWI) Mona Campus has taken a noticeably more technological and efficient turn, resulting in quicker response times for the first semester of 2026, as reported by security manager, retired Assistant Commissioner of Police Marlon Nesbeth, who has cited improved coordination among the new private-security contractor, McKay Security, Campus Police and officers stationed at the Jamaica Constabulary Force’s (JCF) post. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Eyes across campus - Drone, motorbike patrols boost UWI security",
+          "url": "http://jamaica-gleaner.com/article/news/20261220/eyes-across-campus-drone-motorbike-patrols-boost-uwi-security",
+          "published": "2026-12-20T06:06:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "39 gangs targeted - NSAD links 25 accused to Genasyde as crackdown intensifies",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The Jamaica Constabulary Force (JCF) says it has disrupted 11 gangs and impacted 39 others so far this year, with 33 people charged under the Criminal Justice (Suppression of Criminal Organisations) Act, as the security forces intensify efforts to dismantle organised criminal networks. The latest figures, released yesterday by the JCF, were disclosed by the National Strategic Anti-Gang Division (NSAD), which said its investigations had also resulted in 25 of those charged being directly linked to the Genasyde gang. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "39 gangs targeted - NSAD links 25 accused to Genasyde as crackdown intensifies",
+          "url": "http://jamaica-gleaner.com/article/news/20261220/39-gangs-targeted-nsad-links-25-accused-genasyde-crackdown-intensifies",
+          "published": "2026-12-20T06:06:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "BRUISED BUT BOOKING - Treasure Beach rebuilds as hoteliers cautiously welcome winter tourists",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Fourteen months after Hurricane Melissa claimed lives and flattened infrastructure across St Elizabeth, a battle-worn Treasure Beach is opening its doors for the 2026-2027 winter tourist season – bruised, rebuilding and cautiously optimistic. Known for its quiet, rustic charm, Treasure Beach, which lies within a stone’s throw of popular attractions such as Lovers Leap, has experienced a slow and uneven tourism recovery. However, with the Christmas holidays fast approaching, expectations are high for a busy season. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "BRUISED BUT BOOKING - Treasure Beach rebuilds as hoteliers cautiously welcome winter tourists",
+          "url": "http://jamaica-gleaner.com/article/news/20261220/bruised-booking-treasure-beach-rebuilds-hoteliers-cautiously-welcome-winter",
+          "published": "2026-12-20T06:06:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Trae Tha Truth Asks Houston To Pick The Next School For A Food Pantry",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Trae Tha Truth brings free groceries to students before winter break and gives Houston viewers a say in his next stop. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trae Tha Truth Asks Houston To Pick The Next School For A Food Pantry",
+          "url": "https://allhiphop.com/news/trae-tha-truth-cullen-middle-school-pantry/",
+          "published": "2026-12-20T16:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 130,
+    "stories_found": 113,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
