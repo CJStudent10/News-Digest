@@ -1,108 +1,78 @@
-# My Daily Brief: Midday edition
-_Saturday, December 19, 2026 · 11:03 AM EST · 349 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Saturday, December 19, 2026 · 8:27 PM EST · 317 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 8 left · 22 center · 2 right
+**Sources linked in this edition:** 4 left · 20 center · 6 right
 
 ---
 
-## 1. Trump tells South Korean president US troops will be pulled unless trade deficit reduced
-`Korea` `US Headlines` · Covered by 7 outlets (L 3 · C 3 · R 1)
+## 1. China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer
+`Asia Business & Politics` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use… (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Trump tells South Korean president US troops will be pulled unless trade deficit reduced” · PBS NewsHour: “Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea”
-- **Center:** The Korea Herald: “Lee, Trump seek to reset ties, but trade deficit casts long shadow” · Yonhap News (English): “(2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'” · Deutsche Welle: “Trump eyes talks with North Korea's Kim Jong Un 'next year'”
-- **Right:** Fox News (World): “Trump threatens to pull US troops from South Korea over trade and military costs”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10974787) (center): Lee, Trump seek to reset ties, but trade deficit casts long shadow
-- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced) (lean-left): Trump tells South Korean president US troops will be pulled unless trade deficit reduced
-- [Fox News (World)](https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs) (right): Trump threatens to pull US troops from South Korea over trade and military costs
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261219001352315) (center): (2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached) (lean-left): Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea
-- [Deutsche Welle](https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf) (center): Trump eyes talks with North Korea's Kim Jong Un 'next year'
-
-
-## 2. US soldier who bet $400K on Maduro’s capture found guilty of wire fraud
-`US Headlines` · Covered by 6 outlets (L 2 · C 4 · R 0)
-
-The U.S. soldier who allegedly made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicolás Maduro was found guilty of wire fraud on Friday. A federal jury in Manhattan delivered the guilty verdict against U.S. Special Forces soldier Gannon Ken Van Dyke but acquitted him of four other charges, the Associated Press… (The Hill)
+China canceled its premiere of Dune: Part Three on Saturday over a controversy involving the Dalai Lama. In an interview earlier this month, costume designer Jacqueline West said a robe she created to be worn by actor Timothee Chalamet’s character, Paul Atreides, was “inspired by a design I saw the Dalai Lama wear,” according to […] (Washington Examiner)
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela” · Al Jazeera English: “US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others”
-- **Center:** BBC News (World): “US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal” · Deutsche Welle: “US soldier convicted of fraud for Polymarket bets on Maduro's capture” · CNBC: “U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid” · The Hill: “US soldier who bet $400K on Maduro’s capture found guilty of wire fraud”
+- **Left:** Al Jazeera English: “China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy”
+- **Center:** BBC News (World): “Dune distributor apologises for costume designer's comments after China premiere cancelled” · Deutsche Welle: “China 'Dune' premiere canceled amid rumored costume furor”
+- **Right:** Washington Examiner: “China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss) (center): US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela) (lean-left): U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela
-- [Deutsche Welle](https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf) (center): US soldier convicted of fraud for Polymarket bets on Maduro's capture
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others) (lean-left): US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others
-- [CNBC](https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html) (center): U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid
-- [The Hill](https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/) (center): US soldier who bet $400K on Maduro’s capture found guilty of wire fraud
-
-
-## 3. China 'Dune' premiere canceled amid rumored costume furor
-`Asia Business & Politics` · Covered by 4 outlets (L 0 · C 3 · R 1)
-
-The Chinese premiere of the new "Dune" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama. (Deutsche Welle)
-
-**How it's being framed**
-- **Center:** Newsweek: “Dune's Dalai Lama Reference Explained As Screenings Canceled In China” · BBC News (World): “Dune distributor apologises for costume designer's comments after China premiere cancelled” · Deutsche Welle: “China 'Dune' premiere canceled amid rumored costume furor”
-- **Right:** New York Post: “China pulls ‘Dune’ screening after reported connection to Dalai Lama spotted in new film”
-
-**Read it yourself:**
-- [Newsweek](https://www.newsweek.com/dunes-dalai-lama-reference-explained-as-screenings-canceled-in-china-12842513) (center): Dune's Dalai Lama Reference Explained As Screenings Canceled In China
-- [New York Post](https://nypost.com/2026/12/19/world-news/china-pulls-dune-screenings-in-reported-dalai-lama-furore/) (lean-right): China pulls ‘Dune’ screening after reported connection to Dalai Lama spotted in new film
 - [BBC News (World)](https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss) (center): Dune distributor apologises for costume designer's comments after China premiere cancelled
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy) (lean-left): China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy
+- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/) (lean-right): China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer
 - [Deutsche Welle](https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-rdf) (center): China 'Dune' premiere canceled amid rumored costume furor
 
 
-## 4. 1 unconscious, 5 seriously injured after hotel fire in Daejeon
-`Korea` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 2. Vance’s speech at TPUSA AmFest disrupted by boos and heckles
+`US Headlines` · Covered by 4 outlets (L 1 · C 1 · R 2)
 
-A fire broke out at a hotel in the central city of Daejeon on Saturday, leaving one woman unconscious and five others seriously injured, officials said. The fire broke out around 8:30 a.m. in the six-story building and was put out some 50 minutes later by local fire authorities. Police and fire officials tentatively attributed the cause to an electric heater inside a second-floor room but planned to identify the exact source through a joint inspection next week. A woman in her 30s was found in c (The Korea Herald)
-
-**How it's being framed**
-- **Left:** The Guardian (World): “Three die in Derry house fire”
-- **Center:** Yonhap News (English): “(LEAD) 1 unconscious, 5 seriously injured after hotel fire in Daejeon” · The Korea Herald: “1 unconscious, 5 seriously injured after hotel fire in Daejeon”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261219002151315) (center): (LEAD) 1 unconscious, 5 seriously injured after hotel fire in Daejeon
-- [The Guardian (World)](https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire) (lean-left): Three die in Derry house fire
-- [The Korea Herald](https://www.koreaherald.com/article/10974712) (center): 1 unconscious, 5 seriously injured after hotel fire in Daejeon
-
-
-## 5. The security nightmare hiding inside OpenAI's Skydive
-`AI & Cybersecurity` · Covered by 2 outlets (L 1 · C 1 · R 0)
-
-OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare. Rather than showing up at your bank or employer as an AI employee asking for access, Skydive shows up as you. In Axios tests, it navigated an online banking portal, bought products on Amazon and accessed New York Times articles, gliding through websites that have fought to curb bot activity. Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among the apps and websites… (Axios)
+Vice President JD Vance was disrupted by hecklers as he took to the stage at Turning Point USA’s AmericaFest conference on Saturday. Against a backdrop of uncertainty over the Republican Party’s future beyond President Donald Trump, Vance’s speech was repeatedly interrupted by hecklers, prompting the vice president to single out protesters in the crowd and […] (Washington Examiner)
 
 **How it's being framed**
-- **Left:** The Verge: “ChatGPT’s Skydive voice control is now on Windows”
-- **Center:** Axios: “The security nightmare hiding inside OpenAI's Skydive”
+- **Left:** PBS NewsHour: “WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix”
+- **Center:** The Hill: “Vance confronts hecklers at Turning Point USA conference”
+- **Right:** Fox News: “Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’” · Washington Examiner: “Vance’s speech at TPUSA AmFest disrupted by boos and heckles”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/19/openai-skydive-security-nightmare) (center): The security nightmare hiding inside OpenAI's Skydive
-- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) (lean-left): ChatGPT’s Skydive voice control is now on Windows
+- [The Hill](https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/) (center): Vance confronts hecklers at Turning Point USA conference
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix) (lean-left): WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix
+- [Fox News](https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here) (right): Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/) (lean-right): Vance’s speech at TPUSA AmFest disrupted by boos and heckles
 
 
-## 6. "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
-`AI & Cybersecurity` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 3. Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady
+`US Headlines` · Covered by 5 outlets (L 0 · C 3 · R 2)
+
+First lady Melania Trump is demanding an apology from Rep. Thomas Massie (R-KY) after the congressman suggested that unreleased Jeffrey Epstein files could contain potentially embarrassing information about her. In a sharp statement, the first lady directly challenged Massie to produce evidence supporting his remarks, accusing him of spreading falsehoods and using her for political […] (Washington Examiner)
+
+**How it's being framed**
+- **Center:** BBC News (World): “First Lady Melania Trump calls Republican's Epstein allegations 'lies'” · Deutsche Welle: “Melania Trump accuses lawmaker of 'lies' about Epstein files” · The Hill: “Melania Trump fires back at Massie over Epstein files insinuation”
+- **Right:** Fox News: “Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files” · Washington Examiner: “Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss) (center): First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+- [Fox News](https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files) (right): Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files
+- [Deutsche Welle](https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf) (center): Melania Trump accuses lawmaker of 'lies' about Epstein files
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/) (lean-right): Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady
+- [The Hill](https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/) (center): Melania Trump fires back at Massie over Epstein files insinuation
+
+
+## 4. "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
+`AI & Cybersecurity` · Covered by 3 outlets (L 0 · C 2 · R 1)
 
 About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an "AI Chernobyl." Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found that 10 resigned and cited explicit safety or governance concerns, eight left to pursue independent safety work and three… (Axios)
 
 **How it's being framed**
-- **Left:** NPR: “Former employees say OpenAI and Anthropic prioritized winning over safety”
-- **Center:** Axios: “"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google”
+- **Center:** TechCrunch (AI): “Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?” · Axios: “"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google”
+- **Right:** The Daily Caller: “Coming AI Apocalypse? Top Safety Engineers Are Resigning In Protest”
 
 **Read it yourself:**
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (center): Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+- [The Daily Caller](https://dailycaller.com/2026/12/19/artificial-intelligence-apocalypse-top-safety-engineers-resigning-protest-google-anthropic-openai-axios) (right): Coming AI Apocalypse? Top Safety Engineers Are Resigning In Protest
 - [Axios](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (center): "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
-- [NPR](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) (lean-left): Former employees say OpenAI and Anthropic prioritized winning over safety
 
 
-## 7. The year AI got better, and the backlash got worse
+## 5. The year AI got better, and the backlash got worse
 `AI & Cybersecurity` · Covered by 2 outlets (L 1 · C 1 · R 0)
 
 Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […] (The Verge)
@@ -114,6 +84,34 @@ Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI revi
 **Read it yourself:**
 - [The Hill](https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/) (center): Will the AI companion era make us better or worse people?
 - [The Verge](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) (lean-left): The year AI got better, and the backlash got worse
+
+
+## 6. Police investigate deadly crash at SouthPark intersection in Charlotte
+`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
+
+CHARLOTTE (QUEEN CITY NEWS) -- Police are investigating a deadly crash at an intersection in Charlotte's SouthPark neighborhood. Officers responded to the intersection of Fairview Road and Wintercrest Lane around 5:30 p.m. Saturday evening. Police have not shared any additional details at this time. Motorists are asked to avoid the area and seek alternate routes. [...] (Queen City News (FOX 46))
+
+**How it's being framed**
+- **Center:** WSOC-TV (ABC Charlotte): “Fatal crash investigation underway in south Charlotte” · Queen City News (FOX 46): “Police investigate deadly crash at SouthPark intersection in Charlotte” · WCNC (NBC Charlotte): “South Charlotte road shut down for fatal collision investigation”
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/fatal-crash-investigation-underway-south-charlotte/P6W2J2B7MRH73HKFVMYVKSKS2U/) (center): Fatal crash investigation underway in south Charlotte
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/police-investigate-deadly-crash-at-southpark-intersection-in-charlotte/) (center): Police investigate deadly crash at SouthPark intersection in Charlotte
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/south-charlotte-road-shut-down-for-fatal-collision-investigation/275-2b6dc500-a4d2-4956-b2bd-e6be41e0eaf6) (center): South Charlotte road shut down for fatal collision investigation
+
+
+## 7. Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina
+`Asia Business & Politics` · Covered by 2 outlets (L 1 · C 1 · R 0)
+
+The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India. (Deutsche Welle)
+
+**How it's being framed**
+- **Left:** Al Jazeera English: “Seven killed as Hasina’s supporters clash with Bangladeshi security forces”
+- **Center:** Deutsche Welle: “Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina”
+
+**Read it yourself:**
+- [Deutsche Welle](https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf) (center): Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces) (lean-left): Seven killed as Hasina’s supporters clash with Bangladeshi security forces
 
 
 ## 8. Man killed in head-on crash in Ashe County
@@ -130,30 +128,30 @@ A 64-year-old man died Friday after his SUV crossed the road and hit another veh
 - [Queen City News (FOX 46)](https://www.qcnews.com/news/local-news/ashe-county-man-dies-after-hitting-woman-and-child-in-head-on-crash-troopers/) (center): Ashe County man dies after hitting woman and child in head-on crash: Troopers
 
 
-## 9. BTS expresses condolences over killing of Chinese man in New York
-`Korea` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 2 · R 0)
+## 9. Rival parties give mixed assessments of Lee-Trump summit
+`Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
 
-K-pop supergroup BTS on Saturday expressed its condolences over the killing of a Chinese man by two teenagers in New York. The group wrote in a social media post that it extends its "deepest condolences to those who lost their loved one," referring to Jacky Liang, who died earlier this month after being severely beaten by the 12-year-old and 17-year-old boys at a subway station. "Nobody's life should be taken away by indiscriminate violence," the septet wrote. "Our hearts join all who are grievi (The Korea Herald)
-
-**How it's being framed**
-- **Center:** Yonhap News (English): “BTS expresses condolences over killing of Chinese man in New York” · The Korea Herald: “BTS expresses condolences over killing of Chinese man in New York”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261219003500315) (center): BTS expresses condolences over killing of Chinese man in New York
-- [The Korea Herald](https://www.koreaherald.com/article/10974838) (center): BTS expresses condolences over killing of Chinese man in New York
-
-
-## 10. Parents fight to save Gaston County elementary school
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-Parents are fighting to save Tryon Elementary School in Bessemer City after learning the school was left off two proposed redistricting maps for next year. (WSOC-TV (ABC Charlotte))
+The ruling Democratic Party and the main opposition People Power Party gave mixed assessments Saturday of this week's summit between South Korean President Lee Jae Myung and US President Donald Trump in Florida. The DP said the summit fleshed out bilateral security and economic cooperation, including in nuclear energy and shipbuilding areas, while the PPP negatively assessed the summit outcome, pointing to Trump's mention of the U.S. trade deficit with South Korea and his threat to withdraw US t (The Korea Herald)
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Indoor air quality testing scheduled for Coddle Creek Elementary School: What to know” · WSOC-TV (ABC Charlotte): “Parents fight to save Gaston County elementary school”
+- **Center:** Yonhap News (English): “Rival parties give mixed assessments of Lee-Trump summit” · The Korea Herald: “Rival parties give mixed assessments of Lee-Trump summit”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/18/indoor-air-quality-testing-scheduled-coddle-creek-elementary-school-what-know/) (center): Indoor air quality testing scheduled for Coddle Creek Elementary School: What to know
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/parents-fight-save-gaston-county-elementary-school/O735ERCMGVGTVGCEHZFCFCOHPQ/) (center): Parents fight to save Gaston County elementary school
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261219004200315) (center): Rival parties give mixed assessments of Lee-Trump summit
+- [The Korea Herald](https://www.koreaherald.com/article/10974934) (center): Rival parties give mixed assessments of Lee-Trump summit
+
+
+## 10. N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy
+`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+North Korea's ruling party has held a second day of its plenary meeting in Pyongyang, where leader Kim Jong-un delivered what state media called an "important speech" on the party's priorities for 2027, state media reported Sunday. The Third Enlarged Plenary Meeting of the Ninth Central Committee of the Workers' Party of Korea(WPK) entered its second day Saturday, the Korean Central News Agency (KCNA) said. Kim spoke on the direction of work in the coming year and urged the party to build the ab (The Korea Herald)
+
+**How it's being framed**
+- **Center:** Yonhap News (English): “N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy” · The Korea Herald: “N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261220000400315) (center): N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy
+- [The Korea Herald](https://www.koreaherald.com/article/10974931) (center): N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy
 
 
 ---
@@ -162,4 +160,5 @@ Parents are fighting to save Tryon Elementary School in Bessemer City after lear
 
 ### What is happening with AI regulation in the US and EU?
 
-No matching coverage this edition.
+🆕 1 matching article(s), latest: “A four-week hunger strike in San Francisco, over AI safety standards, comes to an end” (The Guardian (US))
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic) (lean-left): A four-week hunger strike in San Francisco, over AI safety standards, comes to an end

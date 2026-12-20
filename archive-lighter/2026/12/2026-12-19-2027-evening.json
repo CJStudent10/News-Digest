@@ -1,0 +1,282 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-20T01:27:42.653966+00:00",
+  "local_time": "Saturday, December 19, 2026 · 8:27 PM EST",
+  "local_date": "Dec 19, 2026",
+  "slug": "2026-12-19-2027-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Melania Trump fires back at Massie over Epstein files insinuation",
+      "topics": [
+        "US Headlines",
+        "Jamaica"
+      ],
+      "summary": "First Lady Melania Trump hit back at Rep. Thomas Massie (R-Ky.) and demanded an apology Saturday after he suggested in a podcast interview there was “embarrassing” information about her in the Department of Justice’s (DOJ) files on convicted sex offender Jeffrey Epstein. “I think there’s something really embarrassing to Melania in there and [President] Trump… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/melania-trump-demands-apology-lawmaker-epstein-comments/",
+          "published": "2026-12-19T21:46:41+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+          "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+          "published": "2026-12-20T00:34:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\" Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found that 10 resigned and cited explicit safety or governance concerns, eight left to pursue independent safety work and three… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+          "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+          "published": "2026-12-19T15:05:51+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "published": "2026-12-19T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Cuba leader vows ‘hell on Earth’ if attacked, after Trump threat",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuba leader vows ‘hell on Earth’ if attacked, after Trump threat",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/cuba-leader-vows-hell-earth-attacked-trump-threat/",
+          "published": "2026-12-19T21:52:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Cambridge University chancellor denies misconduct allegations",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cambridge University chancellor denies misconduct allegations",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/cambridge-university-chancellor-denies-misconduct-allegations/",
+          "published": "2026-12-19T21:17:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Peter G adds his touch to Hopeton Lindo’s ‘Feel It Christmas’",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Peter G adds his touch to Hopeton Lindo’s ‘Feel It Christmas’",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/peter-g-adds-touch-hopeton-lindos-feel-christmas/",
+          "published": "2026-12-19T20:43:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "7gran makes his move with ‘The Last Dance Is for Me’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "7gran makes his move with ‘The Last Dance Is for Me’",
+          "url": "https://www.jamaicaobserver.com/2026/12/19/7gran-makes-move-last-dance/",
+          "published": "2026-12-19T18:56:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Anderson .Paak Named in Cordae Lawsuit Over Who Owns ‘A Good Day’ Recording",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Anderson .Paak is now a defendant as Cordae's label seeks a ruling on who owns their single and how its earnings should be split. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anderson .Paak Named in Cordae Lawsuit Over Who Owns ‘A Good Day’ Recording",
+          "url": "https://allhiphop.com/news/anderson-paak-cordae-lawsuit-a-good-day-copyright/",
+          "published": "2026-12-20T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Nelly Is Back On The Republican Inauguration Circuit?",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Nelly’s upcoming performance at Byron Donalds’ Florida inaugural celebration raises new questions about his recurring appearances at Republican political events. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nelly Is Back On The Republican Inauguration Circuit?",
+          "url": "https://allhiphop.com/rumors/nelly-republican-inauguration-byron-donalds/",
+          "published": "2026-12-20T00:36:19+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 9,
+    "right": 0
+  },
+  "stats": {
+    "articles": 138,
+    "stories_found": 125,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
