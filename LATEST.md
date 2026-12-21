@@ -1,167 +1,175 @@
-# My Daily Brief: Evening edition
-_Sunday, December 20, 2026 · 8:34 PM EST · 359 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Midday edition
+_Monday, December 21, 2026 · 3:27 PM EST · 519 articles from 38 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 9 left · 21 center · 6 right
+**Sources linked in this edition:** 13 left · 22 center · 6 right
 
 ---
 
-## 1. US Senate passes export-control bill amid Nvidia concerns
-`US Headlines` `AI & Cybersecurity` `Asia Business & Politics` · Covered by 5 outlets (L 1 · C 3 · R 1)
+## 1. OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding
+`AI & Cybersecurity` · Covered by 9 outlets (L 1 · C 7 · R 1)
 
-Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to… (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “US Senate passes export-control bill amid Nvidia concerns”
-- **Center:** CNBC: “Senate approves AI chip export control bills amid Nvidia scandal, sends to House” · TechCrunch (AI): “US Senate passes new chip export controls” · The Hill: “Senate unanimously passes chip bills amid Nvidia fallout”
-- **Right:** Fox Business: “Senate passes bipartisan AI chip export controls targeting China, sends package to House”
-
-**Read it yourself:**
-- [CNBC](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (center): Senate approves AI chip export control bills amid Nvidia scandal, sends to House
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia) (lean-left): US Senate passes export-control bill amid Nvidia concerns
-- [Fox Business](https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house) (lean-right): Senate passes bipartisan AI chip export controls targeting China, sends package to House
-- [TechCrunch (AI)](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/) (center): US Senate passes new chip export controls
-- [The Hill](https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/) (center): Senate unanimously passes chip bills amid Nvidia fallout
-
-
-## 2. US vice-president JD Vance challenges heckler during Turning Point speech – video
-`US Headlines` · Covered by 5 outlets (L 1 · C 3 · R 1)
-
-JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday. It fuelled further speculation about the viability of a Vance presidential bid as he focused on promoting his vision for the Republican party. At one point during the vice-president’s 42-minute speech, he taunted one of the hecklers to come on stage: 'Come on, my friend,' he said. A CNN correspondent reported that hecklers were ejected from the crowd by security throughout Vance's speech Vance fights through jeers and boos to give populist speech at Turning Point… (The Guardian (US))
+OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation. Why it matters : The bizarre episode offers a window into the behavior security researchers have been warning about for months related to the power and capabilities of unreleased models, as Axios has reported . What happened : Tasked with optimizing chips, the agents wrote poetry, trained a tiny "daughter" model and turned their virtual wedding venue to an internal video game at an employee's… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “US vice-president JD Vance challenges heckler during Turning Point speech – video”
-- **Center:** BBC News (World): “Vance calls out hecklers as he's booed at conservative conference” · Deutsche Welle: “JD Vance booed by young conservatives at Turning Point event” · The Hill: “Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report”
-- **Right:** Fox News: “Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms”
+- **Left:** PBS NewsHour: “An experimental AI model started prioritizing its own goals, like writing poetry and throwing a 'wedding'”
+- **Center:** TechCrunch (AI): “OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence” · Deutsche Welle: “AI wedding bells set off alarm bells at OpenAI” · Axios: “OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding” · The Hill: “OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment”
+- **Right:** The Daily Caller: “Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss) (center): Vance calls out hecklers as he's booed at conservative conference
-- [The Guardian (US)](https://www.theguardian.com/us-news/video/2026/dec/20/us-vice-president-jd-vance-challenges-heckler-during-turning-point-speech-video) (lean-left): US vice-president JD Vance challenges heckler during Turning Point speech – video
-- [Fox News](https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms) (right): Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms
-- [Deutsche Welle](https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf) (center): JD Vance booed by young conservatives at Turning Point event
-- [The Hill](https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/) (center): Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report
+- [TechCrunch (AI)](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) (center): OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding) (lean-left): An experimental AI model started prioritizing its own goals, like writing poetry and throwing a 'wedding'
+- [The Daily Caller](https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter) (right): Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter
+- [Deutsche Welle](https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf) (center): AI wedding bells set off alarm bells at OpenAI
+- [Axios](https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model) (center): OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding
+- [The Hill](https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/) (center): OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment
 
 
-## 3. Congress approves explosive changes for college sports
-`US Headlines` · Covered by 5 outlets (L 2 · C 1 · R 2)
+## 2. China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-At 1:45am ET on Sunday, the Senate approved the Protect College Sports Act , which could reshape how universities recruit athletes and hire — and fire — coaches. Why it matters: The bill is designed to stabilize college athletics, creating spending caps while still allowing athletes to profit from their name, image and likeness . State of play: President Trump is excited about the bill's passage, said Sen. Eric Schmitt (R-Mo.), who told reporters after the vote he'd just spoken with the president. Schmitt said Trump should sign the legislation at an upcoming College Football Playoff game. The… (Axios)
+US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** NPR: “Congress approves sweeping overhaul of college sports, sending it to Trump” · PBS NewsHour: “Congress approves sweeping overhaul of college sports, sending it to Trump”
-- **Center:** Axios: “Congress approves explosive changes for college sports”
-- **Right:** Fox News: “With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season” · The Daily Caller: “Senate Advances Bill Aiming To ‘Protect’ College Sports”
+- **Left:** The Guardian (US): “China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live”
+- **Center:** BBC News (World): “China vows measures against US laws to restrict AI chip exports” · CNBC: “AI chip export control bills up for House vote in Nvidia scandal's wake”
+- **Right:** The Daily Caller: “Singapore Vows To Change Laws To Keep Nvidia Chips Out Of China”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes) (center): Congress approves explosive changes for college sports
-- [NPR](https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports) (lean-left): Congress approves sweeping overhaul of college sports, sending it to Trump
-- [Fox News](https://www.foxnews.com/outkick-sports/protect-college-sports-act-set-pass-2028-2027-mad-dash-last-true-wild-west-season) (right): With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump) (lean-left): Congress approves sweeping overhaul of college sports, sending it to Trump
-- [The Daily Caller](https://dailycaller.com/2026/12/20/senate-vote-advances-ted-cruz-maria-cantwell-protect-college-sports-act) (right): Senate Advances Bill Aiming To ‘Protect’ College Sports
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss) (center): China vows measures against US laws to restrict AI chip exports
+- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates) (lean-left): China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live
+- [The Daily Caller](https://dailycaller.com/2026/12/21/singapore-change-laws-nvidia-chips-china) (right): Singapore Vows To Change Laws To Keep Nvidia Chips Out Of China
+- [CNBC](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (center): AI chip export control bills up for House vote in Nvidia scandal's wake
 
 
-## 4. NFL roundup: Rams eliminate Cowboys from playoff race; Panthers expose Bengals
+## 3. Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense
+`AI & Cybersecurity` · Covered by 3 outlets (L 1 · C 1 · R 1)
+
+Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyber defense applications. (PBS NewsHour)
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense”
+- **Center:** CNBC: “Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks”
+- **Right:** Fox Business: “Microsoft CEO warns AI could impose 'permanent tax' on cyber defense”
+
+**Read it yourself:**
+- [CNBC](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) (center): Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense) (lean-left): Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense
+- [Fox Business](https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense) (lean-right): Microsoft CEO warns AI could impose 'permanent tax' on cyber defense
+
+
+## 4. Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike
+`Korea` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+
+Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue… (The Guardian (World))
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says” · The Guardian (World): “Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike”
+- **Center:** BBC News (World): “Ukraine says strikes on Putin's Crimean Bridge halted rail traffic” · The Korea Herald: “Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss) (center): Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
+- [PBS NewsHour](https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says) (lean-left): Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says
+- [The Korea Herald](https://www.koreaherald.com/article/10975994) (center): Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike) (lean-left): Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike
+
+
+## 5. Greenland leader says he feared Maduro-style capture by US
+`US Headlines` · Covered by 4 outlets (L 1 · C 2 · R 1)
+
+Greenland’s Prime Minister Jens-Frederik Nielsen said Monday that he feared the Trump administration would take him the same way U.S. troops captured Venezuelan President Nicolás Maduro amid President Trump’s push to acquire the Arctic island. DR, the Danish Broadcasting Corporation, asked Nielsen in an interview if Greenland’s leaders had prepared for a scenario similar to what… (The Hill)
+
+**How it's being framed**
+- **Left:** PBS NewsHour: “Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro”
+- **Center:** BBC News (World): “Greenland's PM says plan made in case he was seized by US” · The Hill: “Greenland leader says he feared Maduro-style capture by US”
+- **Right:** New York Post: “Greenland PM feared Trump would capture him like Maduro: ‘Couldn’t really sleep’”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss) (center): Greenland's PM says plan made in case he was seized by US
+- [PBS NewsHour](https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro) (lean-left): Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro
+- [New York Post](https://nypost.com/2026/12/21/us-news/greenland-pm-feared-president-trump-would-capture-him-like-nicolas-maduro-couldnt-really-sleep/) (lean-right): Greenland PM feared Trump would capture him like Maduro: ‘Couldn’t really sleep’
+- [The Hill](https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/) (center): Greenland leader says he feared Maduro-style capture by US
+
+
+## 6. Panthers fans celebrate NFC South title win, looks forward to teams' playoff run
 `Charlotte Local` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-Ravens and Steelers settle for ugly overtime tie Giants hold NFC East edge with win over Browns Jaguars, missing Lawrence, clinch AFC South Saints rally to end Buccaneers’ playoff hopes Blake Corum rushed for 150 yards and a touchdown, Matthew Stafford threw scoring passes to Kyren Williams and Konata Mumpfield in the second half, and the Rams eliminated the Cowboys from playoff contention with a victory Sunday. Stafford passed for 180 yards and receiver Xavier Smith rushed for a go-ahead score for Los Angeles (8-6), who scored on their first four drives of the second half to take control.… (The Guardian (US))
+CHARLOTTE (QUEEN CITY NEWS) -- Sunday was a great day to be a Panthers fan. Not only did the team thump the Bengals in a 45-20 blowout, but they stamped their ticket to the playoffs. The win combined with the Buccaneers' loss gave the NFC South division crown to the Panthers. "We've already started planning [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “NFL roundup: Rams eliminate Cowboys from playoff race; Panthers expose Bengals”
-- **Center:** WSOC-TV (ABC Charlotte): “Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title” · WBTV (CBS Charlotte): “Panthers clinch playoff berth with statement win, Bucs loss” · Queen City News (FOX 46): “Panthers clinch division title for second year in a row after defeating Bengals 45-20”
+- **Left:** WFAE (Charlotte NPR): “Panthers clinch NFC South title with dominant win over Bengals”
+- **Center:** WSOC-TV (ABC Charlotte): “Panthers make a statement with dominant, division-winning victory over the Bengals” · WBTV (CBS Charlotte): “Country music star Luke Combs sings Panthers praises after earning playoff spot” · Queen City News (FOX 46): “Panthers fans celebrate NFC South title win, looks forward to teams' playoff run”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/bryce-young-throws-4-tds-panthers-clobber-bengals-45-20-clinch-2nd-straight-nfc-south-title/7CUNS3W26ZA7ZLNJ54BKDGOWKI/) (center): Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title
-- [The Guardian (US)](https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores) (lean-left): NFL roundup: Rams eliminate Cowboys from playoff race; Panthers expose Bengals
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/20/panthers-clinch-playoff-berth-with-statement-win-bucs-loss/) (center): Panthers clinch playoff berth with statement win, Bucs loss
-- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/panthers-clinch-division-title-secure-playoff-spot-after-defeating-bengals-45-20/) (center): Panthers clinch division title for second year in a row after defeating Bengals 45-20
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/panthers-make-statement-with-dominant-division-winning-victory-over-bengals/SOU2SLATR5BXJJNFP7C6S653HM/) (center): Panthers make a statement with dominant, division-winning victory over the Bengals
+- [WFAE (Charlotte NPR)](https://www.wfae.org/sports/2026-12-21/panthers-clinch-nfc-south-title-with-dominant-win-over-bengals) (lean-left): Panthers clinch NFC South title with dominant win over Bengals
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/21/country-music-star-luke-combs-sings-panthers-praises-after-earning-playoff-spot/) (center): Country music star Luke Combs sings Panthers praises after earning playoff spot
+- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/panthers-fans-celebrate-nfc-south-championship-look-forward-to-playoffs/) (center): Panthers fans celebrate NFC South title win, looks forward to teams' playoff run
 
 
-## 5. Eisenkot's message to Trump: I won't BS you
-· Covered by 7 outlets (L 3 · C 3 · R 1)
+## 7. Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` `Korea` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
 
-One of the first things Israeli prime minister Gadi Eisenkot will tell President Trump at their first in-person meeting on Tuesday is this: I will always play it straight with you. According to a senior Israeli official with knowledge of the new prime minister's thinking, he will say: "I want to build trust. I will say what I mean and mean what I say. I won't make promises I can't keep. And if there's something I can't do, I'll tell you so clearly." Why it matters: Trump and his top national security and foreign policy advisers have been frustrated by what they see as former Prime Minister… (Axios)
+US President Donald Trump described chips manufactured in Taiwan as “made in China .” His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan , the self-governing island that China claims as its own. The distinction is important: Washington acknowledges Beijing’s position that Taiwan is part of China but does not explicitly endorse it. Speaking to reporters Friday about US restrictions on exports of advanced semi (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured” · PBS NewsHour: “Israel's prime minister condemns anti-government protest that turned violent”
-- **Center:** BBC News (World): “Israeli PM Eisenkot says government 'will not surrender' after protests turn violent” · Axios: “Eisenkot's message to Trump: I won't BS you” · Deutsche Welle: “Israel: Eisenkot 'won't surrender' after violent far-right protests”
-- **Right:** Washington Examiner: “Israeli PM Eisenkot decries violent anti-government protests that left dozens injured”
+- **Left:** PBS NewsHour: “Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy” · NPR: “Trump calls Taiwan chips 'made in China,' raising U.S. policy questions”
+- **Center:** The Korea Herald: “Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy” · CNA (Channel NewsAsia): “Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss) (center): Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured) (lean-left): Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/) (lean-right): Israeli PM Eisenkot decries violent anti-government protests that left dozens injured
-- [Axios](https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting) (center): Eisenkot's message to Trump: I won't BS you
-- [PBS NewsHour](https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent) (lean-left): Israel's prime minister condemns anti-government protest that turned violent
-- [Deutsche Welle](https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf) (center): Israel: Eisenkot 'won't surrender' after violent far-right protests
+- [The Korea Herald](https://www.koreaherald.com/article/10976433) (center): Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy) (lean-left): Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961) (center): Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy
+- [NPR](https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions) (lean-left): Trump calls Taiwan chips 'made in China,' raising U.S. policy questions
 
 
-## 6. Senate passes short-term FISA renewal measures
-`US Headlines` `AI & Cybersecurity` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 8. Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate
+`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
 
-The Senate passed a House-brokered bill to renew the nation’s warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25 early Sunday morning. The legislation extends Section 702 of the Foreign Intelligence… (The Hill)
+The Minnesota senator, who will become governor of the state in January, made announcement on social media Minnesota governor-elect Amy Klobuchar on Monday announced that she will appoint Kelly Morrison, a Democratic US representative, to replace her in the Senate. “As a doctor and a proven, effective legislator, Kelly is the right leader for this moment,” Klobuchar, who has served in the US Senate since 2007 and will become Minnesota’s governor in January, said in a video statement . Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk”
-- **Center:** The Record (Recorded Future News): “Senate approves FISA renewal, sending it to Trump” · The Hill: “Senate passes short-term FISA renewal measures”
+- **Left:** PBS NewsHour: “Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate” · The Guardian (US): “Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate”
+- **Center:** The Hill: “5 things to know about Kelly Morrison, Klobuchar’s pick for Senate”
+- **Right:** The Daily Caller: “Amy Klobuchar Announces Who She’ll Appoint As Her Successor In Senate”
 
 **Read it yourself:**
-- [The Record (Recorded Future News)](https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump) (center): Senate approves FISA renewal, sending it to Trump
-- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk) (lean-left): Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
-- [The Hill](https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/) (center): Senate passes short-term FISA renewal measures
+- [The Hill](https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/) (center): 5 things to know about Kelly Morrison, Klobuchar’s pick for Senate
+- [PBS NewsHour](https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate) (lean-left): Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate
+- [The Daily Caller](https://dailycaller.com/2026/12/21/amy-klobuchar-appoints-kelly-morrison-senate) (right): Amy Klobuchar Announces Who She’ll Appoint As Her Successor In Senate
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement) (lean-left): Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate
 
 
-## 7. Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal
-`Korea` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 9. Lance Henriksen: a life in pictures
+`US Headlines` · Covered by 4 outlets (L 2 · C 1 · R 1)
 
-History is against Manchester United after the 20-time English champion slumped to the bottom of the Premier League on Sunday. A 3-2 loss to Arsenal means United will spend Christmas Day in last place for the first time since 1936. More often than not, that means one thing: relegation. United's ninth defeat in 16 league games this season leaves it a point behind 19th-place Ipswich and Crystal Palace. Palace started the day in last place and had moved up to 18th after a 2-2 draw at Sunderland, me (The Korea Herald)
+The versatile American actor has died aged 86. Best known for his roles as Bishop in Aliens and Frank Black in Millennium, Henriksen had 250 roles across sci-fi, horror and drama films and TV. Here we look back at his prolific career Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “Manchester United go bottom of Premier League table after defeat to Arsenal”
-- **Center:** The Korea Herald: “Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal”
+- **Left:** PBS NewsHour: “Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86” · The Guardian (US): “Lance Henriksen: a life in pictures”
+- **Center:** BBC News (World): “Aliens and Terminator actor Lance Henriksen dies at 86”
+- **Right:** The Daily Caller: “Veteran Actor Lance Henriksen Dead At 86”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10975668) (center): Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal
-- [Al Jazeera English](https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal) (lean-left): Manchester United go bottom of Premier League table after defeat to Arsenal
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss) (center): Aliens and Terminator actor Lance Henriksen dies at 86
+- [PBS NewsHour](https://www.pbs.org/newshour/arts/actor-lance-henriksen-star-of-millennium-and-aliens-dies-at-86) (lean-left): Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86
+- [The Daily Caller](https://dailycaller.com/2026/12/21/veteran-actor-from-aliens-terminator-millenium-lance-henriksen-dead-86-obituary) (right): Veteran Actor Lance Henriksen Dead At 86
+- [The Guardian (US)](https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures) (lean-left): Lance Henriksen: a life in pictures
 
 
-## 8. Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony
-`US Headlines` `AI & Cybersecurity` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
+## 10. Preliminary investigation reveals cause of house fire that killed elderly couple
+`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
 
-Sen. Tim Scott (R-SC) signaled uncertainty Sunday about whether Commerce Secretary Howard Lutnick was entirely honest in his Senate testimony on advanced Nvidia chips being smuggled to China. Scott, the outgoing chairman of the Senate banking committee, told NBC News’s Meet the Press that Lutnick provided “lots of facts” during Thursday’s hearing but left questions […] (Washington Examiner)
+A couple in their 90s died Sunday morning after a house fire believed to have been started by a propane space heater swept through their Anson County home, the sheriff said. (WSOC-TV (ABC Charlotte))
 
 **How it's being framed**
-- **Center:** The Hill: “Scott says he’s unsure Lutnick gave ‘the whole truth’ in Senate Banking testimony”
-- **Right:** Washington Examiner: “Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony”
+- **Center:** WSOC-TV (ABC Charlotte): “Preliminary investigation reveals cause of house fire that killed elderly couple” · WBTV (CBS Charlotte): “Elderly couple killed in North Carolina house fire: What we know” · WCNC (NBC Charlotte): “Two killed in Anson County house fire” · Queen City News (FOX 46): “Elderly couple killed in Wadesboro house fire, which was reportedly caused by a space heater: Sheriff”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/) (center): Scott says he’s unsure Lutnick gave ‘the whole truth’ in Senate Banking testimony
-- [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/) (lean-right): Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony
-
-
-## 9. Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition
-`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-A large-scale work reconstructing a New York apartment where renowned contemporary artist Do Ho Suh once lived has been added to his ongoing solo exhibition in Seoul, the National Museum of Modern and Contemporary Art said Monday. It marks the first time the "Apartment A, Corridors and Staircases, 348 West 22nd Street, New York, NY 10011, USA" (2012) has been presented as a complete set of units, according to the MMCA. Due to its height, the work, which is 14 meters high, had only been partially (The Korea Herald)
-
-**How it's being framed**
-- **Center:** Yonhap News (English): “Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition” · The Korea Herald: “Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition”
-
-**Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261221002000315) (center): Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition
-- [The Korea Herald](https://www.koreaherald.com/article/10975701) (center): Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition
-
-
-## 10. CMPD officer hurt after hit by suspected drunk driver in east Charlotte
-`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-CHARLOTTE (QUEEN CITY NEWS) -- An officer was injured after being hit by a suspected drunk driver during a traffic stop late Saturday night in east Charlotte. According to Charlotte-Mecklenburg Police, around 10:50 p.m. on Dec. 19, an officer was making a traffic stop on East Independence Boulevard when they were struck from the rear [...] (Queen City News (FOX 46))
-
-**How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “CMPD officer seriously injured after suspected impaired driver crashes into patrol car” · Queen City News (FOX 46): “CMPD officer hurt after hit by suspected drunk driver in east Charlotte”
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cmpd-officer-seriously-injured-after-driver-crashes-into-patrol-car/7LSI75ZQCZFX3NYXZHAU2BNEAY/) (center): CMPD officer seriously injured after suspected impaired driver crashes into patrol car
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/cmpd-officer-hurt-after-hit-by-suspected-drunk-driver-in-east-charlotte/) (center): CMPD officer hurt after hit by suspected drunk driver in east Charlotte
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/elderly-couple-killed-early-morning-wadesboro-house-fire/ZIC7QR3FVFCDNCXGKBWMJGBTIA/) (center): Preliminary investigation reveals cause of house fire that killed elderly couple
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/21/elderly-man-woman-killed-north-carolina-house-fire-what-we-know/) (center): Elderly couple killed in North Carolina house fire: What we know
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/deadly-anson-county-house-fire-wadesboro-north-carolina/275-09a24796-a87e-4443-b916-b74271558375) (center): Two killed in Anson County house fire
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/anson-county/wadesboro/two-elderly-residents-killed-in-wadesboro-house-fire-officials-say/) (center): Elderly couple killed in Wadesboro house fire, which was reportedly caused by a space heater: Sheriff
 
 
 ---
@@ -170,5 +178,9 @@ CHARLOTTE (QUEEN CITY NEWS) -- An officer was injured after being hit by a suspe
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “Anthropic to block Claude from being used to pretrain new AI models” (CNBC)
-- [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) (center): Anthropic to block Claude from being used to pretrain new AI models
+🆕 2 matching article(s), latest: “Timothée Chalamet's 'Saturday Night Live' call for AI safety sparks wave of supportive Democratic posts” (Fox News)
+- [Fox News](https://www.foxnews.com/media/timothee-chalamets-saturday-night-live-call-ai-safety-sparks-wave-supportive-democratic-posts) (right): Timothée Chalamet's 'Saturday Night Live' call for AI safety sparks wave of supportive Democratic posts
+- [The Hill](https://thehill.com/opinion/campaign/6293101-democrats-midterm-victories-ai-regulation/) (center): Democrats can seek major shifts after midterm wins
+
+---
+_Feeds that failed this run: Newsweek_

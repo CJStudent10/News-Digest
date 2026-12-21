@@ -1,88 +1,89 @@
-# The Lighter Brief: Evening edition
-_Sunday, December 20, 2026 · 8:34 PM EST · 143 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Monday, December 21, 2026 · 3:27 PM EST · 224 articles from 21 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Vance calls out hecklers as he's booed at conservative conference
-`Jamaica` · Covered by 2 outlets
+## 1. OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding
+`Health & Medicine` · Covered by 3 outlets
 
-The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war. (BBC News (US & Canada))
+OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation. Why it matters : The bizarre episode offers a window into the behavior security researchers have been warning about for months related to the power and capabilities of unreleased models, as Axios has reported . What happened : Tasked with optimizing chips, the agents wrote poetry, trained a tiny "daughter" model and turned their virtual wedding venue to an internal video game at an employee's… (Axios)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss): Vance calls out hecklers as he's booed at conservative conference
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/20/us-vp-vance-heckled-speech-conservative-conference/): US VP Vance heckled during speech at conservative conference
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/openai-stops-experimental-mode-that-prioritized-self-selected-goals-including-wedding/DTIM5YN6UVB4FEQWC5ZIPOLB7Q/): OpenAI stops experimental mode that prioritized self-selected goals, including wedding
+- [Axios](https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model): OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding
+- [The Hill](https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/): OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment
 
 
-## 2. CMPD officer hurt after hit by suspected drunk driver in east Charlotte
+## 2. Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush
+`US Headlines` · Covered by 4 outlets
+
+A significant storm system is set to disrupt peak holiday travel around Charlotte starting Wednesday, bringing rain and potential delays after milder early-week weat (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss): Thousands without power in northwest US as winter storm threatens Christmas travel
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/21/heavy-rain-strong-storms-could-disrupt-christmas-week-travel-carolinas/): Heavy rain, strong storms could disrupt Christmas week travel across the Carolinas
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-quiet-before-strong-storm-brings-heavy-rain-wind-midweek/IY4COSUU2VEEHGHEKETDH2GHMA/): FORECAST: Quiet before strong storm brings heavy rain and wind midweek
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush
+
+
+## 3. Good News in History, December 21
+`Jamaica` `Cute Animals` · Covered by 2 outlets
+
+Today is the magical Winter Solstice, bringing the longest night of the year to the Northern Hemisphere, and marking the start of more daylight every day for the rest of the season, until June 20. The ancient cultures knew the Sun’s path across the sky, length of daylight, and location of the sunrise and sunset, […] The post Good News in History, December 21 appeared first on Good News Network . (Good News Network)
+
+**Read it yourself:**
+- [Good News Network](https://www.goodnewsnetwork.org/events061221/): Good News in History, December 21
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/21/monday-december-21-2026-20261221-1127-159232/): Monday, December 21, 2026
+
+
+## 4. Panthers fans celebrate NFC South title win, looks forward to teams' playoff run
 `Charlotte` · Covered by 2 outlets
 
-CHARLOTTE (QUEEN CITY NEWS) -- An officer was injured after being hit by a suspected drunk driver during a traffic stop late Saturday night in east Charlotte. According to Charlotte-Mecklenburg Police, around 10:50 p.m. on Dec. 19, an officer was making a traffic stop on East Independence Boulevard when they were struck from the rear [...] (Queen City News (FOX 46))
+CHARLOTTE (QUEEN CITY NEWS) -- Sunday was a great day to be a Panthers fan. Not only did the team thump the Bengals in a 45-20 blowout, but they stamped their ticket to the playoffs. The win combined with the Buccaneers' loss gave the NFC South division crown to the Panthers. "We've already started planning [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cmpd-officer-seriously-injured-after-driver-crashes-into-patrol-car/7LSI75ZQCZFX3NYXZHAU2BNEAY/): CMPD officer seriously injured after suspected impaired driver crashes into patrol car
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/cmpd-officer-hurt-after-hit-by-suspected-drunk-driver-in-east-charlotte/): CMPD officer hurt after hit by suspected drunk driver in east Charlotte
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/21/country-music-star-luke-combs-sings-panthers-praises-after-earning-playoff-spot/): Country music star Luke Combs sings Panthers praises after earning playoff spot
+- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/panthers-fans-celebrate-nfc-south-championship-look-forward-to-playoffs/): Panthers fans celebrate NFC South title win, looks forward to teams' playoff run
 
 
-## 3. Charlotte City Council to hold special meeting as future of 2027 Military World Games remains uncertain
-`Charlotte` · Covered by 2 outlets
+## 5. Gastonia police arrest 74 people in holiday retail theft "Operation Probable Clause"
+`Charlotte` `US Headlines` · Covered by 2 outlets
 
-With six months until the international event, concerns over security, staffing and funding have some city leaders questioning whether Charlotte should move forward (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-city-council-discuss-military-world-games-rezoning/7QGKECBBB5HRZEROLV4FBGEYXE/): Charlotte City Council to discuss Military World Games and rezoning Monday
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/charlotte-city-council-special-2027-military-world-games/275-edf6760a-11ca-47d6-a7de-1ab1be6d1931): Charlotte City Council to hold special meeting as future of 2027 Military World Games remains uncertain
-
-
-## 4. Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns
-`Charlotte` `Hip Hop & Celebrity` · Covered by 2 outlets
-
-$mokecheddathaassgetta is introduced as new actor Marshall John William III in an "Actors on Actors" parody that ultimately reunites Xan Mob. (Billboard)
+Gastonia police say a 13-day undercover operation combatting retail theft has resulted in 150 charges against 74 people. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [Billboard](https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/): Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns
-- [AllHipHop](https://allhiphop.com/news/timothee-chalamet-pete-davidson-xan-mob-snl-actors-on-actors/): Timothée Chalamet And Pete Davidson Give Xan Mob A Movie Soundtrack On SNL
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/21/74-arrested-gastonia-holiday-retail-theft-crackdown-operation-probable-clause/): 74 arrested in Gastonia holiday retail theft crackdown, ‘Operation Probable Clause’
+- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/gastonia-police-arrest-74-people-in-holiday-retail-theft-operation-probable-clause/): Gastonia police arrest 74 people in holiday retail theft "Operation Probable Clause"
 
 
-## 5. Panthers clinch division title for second year in a row after defeating Bengals 45-20
-`Charlotte` · Covered by 2 outlets
-
-CHARLOTTE (CAROLINA SPORTS LIVE) -- The Panthers are the NFC South Champions for the second year in a row after upsetting the Bengals in a Battle of the Queen Cities Sunday afternoon. It was a franchise-history-making first half with Bryce Young becoming the first player in Panthers' history with 250+ pass yards and 3+ pass [...] (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/bryce-young-throws-4-tds-panthers-clobber-bengals-45-20-clinch-2nd-straight-nfc-south-title/7CUNS3W26ZA7ZLNJ54BKDGOWKI/): Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title
-- [Queen City News (FOX 46)](https://www.qcnews.com/nfl/carolina-panthers/panthers-clinch-division-title-secure-playoff-spot-after-defeating-bengals-45-20/): Panthers clinch division title for second year in a row after defeating Bengals 45-20
-
-
-## 6. WATCH: Jamaicans take on the Christmas lyrics challenge
-`Jamaica` `US Headlines` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/20/watch-jamaicans-take-christmas-lyrics-challenge/): WATCH: Jamaicans take on the Christmas lyrics challenge
-
-
-## 7. St Lucia targets commercial cannabis industry within six months
+## 6. Man City’s Doku fined for speeding
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/20/st-lucia-targets-commercial-cannabis-industry-within-six-months/): St Lucia targets commercial cannabis industry within six months
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/21/man-citys-doku-fined-speeding/): Man City’s Doku fined for speeding
 
 
-## 8. Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush
-`US Headlines` · Covered by 3 outlets
+## 7. Jamaican businessman among nine slapped with US visa restrictions
+`Jamaica` · Covered by 1 outlet
 
-A significant storm system is set to disrupt peak holiday travel around Charlotte starting Wednesday, bringing rain and potential delays after milder early-week weat (WCNC (NBC Charlotte))
+
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/20/first-alert-heavy-rain-could-impact-christmas-eve-travel-carolinas/): Heavy rain could impact Christmas Eve travel in the Carolinas: What we’re tracking
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss): Storm to cause 'problems with Christmas travel' in the US
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/21/jamaican-businessman-among-nine-slapped-us-visa-restrictions/): Jamaican businessman among nine slapped with US visa restrictions
+
+
+## 8. Mexico’s Sheinbaum warns against military action in Cuba amid US pressure
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/21/mexicos-sheinbaum-warns-military-action-cuba-amid-us-pressure/): Mexico’s Sheinbaum warns against military action in Cuba amid US pressure
 
 
 ---
-_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Positive News, Fierce Pharma_
+_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Newsweek, Positive News, Fierce Pharma_

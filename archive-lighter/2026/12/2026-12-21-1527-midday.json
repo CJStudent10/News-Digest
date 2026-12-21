@@ -1,0 +1,331 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-21T20:27:51.518162+00:00",
+  "local_time": "Monday, December 21, 2026 · 3:27 PM EST",
+  "local_date": "Dec 21, 2026",
+  "slug": "2026-12-21-1527-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation. Why it matters : The bizarre episode offers a window into the behavior security researchers have been warning about for months related to the power and capabilities of unreleased models, as Axios has reported . What happened : Tasked with optimizing chips, the agents wrote poetry, trained a tiny \"daughter\" model and turned their virtual wedding venue to an internal video game at an employee's… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding",
+          "url": "https://www.wsoctv.com/news/trending/openai-stops-experimental-mode-that-prioritized-self-selected-goals-including-wedding/DTIM5YN6UVB4FEQWC5ZIPOLB7Q/",
+          "published": "2026-12-21T18:07:53+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+          "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+          "published": "2026-12-21T02:49:28+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
+          "url": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/",
+          "published": "2026-12-21T16:06:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A significant storm system is set to disrupt peak holiday travel around Charlotte starting Wednesday, bringing rain and potential delays after milder early-week weat (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T19:12:03+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Heavy rain, strong storms could disrupt Christmas week travel across the Carolinas",
+          "url": "https://www.wbtv.com/2026/12/21/heavy-rain-strong-storms-could-disrupt-christmas-week-travel-carolinas/",
+          "published": "2026-12-21T17:11:26+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Quiet before strong storm brings heavy rain and wind midweek",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-quiet-before-strong-storm-brings-heavy-rain-wind-midweek/IY4COSUU2VEEHGHEKETDH2GHMA/",
+          "published": "2026-12-21T16:57:36+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-21T10:25:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Good News in History, December 21",
+      "topics": [
+        "Jamaica",
+        "Cute Animals"
+      ],
+      "summary": "Today is the magical Winter Solstice, bringing the longest night of the year to the Northern Hemisphere, and marking the start of more daylight every day for the rest of the season, until June 20. The ancient cultures knew the Sun’s path across the sky, length of daylight, and location of the sunrise and sunset, […] The post Good News in History, December 21 appeared first on Good News Network . (Good News Network)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Good News Network",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Good News in History, December 21",
+          "url": "https://www.goodnewsnetwork.org/events061221/",
+          "published": "2026-12-21T08:00:00+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monday, December 21, 2026",
+          "url": "https://www.jamaicaobserver.com/2026/12/21/monday-december-21-2026-20261221-1127-159232/",
+          "published": "2026-12-21T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Panthers fans celebrate NFC South title win, looks forward to teams' playoff run",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- Sunday was a great day to be a Panthers fan. Not only did the team thump the Bengals in a 45-20 blowout, but they stamped their ticket to the playoffs. The win combined with the Buccaneers' loss gave the NFC South division crown to the Panthers. \"We've already started planning [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Country music star Luke Combs sings Panthers praises after earning playoff spot",
+          "url": "https://www.wbtv.com/2026/12/21/country-music-star-luke-combs-sings-panthers-praises-after-earning-playoff-spot/",
+          "published": "2026-12-21T18:04:44+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers fans celebrate NFC South title win, looks forward to teams' playoff run",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/panthers-fans-celebrate-nfc-south-championship-look-forward-to-playoffs/",
+          "published": "2026-12-21T02:29:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Gastonia police arrest 74 people in holiday retail theft \"Operation Probable Clause\"",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Gastonia police say a 13-day undercover operation combatting retail theft has resulted in 150 charges against 74 people. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "74 arrested in Gastonia holiday retail theft crackdown, ‘Operation Probable Clause’",
+          "url": "https://www.wbtv.com/2026/12/21/74-arrested-gastonia-holiday-retail-theft-crackdown-operation-probable-clause/",
+          "published": "2026-12-21T16:19:48+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gastonia police arrest 74 people in holiday retail theft \"Operation Probable Clause\"",
+          "url": "https://www.qcnews.com/crime-and-public-safety/gastonia-police-arrest-74-people-in-holiday-retail-theft-operation-probable-clause/",
+          "published": "2026-12-21T19:40:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Man City’s Doku fined for speeding",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man City’s Doku fined for speeding",
+          "url": "https://www.jamaicaobserver.com/2026/12/21/man-citys-doku-fined-speeding/",
+          "published": "2026-12-21T19:49:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Jamaican businessman among nine slapped with US visa restrictions",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jamaican businessman among nine slapped with US visa restrictions",
+          "url": "https://www.jamaicaobserver.com/2026/12/21/jamaican-businessman-among-nine-slapped-us-visa-restrictions/",
+          "published": "2026-12-21T19:42:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Mexico’s Sheinbaum warns against military action in Cuba amid US pressure",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mexico’s Sheinbaum warns against military action in Cuba amid US pressure",
+          "url": "https://www.jamaicaobserver.com/2026/12/21/mexicos-sheinbaum-warns-military-action-cuba-amid-us-pressure/",
+          "published": "2026-12-21T19:30:21+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 16,
+    "right": 0
+  },
+  "stats": {
+    "articles": 224,
+    "stories_found": 197,
+    "sources_ok": 21,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Newsweek",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
