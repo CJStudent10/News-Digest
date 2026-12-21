@@ -1,0 +1,322 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-21T01:34:40.385823+00:00",
+  "local_time": "Sunday, December 20, 2026 · 8:34 PM EST",
+  "local_date": "Dec 20, 2026",
+  "slug": "2026-12-20-2034-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Vance calls out hecklers as he's booed at conservative conference",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war. (BBC News (US & Canada))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T15:29:13+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US VP Vance heckled during speech at conservative conference",
+          "url": "https://www.jamaicaobserver.com/2026/12/20/us-vp-vance-heckled-speech-conservative-conference/",
+          "published": "2026-12-20T20:03:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "CMPD officer hurt after hit by suspected drunk driver in east Charlotte",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- An officer was injured after being hit by a suspected drunk driver during a traffic stop late Saturday night in east Charlotte. According to Charlotte-Mecklenburg Police, around 10:50 p.m. on Dec. 19, an officer was making a traffic stop on East Independence Boulevard when they were struck from the rear [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD officer seriously injured after suspected impaired driver crashes into patrol car",
+          "url": "https://www.wsoctv.com/news/local/cmpd-officer-seriously-injured-after-driver-crashes-into-patrol-car/7LSI75ZQCZFX3NYXZHAU2BNEAY/",
+          "published": "2026-12-20T19:58:27+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD officer hurt after hit by suspected drunk driver in east Charlotte",
+          "url": "https://www.qcnews.com/crime-and-public-safety/cmpd-officer-hurt-after-hit-by-suspected-drunk-driver-in-east-charlotte/",
+          "published": "2026-12-20T19:54:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Charlotte City Council to hold special meeting as future of 2027 Military World Games remains uncertain",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "With six months until the international event, concerns over security, staffing and funding have some city leaders questioning whether Charlotte should move forward (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council to discuss Military World Games and rezoning Monday",
+          "url": "https://www.wsoctv.com/news/local/charlotte-city-council-discuss-military-world-games-rezoning/7QGKECBBB5HRZEROLV4FBGEYXE/",
+          "published": "2026-12-20T15:06:35+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council to hold special meeting as future of 2027 Military World Games remains uncertain",
+          "url": "https://www.wcnc.com/article/news/local/charlotte-city-council-special-2027-military-world-games/275-edf6760a-11ca-47d6-a7de-1ab1be6d1931",
+          "published": "2026-12-21T00:44:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns",
+      "topics": [
+        "Charlotte",
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "$mokecheddathaassgetta is introduced as new actor Marshall John William III in an \"Actors on Actors\" parody that ultimately reunites Xan Mob. (Billboard)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns",
+          "url": "https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/",
+          "published": "2026-12-20T17:14:17+00:00"
+        },
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Timothée Chalamet And Pete Davidson Give Xan Mob A Movie Soundtrack On SNL",
+          "url": "https://allhiphop.com/news/timothee-chalamet-pete-davidson-xan-mob-snl-actors-on-actors/",
+          "published": "2026-12-20T23:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Panthers clinch division title for second year in a row after defeating Bengals 45-20",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (CAROLINA SPORTS LIVE) -- The Panthers are the NFC South Champions for the second year in a row after upsetting the Bengals in a Battle of the Queen Cities Sunday afternoon. It was a franchise-history-making first half with Bryce Young becoming the first player in Panthers' history with 250+ pass yards and 3+ pass [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title",
+          "url": "https://www.wsoctv.com/news/local/bryce-young-throws-4-tds-panthers-clobber-bengals-45-20-clinch-2nd-straight-nfc-south-title/7CUNS3W26ZA7ZLNJ54BKDGOWKI/",
+          "published": "2026-12-20T21:38:07+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers clinch division title for second year in a row after defeating Bengals 45-20",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/panthers-clinch-division-title-secure-playoff-spot-after-defeating-bengals-45-20/",
+          "published": "2026-12-20T21:32:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "WATCH: Jamaicans take on the Christmas lyrics challenge",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "WATCH: Jamaicans take on the Christmas lyrics challenge",
+          "url": "https://www.jamaicaobserver.com/2026/12/20/watch-jamaicans-take-christmas-lyrics-challenge/",
+          "published": "2026-12-20T21:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "St Lucia targets commercial cannabis industry within six months",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "St Lucia targets commercial cannabis industry within six months",
+          "url": "https://www.jamaicaobserver.com/2026/12/20/st-lucia-targets-commercial-cannabis-industry-within-six-months/",
+          "published": "2026-12-20T21:20:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A significant storm system is set to disrupt peak holiday travel around Charlotte starting Wednesday, bringing rain and potential delays after milder early-week weat (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Heavy rain could impact Christmas Eve travel in the Carolinas: What we’re tracking",
+          "url": "https://www.wbtv.com/2026/12/20/first-alert-heavy-rain-could-impact-christmas-eve-travel-carolinas/",
+          "published": "2026-12-20T14:18:06+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T18:20:30+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte faces heavy rain, potential travel disruptions midweek amid holiday rush",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-20T21:37:04+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 15,
+    "right": 0
+  },
+  "stats": {
+    "articles": 143,
+    "stories_found": 123,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

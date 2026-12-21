@@ -1,0 +1,644 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-21T01:34:17.488706+00:00",
+  "local_time": "Sunday, December 20, 2026 · 8:34 PM EST",
+  "local_date": "Dec 20, 2026",
+  "slug": "2026-12-20-2034-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "US Senate passes export-control bill amid Nvidia concerns",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US Senate passes export-control bill amid Nvidia concerns”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Senate approves AI chip export control bills amid Nvidia scandal, sends to House” · TechCrunch (AI): “US Senate passes new chip export controls” · The Hill: “Senate unanimously passes chip bills amid Nvidia fallout”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Senate passes bipartisan AI chip export controls targeting China, sends package to House”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "published": "2026-12-20T20:06:14+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published": "2026-12-21T00:19:42+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+          "published": "2026-12-20T16:49:58+00:00"
+        },
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "published": "2026-12-20T21:05:06+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+          "published": "2026-12-20T17:02:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "US vice-president JD Vance challenges heckler during Turning Point speech – video",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday. It fuelled further speculation about the viability of a Vance presidential bid as he focused on promoting his vision for the Republican party. At one point during the vice-president’s 42-minute speech, he taunted one of the hecklers to come on stage: 'Come on, my friend,' he said. A CNN correspondent reported that hecklers were ejected from the crowd by security throughout Vance's speech Vance fights through jeers and boos to give populist speech at Turning Point… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US vice-president JD Vance challenges heckler during Turning Point speech – video”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Vance calls out hecklers as he's booed at conservative conference” · Deutsche Welle: “JD Vance booed by young conservatives at Turning Point event” · The Hill: “Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T15:29:13+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US vice-president JD Vance challenges heckler during Turning Point speech – video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/20/us-vice-president-jd-vance-challenges-heckler-during-turning-point-speech-video",
+          "published": "2026-12-20T10:27:04+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+          "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+          "published": "2026-12-20T23:24:18+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "JD Vance booed by young conservatives at Turning Point event",
+          "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-20T12:02:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
+          "url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
+          "published": "2026-12-20T22:52:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Congress approves explosive changes for college sports",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "At 1:45am ET on Sunday, the Senate approved the Protect College Sports Act , which could reshape how universities recruit athletes and hire — and fire — coaches. Why it matters: The bill is designed to stabilize college athletics, creating spending caps while still allowing athletes to profit from their name, image and likeness . State of play: President Trump is excited about the bill's passage, said Sen. Eric Schmitt (R-Mo.), who told reporters after the vote he'd just spoken with the president. Schmitt said Trump should sign the legislation at an upcoming College Football Playoff game. The… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Congress approves sweeping overhaul of college sports, sending it to Trump” · PBS NewsHour: “Congress approves sweeping overhaul of college sports, sending it to Trump”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Congress approves explosive changes for college sports”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season” · The Daily Caller: “Senate Advances Bill Aiming To ‘Protect’ College Sports”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Congress approves explosive changes for college sports",
+          "url": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
+          "published": "2026-12-20T12:28:42+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+          "published": "2026-12-20T08:27:10+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
+          "url": "https://www.foxnews.com/outkick-sports/protect-college-sports-act-set-pass-2028-2027-mad-dash-last-true-wild-west-season",
+          "published": "2026-12-20T22:13:16+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+          "published": "2026-12-20T15:54:12+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Senate Advances Bill Aiming To ‘Protect’ College Sports",
+          "url": "https://dailycaller.com/2026/12/20/senate-vote-advances-ted-cruz-maria-cantwell-protect-college-sports-act",
+          "published": "2026-12-20T18:29:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "NFL roundup: Rams eliminate Cowboys from playoff race; Panthers expose Bengals",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Ravens and Steelers settle for ugly overtime tie Giants hold NFC East edge with win over Browns Jaguars, missing Lawrence, clinch AFC South Saints rally to end Buccaneers’ playoff hopes Blake Corum rushed for 150 yards and a touchdown, Matthew Stafford threw scoring passes to Kyren Williams and Konata Mumpfield in the second half, and the Rams eliminated the Cowboys from playoff contention with a victory Sunday. Stafford passed for 180 yards and receiver Xavier Smith rushed for a go-ahead score for Los Angeles (8-6), who scored on their first four drives of the second half to take control.… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “NFL roundup: Rams eliminate Cowboys from playoff race; Panthers expose Bengals”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title” · WBTV (CBS Charlotte): “Panthers clinch playoff berth with statement win, Bucs loss” · Queen City News (FOX 46): “Panthers clinch division title for second year in a row after defeating Bengals 45-20”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title",
+          "url": "https://www.wsoctv.com/news/local/bryce-young-throws-4-tds-panthers-clobber-bengals-45-20-clinch-2nd-straight-nfc-south-title/7CUNS3W26ZA7ZLNJ54BKDGOWKI/",
+          "published": "2026-12-20T21:38:07+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "NFL roundup: Rams eliminate Cowboys from playoff race; Panthers expose Bengals",
+          "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
+          "published": "2026-12-20T22:08:55+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers clinch playoff berth with statement win, Bucs loss",
+          "url": "https://www.wbtv.com/2026/12/20/panthers-clinch-playoff-berth-with-statement-win-bucs-loss/",
+          "published": "2026-12-20T21:20:33+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers clinch division title for second year in a row after defeating Bengals 45-20",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/panthers-clinch-division-title-secure-playoff-spot-after-defeating-bengals-45-20/",
+          "published": "2026-12-20T21:32:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Eisenkot's message to Trump: I won't BS you",
+      "topics": [],
+      "summary": "One of the first things Israeli prime minister Gadi Eisenkot will tell President Trump at their first in-person meeting on Tuesday is this: I will always play it straight with you. According to a senior Israeli official with knowledge of the new prime minister's thinking, he will say: \"I want to build trust. I will say what I mean and mean what I say. I won't make promises I can't keep. And if there's something I can't do, I'll tell you so clearly.\" Why it matters: Trump and his top national security and foreign policy advisers have been frustrated by what they see as former Prime Minister… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured” · PBS NewsHour: “Israel's prime minister condemns anti-government protest that turned violent”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Israeli PM Eisenkot says government 'will not surrender' after protests turn violent” · Axios: “Eisenkot's message to Trump: I won't BS you” · Deutsche Welle: “Israel: Eisenkot 'won't surrender' after violent far-right protests”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Israeli PM Eisenkot decries violent anti-government protests that left dozens injured”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T11:14:22+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+          "published": "2026-12-20T14:31:02+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
+          "url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
+          "published": "2026-12-20T20:33:55+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Eisenkot's message to Trump: I won't BS you",
+          "url": "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting",
+          "published": "2026-12-20T17:44:41+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israel's prime minister condemns anti-government protest that turned violent",
+          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+          "published": "2026-12-20T17:16:27+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-20T15:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Senate passes short-term FISA renewal measures",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity"
+      ],
+      "summary": "The Senate passed a House-brokered bill to renew the nation’s warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25 early Sunday morning. The legislation extends Section 702 of the Foreign Intelligence… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “Senate approves FISA renewal, sending it to Trump” · The Hill: “Senate passes short-term FISA renewal measures”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate approves FISA renewal, sending it to Trump",
+          "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+          "published": "2026-12-20T16:43:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+          "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+          "published": "2026-12-20T17:55:17+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Senate passes short-term FISA renewal measures",
+          "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+          "published": "2026-12-20T08:15:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "History is against Manchester United after the 20-time English champion slumped to the bottom of the Premier League on Sunday. A 3-2 loss to Arsenal means United will spend Christmas Day in last place for the first time since 1936. More often than not, that means one thing: relegation. United's ninth defeat in 16 league games this season leaves it a point behind 19th-place Ipswich and Crystal Palace. Palace started the day in last place and had moved up to 18th after a 2-2 draw at Sunderland, me (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Manchester United go bottom of Premier League table after defeat to Arsenal”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal",
+          "url": "https://www.koreaherald.com/article/10975668",
+          "published": "2026-12-21T01:06:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal",
+          "published": "2026-12-20T18:33:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Sen. Tim Scott (R-SC) signaled uncertainty Sunday about whether Commerce Secretary Howard Lutnick was entirely honest in his Senate testimony on advanced Nvidia chips being smuggled to China. Scott, the outgoing chairman of the Senate banking committee, told NBC News’s Meet the Press that Lutnick provided “lots of facts” during Thursday’s hearing but left questions […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hill: “Scott says he’s unsure Lutnick gave ‘the whole truth’ in Senate Banking testimony”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Scott says he’s unsure Lutnick gave ‘the whole truth’ in Senate Banking testimony",
+          "url": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/",
+          "published": "2026-12-20T19:01:07+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony",
+          "url": "https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/",
+          "published": "2026-12-20T16:30:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "A large-scale work reconstructing a New York apartment where renowned contemporary artist Do Ho Suh once lived has been added to his ongoing solo exhibition in Seoul, the National Museum of Modern and Contemporary Art said Monday. It marks the first time the \"Apartment A, Corridors and Staircases, 348 West 22nd Street, New York, NY 10011, USA\" (2012) has been presented as a complete set of units, according to the MMCA. Due to its height, the work, which is 14 meters high, had only been partially (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition” · The Korea Herald: “Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition",
+          "url": "https://en.yna.co.kr/view/AEN20261221002000315",
+          "published": "2026-12-21T01:17:38+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Contemporary artist Do Ho Suh's New York apartment added to MMCA exhibition",
+          "url": "https://www.koreaherald.com/article/10975701",
+          "published": "2026-12-21T01:22:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "CMPD officer hurt after hit by suspected drunk driver in east Charlotte",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- An officer was injured after being hit by a suspected drunk driver during a traffic stop late Saturday night in east Charlotte. According to Charlotte-Mecklenburg Police, around 10:50 p.m. on Dec. 19, an officer was making a traffic stop on East Independence Boulevard when they were struck from the rear [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “CMPD officer seriously injured after suspected impaired driver crashes into patrol car” · Queen City News (FOX 46): “CMPD officer hurt after hit by suspected drunk driver in east Charlotte”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD officer seriously injured after suspected impaired driver crashes into patrol car",
+          "url": "https://www.wsoctv.com/news/local/cmpd-officer-seriously-injured-after-driver-crashes-into-patrol-car/7LSI75ZQCZFX3NYXZHAU2BNEAY/",
+          "published": "2026-12-20T19:58:27+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD officer hurt after hit by suspected drunk driver in east Charlotte",
+          "url": "https://www.qcnews.com/crime-and-public-safety/cmpd-officer-hurt-after-hit-by-suspected-drunk-driver-in-east-charlotte/",
+          "published": "2026-12-20T19:54:41+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “Anthropic to block Claude from being used to pretrain new AI models” (CNBC)",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "published": "2026-12-20T19:30:58+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 9,
+    "center": 21,
+    "right": 6
+  },
+  "stats": {
+    "articles": 359,
+    "stories_found": 268,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
