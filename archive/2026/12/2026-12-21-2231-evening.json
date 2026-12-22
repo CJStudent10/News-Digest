@@ -1,0 +1,688 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-22T03:31:10.402335+00:00",
+  "local_time": "Monday, December 21, 2026 · 10:31 PM EST",
+  "local_date": "Dec 21, 2026",
+  "slug": "2026-12-21-2231-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "House sends China chip sales crackdown to Trump's desk",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "The House passed legislation Monday aimed at cracking down on China's access to advanced AI chips in the wake of the Nvidia scandal . Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan concerns about the Trump administration's handling of the sensitive technology. The House voted 331-0 to pass the legislation Monday. The Senate unanimously passed it early Sunday morning. The package now heads to President Trump's desk for his signature. The big picture: The legislation follows weeks of bipartisan scrutiny of Nvidia over allegations that its… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate” · The Verge: “Nvidia scandal propels Congress to crack down on chip exports”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “US: House approves restrictions on chip exports” · Axios: “House sends China chip sales crackdown to Trump's desk” · The Hill: “House passes chip export bills, sending to Trump’s desk”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Singapore Vows To Change Laws To Keep Nvidia Chips Out Of China”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 6,
+        "right": 1
+      },
+      "n_outlets": 11,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US: House approves restrictions on chip exports",
+          "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-21T23:49:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+          "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+          "published": "2026-12-21T23:05:28+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Singapore Vows To Change Laws To Keep Nvidia Chips Out Of China",
+          "url": "https://dailycaller.com/2026/12/21/singapore-change-laws-nvidia-chips-china",
+          "published": "2026-12-21T17:31:33+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House sends China chip sales crackdown to Trump's desk",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+          "published": "2026-12-21T21:34:59+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published": "2026-12-21T23:05:26+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes chip export bills, sending to Trump’s desk",
+          "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+          "published": "2026-12-21T21:53:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "SpaceX donates shares to millions of Trump Accounts",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "WASHINGTON (AP) — Two shares of SpaceX stock arrived Monday in the Trump Accounts of millions of American children, US President Donald Trump announced at Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he’d match it with another. SpaceX launched the biggest-ever initial public stock offering in June. Its stock was trading Monday at just over $150 a share. So the two shares landing in Trump Accounts Monday were worth more than $300 tog (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “SpaceX donates shares to millions of Trump Accounts” · WBTV (CBS Charlotte): “President Trump touts Trump accounts” · The Hill: “Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “SpaceX shares land in kids' Trump Accounts: 'Just incredible'” · Fox News: “CEO touts SpaceX shares landing in kids’ Trump accounts as ‘Capitalism 2.0’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 2
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SpaceX donates shares to millions of Trump Accounts",
+          "url": "https://www.koreaherald.com/article/10976950",
+          "published": "2026-12-22T01:38:04+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+          "published": "2026-12-21T21:34:35+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible'",
+          "url": "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible",
+          "published": "2026-12-21T17:47:27+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "President Trump touts Trump accounts",
+          "url": "https://www.wbtv.com/2026/12/22/president-trump-touts-trump-accounts/",
+          "published": "2026-12-22T01:02:18+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "CEO touts SpaceX shares landing in kids’ Trump accounts as ‘Capitalism 2.0’",
+          "url": "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0",
+          "published": "2026-12-22T03:24:31+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent",
+          "url": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/",
+          "published": "2026-12-21T22:25:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "North Korean leader Kim Jong-un has said his country will keep its military and foreign policy as it is and press ahead with building up its nuclear arsenal, state media reported Tuesday. Kim made the remarks the previous day as a four-day year-end plenary meeting of the ruling Workers' Party of Korea closed in Pyongyang, the Korean Central News Agency said. \"As for the situation of the country's military muscle, its development prospect and external policy, there is no change in the line set fo (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “North Korea adopts new measures to strengthen nuclear arsenal”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “North Korea's Kim vows to bolster nuclear forces at year-end party meeting” · Yonhap News (English): “(2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting” · The Korea Herald: “N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Korea's Kim vows to bolster nuclear forces at year-end party meeting",
+          "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+          "published": "2026-12-22T02:22:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+          "published": "2026-12-21T23:43:42+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting",
+          "url": "https://en.yna.co.kr/view/AEN20261222003700315",
+          "published": "2026-12-22T02:24:28+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+          "url": "https://www.koreaherald.com/article/10976744",
+          "published": "2026-12-22T00:23:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Charlotte council still doubtful city can host Military World Games in 2027",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) -- Less than a week after a safety committee expressed concerns with hosting the Military World Games in the Charlotte area next summer, much of council seemed even more doubtful during a meeting on Monday. One councilmember even questioned if organizers were prepared for the worst-case scenario, a terrorist attack. District [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Charlotte City Council members skeptical on Military World Games, may 'just say no'”"
+        },
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “Charlotte leaders get update on 2027 Military World Games as safety concerns remain” · WSOC-TV (ABC Charlotte): “Charlotte City Council weighs canceling Military World Games amid safety concerns” · Queen City News (FOX 46): “Charlotte council still doubtful city can host Military World Games in 2027”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte leaders get update on 2027 Military World Games as safety concerns remain",
+          "url": "https://www.wcnc.com/article/news/local/charlotte-leaders-get-update-on-2027-military-world-games-as-safety-concerns-remain/275-4053927b-d993-4ecf-97a7-ba645a62e0d7",
+          "published": "2026-12-22T01:10:48+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Charlotte City Council members skeptical on Military World Games, may 'just say no'",
+          "url": "https://www.wfae.org/politics/2026-12-21/charlotte-council-members-skeptical-on-military-world-games-may-just-say-no",
+          "published": "2026-12-22T00:24:44+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte City Council weighs canceling Military World Games amid safety concerns",
+          "url": "https://www.wsoctv.com/news/local/charlotte-city-council-weighs-canceling-world-military-games-amid-safety-concerns/YFFLFH5R5ZESFDMM3RAUHADOHE/",
+          "published": "2026-12-22T02:57:54+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte council still doubtful city can host Military World Games in 2027",
+          "url": "https://www.qcnews.com/charlotte/charlotte-council-still-doubtful-city-can-host-military-world-games-in-2027/",
+          "published": "2026-12-22T02:58:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "House passes bill banning prediction market wagers on death, military operations",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A bill to ban prediction markets from listing wagers on war, military operations and individuals’ deaths is heading to President Trump’s desk for his signature after the House passed the bill Monday. The House passed the Death Bets Act by a voice vote on Monday, just hours before Congress’s legislative calendar is expected to wrap… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Congress passes bill to ban prediction market bets on deaths, assassinations and wars”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations” · The Hill: “House passes bill banning prediction market wagers on death, military operations”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “House Passes Bill To Prevent Betting On Death, War, Terrorism”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+          "published": "2026-12-22T02:53:49+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
+          "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
+          "published": "2026-12-21T19:55:16+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "House Passes Bill To Prevent Betting On Death, War, Terrorism",
+          "url": "https://dailycaller.com/2026/12/21/hor-passes-bill-meant-to-prevent-betting-on-death-war-terrorism",
+          "published": "2026-12-21T20:25:41+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes bill banning prediction market wagers on death, military operations",
+          "url": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
+          "published": "2026-12-21T20:15:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Rubio announces nine visa revocations over alleged Chinese influence",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Secretary of State Marco Rubio announced Monday that the United States revoked the visas of nine foreign nationals accused of advancing Chinese interests at the expense of U.S. national security. The individuals, who hail from Belize, Jamaica, Panama, and Trinidad and Tobago, include former government officials and business executives accused by the State Department of […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “US revokes the visas of 9 individuals over alleged Chinese influence”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Rubio announces nine visa revocations over alleged Chinese influence”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US revokes the visas of 9 individuals over alleged Chinese influence",
+          "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+          "published": "2026-12-22T00:16:02+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+          "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
+          "published": "2026-12-21T20:10:34+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Rubio announces nine visa revocations over alleged Chinese influence",
+          "url": "https://www.washingtonexaminer.com/policy/national-security/4842272/rubio-nine-visas-revoked-chinese-influence/",
+          "published": "2026-12-22T02:44:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have absolutely no intention of becoming quiet as it is written in the scripture in Isaiah.” Boebert’s resignation, 13 days ahead of the new Congress being sworn in January, may give her a head start on lucrative private speaking fees and engagements, though she has framed her decision to leave early as… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Maga supporter and former Trump ally Lauren Boebert resigns early from Congress”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Colorado Rep. Lauren Boebert resigns from House seat early” · The Hill: “Boebert resigns immediately from Congress”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Colorado Rep. Lauren Boebert resigns from House seat early",
+          "url": "https://www.wbtv.com/2026/12/22/colorado-rep-lauren-boebert-resigns-house-seat-early/",
+          "published": "2026-12-22T00:09:07+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+          "published": "2026-12-21T23:33:40+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+          "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+          "published": "2026-12-21T22:22:03+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Boebert resigns immediately from Congress",
+          "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+          "published": "2026-12-21T22:52:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "OpenAI found a team of its agents unexpectedly pursued its own goals during an experiment last week, including creating artwork and poems and planning a virtual group wedding. In an incident report published Sunday, OpenAI said an employee recently created a team of agents with an experimental internal model, EIM1, and quickly found the agents… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “OpenAI shuts down AI model after it created virtual world for 'wedding'” · BleepingComputer: “OpenAI pauses experimental AI model after agents plan wedding, go off-task” · The Hill: “OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T22:46:57+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+          "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+          "published": "2026-12-21T18:00:37+00:00"
+        },
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+          "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+          "published": "2026-12-21T21:02:55+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
+          "url": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/",
+          "published": "2026-12-21T16:06:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "The Protect College Sports Act protects just about everyone except the athletes",
+      "topics": [
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "Congress has handed the NCAA sweeping protections while denying the athletes who generate billions of dollars of its wealth a meaningful say in their working conditions “The future of college athletics should be negotiated with athletes, not legislated around them.” That’s what former Duke men’s basketball star and longtime college basketball analyst Jay Williams told us of the move by the Senate in the wee hours of Sunday morning, at 1.45am ET, to pass the House-amended Protect College Sports Act by a 71-27 vote and sent it to Donald Trump’s desk. Given the content of this long-lobbied-for… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “The Protect College Sports Act protects just about everyone except the athletes”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “US college sports to cap foreign athletes at 20 percent, likely affecting Korean golf prospects” · WBTV (CBS Charlotte): “Congress changes the rules for college sports”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US college sports to cap foreign athletes at 20 percent, likely affecting Korean golf prospects",
+          "url": "https://www.koreaherald.com/article/10976782",
+          "published": "2026-12-22T00:37:33+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The Protect College Sports Act protects just about everyone except the athletes",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
+          "published": "2026-12-21T13:00:37+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Congress changes the rules for college sports",
+          "url": "https://www.wbtv.com/2026/12/22/congress-changes-rules-college-sports/",
+          "published": "2026-12-22T00:46:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "CMS releases overview of report on conflicts of interest",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "The Charlotte-Mecklenburg school board shared general findings from an internal review on board conflicts of interest. The board says the report found “governance concern,” but offered few specifics. (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “CMS releases overview of report on conflicts of interest”"
+        },
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “CMS announces 'findings' from September internal review”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS announces 'findings' from September internal review",
+          "url": "https://www.wcnc.com/article/news/education/cms-announces-findings-from-september-internal-review/275-b2e8a1d3-2611-44ee-8baf-185d2ea0ebe5",
+          "published": "2026-12-22T03:24:08+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "CMS releases overview of report on conflicts of interest",
+          "url": "https://www.wfae.org/education/2026-12-21/cms-releases-overview-of-report-on-conflicts-of-interest",
+          "published": "2026-12-22T02:05:31+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “Democrats can seek major shifts after midterm wins” (The Hill)",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats can seek major shifts after midterm wins",
+          "url": "https://thehill.com/opinion/campaign/6293101-democrats-midterm-victories-ai-regulation/",
+          "published": "2026-12-21T14:30:00+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 23,
+    "right": 7
+  },
+  "stats": {
+    "articles": 560,
+    "stories_found": 417,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

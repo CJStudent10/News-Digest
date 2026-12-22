@@ -1,0 +1,346 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-22T03:31:18.443399+00:00",
+  "local_time": "Monday, December 21, 2026 · 10:31 PM EST",
+  "local_date": "Dec 21, 2026",
+  "slug": "2026-12-21-2231-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "House sends China chip sales crackdown to Trump's desk",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The House passed legislation Monday aimed at cracking down on China's access to advanced AI chips in the wake of the Nvidia scandal . Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan concerns about the Trump administration's handling of the sensitive technology. The House voted 331-0 to pass the legislation Monday. The Senate unanimously passed it early Sunday morning. The package now heads to President Trump's desk for his signature. The big picture: The legislation follows weeks of bipartisan scrutiny of Nvidia over allegations that its… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T01:35:15+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "published": "2026-12-21T22:29:58+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House sends China chip sales crackdown to Trump's desk",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+          "published": "2026-12-21T21:34:59+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+          "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+          "published": "2026-12-21T21:59:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Silfab Solar seeks creditor protection, pursues sale facing $80 million in debts",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The Canadian-based solar panel manufacturer's facility in Fort Mill has been the subject of zoning disputes, environmental safety concerns, and lawsuits over unpaid bills. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Silfab Solar files for creditor protection amid plans to sell business",
+          "url": "https://www.wcnc.com/article/news/local/silfab-solar/silfab-solar-files-for-creditor-protection/275-2a9461f4-aa7e-4482-ba08-c6f38a8578a2",
+          "published": "2026-12-22T00:27:42+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Silfab Solar seeks creditor protection, plans to sell business",
+          "url": "https://www.wsoctv.com/news/local/silfab-solar-seeks-creditor-protection-plans-sell-business/3LRCD5GMXVHTHHEQSSENBR5QGY/",
+          "published": "2026-12-21T22:01:09+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Silfab Solar seeks creditor protection, pursues sale facing $80 million in debts",
+          "url": "https://www.qcnews.com/silfab-solar/silfab-solar-seeks-creditor-protection-pursues-sale/",
+          "published": "2026-12-21T22:18:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Strong Storm to Hit Charlotte Midweek: Heavy Rain and Winds Expected",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A strong storm system is set to bring significant rain, gusty winds, and possible thunderstorms to the Charlotte area midweek, before clearing for Christmas. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T19:12:03+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong Storm to Hit Charlotte Midweek: Heavy Rain and Winds Expected",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-22T01:08:22+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tracking widespread rain, storm chances into Christmas Eve in the Carolinas",
+          "url": "https://www.wbtv.com/2026/12/22/tracking-widespread-rain-storm-chances-thru-christmas-eve-carolinas/",
+          "published": "2026-12-22T03:16:28+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Heavy rain, gusty winds expected across the Carolinas ahead of Christmas",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-heavy-rain-gusty-winds-expected-across-carolinas-ahead-christmas/FDN6V5UY2RDRFGHOQH2IZGD6CI/",
+          "published": "2026-12-22T03:22:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "US House approves landslide funding, plans to close Charlotte weather radar gap",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "The House has passed the Weather Act, dedicating $35 million to landslide preparedness and strengthening weather forecasting. It heads to the president's desk. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US House approves landslide funding, plans to close Charlotte weather radar gap",
+          "url": "https://www.wcnc.com/article/news/local/charlotte-weather-radar-gap-bill-passes-us-house/275-0f15a6d5-a029-4596-bf76-29c0fd025eb0",
+          "published": "2026-12-22T00:38:49+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte's weather radar blind spot could soon be history",
+          "url": "https://www.qcnews.com/weather/charlottes-weather-radar-blind-spot-could-soon-be-history/",
+          "published": "2026-12-21T23:47:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Mount Pleasant could face Messi’s Inter Miami in Concacaf Champions Cup",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mount Pleasant could face Messi’s Inter Miami in Concacaf Champions Cup",
+          "url": "https://www.jamaicaobserver.com/2026/12/21/mount-pleasant-face-messis-inter-miami-concacaf-champions-cup/",
+          "published": "2026-12-22T02:24:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Trump adviser Alex Bruesewitz joins White House",
+      "topics": [
+        "US Headlines",
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Former Trump campaign adviser Alex Bruesewitz is slated to join the White House as a communications adviser in January. White House spokesperson Allison Schuster confirmed Bruesewitz’s new role after it was first reported by Politico on Monday. “Alex Bruesewitz will make an incredible addition to the White House team. He brings depths of experience in… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nicki Minaj Cheers Alex Bruesewitz’s New White House Communications Job",
+          "url": "https://allhiphop.com/news/nicki-minaj-cheers-alex-bruesewitzs-new-white-house-communications-job/",
+          "published": "2026-12-22T00:24:43+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump adviser Alex Bruesewitz joins White House",
+          "url": "https://thehill.com/homenews/administration/6294623-alex-bruesewitz-trump-white-house/",
+          "published": "2026-12-21T15:15:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Yung Ras finds sweet surprise in ‘Toxic’",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Yung Ras finds sweet surprise in ‘Toxic’",
+          "url": "https://www.jamaicaobserver.com/2026/12/21/yung-ras-finds-sweet-surprise-toxic/",
+          "published": "2026-12-22T00:51:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "US revokes the visas of 9 individuals over alleged Chinese influence",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US revokes the visas of 9 individuals over alleged Chinese influence",
+          "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+          "published": "2026-12-22T00:16:02+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 253,
+    "stories_found": 219,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
