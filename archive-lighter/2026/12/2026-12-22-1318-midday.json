@@ -1,0 +1,356 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-22T18:18:42.630436+00:00",
+  "local_time": "Tuesday, December 22, 2026 · 1:18 PM EST",
+  "local_date": "Dec 22, 2026",
+  "slug": "2026-12-22-1318-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "CDC unveils 5-part plan to stop measles outbreak",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "The Centers for Disease Control and Prevention (CDC) on Tuesday laid out a long-term, five-part framework strategy to regain the U.S.’s measles elimination status, after it lost this long-held distinction amid an ongoing nationwide outbreak last month. The plan includes boosting vaccination rates, rebuilding public trust, improving testing and supporting international prevention efforts. The Pan… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CDC unveils 5-part plan to stop measles outbreak",
+          "url": "https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/",
+          "published": "2026-12-22T17:44:32+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+          "published": "2026-12-22T17:51:18+00:00"
+        },
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "url": "https://medicalxpress.com/news/2026-12-cdc-measles-response-short-specifics.html",
+          "published": "2026-12-22T16:59:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Road reopens after train hits car in Monroe",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The railroad tracks at Old Charlotte Highway and Rocky River Road have reopened after a train crashed into car in Monroe Tuesday morning. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Road reopens after train hits car in Monroe",
+          "url": "https://www.wsoctv.com/news/local/train-crash-shuts-down-monroe-roadway/3V2UBBOXZVAGRGGBLXSFKKXNLE/",
+          "published": "2026-12-22T18:12:23+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Train hits car in Monroe, roadway shutdown",
+          "url": "https://www.wcnc.com/article/traffic/train-hits-car-in-monroe/275-e116a5ff-63f2-4d02-a803-b7566987f4c4",
+          "published": "2026-12-22T17:20:16+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monroe Police chase ends after car hits deer",
+          "url": "https://www.qcnews.com/crime-and-public-safety/monroe-police-chase-ends-after-car-hits-deer/",
+          "published": "2026-12-22T13:47:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Red Cross blindsided by Trump's plan to buy its headquarters",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
+          "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+          "published": "2026-12-22T18:02:06+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "published": "2026-12-22T15:48:40+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump administration moves to sell Red Cross headquarters to president’s library foundation",
+          "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+          "published": "2026-12-22T02:48:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Strong storm system headed to the Carolinas ahead of Christmas",
+      "topics": [
+        "US Headlines",
+        "Charlotte"
+      ],
+      "summary": "We will turn milder again for the afternoon, as high temperatures will climb into the low to mid-60s around the Charlotte area, and near 50 for the mountains. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Major storm system to bring rain, wind to Carolinas ahead of Christmas",
+          "url": "https://www.wbtv.com/2026/12/22/rain-wind-store-carolinas-ahead-christmas-latest-forecast/",
+          "published": "2026-12-22T17:28:02+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong storm to hit Charlotte midweek: Heavy rain and winds expected",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-22T17:35:27+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong storm system headed to the Carolinas ahead of Christmas",
+          "url": "https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/",
+          "published": "2026-12-22T12:18:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Reed summons Hegseth, Centcom commander for Iran war hearings",
+      "topics": [
+        "US Headlines",
+        "Jamaica"
+      ],
+      "summary": "Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, has requested Defense Secretary Pete Hegseth, U.S. Central Command (Centcom) Adm. Brad Cooper and other top Pentagon officials to testify before the committee on the Iran war next year. Reed said Tuesday morning that his office notified Pentagon leaders of its intent… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pentagon chief summoned to testify before US Senate on Iran war",
+          "url": "https://www.jamaicaobserver.com/2026/12/22/pentagon-chief-summoned-testify-us-senate-iran-war/",
+          "published": "2026-12-22T17:14:35+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Reed summons Hegseth, Centcom commander for Iran war hearings",
+          "url": "https://thehill.com/policy/defense/6297076-reed-calls-pentagon-iran-hearings/",
+          "published": "2026-12-22T15:57:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Conversations with friends, parents shape young athletes' views on performance-enhancing drugs",
+      "topics": [
+        "Health & Medicine",
+        "Jamaica"
+      ],
+      "summary": "Young athletes may be more influenced by conversations with their friends than by the professional athletes they look up to when it comes to performance-enhancing drugs, according to a University of New Mexico researcher. (Medical Xpress)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Danger for our athletes",
+          "url": "https://www.jamaicaobserver.com/2026/12/22/danger-for-our-athletes/",
+          "published": "2026-12-22T05:20:00+00:00"
+        },
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Conversations with friends, parents shape young athletes' views on performance-enhancing drugs",
+          "url": "https://medicalxpress.com/news/2026-12-conversations-friends-parents-young-athletes.html",
+          "published": "2026-12-22T13:20:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Mariah Carey Celebrates 20 Million U.S. Units For Her Christmas Hit",
+      "topics": [
+        "US Headlines",
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Mariah Carey's holiday single reaches 20 times Platinum in the U.S. as she thanks listeners for the sales and streaming milestone. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mariah Carey Celebrates 20 Million U.S. Units For Her Christmas Hit",
+          "url": "https://allhiphop.com/news/mariah-carey-celebrates-20-million-u-s-units-for-her-christmas-hit/",
+          "published": "2026-12-22T16:30:08+00:00"
+        },
+        {
+          "source": "Billboard",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’",
+          "url": "https://www.billboard.com/music/music-news/mariah-carey-reacts-all-i-want-for-christmas-hot-100-diamond-1236411946/",
+          "published": "2026-12-22T17:28:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Axar’s career-best helps India beat Sri Lanka in T20 opener",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Axar’s career-best helps India beat Sri Lanka in T20 opener",
+          "url": "https://www.jamaicaobserver.com/2026/12/22/axars-career-best-helps-india-beat-sri-lanka-t20-opener/",
+          "published": "2026-12-22T17:41:18+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 246,
+    "stories_found": 210,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

@@ -1,90 +1,91 @@
-# The Lighter Brief: Evening edition
-_Monday, December 21, 2026 · 10:31 PM EST · 253 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Tuesday, December 22, 2026 · 1:18 PM EST · 246 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. House sends China chip sales crackdown to Trump's desk
-`US Headlines` · Covered by 4 outlets
+## 1. CDC unveils 5-part plan to stop measles outbreak
+`Health & Medicine` · Covered by 3 outlets
 
-The House passed legislation Monday aimed at cracking down on China's access to advanced AI chips in the wake of the Nvidia scandal . Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan concerns about the Trump administration's handling of the sensitive technology. The House voted 331-0 to pass the legislation Monday. The Senate unanimously passed it early Sunday morning. The package now heads to President Trump's desk for his signature. The big picture: The legislation follows weeks of bipartisan scrutiny of Nvidia over allegations that its… (Axios)
+The Centers for Disease Control and Prevention (CDC) on Tuesday laid out a long-term, five-part framework strategy to regain the U.S.’s measles elimination status, after it lost this long-held distinction amid an ongoing nationwide outbreak last month. The plan includes boosting vaccination rates, rebuilding public trust, improving testing and supporting international prevention efforts. The Pan… (The Hill)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss): US Congress passes AI chip export restrictions in wake of Nvidia scandal
-- [NPR](https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill): Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill
-- [Axios](https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia): House sends China chip sales crackdown to Trump's desk
-- [The Hill](https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/): Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids
+- [The Hill](https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/): CDC unveils 5-part plan to stop measles outbreak
+- [NPR](https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics): CDC releases a measles-response plan, but it's short on specifics
+- [Medical Xpress](https://medicalxpress.com/news/2026-12-cdc-measles-response-short-specifics.html): CDC releases a measles-response plan, but it's short on specifics
 
 
-## 2. Silfab Solar seeks creditor protection, pursues sale facing $80 million in debts
+## 2. Road reopens after train hits car in Monroe
 `Charlotte` · Covered by 3 outlets
 
-The Canadian-based solar panel manufacturer's facility in Fort Mill has been the subject of zoning disputes, environmental safety concerns, and lawsuits over unpaid bills. (Queen City News (FOX 46))
+The railroad tracks at Old Charlotte Highway and Rocky River Road have reopened after a train crashed into car in Monroe Tuesday morning. (WSOC-TV (ABC Charlotte))
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/silfab-solar/silfab-solar-files-for-creditor-protection/275-2a9461f4-aa7e-4482-ba08-c6f38a8578a2): Silfab Solar files for creditor protection amid plans to sell business
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/silfab-solar-seeks-creditor-protection-plans-sell-business/3LRCD5GMXVHTHHEQSSENBR5QGY/): Silfab Solar seeks creditor protection, plans to sell business
-- [Queen City News (FOX 46)](https://www.qcnews.com/silfab-solar/silfab-solar-seeks-creditor-protection-pursues-sale/): Silfab Solar seeks creditor protection, pursues sale facing $80 million in debts
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/train-crash-shuts-down-monroe-roadway/3V2UBBOXZVAGRGGBLXSFKKXNLE/): Road reopens after train hits car in Monroe
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/train-hits-car-in-monroe/275-e116a5ff-63f2-4d02-a803-b7566987f4c4): Train hits car in Monroe, roadway shutdown
+- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/monroe-police-chase-ends-after-car-hits-deer/): Monroe Police chase ends after car hits deer
 
 
-## 3. Strong Storm to Hit Charlotte Midweek: Heavy Rain and Winds Expected
-`US Headlines` · Covered by 4 outlets
+## 3. Red Cross blindsided by Trump's plan to buy its headquarters
+`US Headlines` · Covered by 3 outlets
 
-A strong storm system is set to bring significant rain, gusty winds, and possible thunderstorms to the Charlotte area midweek, before clearing for Christmas. (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss): Thousands without power in northwest US as winter storm threatens Christmas travel
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Strong Storm to Hit Charlotte Midweek: Heavy Rain and Winds Expected
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/22/tracking-widespread-rain-storm-chances-thru-christmas-eve-carolinas/): Tracking widespread rain, storm chances into Christmas Eve in the Carolinas
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-heavy-rain-gusty-winds-expected-across-carolinas-ahead-christmas/FDN6V5UY2RDRFGHOQH2IZGD6CI/): FORECAST: Heavy rain, gusty winds expected across the Carolinas ahead of Christmas
-
-
-## 4. US House approves landslide funding, plans to close Charlotte weather radar gap
-`Charlotte` `US Headlines` · Covered by 2 outlets
-
-The House has passed the Weather Act, dedicating $35 million to landslide preparedness and strengthening weather forecasting. It heads to the president's desk. (WCNC (NBC Charlotte))
+President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/charlotte-weather-radar-gap-bill-passes-us-house/275-0f15a6d5-a029-4596-bf76-29c0fd025eb0): US House approves landslide funding, plans to close Charlotte weather radar gap
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/charlottes-weather-radar-blind-spot-could-soon-be-history/): Charlotte's weather radar blind spot could soon be history
+- [Axios](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation): Red Cross blindsided by Trump's plan to buy its headquarters
+- [NPR](https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library): Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation
+- [The Hill](https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/): Trump administration moves to sell Red Cross headquarters to president’s library foundation
 
 
-## 5. Mount Pleasant could face Messi’s Inter Miami in Concacaf Champions Cup
-`Jamaica` · Covered by 1 outlet
+## 4. Strong storm system headed to the Carolinas ahead of Christmas
+`US Headlines` `Charlotte` · Covered by 3 outlets
 
-
+We will turn milder again for the afternoon, as high temperatures will climb into the low to mid-60s around the Charlotte area, and near 50 for the mountains. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/21/mount-pleasant-face-messis-inter-miami-concacaf-champions-cup/): Mount Pleasant could face Messi’s Inter Miami in Concacaf Champions Cup
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/22/rain-wind-store-carolinas-ahead-christmas-latest-forecast/): Major storm system to bring rain, wind to Carolinas ahead of Christmas
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Strong storm to hit Charlotte midweek: Heavy rain and winds expected
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/): Strong storm system headed to the Carolinas ahead of Christmas
 
 
-## 6. Trump adviser Alex Bruesewitz joins White House
+## 5. Reed summons Hegseth, Centcom commander for Iran war hearings
+`US Headlines` `Jamaica` · Covered by 2 outlets
+
+Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, has requested Defense Secretary Pete Hegseth, U.S. Central Command (Centcom) Adm. Brad Cooper and other top Pentagon officials to testify before the committee on the Iran war next year. Reed said Tuesday morning that his office notified Pentagon leaders of its intent… (The Hill)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/22/pentagon-chief-summoned-testify-us-senate-iran-war/): Pentagon chief summoned to testify before US Senate on Iran war
+- [The Hill](https://thehill.com/policy/defense/6297076-reed-calls-pentagon-iran-hearings/): Reed summons Hegseth, Centcom commander for Iran war hearings
+
+
+## 6. Conversations with friends, parents shape young athletes' views on performance-enhancing drugs
+`Health & Medicine` `Jamaica` · Covered by 2 outlets
+
+Young athletes may be more influenced by conversations with their friends than by the professional athletes they look up to when it comes to performance-enhancing drugs, according to a University of New Mexico researcher. (Medical Xpress)
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/22/danger-for-our-athletes/): Danger for our athletes
+- [Medical Xpress](https://medicalxpress.com/news/2026-12-conversations-friends-parents-young-athletes.html): Conversations with friends, parents shape young athletes' views on performance-enhancing drugs
+
+
+## 7. Mariah Carey Celebrates 20 Million U.S. Units For Her Christmas Hit
 `US Headlines` `Hip Hop & Celebrity` · Covered by 2 outlets
 
-Former Trump campaign adviser Alex Bruesewitz is slated to join the White House as a communications adviser in January. White House spokesperson Allison Schuster confirmed Bruesewitz’s new role after it was first reported by Politico on Monday. “Alex Bruesewitz will make an incredible addition to the White House team. He brings depths of experience in… (The Hill)
+Mariah Carey's holiday single reaches 20 times Platinum in the U.S. as she thanks listeners for the sales and streaming milestone. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/nicki-minaj-cheers-alex-bruesewitzs-new-white-house-communications-job/): Nicki Minaj Cheers Alex Bruesewitz’s New White House Communications Job
-- [The Hill](https://thehill.com/homenews/administration/6294623-alex-bruesewitz-trump-white-house/): Trump adviser Alex Bruesewitz joins White House
+- [AllHipHop](https://allhiphop.com/news/mariah-carey-celebrates-20-million-u-s-units-for-her-christmas-hit/): Mariah Carey Celebrates 20 Million U.S. Units For Her Christmas Hit
+- [Billboard](https://www.billboard.com/music/music-news/mariah-carey-reacts-all-i-want-for-christmas-hot-100-diamond-1236411946/): Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’
 
 
-## 7. Yung Ras finds sweet surprise in ‘Toxic’
+## 8. Axar’s career-best helps India beat Sri Lanka in T20 opener
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/21/yung-ras-finds-sweet-surprise-toxic/): Yung Ras finds sweet surprise in ‘Toxic’
-
-
-## 8. US revokes the visas of 9 individuals over alleged Chinese influence
-`Jamaica` · Covered by 1 outlet
-
-Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party… (The Hill)
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/): US revokes the visas of 9 individuals over alleged Chinese influence
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/22/axars-career-best-helps-india-beat-sri-lanka-t20-opener/): Axar’s career-best helps India beat Sri Lanka in T20 opener
 
 
 ---
