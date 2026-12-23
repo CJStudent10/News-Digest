@@ -1,185 +1,175 @@
-# My Daily Brief: Evening edition
-_Tuesday, December 22, 2026 · 9:57 PM EST · 595 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Midday edition
+_Wednesday, December 23, 2026 · 1:15 PM EST · 547 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 16 left · 26 center · 8 right
+**Sources linked in this edition:** 10 left · 26 center · 8 right
 
 ---
 
-## 1. Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
-`US Headlines` · Covered by 12 outlets (L 3 · C 5 · R 4)
+## 1. Trump warns China chip curbs could force trade war, hinting at veto
+`US Headlines` `Asia Business & Politics` `AI & Cybersecurity` · Covered by 8 outlets (L 1 · C 4 · R 3)
 
-This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies,… (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened” · PBS NewsHour: “What's at stake as Israel's Eisenkot meets with Trump”
-- **Center:** Axios: “Trump to size up Eisenkot and his staying power at their first meeting” · The Hill: “Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet”
-- **Right:** Fox News (World): “Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda” · Washington Examiner: “Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting”
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu) (center): Trump to size up Eisenkot and his staying power at their first meeting
-- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates) (lean-left): Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
-- [Fox News (World)](https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda) (right): Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda
-- [The Hill](https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/) (center): Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet
-- [PBS NewsHour](https://www.pbs.org/newshour/show/israeli-prime-minister-visit) (lean-left): What's at stake as Israel's Eisenkot meets with Trump
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/) (lean-right): Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting
-
-
-## 2. Red Cross blindsided by Trump's plan to buy its headquarters
-`US Headlines` · Covered by 9 outlets (L 4 · C 4 · R 1)
-
-President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)
+President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more than enough votes to override a veto, but with the 119th Congress all but done , it's not clear how or when they would. Driving the news: Trump told the Wall Street Journal in an interview Tuesday,… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Trump says cut-price deal to sell American Red Cross HQ will expand White House” · PBS NewsHour: “Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny”
-- **Center:** BBC News (World): “Trump confirms deal to sell historic property near White House to his library foundation” · Axios: “Red Cross blindsided by Trump's plan to buy its headquarters” · The Hill: “Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building”
-- **Right:** Washington Examiner: “Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale”
+- **Left:** PBS NewsHour: “China warns of countermeasures if U.S. proceeds with AI export controls”
+- **Center:** CNBC: “Trump leaves open whether he’ll sign AI chip export control bill” · Axios: “Trump warns China chip curbs could force trade war, hinting at veto” · The Hill: “Trump warns chip export bill could drive stocks down ‘substantially’”
+- **Right:** Fox Business: “Trump warns that chips bill passed unanimously by the House could drive down stocks” · Washington Examiner: “Constitutional quirk could allow Trump to block export control bill without veto”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss) (center): Trump confirms deal to sell historic property near White House to his library foundation
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale) (lean-left): Trump says cut-price deal to sell American Red Cross HQ will expand White House
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/) (lean-right): Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale
-- [Axios](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation) (center): Red Cross blindsided by Trump's plan to buy its headquarters
-- [PBS NewsHour](https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny) (lean-left): Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny
-- [The Hill](https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/) (center): Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building
-
-
-## 3. Clint Eastwood, colossus of American cinema over eight decades, dies aged 96
-· Covered by 11 outlets (L 3 · C 4 · R 4)
-
-After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading... (The Guardian (World))
-
-**How it's being framed**
-- **Left:** The Guardian (World): “Clint Eastwood, colossus of American cinema over eight decades, dies aged 96” · The Guardian (US): “Clint Eastwood – a life in pictures”
-- **Center:** Newsweek: “Clint Eastwood Dies at 96: Tributes Pour in for Film Legend” · WSOC-TV (ABC Charlotte): “Actor, director Clint Eastwood dies at 96”
-- **Right:** Fox News: “Clint Eastwood, Oscar-winning actor and director, dies at 96” · Washington Examiner: “Clint Eastwood, legendary actor and Oscar-winning director, dies at 96”
-
-**Read it yourself:**
-- [Newsweek](https://www.newsweek.com/entertainment/clint-eastwood-dies-at-96-tributes-pour-in-for-film-legend-12858000) (center): Clint Eastwood Dies at 96: Tributes Pour in for Film Legend
-- [The Guardian (World)](https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96) (lean-left): Clint Eastwood, colossus of American cinema over eight decades, dies aged 96
-- [Fox News](https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96) (right): Clint Eastwood, Oscar-winning actor and director, dies at 96
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/actor-director-clint-eastwood-dies-96/X7QTD2K7NFGGPAI43TQJ4JI3DQ/) (center): Actor, director Clint Eastwood dies at 96
-- [The Guardian (US)](https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures) (lean-left): Clint Eastwood – a life in pictures
-- [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/) (lean-right): Clint Eastwood, legendary actor and Oscar-winning director, dies at 96
-
-
-## 4. China, EU push back on new US chip export legislation
-`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 7 outlets (L 2 · C 5 · R 0)
-
-Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports. European Council President António Costa took issue with the Multilateral Alignment of Technology… (The Hill)
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “What a new bill to restrict AI chip exports means for the U.S. and China” · NPR: “China warns of countermeasures if U.S. enacts Congress' AI export controls”
-- **Center:** CNBC (Asia Economy): “House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout” · CNBC: “Trump leaves open whether he’ll sign AI chip export control bill” · The Hill: “China, EU push back on new US chip export legislation” · Deutsche Welle: “EU pushes back against new US export controls on AI chips”
-
-**Read it yourself:**
-- [CNBC (Asia Economy)](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (center): House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
-- [PBS NewsHour](https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china) (lean-left): What a new bill to restrict AI chip exports means for the U.S. and China
 - [CNBC](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html) (center): Trump leaves open whether he’ll sign AI chip export control bill
-- [NPR](https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls) (lean-left): China warns of countermeasures if U.S. enacts Congress' AI export controls
-- [The Hill](https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/) (center): China, EU push back on new US chip export legislation
-- [Deutsche Welle](https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf) (center): EU pushes back against new US export controls on AI chips
+- [PBS NewsHour](https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls) (lean-left): China warns of countermeasures if U.S. proceeds with AI export controls
+- [Fox Business](https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks) (lean-right): Trump warns that chips bill passed unanimously by the House could drive down stocks
+- [Axios](https://www.axios.com/2026/12/23/trump-china-chips-veto) (center): Trump warns China chip curbs could force trade war, hinting at veto
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4843536/trump-export-control-bill-veto-constitutional-quirk/) (lean-right): Constitutional quirk could allow Trump to block export control bill without veto
+- [The Hill](https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/) (center): Trump warns chip export bill could drive stocks down ‘substantially’
 
 
-## 5. Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league
-`Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
+## 2. Holiday travel rush underway at Charlotte Airport
+`Charlotte Local` · Covered by 6 outlets (L 1 · C 4 · R 1)
 
-Rockets star was one of three players to sign for life LeBron James is also an investor in Futures League Rep: ‘Nothing has changed with LeBron and Nike’ Kevin Durant’s business relationship with Nike came to a sudden end on Monday, after the sneaker giant terminated its deal with the NBA’s fifth all-time scorer and Houston Rockets star after nearly two decades. The reason, according to Durant in a statement that he released Monday night, was that he is also an investor in the Futures Basketball League – which is a competitor to Nike’s EYBL program for youth players. Durant has also backed… (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league”
-- **Center:** The Korea Herald: “Nike considers dropping LeBron James after cutting ties with Kevin Durant: Bloomberg” · CNBC: “Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract”
-- **Right:** Fox News: “LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10978317) (center): Nike considers dropping LeBron James after cutting ties with Kevin Durant: Bloomberg
-- [The Guardian (US)](https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league) (lean-left): Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league
-- [Fox News](https://www.foxnews.com/outkick-sports/lebron-james-stays-nike-kevin-durant-firing-jaylen-brown-fuming) (right): LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming
-- [CNBC](https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html) (center): Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract
-
-
-## 6. Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote
-`Korea` `Charlotte Local` · Covered by 4 outlets (L 2 · C 1 · R 1)
-
-League’s 31st franchise awarded to ownership group led by Walmart heir Seattle in line for basketball return after SuperSonics relocated in 2008 Las Vegas landed an NBA expansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie. The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004. Continue reading... (The Guardian (US))
+CHARLOTTE, N.C. (QUEEN CITY NEWS) -- The holiday travel rush is officially underway. Travel experts are predicting the busiest days for airline travel will be December 22, 26, 27 and 30. It could be a particularly busy time, since both Christmas and New Year's Day fall on Fridays this year. AAA estimates 3.6 million North [...] (Queen City News (FOX 46))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season” · The Guardian (US): “Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote”
-- **Center:** The Korea Herald: “NBA awards expansion franchise to Las Vegas for 2029-30 season”
-- **Right:** Fox News: “NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal”
+- **Left:** NPR: “Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel”
+- **Center:** WBTV (CBS Charlotte): “Hundreds of delays at Charlotte airport amid major storm: Track flights here” · WSOC-TV (ABC Charlotte): “Airlines waive change fees as storms disrupt holiday travel plans” · Queen City News (FOX 46): “Holiday travel rush underway at Charlotte Airport” · WCNC (NBC Charlotte): “Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel”
+- **Right:** The Daily Caller: “‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10978074) (center): NBA awards expansion franchise to Las Vegas for 2029-30 season
-- [PBS NewsHour](https://www.pbs.org/newshour/nation/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season) (lean-left): NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season
-- [Fox News](https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal) (right): NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal
-- [The Guardian (US)](https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball) (lean-left): Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/23/99-delays-charlotte-airport-amid-major-storm-track-flights-here/) (center): Hundreds of delays at Charlotte airport amid major storm: Track flights here
+- [NPR](https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel) (lean-left): Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel
+- [The Daily Caller](https://dailycaller.com/2026/12/23/ambassador-european-airport-amid-holiday-belgium-bill-white-biometric-border-check) (right): ‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/travelers-brace-delays-holiday-storm-approaches-charlotte-douglas/24J7FAHVONBM5KNR4BDAVXUZIM/) (center): Airlines waive change fees as storms disrupt holiday travel plans
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte-airport/holiday-travel-rush-underway-at-charlotte-airport/) (center): Holiday travel rush underway at Charlotte Airport
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c) (center): Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
 
 
-## 7. Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions
-`Charlotte Local` · Covered by 5 outlets (L 1 · C 4 · R 0)
+## 3. Clint Eastwood – a life in pictures
+· Covered by 10 outlets (L 2 · C 6 · R 2)
 
-Forecasters predict heavy rains and possible thunderstorms moving through central North Carolina starting on Wednesday and most of Thursday, which could be hazardous for holiday travel. (WFAE (Charlotte NPR))
+The actor and director had a vast and varied career spanning eight decades, from classic westerns to knockabout comedy and noir thrillers. Here, we look back at his life and work ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Share your tributes and memories of Clint Eastwood Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** WFAE (Charlotte NPR): “Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions”
-- **Center:** WCNC (NBC Charlotte): “Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms” · BBC News (US & Canada): “Severe weather threatens busy US holiday travel” · WBTV (CBS Charlotte): “First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas” · Queen City News (FOX 46): “Strong storm system headed to the Carolinas ahead of Christmas”
+- **Left:** PBS NewsHour: “From Arnold Schwarzenegger to Martin Scorsese, tributes pour in for Clint Eastwood” · The Guardian (US): “Clint Eastwood – a life in pictures”
+- **Center:** Deutsche Welle: “Clint Eastwood, Oscar-winning director and actor, dies at 96” · The Hill: “Trump remembers Clint Eastwood: ‘The coolest of them all’”
+- **Right:** The Daily Caller: “Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood” · Washington Examiner: “Joe Concha remembers Clint Eastwood: ‘He just did it all’”
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/american-airlines-warns-travelers-of-holiday-storms-that-may-delay-flights/275-a0c8b093-f723-477e-8464-d2f04cee2bda) (center): Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms
-- [WFAE (Charlotte NPR)](https://www.wfae.org/2026-12-22/heavy-rains-central-nc-holiday-travel) (lean-left): Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss) (center): Severe weather threatens busy US holiday travel
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/22/first-alert-heavy-rain-flood-risk-even-severe-storms-could-affect-christmas-travel/) (center): First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/) (center): Strong storm system headed to the Carolinas ahead of Christmas
+- [Deutsche Welle](https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf) (center): Clint Eastwood, Oscar-winning director and actor, dies at 96
+- [PBS NewsHour](https://www.pbs.org/newshour/arts/from-arnold-schwarzenegger-to-martin-scorsese-tributes-pour-in-for-clint-eastwood) (lean-left): From Arnold Schwarzenegger to Martin Scorsese, tributes pour in for Clint Eastwood
+- [The Daily Caller](https://dailycaller.com/2026/12/23/tributes-pour-in-hollywood-pays-tribute-clint-eastwood-steven-spielberg-morgan-freeman) (right): Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood
+- [The Hill](https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/) (center): Trump remembers Clint Eastwood: ‘The coolest of them all’
+- [The Guardian (US)](https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures) (lean-left): Clint Eastwood – a life in pictures
+- [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4843583/joe-concha-clint-eastwood-death/) (lean-right): Joe Concha remembers Clint Eastwood: ‘He just did it all’
 
 
-## 8. Six members of Diego Maradona’s medical team convicted over footballer’s death
-· Covered by 7 outlets (L 3 · C 3 · R 1)
+## 4. Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program
+`US Headlines` · Covered by 7 outlets (L 2 · C 4 · R 1)
 
-Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading... (The Guardian (World))
+President Trump and Israeli Prime Minister Gadi Eisenkot agreed during their first in-person meeting Tuesday not to allow Iran to develop chemical weapons and to revive a joint effort to refocus their strategy toward Iran, Eisenkot said after the meeting. Why it matters: While Eisenkot still believes the chemical weapons threat from Iran isn't imminent, he struck a much tougher tone during a briefing with reporters than he had before taking office. Driving the news: Iran's alleged development of chemical weapons was at the center of former Prime Minister Benjamin Netanyahu's argument that… (Axios)
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Six members of Diego Maradona’s medical team convicted over footballer’s death” · PBS NewsHour: “Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death”
-- **Center:** BBC News (World): “Six members of Maradona's medical team guilty of contributing to his death” · The Korea Herald: “Six personnel sentenced over Maradona's death” · Deutsche Welle: “Maradona's personal doctor sentenced to 10 years in prison”
-- **Right:** Washington Examiner: “Court sentences Diego Maradona’s medical team over soccer star’s death”
+- **Left:** The Guardian (US): “Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot” · The Guardian (World): “Eisenkot meeting shows Trump ready to move on from Netanyahu”
+- **Center:** CNBC: “Trump says 'no immediate plan' for new military action against Iran” · Axios: “Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program” · The Hill: “Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran”
+- **Right:** The Daily Caller: “Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes”
 
 **Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss) (center): Six members of Maradona's medical team guilty of contributing to his death
-- [The Guardian (World)](https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death) (lean-left): Six members of Diego Maradona’s medical team convicted over footballer’s death
-- [Washington Examiner](https://www.washingtonexaminer.com/sports/4843101/diego-maradona-neurosurgeon-sentenced-10-years-death-homicide-eventual-intent/) (lean-right): Court sentences Diego Maradona’s medical team over soccer star’s death
-- [The Korea Herald](https://www.koreaherald.com/article/10978371) (center): Six personnel sentenced over Maradona's death
-- [PBS NewsHour](https://www.pbs.org/newshour/world/diego-maradonas-doctors-and-caregivers-receive-prison-sentences-for-soccer-icons-death) (lean-left): Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death
-- [Deutsche Welle](https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf) (center): Maradona's personal doctor sentenced to 10 years in prison
+- [CNBC](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html) (center): Trump says 'no immediate plan' for new military action against Iran
+- [The Guardian (US)](https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago) (lean-left): Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot
+- [The Daily Caller](https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes) (right): Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes
+- [Axios](https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons) (center): Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel) (lean-left): Eisenkot meeting shows Trump ready to move on from Netanyahu
+- [The Hill](https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/) (center): Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran
 
 
-## 9. FTC sues Roblox for allegedly misleading parents about child safety
-`AI & Cybersecurity` · Covered by 4 outlets (L 1 · C 3 · R 0)
+## 5. Russian attacks on Ukraine kill at least 19 people before Christmas truce
+· Covered by 7 outlets (L 2 · C 3 · R 2)
 
-The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […] (The Verge)
+Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** The Verge: “FTC sues Roblox for allegedly misleading parents about child safety”
-- **Center:** The Record (Recorded Future News): “FTC sues Roblox, alleging it failed to protect children from predators” · BBC News (World): “US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims” · The Hill: “FTC, Utah, Pennsylvania file child safety lawsuit against Roblox”
+- **Left:** The Guardian (World): “Russian attacks on Ukraine kill at least 19 people before Christmas truce” · PBS NewsHour: “An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine”
+- **Center:** Deutsche Welle: “Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire” · The Korea Herald: “Russian attacks kill seven in Ukraine hours before Christmas truce”
+- **Right:** Fox News: “Russian missiles kill civilians in Ukraine hours before holiday ceasefire” · Washington Examiner: “Russia launches drone and missile barrage targeting Kyiv just before Christmas ceasefire”
 
 **Read it yourself:**
-- [The Record (Recorded Future News)](https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children) (center): FTC sues Roblox, alleging it failed to protect children from predators
-- [The Verge](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit) (lean-left): FTC sues Roblox for allegedly misleading parents about child safety
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss) (center): US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
-- [The Hill](https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/) (center): FTC, Utah, Pennsylvania file child safety lawsuit against Roblox
+- [Deutsche Welle](https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf) (center): Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit) (lean-left): Russian attacks on Ukraine kill at least 19 people before Christmas truce
+- [Fox News](https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire) (right): Russian missiles kill civilians in Ukraine hours before holiday ceasefire
+- [The Korea Herald](https://www.koreaherald.com/article/10978470) (center): Russian attacks kill seven in Ukraine hours before Christmas truce
+- [PBS NewsHour](https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine) (lean-left): An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine
+- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4843453/russia-drone-missile-barrage-targeting-kyiv-christmas-ceasefire/) (lean-right): Russia launches drone and missile barrage targeting Kyiv just before Christmas ceasefire
 
 
-## 10. Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital
+## 6. Anthropic’s AI models could get better at evading oversight, safety researchers warn
+`AI & Cybersecurity` · Covered by 3 outlets (L 1 · C 2 · R 0)
+
+Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […] (The Verge)
+
+**How it's being framed**
+- **Left:** The Verge: “Anthropic’s AI models could get better at evading oversight, safety researchers warn”
+- **Center:** BBC News (World): “Anthropic's internal AI agents could cheat safety controls, report says” · Newsweek: “Anthropic Researcher Reveals AI 'Shadow Company' Running Operations”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss) (center): Anthropic's internal AI agents could cheat safety controls, report says
+- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (lean-left): Anthropic’s AI models could get better at evading oversight, safety researchers warn
+- [Newsweek](https://www.newsweek.com/anthropic-ai-shadow-company-agents-claude-metr-12862002) (center): Anthropic Researcher Reveals AI 'Shadow Company' Running Operations
+
+
+## 7. Man charged in 1997 'Lady in the Lake' murder cold case in Catawba County
+`Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
+
+Sun I. Pugh, 37, was found in Lake Norman with plastic ties and a boat anchor attached to her body on July 24, 1997. She was not identified until 2024. (WCNC (NBC Charlotte))
+
+**How it's being framed**
+- **Center:** WBTV (CBS Charlotte): “Man who killed wife, son charged with murder in decades-old Catawba County ‘Lady in the Lake’ case” · WSOC-TV (ABC Charlotte): “Man charged in 1997 ‘Lady in the Lake’ cold case murder” · WCNC (NBC Charlotte): “Man charged in 1997 'Lady in the Lake' murder cold case in Catawba County” · Queen City News (FOX 46): “Man guilty of killing his wife and son charged with murder of "Lady in the Lake" cold case in Catawba County”
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/23/man-who-killed-wife-son-charged-with-murder-decades-old-catawba-county-lady-lake-case/) (center): Man who killed wife, son charged with murder in decades-old Catawba County ‘Lady in the Lake’ case
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/man-charged-1997-lady-lake-cold-case-murder/BP2YK5KQEJDCHAXUE6V3DPIILE/) (center): Man charged in 1997 ‘Lady in the Lake’ cold case murder
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/man-charged-in-1997-lady-in-the-lake-murder-cold-case/275-f91d2158-5e25-4a79-843d-9a2dd6434fec) (center): Man charged in 1997 'Lady in the Lake' murder cold case in Catawba County
+- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/man-guilty-of-killing-his-wife-and-son-charged-with-murder-of-lady-in-the-lake-cold-case-in-catawba-county/) (center): Man guilty of killing his wife and son charged with murder of "Lady in the Lake" cold case in Catawba County
+
+
+## 8. Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital
 `Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
 
-Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading... (The Guardian (World))
+Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading... (The Guardian (World))
 
 **How it's being framed**
 - **Left:** The Guardian (World): “Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital”
-- **Center:** BBC News (Asia): “UK calls for release of Jimmy Lai following reports of hospitalisation” · CNA (Channel NewsAsia): “Hong Kong's Jimmy Lai hospitalised”
+- **Center:** CNA (Channel NewsAsia): “China says foreign forces ‘exploiting’ hospitalised Jimmy Lai” · BBC News (World): “UK renews calls for release of Jimmy Lai following reports he is in hospital”
 
 **Read it yourself:**
-- [BBC News (Asia)](https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss) (center): UK calls for release of Jimmy Lai following reports of hospitalisation
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai-6733941) (center): China says foreign forces ‘exploiting’ hospitalised Jimmy Lai
 - [The Guardian (World)](https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital) (lean-left): Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/jimmy-lai-hospitalised-hong-kong-health-issues-6732146) (center): Hong Kong's Jimmy Lai hospitalised
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss) (center): UK renews calls for release of Jimmy Lai following reports he is in hospital
+
+
+## 9. Students' rally against chief justice's impeachment ends after five hours
+`Korea` `US Headlines` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+Thousands of students from at least 24 universities across South Korea took to the streets of Seoul on Wednesday evening to protest the impeachment of Supreme Court Chief Justice Jo Hee-de. Participants began marching from Sinchon, Seoul, around 8 p.m. before arriving in front of the National Assembly, with organizers saying some 8,500 people had joined as of 10:00 p.m. The main rally began in Yeouido, Seoul, shortly after participants arrived near the National Assembly, with student representat (The Korea Herald)
+
+**How it's being framed**
+- **Center:** The Korea Herald: “Students' rally against chief justice's impeachment ends after five hours” · Yonhap News (English): “(2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice”
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10978484) (center): Students' rally against chief justice's impeachment ends after five hours
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261223009152320) (center): (2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice
+
+
+## 10. SpaceX's Starship completes first full rocket recovery
+`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad following Monday's liftoff. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lo (The Korea Herald)
+
+**How it's being framed**
+- **Center:** The Korea Herald: “SpaceX's Starship completes first full rocket recovery” · CNBC: “SpaceX recovers Starship’s booster and spacecraft for the first time in test flight”
+
+**Read it yourself:**
+- [The Korea Herald](https://www.koreaherald.com/article/10978472) (center): SpaceX's Starship completes first full rocket recovery
+- [CNBC](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) (center): SpaceX recovers Starship’s booster and spacecraft for the first time in test flight
 
 
 ---
@@ -188,5 +178,7 @@ Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year se
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 1 matching article(s), latest: “First things first: A plan to deliver for American families” (The Hill)
-- [The Hill](https://thehill.com/opinion/congress-blog/6295850-democratic-congressional-priorities-2026/) (center): First things first: A plan to deliver for American families
+🆕 3 matching article(s), latest: “Anthropic’s AI models could get better at evading oversight, safety researchers warn” (The Verge)
+- [The Verge](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (lean-left): Anthropic’s AI models could get better at evading oversight, safety researchers warn
+- [Ars Technica](https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/) (center): US AI regulations, from principles to (a lack of) actions
+- [Axios](https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents) (center): Why AI giants publicize their own nightmares

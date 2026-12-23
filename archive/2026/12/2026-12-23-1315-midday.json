@@ -1,0 +1,720 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-23T18:15:00.141179+00:00",
+  "local_time": "Wednesday, December 23, 2026 · 1:15 PM EST",
+  "local_date": "Dec 23, 2026",
+  "slug": "2026-12-23-1315-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics",
+        "AI & Cybersecurity"
+      ],
+      "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more than enough votes to override a veto, but with the 119th Congress all but done , it's not clear how or when they would. Driving the news: Trump told the Wall Street Journal in an interview Tuesday,… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “China warns of countermeasures if U.S. proceeds with AI export controls”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Trump leaves open whether he’ll sign AI chip export control bill” · Axios: “Trump warns China chip curbs could force trade war, hinting at veto” · The Hill: “Trump warns chip export bill could drive stocks down ‘substantially’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Trump warns that chips bill passed unanimously by the House could drive down stocks” · Washington Examiner: “Constitutional quirk could allow Trump to block export control bill without veto”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 3
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+          "published": "2026-12-23T16:04:16+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
+          "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+          "published": "2026-12-23T14:00:15+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks",
+          "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks",
+          "published": "2026-12-23T12:21:00+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+          "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "published": "2026-12-23T12:34:04+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Constitutional quirk could allow Trump to block export control bill without veto",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843536/trump-export-control-bill-veto-constitutional-quirk/",
+          "published": "2026-12-23T17:08:14+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump warns chip export bill could drive stocks down ‘substantially’",
+          "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+          "published": "2026-12-23T03:19:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Holiday travel rush underway at Charlotte Airport",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE, N.C. (QUEEN CITY NEWS) -- The holiday travel rush is officially underway. Travel experts are predicting the busiest days for airline travel will be December 22, 26, 27 and 30. It could be a particularly busy time, since both Christmas and New Year's Day fall on Fridays this year. AAA estimates 3.6 million North [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel”"
+        },
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Hundreds of delays at Charlotte airport amid major storm: Track flights here” · WSOC-TV (ABC Charlotte): “Airlines waive change fees as storms disrupt holiday travel plans” · Queen City News (FOX 46): “Holiday travel rush underway at Charlotte Airport” · WCNC (NBC Charlotte): “Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hundreds of delays at Charlotte airport amid major storm: Track flights here",
+          "url": "https://www.wbtv.com/2026/12/23/99-delays-charlotte-airport-amid-major-storm-track-flights-here/",
+          "published": "2026-12-23T15:00:25+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "published": "2026-12-23T12:14:37+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel",
+          "url": "https://dailycaller.com/2026/12/23/ambassador-european-airport-amid-holiday-belgium-bill-white-biometric-border-check",
+          "published": "2026-12-23T16:12:30+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Airlines waive change fees as storms disrupt holiday travel plans",
+          "url": "https://www.wsoctv.com/news/local/travelers-brace-delays-holiday-storm-approaches-charlotte-douglas/24J7FAHVONBM5KNR4BDAVXUZIM/",
+          "published": "2026-12-23T17:50:09+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Holiday travel rush underway at Charlotte Airport",
+          "url": "https://www.qcnews.com/charlotte-airport/holiday-travel-rush-underway-at-charlotte-airport/",
+          "published": "2026-12-23T17:39:36+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c",
+          "published": "2026-12-23T17:14:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Clint Eastwood – a life in pictures",
+      "topics": [],
+      "summary": "The actor and director had a vast and varied career spanning eight decades, from classic westerns to knockabout comedy and noir thrillers. Here, we look back at his life and work ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Share your tributes and memories of Clint Eastwood Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “From Arnold Schwarzenegger to Martin Scorsese, tributes pour in for Clint Eastwood” · The Guardian (US): “Clint Eastwood – a life in pictures”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Clint Eastwood, Oscar-winning director and actor, dies at 96” · The Hill: “Trump remembers Clint Eastwood: ‘The coolest of them all’”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood” · Washington Examiner: “Joe Concha remembers Clint Eastwood: ‘He just did it all’”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 6,
+        "right": 2
+      },
+      "n_outlets": 10,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-23T04:01:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "From Arnold Schwarzenegger to Martin Scorsese, tributes pour in for Clint Eastwood",
+          "url": "https://www.pbs.org/newshour/arts/from-arnold-schwarzenegger-to-martin-scorsese-tributes-pour-in-for-clint-eastwood",
+          "published": "2026-12-23T16:19:28+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood",
+          "url": "https://dailycaller.com/2026/12/23/tributes-pour-in-hollywood-pays-tribute-clint-eastwood-steven-spielberg-morgan-freeman",
+          "published": "2026-12-23T17:55:26+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump remembers Clint Eastwood: ‘The coolest of them all’",
+          "url": "https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/",
+          "published": "2026-12-23T14:51:30+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Clint Eastwood – a life in pictures",
+          "url": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures",
+          "published": "2026-12-23T02:31:13+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Joe Concha remembers Clint Eastwood: ‘He just did it all’",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4843583/joe-concha-clint-eastwood-death/",
+          "published": "2026-12-23T17:00:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump and Israeli Prime Minister Gadi Eisenkot agreed during their first in-person meeting Tuesday not to allow Iran to develop chemical weapons and to revive a joint effort to refocus their strategy toward Iran, Eisenkot said after the meeting. Why it matters: While Eisenkot still believes the chemical weapons threat from Iran isn't imminent, he struck a much tougher tone during a briefing with reporters than he had before taking office. Driving the news: Iran's alleged development of chemical weapons was at the center of former Prime Minister Benjamin Netanyahu's argument that… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot” · The Guardian (World): “Eisenkot meeting shows Trump ready to move on from Netanyahu”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Trump says 'no immediate plan' for new military action against Iran” · Axios: “Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program” · The Hill: “Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says 'no immediate plan' for new military action against Iran",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+          "published": "2026-12-23T03:11:07+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "published": "2026-12-23T00:57:38+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+          "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+          "published": "2026-12-23T02:37:07+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+          "published": "2026-12-23T05:40:11+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "published": "2026-12-23T11:55:29+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran",
+          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+          "published": "2026-12-23T01:22:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "topics": [],
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Russian attacks on Ukraine kill at least 19 people before Christmas truce” · PBS NewsHour: “An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire” · The Korea Herald: “Russian attacks kill seven in Ukraine hours before Christmas truce”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Russian missiles kill civilians in Ukraine hours before holiday ceasefire” · Washington Examiner: “Russia launches drone and missile barrage targeting Kyiv just before Christmas ceasefire”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 2
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-23T06:21:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "published": "2026-12-23T17:21:09+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+          "published": "2026-12-23T15:19:55+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Russian attacks kill seven in Ukraine hours before Christmas truce",
+          "url": "https://www.koreaherald.com/article/10978470",
+          "published": "2026-12-23T03:20:48+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+          "published": "2026-12-23T16:58:24+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Russia launches drone and missile barrage targeting Kyiv just before Christmas ceasefire",
+          "url": "https://www.washingtonexaminer.com/news/world/4843453/russia-drone-missile-barrage-targeting-kyiv-christmas-ceasefire/",
+          "published": "2026-12-23T17:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Anthropic’s AI models could get better at evading oversight, safety researchers warn”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Anthropic's internal AI agents could cheat safety controls, report says” · Newsweek: “Anthropic Researcher Reveals AI 'Shadow Company' Running Operations”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T12:36:17+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "published": "2026-12-23T16:07:21+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic Researcher Reveals AI 'Shadow Company' Running Operations",
+          "url": "https://www.newsweek.com/anthropic-ai-shadow-company-agents-claude-metr-12862002",
+          "published": "2026-12-23T17:08:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Man charged in 1997 'Lady in the Lake' murder cold case in Catawba County",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Sun I. Pugh, 37, was found in Lake Norman with plastic ties and a boat anchor attached to her body on July 24, 1997. She was not identified until 2024. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Man who killed wife, son charged with murder in decades-old Catawba County ‘Lady in the Lake’ case” · WSOC-TV (ABC Charlotte): “Man charged in 1997 ‘Lady in the Lake’ cold case murder” · WCNC (NBC Charlotte): “Man charged in 1997 'Lady in the Lake' murder cold case in Catawba County” · Queen City News (FOX 46): “Man guilty of killing his wife and son charged with murder of \"Lady in the Lake\" cold case in Catawba County”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man who killed wife, son charged with murder in decades-old Catawba County ‘Lady in the Lake’ case",
+          "url": "https://www.wbtv.com/2026/12/23/man-who-killed-wife-son-charged-with-murder-decades-old-catawba-county-lady-lake-case/",
+          "published": "2026-12-23T16:57:47+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man charged in 1997 ‘Lady in the Lake’ cold case murder",
+          "url": "https://www.wsoctv.com/news/local/man-charged-1997-lady-lake-cold-case-murder/BP2YK5KQEJDCHAXUE6V3DPIILE/",
+          "published": "2026-12-23T17:50:55+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man charged in 1997 'Lady in the Lake' murder cold case in Catawba County",
+          "url": "https://www.wcnc.com/article/news/crime/man-charged-in-1997-lady-in-the-lake-murder-cold-case/275-f91d2158-5e25-4a79-843d-9a2dd6434fec",
+          "published": "2026-12-23T17:54:48+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man guilty of killing his wife and son charged with murder of \"Lady in the Lake\" cold case in Catawba County",
+          "url": "https://www.qcnews.com/crime-and-public-safety/man-guilty-of-killing-his-wife-and-son-charged-with-murder-of-lady-in-the-lake-cold-case-in-catawba-county/",
+          "published": "2026-12-23T16:50:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “China says foreign forces ‘exploiting’ hospitalised Jimmy Lai” · BBC News (World): “UK renews calls for release of Jimmy Lai following reports he is in hospital”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
+          "url": "https://www.channelnewsasia.com/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai-6733941",
+          "published": "2026-12-23T09:29:53+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+          "published": "2026-12-23T10:30:22+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T08:04:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Students' rally against chief justice's impeachment ends after five hours",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "Thousands of students from at least 24 universities across South Korea took to the streets of Seoul on Wednesday evening to protest the impeachment of Supreme Court Chief Justice Jo Hee-de. Participants began marching from Sinchon, Seoul, around 8 p.m. before arriving in front of the National Assembly, with organizers saying some 8,500 people had joined as of 10:00 p.m. The main rally began in Yeouido, Seoul, shortly after participants arrived near the National Assembly, with student representat (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Students' rally against chief justice's impeachment ends after five hours” · Yonhap News (English): “(2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Students' rally against chief justice's impeachment ends after five hours",
+          "url": "https://www.koreaherald.com/article/10978484",
+          "published": "2026-12-23T04:11:06+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice",
+          "url": "https://en.yna.co.kr/view/AEN20261223009152320",
+          "published": "2026-12-23T11:51:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "SpaceX's Starship completes first full rocket recovery",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad following Monday's liftoff. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lo (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “SpaceX's Starship completes first full rocket recovery” · CNBC: “SpaceX recovers Starship’s booster and spacecraft for the first time in test flight”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SpaceX's Starship completes first full rocket recovery",
+          "url": "https://www.koreaherald.com/article/10978472",
+          "published": "2026-12-23T03:22:15+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+          "published": "2026-12-23T13:27:10+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "3 matching article(s), latest: “Anthropic’s AI models could get better at evading oversight, safety researchers warn” (The Verge)",
+      "links": [
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "published": "2026-12-23T16:07:21+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "published": "2026-12-23T16:01:07+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why AI giants publicize their own nightmares",
+          "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+          "published": "2026-12-23T10:00:07+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 26,
+    "right": 8
+  },
+  "stats": {
+    "articles": 547,
+    "stories_found": 399,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

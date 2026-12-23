@@ -1,97 +1,91 @@
-# The Lighter Brief: Evening edition
-_Tuesday, December 22, 2026 · 9:57 PM EST · 263 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Wednesday, December 23, 2026 · 1:15 PM EST · 246 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. The U.S. lost measles elimination status. The CDC pitched a plan to get it back.
-`Health & Medicine` · Covered by 5 outlets
+## 1. Snow and heavy rains are making a mess of Christmas holiday travel
+`US Headlines` · Covered by 6 outlets
 
-The Centers for Disease Control and Prevention unveiled a measles elimination strategy Tuesday that aims to improve public trust and vaccine access, but stops short of directly urging Americans to get vaccinated. The U.S. lost its measles elimination status last month in the worst measles resurgence in decades. The big picture: The CDC's initial framework sets no specific budget or deadlines for regaining elimination status. This year alone, more than 9,000 confirmed cases have been reported in the U.S. — the most since 1991. Driving the news: The five-pillar framework outlines strategies for… (Axios)
-
-**Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status): The U.S. lost measles elimination status. The CDC pitched a plan to get it back.
-- [NPR](https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics): CDC releases a measles-response plan, but it's short on specifics
-- [The Hill](https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/): CDC unveils 5-part plan to stop measles outbreak
-- [NPR Health](https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases): CDC unveils plan to regain measles elimination status amid rising cases
-
-
-## 2. Red Cross blindsided by Trump's plan to buy its headquarters
-`US Headlines` · Covered by 5 outlets
-
-President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)
+Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast. (NPR)
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss): Trump confirms deal to sell historic property near White House to his library foundation
-- [NPR](https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library): Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation
-- [Axios](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation): Red Cross blindsided by Trump's plan to buy its headquarters
-- [The Hill](https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/): Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss): Severe weather threatens busy US holiday travel
+- [NPR](https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel): Snow and heavy rains are making a mess of Christmas holiday travel
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/christmas-travel-alert-heavy-rain-gusty-winds-and-flooding-concerns-before-a-cold-christmas-day/): Christmas travel alert: Heavy rain, gusty winds and flooding concerns before a cold Christmas day
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/heavy-rain-storms-christmas-eve-travel-impacts-severe-weather-flooding/275-dadb2e50-2209-4aba-98e6-af44dfc6e14c): Weather Alert: Heavy rain falling across Charlotte area, impacting holiday travel
 
 
-## 3. Hochul pardons 50 Cent in old drug case
-`Hip Hop & Celebrity` `US Headlines` · Covered by 4 outlets
-
-New York Gov. Kathy Hochul (D) on Tuesday granted a pardon to rapper and actor 50 Cent for a drug-related charge from more than three decades ago. The 51-year-old artist, whose real name is Curtis Jackson III, was convicted of criminal possession of a controlled substance and attempted criminal sale of a controlled substance about… (The Hill)
-
-**Read it yourself:**
-- [Newsweek](https://www.newsweek.com/entertainment/50-cent-net-worth-explained-as-kathy-hochul-grants-rapper-drug-pardon-12857274): 50 Cent Net Worth Explained as Kathy Hochul Grants Rapper Drug Pardon
-- [VIBE](https://www.vibe.com/news/entertainment/50-cent-drug-charges-pardoned-new-york-governor-1235208625/): 50 Cent’s Drug Possession Conviction Pardoned by New York Governor
-- [XXL](https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/): 50 Cent Granted Pardon for Years-Old Drug Possession Convictions
-- [The Hill](https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent/): Hochul pardons 50 Cent in old drug case
-
-
-## 4. Charlotte-Mecklenburg Schools Board faces scrutiny over secret $56,000 review
-`Charlotte` · Covered by 3 outlets
-
-Channel 9 is seeking answers about a $56,000 internal review of the Charlotte-Mecklenburg Schools Board after the board released a statement referencing concerns with its governance but did not make the review public. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [Newsweek](https://www.newsweek.com/california-school-board-member-charged-over-alleged-secret-recording-12855798): California School Board Member Charged Over Alleged Secret Recording
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/charlotte-mecklenburg-schools-board-faces-scrutiny-over-secret-56000-review/MIILBJUK2RGOZCN7RU5VDAFMEA/): Charlotte-Mecklenburg Schools Board faces scrutiny over secret $56,000 review
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/former-cms-board-member-questions-why-full-finding-of-internal-review-were-not-released/): Former CMS board member questions why full findings of internal review were not released
-
-
-## 5. CMPD’s ‘Shopping with Heroes’ gives Charlotte teens a holiday shopping spree and time to build trust
-`Charlotte` `US Headlines` · Covered by 3 outlets
-
-About 30 middle and high school students joined police officers and Carolina Panthers players for the annual event, which included girls for the first time (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/shopping-with-heroes-gives-charlotte-teens-a-holiday-shopping-spree/275-e2e13c6a-1dd9-48d7-bb60-adc78c57341b): CMPD’s ‘Shopping with Heroes’ gives Charlotte teens a holiday shopping spree and time to build trust
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/22/indescribable-charlotte-mecklenburg-police-take-local-students-holiday-shopping/): ‘Indescribable’: Charlotte-Mecklenburg police take local students holiday shopping
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cmpd-officers-go-christmas-shopping-with-teens-charlotte-premium-outlets/GXBQ3NAOFRHR3GF5YM3D5Q5HDY/): CMPD officers go Christmas shopping with teens at Charlotte Premium Outlets
-
-
-## 6. Strong storm system headed to the Carolinas ahead of Christmas
+## 2. Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program
 `US Headlines` · Covered by 4 outlets
 
-We will turn milder again for the afternoon, as high temperatures will climb into the low to mid-60s around the Charlotte area, and near 50 for the mountains. (Queen City News (FOX 46))
+President Trump and Israeli Prime Minister Gadi Eisenkot agreed during their first in-person meeting Tuesday not to allow Iran to develop chemical weapons and to revive a joint effort to refocus their strategy toward Iran, Eisenkot said after the meeting. Why it matters: While Eisenkot still believes the chemical weapons threat from Iran isn't imminent, he struck a much tougher tone during a briefing with reporters than he had before taking office. Driving the news: Iran's alleged development of chemical weapons was at the center of former Prime Minister Benjamin Netanyahu's argument that… (Axios)
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/american-airlines-warns-travelers-of-holiday-storms-that-may-delay-flights/275-a0c8b093-f723-477e-8464-d2f04cee2bda): Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss): Severe weather threatens busy US holiday travel
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/22/first-alert-heavy-rain-flood-risk-even-severe-storms-could-affect-christmas-travel/): First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/): Strong storm system headed to the Carolinas ahead of Christmas
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss): No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+- [NPR](https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel): Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel
+- [Axios](https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons): Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program
+- [The Hill](https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/): Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran
 
 
-## 7. Road reopens after train crashes into vehicle in Monroe: Police
+## 3. Bam Margera accused of DUI
+`Jamaica` · Covered by 3 outlets
+
+Police arrested Bam Margera in Florida for DUI, noting his blood alcohol levels significantly exceeded the legal limit. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/jamaican-bam-bam-ends-2026-high/): Jamaican (Bam Bam) ends 2026 on a high
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/bam-margera-accused-dui/KBISU73EB5AVHLOMQ5EVLZ5GDM/): Bam Margera accused of DUI
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/23/former-jackass-star-bam-margera-arrested-florida/): Former ‘Jackass’ star Bam Margera arrested in Florida
+
+
+## 4. Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
+`Charlotte` `US Headlines` · Covered by 2 outlets
+
+Officials are urging passengers to monitor their flight status, as well as the weather in Charlotte and at their destinations, before heading to the airport. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/23/99-delays-charlotte-airport-amid-major-storm-track-flights-here/): Hundreds of delays at Charlotte airport amid major storm: Track flights here
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c): Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
+
+
+## 5. Drake Claims 13 Spots On Canada’s Year-End Streaming Songs Chart
+`US Headlines` `Hip Hop & Celebrity` · Covered by 2 outlets
+
+Drake more than triples his entries on Billboard's Canadian streaming songs chart with 13 of the year's 100 most-played tracks. (AllHipHop)
+
+**Read it yourself:**
+- [Billboard](https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/): Bobby Helms’ ‘Jingle Bell Rock’ Tops Streaming Songs Chart for the First Time
+- [AllHipHop](https://allhiphop.com/news/drake-canada-year-end-streaming-songs-chart-2026/): Drake Claims 13 Spots On Canada’s Year-End Streaming Songs Chart
+
+
+## 6. Salisbury man charged with solicitation of child by electronic device
 `Charlotte` · Covered by 2 outlets
 
-Around 11:20 a.m. on Tuesday, police reported the crash at Old Charlotte Hwy and Rocky River Road. (Queen City News (FOX 46))
+A 39-year-old Salisbury man was arrested Tuesday and charged with solicitation of a child by an electronic device, according to a release from the Mooresville Police Department. (WSOC-TV (ABC Charlotte))
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/train-hits-car-in-monroe/275-e116a5ff-63f2-4d02-a803-b7566987f4c4): Train hits car in Monroe, roadway shutdown
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/union-county/monroe/road-closed-after-train-crashes-into-vehicle-in-monroe-police/): Road reopens after train crashes into vehicle in Monroe: Police
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/salisbury-man-charged-with-solicitation-child-by-electronic-device/AG6Y2OR6MZEP3IATIPPSZJNLY4/): Salisbury man charged with solicitation of child by electronic device
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/salisbury-north-carolina-man-arrested-child-sex-charges/275-69be2d85-3b6f-405b-9092-354dcde788c1): Salisbury man charged with solicitation of a child online
 
 
-## 8. ITA warns of likely fatal crashes over Yuletide season, with focus on Christmas Day
-`Jamaica` `US Headlines` · Covered by 1 outlet
+## 7. Jamaican woman organises fundraiser to restore water supply at alma mater
+`Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/22/ita-warns-likely-fatal-crashes-yuletide-season-focus-christmas-day/): ITA warns of likely fatal crashes over Yuletide season, with focus on Christmas Day
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/jamaican-woman-organises-fundraiser-restore-water-supply-alma-mater/): Jamaican woman organises fundraiser to restore water supply at alma mater
+
+
+## 8. St Vincent gov’t seeking to replace Cuban doctors in district clinics
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/st-vincent-govt-seeking-replace-cuban-doctors-district-clinics/): St Vincent gov’t seeking to replace Cuban doctors in district clinics
 
 
 ---
