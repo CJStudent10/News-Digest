@@ -1,164 +1,185 @@
-# My Daily Brief: Midday edition
-_Tuesday, December 22, 2026 · 1:18 PM EST · 545 articles from 39 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Evening edition
+_Tuesday, December 22, 2026 · 9:57 PM EST · 595 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 7 left · 22 center · 6 right
+**Sources linked in this edition:** 16 left · 26 center · 8 right
 
 ---
 
-## 1. Red Cross executives to meet with Trump officials after reports of headquarters sale
-`US Headlines` · Covered by 9 outlets (L 3 · C 3 · R 3)
+## 1. Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
+`US Headlines` · Covered by 12 outlets (L 3 · C 5 · R 4)
 
-Washington Post report says DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it was reported that the organization’s Washington DC headquarters could be sold by the US federal government to Donald Trump’s library foundation. The Washington Post reported that a $25m purchase of what is known as Red Cross Square – via negotiations led by Trump’s son Eric – had been agreed by General Services Administration (GSA) and library foundation for the city block on which the headquarters sits. Continue… (The Guardian (US))
+This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies,… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Red Cross executives to meet with Trump officials after reports of headquarters sale” · PBS NewsHour: “Trump says his library foundation is buying Red Cross headquarters for White House expansion project”
-- **Center:** Axios: “Red Cross blindsided by Trump's plan to buy its headquarters” · The Hill: “Trump administration moves to sell Red Cross headquarters to president’s library foundation”
-- **Right:** Fox News: “Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion” · Washington Examiner: “Trump says purchase of Red Cross headquarters will be part of White House expansion”
+- **Left:** The Guardian (US): “Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened” · PBS NewsHour: “What's at stake as Israel's Eisenkot meets with Trump”
+- **Center:** Axios: “Trump to size up Eisenkot and his staying power at their first meeting” · The Hill: “Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet”
+- **Right:** Fox News (World): “Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda” · Washington Examiner: “Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting”
 
 **Read it yourself:**
+- [Axios](https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu) (center): Trump to size up Eisenkot and his staying power at their first meeting
+- [The Guardian (US)](https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates) (lean-left): Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
+- [Fox News (World)](https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda) (right): Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda
+- [The Hill](https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/) (center): Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet
+- [PBS NewsHour](https://www.pbs.org/newshour/show/israeli-prime-minister-visit) (lean-left): What's at stake as Israel's Eisenkot meets with Trump
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/) (lean-right): Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting
+
+
+## 2. Red Cross blindsided by Trump's plan to buy its headquarters
+`US Headlines` · Covered by 9 outlets (L 4 · C 4 · R 1)
+
+President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)
+
+**How it's being framed**
+- **Left:** The Guardian (US): “Trump says cut-price deal to sell American Red Cross HQ will expand White House” · PBS NewsHour: “Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny”
+- **Center:** BBC News (World): “Trump confirms deal to sell historic property near White House to his library foundation” · Axios: “Red Cross blindsided by Trump's plan to buy its headquarters” · The Hill: “Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building”
+- **Right:** Washington Examiner: “Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale”
+
+**Read it yourself:**
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss) (center): Trump confirms deal to sell historic property near White House to his library foundation
+- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale) (lean-left): Trump says cut-price deal to sell American Red Cross HQ will expand White House
+- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/) (lean-right): Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale
 - [Axios](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation) (center): Red Cross blindsided by Trump's plan to buy its headquarters
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale) (lean-left): Red Cross executives to meet with Trump officials after reports of headquarters sale
-- [Fox News](https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion) (right): Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion
-- [The Hill](https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/) (center): Trump administration moves to sell Red Cross headquarters to president’s library foundation
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project) (lean-left): Trump says his library foundation is buying Red Cross headquarters for White House expansion project
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4842603/trump-purchase-red-cross-headquarters-part-of-white-house-expansion/) (lean-right): Trump says purchase of Red Cross headquarters will be part of White House expansion
+- [PBS NewsHour](https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny) (lean-left): Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny
+- [The Hill](https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/) (center): Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building
 
 
-## 2. China, EU push back on new US chip export legislation
-`Asia Business & Politics` `AI & Cybersecurity` `US Headlines` · Covered by 7 outlets (L 1 · C 6 · R 0)
+## 3. Clint Eastwood, colossus of American cinema over eight decades, dies aged 96
+· Covered by 11 outlets (L 3 · C 4 · R 4)
+
+After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading... (The Guardian (World))
+
+**How it's being framed**
+- **Left:** The Guardian (World): “Clint Eastwood, colossus of American cinema over eight decades, dies aged 96” · The Guardian (US): “Clint Eastwood – a life in pictures”
+- **Center:** Newsweek: “Clint Eastwood Dies at 96: Tributes Pour in for Film Legend” · WSOC-TV (ABC Charlotte): “Actor, director Clint Eastwood dies at 96”
+- **Right:** Fox News: “Clint Eastwood, Oscar-winning actor and director, dies at 96” · Washington Examiner: “Clint Eastwood, legendary actor and Oscar-winning director, dies at 96”
+
+**Read it yourself:**
+- [Newsweek](https://www.newsweek.com/entertainment/clint-eastwood-dies-at-96-tributes-pour-in-for-film-legend-12858000) (center): Clint Eastwood Dies at 96: Tributes Pour in for Film Legend
+- [The Guardian (World)](https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96) (lean-left): Clint Eastwood, colossus of American cinema over eight decades, dies aged 96
+- [Fox News](https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96) (right): Clint Eastwood, Oscar-winning actor and director, dies at 96
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/actor-director-clint-eastwood-dies-96/X7QTD2K7NFGGPAI43TQJ4JI3DQ/) (center): Actor, director Clint Eastwood dies at 96
+- [The Guardian (US)](https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures) (lean-left): Clint Eastwood – a life in pictures
+- [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/) (lean-right): Clint Eastwood, legendary actor and Oscar-winning director, dies at 96
+
+
+## 4. China, EU push back on new US chip export legislation
+`AI & Cybersecurity` `Asia Business & Politics` `US Headlines` · Covered by 7 outlets (L 2 · C 5 · R 0)
 
 Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports. European Council President António Costa took issue with the Multilateral Alignment of Technology… (The Hill)
 
 **How it's being framed**
-- **Left:** NPR: “China warns of countermeasures if U.S. enacts Congress' AI export controls”
-- **Center:** Deutsche Welle: “US Congress approves restrictions on AI chip exports” · CNBC: “Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation” · CNA (Channel NewsAsia): “China threatens 'countermeasures' over new US chip restrictions” · CNBC (Asia Economy): “House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout” · The Hill: “China, EU push back on new US chip export legislation”
+- **Left:** PBS NewsHour: “What a new bill to restrict AI chip exports means for the U.S. and China” · NPR: “China warns of countermeasures if U.S. enacts Congress' AI export controls”
+- **Center:** CNBC (Asia Economy): “House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout” · CNBC: “Trump leaves open whether he’ll sign AI chip export control bill” · The Hill: “China, EU push back on new US chip export legislation” · Deutsche Welle: “EU pushes back against new US export controls on AI chips”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf) (center): US Congress approves restrictions on AI chip exports
-- [NPR](https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls) (lean-left): China warns of countermeasures if U.S. enacts Congress' AI export controls
-- [CNBC](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) (center): Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation
-- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696) (center): China threatens 'countermeasures' over new US chip restrictions
 - [CNBC (Asia Economy)](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (center): House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
+- [PBS NewsHour](https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china) (lean-left): What a new bill to restrict AI chip exports means for the U.S. and China
+- [CNBC](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html) (center): Trump leaves open whether he’ll sign AI chip export control bill
+- [NPR](https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls) (lean-left): China warns of countermeasures if U.S. enacts Congress' AI export controls
 - [The Hill](https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/) (center): China, EU push back on new US chip export legislation
+- [Deutsche Welle](https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf) (center): EU pushes back against new US export controls on AI chips
 
 
-## 3. Trump to size up Eisenkot and his staying power at their first meeting
-`US Headlines` · Covered by 5 outlets (L 0 · C 3 · R 2)
+## 5. Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league
+`Korea` · Covered by 4 outlets (L 1 · C 2 · R 1)
 
-President Trump wants to use his first meeting with Gadi Eisenkot at Mar-a-Lago this evening to assess where the Israeli prime minister stands on key regional issues and how stable his new government is, U.S. officials say. Why it matters: Trump has never worked with an Israeli prime minister other than Benjamin Netanyahu and wants to forge a relationship with Eisenkot that yields diplomatic breakthroughs in Gaza, Lebanon, Syria and Saudi Arabia. "I feel good about the meeting. There is a lot of good spirit," Trump told Axios in a brief phone interview Tuesday. Driving the news: Eisenkot… (Axios)
-
-**How it's being framed**
-- **Center:** BBC News (World): “New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda” · Axios: “Trump to size up Eisenkot and his staying power at their first meeting” · The Hill: “Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet”
-- **Right:** Fox News (World): “Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda” · Washington Examiner: “Netanyahu warns ‘time is running out’ to attack Iran ahead of Trump-Eisenkot meeting”
-
-**Read it yourself:**
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss) (center): New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
-- [Fox News (World)](https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda) (right): Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda
-- [Axios](https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu) (center): Trump to size up Eisenkot and his staying power at their first meeting
-- [Washington Examiner](https://www.washingtonexaminer.com/news/world/4842464/netanyahu-warn-time-run-out-attack-iran-trump-eisenkot-meeting/) (lean-right): Netanyahu warns ‘time is running out’ to attack Iran ahead of Trump-Eisenkot meeting
-- [The Hill](https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/) (center): Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet
-
-
-## 4. Kim vows nuclear expansion ahead of potential Trump talks
-`Korea` `US Headlines` `Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
-
-North Korean leader Kim Jong-un has reaffirmed his commitment to expanding the country’s nuclear arsenal, effectively taking disarmament off the table ahead of any potential meeting with Donald Trump. The US President has frequently touted his personal rapport with Kim and signaled an eagerness to resume high-stakes diplomacy, but Pyongyang continues to draw the line — demanding recognition as a legitimate nuclear-armed state before engaging with Washington According to the Korean Central News A (The Korea Herald)
+Rockets star was one of three players to sign for life LeBron James is also an investor in Futures League Rep: ‘Nothing has changed with LeBron and Nike’ Kevin Durant’s business relationship with Nike came to a sudden end on Monday, after the sneaker giant terminated its deal with the NBA’s fifth all-time scorer and Houston Rockets star after nearly two decades. The reason, according to Durant in a statement that he released Monday night, was that he is also an investor in the Futures Basketball League – which is a competitor to Nike’s EYBL program for youth players. Durant has also backed… (The Guardian (US))
 
 **How it's being framed**
-- **Left:** NPR: “North Korean leader Kim calls for further expansion of nuclear forces in 2027”
-- **Center:** Yonhap News (English): “(2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting” · The Korea Herald: “Kim vows nuclear expansion ahead of potential Trump talks”
+- **Left:** The Guardian (US): “Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league”
+- **Center:** The Korea Herald: “Nike considers dropping LeBron James after cutting ties with Kevin Durant: Bloomberg” · CNBC: “Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract”
+- **Right:** Fox News: “LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming”
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261222003700315) (center): (2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting
-- [NPR](https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027) (lean-left): North Korean leader Kim calls for further expansion of nuclear forces in 2027
-- [The Korea Herald](https://www.koreaherald.com/article/10977286) (center): Kim vows nuclear expansion ahead of potential Trump talks
+- [The Korea Herald](https://www.koreaherald.com/article/10978317) (center): Nike considers dropping LeBron James after cutting ties with Kevin Durant: Bloomberg
+- [The Guardian (US)](https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league) (lean-left): Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league
+- [Fox News](https://www.foxnews.com/outkick-sports/lebron-james-stays-nike-kevin-durant-firing-jaylen-brown-fuming) (right): LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming
+- [CNBC](https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html) (center): Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract
 
 
-## 5. Trump bets old laws can contain new AI threats
-`AI & Cybersecurity` `US Headlines` · Covered by 3 outlets (L 1 · C 2 · R 0)
+## 6. Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote
+`Korea` `Charlotte Local` · Covered by 4 outlets (L 2 · C 1 · R 1)
 
-President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of artificial intelligence, even as pressure mounts on Washington to pass new laws. Why it matters: AI has made it easier to steal Americans' money , exploit their children and attack critical infrastructure . It also raises a harder legal question: How do you hold people and corporations accountable when autonomous machines cause harm on their own ? The administration's new memo catalogs dozens of existing enforcement powers but imposes no new safety requirements on the… (Axios)
+League’s 31st franchise awarded to ownership group led by Walmart heir Seattle in line for basketball return after SuperSonics relocated in 2008 Las Vegas landed an NBA expansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie. The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004. Continue reading... (The Guardian (US))
 
 **How it's being framed**
-- **Left:** PBS NewsHour: “Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans”
-- **Center:** Axios: “Trump bets old laws can contain new AI threats” · The Hill: “Trump task force says tools already in place to protect against AI threats”
+- **Left:** PBS NewsHour: “NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season” · The Guardian (US): “Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote”
+- **Center:** The Korea Herald: “NBA awards expansion franchise to Las Vegas for 2029-30 season”
+- **Right:** Fox News: “NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal”
 
 **Read it yourself:**
-- [Axios](https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws) (center): Trump bets old laws can contain new AI threats
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (lean-left): Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans
-- [The Hill](https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/) (center): Trump task force says tools already in place to protect against AI threats
+- [The Korea Herald](https://www.koreaherald.com/article/10978074) (center): NBA awards expansion franchise to Las Vegas for 2029-30 season
+- [PBS NewsHour](https://www.pbs.org/newshour/nation/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season) (lean-left): NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season
+- [Fox News](https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal) (right): NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal
+- [The Guardian (US)](https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball) (lean-left): Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote
 
 
-## 6. Lauren Boebert debuts Cameo account hours after resigning from Congress
-`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
+## 7. Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions
+`Charlotte Local` · Covered by 5 outlets (L 1 · C 4 · R 0)
 
-Former Colorado congresswoman is charging $333 for videos averaging 37 seconds Former Colorado congresswoman Lauren Boebert has started selling personalized video greetings on Cameo hours after abruptly resigning from Congress. According to her newly created page on Cameo – an online platform that, for a fee, offers celebrities and public figures a direct connection to fans – Boebert is currently charging $333 for videos averaging 37 seconds, with the ability to chat directly with her starting at $19.99. Continue reading... (The Guardian (US))
+Forecasters predict heavy rains and possible thunderstorms moving through central North Carolina starting on Wednesday and most of Thursday, which could be hazardous for holiday travel. (WFAE (Charlotte NPR))
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Lauren Boebert debuts Cameo account hours after resigning from Congress”
-- **Center:** The Hill: “Boebert launches Cameo account after House resignation”
-- **Right:** The Daily Caller: “Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office, Launches Cameo Account”
+- **Left:** WFAE (Charlotte NPR): “Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions”
+- **Center:** WCNC (NBC Charlotte): “Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms” · BBC News (US & Canada): “Severe weather threatens busy US holiday travel” · WBTV (CBS Charlotte): “First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas” · Queen City News (FOX 46): “Strong storm system headed to the Carolinas ahead of Christmas”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/) (center): Boebert launches Cameo account after House resignation
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress) (lean-left): Lauren Boebert debuts Cameo account hours after resigning from Congress
-- [The Daily Caller](https://dailycaller.com/2026/12/21/lauren-boebert-resigns-congress-cameo-account) (right): Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office, Launches Cameo Account
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/american-airlines-warns-travelers-of-holiday-storms-that-may-delay-flights/275-a0c8b093-f723-477e-8464-d2f04cee2bda) (center): Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms
+- [WFAE (Charlotte NPR)](https://www.wfae.org/2026-12-22/heavy-rains-central-nc-holiday-travel) (lean-left): Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss) (center): Severe weather threatens busy US holiday travel
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/22/first-alert-heavy-rain-flood-risk-even-severe-storms-could-affect-christmas-travel/) (center): First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas
+- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/) (center): Strong storm system headed to the Carolinas ahead of Christmas
 
 
-## 7. Huang says he’s ‘100 percent’ back as Nvidia CEO
-`AI & Cybersecurity` `Asia Business & Politics` · Covered by 2 outlets (L 0 · C 1 · R 1)
+## 8. Six members of Diego Maradona’s medical team convicted over footballer’s death
+· Covered by 7 outlets (L 3 · C 3 · R 1)
 
-Nvidia CEO Jensen Huang confirmed he was “100 percent” back as head of the company after his temporary resignation in November over his extramarital affair with an accused Chinese intelligence asset and his firm’s alleged involvement in a scheme to divert sensitive AI chips to China. Appearing on an episode of the podcast “No Priors,”… (The Hill)
+Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Center:** The Hill: “Huang says he’s ‘100 percent’ back as Nvidia CEO”
-- **Right:** New York Post: “Nvidia’s Jensen Huang says he’s ‘100% back’ after disastrous Capitol Hill testimony”
+- **Left:** The Guardian (World): “Six members of Diego Maradona’s medical team convicted over footballer’s death” · PBS NewsHour: “Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death”
+- **Center:** BBC News (World): “Six members of Maradona's medical team guilty of contributing to his death” · The Korea Herald: “Six personnel sentenced over Maradona's death” · Deutsche Welle: “Maradona's personal doctor sentenced to 10 years in prison”
+- **Right:** Washington Examiner: “Court sentences Diego Maradona’s medical team over soccer star’s death”
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/) (center): Huang says he’s ‘100 percent’ back as Nvidia CEO
-- [New York Post](https://nypost.com/2026/12/22/business/nvidias-jensen-huang-says-hes-100-back-after-disastrous-capitol-hill-testimony/) (lean-right): Nvidia’s Jensen Huang says he’s ‘100% back’ after disastrous Capitol Hill testimony
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss) (center): Six members of Maradona's medical team guilty of contributing to his death
+- [The Guardian (World)](https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death) (lean-left): Six members of Diego Maradona’s medical team convicted over footballer’s death
+- [Washington Examiner](https://www.washingtonexaminer.com/sports/4843101/diego-maradona-neurosurgeon-sentenced-10-years-death-homicide-eventual-intent/) (lean-right): Court sentences Diego Maradona’s medical team over soccer star’s death
+- [The Korea Herald](https://www.koreaherald.com/article/10978371) (center): Six personnel sentenced over Maradona's death
+- [PBS NewsHour](https://www.pbs.org/newshour/world/diego-maradonas-doctors-and-caregivers-receive-prison-sentences-for-soccer-icons-death) (lean-left): Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death
+- [Deutsche Welle](https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf) (center): Maradona's personal doctor sentenced to 10 years in prison
 
 
-## 8. Silfab Solar seeks creditor protection, looks for buyer amid Fort Mill plant controversy
-`Charlotte Local` · Covered by 2 outlets (L 1 · C 1 · R 0)
+## 9. FTC sues Roblox for allegedly misleading parents about child safety
+`AI & Cybersecurity` · Covered by 4 outlets (L 1 · C 3 · R 0)
 
-Silfab Solar, the company behind a controversial solar panel manufacturing plant in Fort Mill, says it is facing financial difficulties and is looking for a buyer.The company announced Monday that it has secured temporary protection from creditors in Canada and is seeking similar protections in the United States.Silfab Solar says it plans to keep its factories operating while pursuing a sale of the business.It's unclear what a potential sale could mean for the company's Fort Mill facility, which has faced community opposition over its use of industrial chemicals near homes and schools.The… (WFAE (Charlotte NPR))
+The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […] (The Verge)
 
 **How it's being framed**
-- **Left:** WFAE (Charlotte NPR): “Silfab Solar seeks creditor protection, looks for buyer amid Fort Mill plant controversy”
-- **Center:** WCNC (NBC Charlotte): “Silfab Solar files for creditor protection amid plans to sell business”
+- **Left:** The Verge: “FTC sues Roblox for allegedly misleading parents about child safety”
+- **Center:** The Record (Recorded Future News): “FTC sues Roblox, alleging it failed to protect children from predators” · BBC News (World): “US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims” · The Hill: “FTC, Utah, Pennsylvania file child safety lawsuit against Roblox”
 
 **Read it yourself:**
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/silfab-solar/silfab-solar-files-for-creditor-protection/275-2a9461f4-aa7e-4482-ba08-c6f38a8578a2) (center): Silfab Solar files for creditor protection amid plans to sell business
-- [WFAE (Charlotte NPR)](https://www.wfae.org/business/2026-12-22/silfab-solar-seeks-creditor-protection-looks-for-buyer-amid-fort-mill-plant-controversy) (lean-left): Silfab Solar seeks creditor protection, looks for buyer amid Fort Mill plant controversy
+- [The Record (Recorded Future News)](https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children) (center): FTC sues Roblox, alleging it failed to protect children from predators
+- [The Verge](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit) (lean-left): FTC sues Roblox for allegedly misleading parents about child safety
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss) (center): US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
+- [The Hill](https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/) (center): FTC, Utah, Pennsylvania file child safety lawsuit against Roblox
 
 
-## 9. Road reopens after train hits car in Monroe
-`Charlotte Local` `US Headlines` · Covered by 3 outlets (L 0 · C 3 · R 0)
+## 10. Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital
+`Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
 
-The railroad tracks at Old Charlotte Highway and Rocky River Road have reopened after a train crashed into car in Monroe Tuesday morning. (WSOC-TV (ABC Charlotte))
+Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “Road reopens after train hits car in Monroe” · WCNC (NBC Charlotte): “Train hits car in Monroe, roadway shutdown” · Queen City News (FOX 46): “Monroe Police chase ends after car hits deer”
+- **Left:** The Guardian (World): “Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital”
+- **Center:** BBC News (Asia): “UK calls for release of Jimmy Lai following reports of hospitalisation” · CNA (Channel NewsAsia): “Hong Kong's Jimmy Lai hospitalised”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/train-crash-shuts-down-monroe-roadway/3V2UBBOXZVAGRGGBLXSFKKXNLE/) (center): Road reopens after train hits car in Monroe
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/traffic/train-hits-car-in-monroe/275-e116a5ff-63f2-4d02-a803-b7566987f4c4) (center): Train hits car in Monroe, roadway shutdown
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/monroe-police-chase-ends-after-car-hits-deer/) (center): Monroe Police chase ends after car hits deer
-
-
-## 10. Security Council picks top official Pollard as interim UN chief
-`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
-
-The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief. The Security Council, tasked with settling on a candidate to replace outgoing Secretary-General Antonio Guterres, has been locked since July in a complex selection process, which has hit an impasse. The deadlock is reportedly because Britain will not accept the Emirati candidate for the post, Lana Nusseibeh (The Korea Herald)
-
-**How it's being framed**
-- **Center:** The Korea Herald: “Security Council picks top official Pollard as interim UN chief” · Deutsche Welle: “UN Security Council taps first interim secretary-general in 65 years”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10977335) (center): Security Council picks top official Pollard as interim UN chief
-- [Deutsche Welle](https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf) (center): UN Security Council taps first interim secretary-general in 65 years
+- [BBC News (Asia)](https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss) (center): UK calls for release of Jimmy Lai following reports of hospitalisation
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital) (lean-left): Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital
+- [CNA (Channel NewsAsia)](https://www.channelnewsasia.com/east-asia/jimmy-lai-hospitalised-hong-kong-health-issues-6732146) (center): Hong Kong's Jimmy Lai hospitalised
 
 
 ---
@@ -167,6 +188,5 @@ The United Nations Security Council voted Monday to name Catherine Pollard, a to
 
 ### What is happening with AI regulation in the US and EU?
 
-🆕 2 matching article(s), latest: “Anthropic is undermining human control of Claude – while gunning for a monopoly” (Fox News)
-- [Fox News](https://www.foxnews.com/opinion/anthropic-undermining-human-control-claude-gunning-monopoly) (right): Anthropic is undermining human control of Claude – while gunning for a monopoly
+🆕 1 matching article(s), latest: “First things first: A plan to deliver for American families” (The Hill)
 - [The Hill](https://thehill.com/opinion/congress-blog/6295850-democratic-congressional-priorities-2026/) (center): First things first: A plan to deliver for American families

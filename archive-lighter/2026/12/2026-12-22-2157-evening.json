@@ -1,0 +1,403 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-23T02:57:31.623147+00:00",
+  "local_time": "Tuesday, December 22, 2026 · 9:57 PM EST",
+  "local_date": "Dec 22, 2026",
+  "slug": "2026-12-22-2157-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "The Centers for Disease Control and Prevention unveiled a measles elimination strategy Tuesday that aims to improve public trust and vaccine access, but stops short of directly urging Americans to get vaccinated. The U.S. lost its measles elimination status last month in the worst measles resurgence in decades. The big picture: The CDC's initial framework sets no specific budget or deadlines for regaining elimination status. This year alone, more than 9,000 confirmed cases have been reported in the U.S. — the most since 1991. Driving the news: The five-pillar framework outlines strategies for… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
+          "url": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
+          "published": "2026-12-22T19:53:59+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+          "published": "2026-12-22T17:51:18+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CDC unveils 5-part plan to stop measles outbreak",
+          "url": "https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/",
+          "published": "2026-12-22T17:44:32+00:00"
+        },
+        {
+          "source": "NPR Health",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+          "published": "2026-12-22T23:17:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Red Cross blindsided by Trump's plan to buy its headquarters",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T01:08:35+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "published": "2026-12-22T15:48:40+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
+          "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+          "published": "2026-12-22T18:02:06+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building",
+          "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
+          "published": "2026-12-23T00:00:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Hochul pardons 50 Cent in old drug case",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "New York Gov. Kathy Hochul (D) on Tuesday granted a pardon to rapper and actor 50 Cent for a drug-related charge from more than three decades ago. The 51-year-old artist, whose real name is Curtis Jackson III, was convicted of criminal possession of a controlled substance and attempted criminal sale of a controlled substance about… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "50 Cent Net Worth Explained as Kathy Hochul Grants Rapper Drug Pardon",
+          "url": "https://www.newsweek.com/entertainment/50-cent-net-worth-explained-as-kathy-hochul-grants-rapper-drug-pardon-12857274",
+          "published": "2026-12-23T02:53:37+00:00"
+        },
+        {
+          "source": "VIBE",
+          "lean": "center",
+          "bucket": "center",
+          "title": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
+          "url": "https://www.vibe.com/news/entertainment/50-cent-drug-charges-pardoned-new-york-governor-1235208625/",
+          "published": "2026-12-22T22:27:16+00:00"
+        },
+        {
+          "source": "XXL",
+          "lean": "center",
+          "bucket": "center",
+          "title": "50 Cent Granted Pardon for Years-Old Drug Possession Convictions",
+          "url": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
+          "published": "2026-12-22T20:12:18+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hochul pardons 50 Cent in old drug case",
+          "url": "https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent/",
+          "published": "2026-12-22T20:54:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Charlotte-Mecklenburg Schools Board faces scrutiny over secret $56,000 review",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Channel 9 is seeking answers about a $56,000 internal review of the Charlotte-Mecklenburg Schools Board after the board released a statement referencing concerns with its governance but did not make the review public. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "California School Board Member Charged Over Alleged Secret Recording",
+          "url": "https://www.newsweek.com/california-school-board-member-charged-over-alleged-secret-recording-12855798",
+          "published": "2026-12-23T02:31:58+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte-Mecklenburg Schools Board faces scrutiny over secret $56,000 review",
+          "url": "https://www.wsoctv.com/news/local/charlotte-mecklenburg-schools-board-faces-scrutiny-over-secret-56000-review/MIILBJUK2RGOZCN7RU5VDAFMEA/",
+          "published": "2026-12-22T19:50:50+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Former CMS board member questions why full findings of internal review were not released",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/former-cms-board-member-questions-why-full-finding-of-internal-review-were-not-released/",
+          "published": "2026-12-23T00:44:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "CMPD’s ‘Shopping with Heroes’ gives Charlotte teens a holiday shopping spree and time to build trust",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "About 30 middle and high school students joined police officers and Carolina Panthers players for the annual event, which included girls for the first time (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD’s ‘Shopping with Heroes’ gives Charlotte teens a holiday shopping spree and time to build trust",
+          "url": "https://www.wcnc.com/article/news/local/shopping-with-heroes-gives-charlotte-teens-a-holiday-shopping-spree/275-e2e13c6a-1dd9-48d7-bb60-adc78c57341b",
+          "published": "2026-12-23T01:55:24+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Indescribable’: Charlotte-Mecklenburg police take local students holiday shopping",
+          "url": "https://www.wbtv.com/2026/12/22/indescribable-charlotte-mecklenburg-police-take-local-students-holiday-shopping/",
+          "published": "2026-12-22T20:27:39+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD officers go Christmas shopping with teens at Charlotte Premium Outlets",
+          "url": "https://www.wsoctv.com/news/local/cmpd-officers-go-christmas-shopping-with-teens-charlotte-premium-outlets/GXBQ3NAOFRHR3GF5YM3D5Q5HDY/",
+          "published": "2026-12-22T23:09:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Strong storm system headed to the Carolinas ahead of Christmas",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "We will turn milder again for the afternoon, as high temperatures will climb into the low to mid-60s around the Charlotte area, and near 50 for the mountains. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/american-airlines-warns-travelers-of-holiday-storms-that-may-delay-flights/275-a0c8b093-f723-477e-8464-d2f04cee2bda",
+          "published": "2026-12-22T12:11:33+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Severe weather threatens busy US holiday travel",
+          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:07:08+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas",
+          "url": "https://www.wbtv.com/2026/12/22/first-alert-heavy-rain-flood-risk-even-severe-storms-could-affect-christmas-travel/",
+          "published": "2026-12-23T00:02:14+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong storm system headed to the Carolinas ahead of Christmas",
+          "url": "https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/",
+          "published": "2026-12-22T12:18:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Road reopens after train crashes into vehicle in Monroe: Police",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Around 11:20 a.m. on Tuesday, police reported the crash at Old Charlotte Hwy and Rocky River Road. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Train hits car in Monroe, roadway shutdown",
+          "url": "https://www.wcnc.com/article/traffic/train-hits-car-in-monroe/275-e116a5ff-63f2-4d02-a803-b7566987f4c4",
+          "published": "2026-12-23T01:47:43+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Road reopens after train crashes into vehicle in Monroe: Police",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/union-county/monroe/road-closed-after-train-crashes-into-vehicle-in-monroe-police/",
+          "published": "2026-12-22T16:49:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "ITA warns of likely fatal crashes over Yuletide season, with focus on Christmas Day",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "ITA warns of likely fatal crashes over Yuletide season, with focus on Christmas Day",
+          "url": "https://www.jamaicaobserver.com/2026/12/22/ita-warns-likely-fatal-crashes-yuletide-season-focus-christmas-day/",
+          "published": "2026-12-23T02:18:26+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 3,
+    "center": 22,
+    "right": 0
+  },
+  "stats": {
+    "articles": 263,
+    "stories_found": 216,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

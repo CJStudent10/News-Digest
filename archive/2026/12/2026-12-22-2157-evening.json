@@ -1,0 +1,768 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-23T02:57:07.619310+00:00",
+  "local_time": "Tuesday, December 22, 2026 · 9:57 PM EST",
+  "local_date": "Dec 22, 2026",
+  "slug": "2026-12-22-2157-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies,… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened” · PBS NewsHour: “What's at stake as Israel's Eisenkot meets with Trump”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Trump to size up Eisenkot and his staying power at their first meeting” · The Hill: “Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda” · Washington Examiner: “Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 5,
+        "right": 4
+      },
+      "n_outlets": 12,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+          "url": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+          "published": "2026-12-22T17:55:52+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "published": "2026-12-23T00:59:26+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+          "published": "2026-12-22T11:00:22+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet",
+          "url": "https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/",
+          "published": "2026-12-22T17:55:40+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What's at stake as Israel's Eisenkot meets with Trump",
+          "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
+          "published": "2026-12-22T23:55:02+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
+          "published": "2026-12-23T01:32:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Red Cross blindsided by Trump's plan to buy its headquarters",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. The latest: Trump said in a Truth Social post Tuesday that the primary purpose of the purchase would be to expand White House facilities, including additional… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump says cut-price deal to sell American Red Cross HQ will expand White House” · PBS NewsHour: “Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Trump confirms deal to sell historic property near White House to his library foundation” · Axios: “Red Cross blindsided by Trump's plan to buy its headquarters” · The Hill: “Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T01:08:35+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+          "published": "2026-12-22T20:09:51+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
+          "published": "2026-12-23T01:39:22+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
+          "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+          "published": "2026-12-22T18:02:06+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+          "published": "2026-12-22T23:40:44+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building",
+          "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
+          "published": "2026-12-23T00:00:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+      "topics": [],
+      "summary": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Clint Eastwood, colossus of American cinema over eight decades, dies aged 96” · The Guardian (US): “Clint Eastwood – a life in pictures”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “Clint Eastwood Dies at 96: Tributes Pour in for Film Legend” · WSOC-TV (ABC Charlotte): “Actor, director Clint Eastwood dies at 96”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Clint Eastwood, Oscar-winning actor and director, dies at 96” · Washington Examiner: “Clint Eastwood, legendary actor and Oscar-winning director, dies at 96”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 4
+      },
+      "n_outlets": 11,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clint Eastwood Dies at 96: Tributes Pour in for Film Legend",
+          "url": "https://www.newsweek.com/entertainment/clint-eastwood-dies-at-96-tributes-pour-in-for-film-legend-12858000",
+          "published": "2026-12-23T02:26:50+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "published": "2026-12-23T02:07:09+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
+          "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96",
+          "published": "2026-12-23T01:56:56+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Actor, director Clint Eastwood dies at 96",
+          "url": "https://www.wsoctv.com/news/local/actor-director-clint-eastwood-dies-96/X7QTD2K7NFGGPAI43TQJ4JI3DQ/",
+          "published": "2026-12-23T02:01:28+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Clint Eastwood – a life in pictures",
+          "url": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures",
+          "published": "2026-12-23T02:31:13+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Clint Eastwood, legendary actor and Oscar-winning director, dies at 96",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/",
+          "published": "2026-12-23T01:59:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "China, EU push back on new US chip export legislation",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports. European Council President António Costa took issue with the Multilateral Alignment of Technology… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “What a new bill to restrict AI chip exports means for the U.S. and China” · NPR: “China warns of countermeasures if U.S. enacts Congress' AI export controls”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC (Asia Economy): “House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout” · CNBC: “Trump leaves open whether he’ll sign AI chip export control bill” · The Hill: “China, EU push back on new US chip export legislation” · Deutsche Welle: “EU pushes back against new US export controls on AI chips”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 5,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC (Asia Economy)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "published": "2026-12-22T17:04:39+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+          "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+          "published": "2026-12-22T23:45:05+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+          "published": "2026-12-22T22:38:03+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+          "published": "2026-12-22T13:19:50+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China, EU push back on new US chip export legislation",
+          "url": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
+          "published": "2026-12-22T14:23:53+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "EU pushes back against new US export controls on AI chips",
+          "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-22T19:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Rockets star was one of three players to sign for life LeBron James is also an investor in Futures League Rep: ‘Nothing has changed with LeBron and Nike’ Kevin Durant’s business relationship with Nike came to a sudden end on Monday, after the sneaker giant terminated its deal with the NBA’s fifth all-time scorer and Houston Rockets star after nearly two decades. The reason, according to Durant in a statement that he released Monday night, was that he is also an investor in the Futures Basketball League – which is a competitor to Nike’s EYBL program for youth players. Durant has also backed… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Nike considers dropping LeBron James after cutting ties with Kevin Durant: Bloomberg” · CNBC: “Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nike considers dropping LeBron James after cutting ties with Kevin Durant: Bloomberg",
+          "url": "https://www.koreaherald.com/article/10978317",
+          "published": "2026-12-23T02:14:40+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+          "published": "2026-12-22T12:45:06+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming",
+          "url": "https://www.foxnews.com/outkick-sports/lebron-james-stays-nike-kevin-durant-firing-jaylen-brown-fuming",
+          "published": "2026-12-22T23:59:31+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+          "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+          "published": "2026-12-22T17:03:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+      "topics": [
+        "Korea",
+        "Charlotte Local"
+      ],
+      "summary": "League’s 31st franchise awarded to ownership group led by Walmart heir Seattle in line for basketball return after SuperSonics relocated in 2008 Las Vegas landed an NBA expansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie. The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season” · The Guardian (US): “Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “NBA awards expansion franchise to Las Vegas for 2029-30 season”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NBA awards expansion franchise to Las Vegas for 2029-30 season",
+          "url": "https://www.koreaherald.com/article/10978074",
+          "published": "2026-12-23T00:52:11+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+          "url": "https://www.pbs.org/newshour/nation/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season",
+          "published": "2026-12-22T22:24:22+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal",
+          "url": "https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal",
+          "published": "2026-12-23T00:22:07+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+          "published": "2026-12-23T01:09:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Forecasters predict heavy rains and possible thunderstorms moving through central North Carolina starting on Wednesday and most of Thursday, which could be hazardous for holiday travel. (WFAE (Charlotte NPR))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions”"
+        },
+        {
+          "lean": "center",
+          "framing": "WCNC (NBC Charlotte): “Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms” · BBC News (US & Canada): “Severe weather threatens busy US holiday travel” · WBTV (CBS Charlotte): “First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas” · Queen City News (FOX 46): “Strong storm system headed to the Carolinas ahead of Christmas”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/american-airlines-warns-travelers-of-holiday-storms-that-may-delay-flights/275-a0c8b093-f723-477e-8464-d2f04cee2bda",
+          "published": "2026-12-22T12:11:33+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Heavy rains expected in central NC ahead of Christmas could create hazardous travel conditions",
+          "url": "https://www.wfae.org/2026-12-22/heavy-rains-central-nc-holiday-travel",
+          "published": "2026-12-22T17:59:40+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Severe weather threatens busy US holiday travel",
+          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:07:08+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "First Alert: Heavy rain, flood risk, severe storms could affect Christmas travel in Carolinas",
+          "url": "https://www.wbtv.com/2026/12/22/first-alert-heavy-rain-flood-risk-even-severe-storms-could-affect-christmas-travel/",
+          "published": "2026-12-23T00:02:14+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Strong storm system headed to the Carolinas ahead of Christmas",
+          "url": "https://www.qcnews.com/weather/weather-forecast/strong-storm-system-headed-to-the-carolinas-ahead-of-christmas/",
+          "published": "2026-12-22T12:18:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "topics": [],
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Six members of Diego Maradona’s medical team convicted over footballer’s death” · PBS NewsHour: “Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Six members of Maradona's medical team guilty of contributing to his death” · The Korea Herald: “Six personnel sentenced over Maradona's death” · Deutsche Welle: “Maradona's personal doctor sentenced to 10 years in prison”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Court sentences Diego Maradona’s medical team over soccer star’s death”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T17:58:06+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "published": "2026-12-22T15:57:53+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Court sentences Diego Maradona’s medical team over soccer star’s death",
+          "url": "https://www.washingtonexaminer.com/sports/4843101/diego-maradona-neurosurgeon-sentenced-10-years-death-homicide-eventual-intent/",
+          "published": "2026-12-22T23:25:57+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Six personnel sentenced over Maradona's death",
+          "url": "https://www.koreaherald.com/article/10978371",
+          "published": "2026-12-23T02:28:52+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death",
+          "url": "https://www.pbs.org/newshour/world/diego-maradonas-doctors-and-caregivers-receive-prison-sentences-for-soccer-icons-death",
+          "published": "2026-12-22T18:57:57+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Maradona's personal doctor sentenced to 10 years in prison",
+          "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-22T16:46:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “FTC sues Roblox for allegedly misleading parents about child safety”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Record (Recorded Future News): “FTC sues Roblox, alleging it failed to protect children from predators” · BBC News (World): “US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims” · The Hill: “FTC, Utah, Pennsylvania file child safety lawsuit against Roblox”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Record (Recorded Future News)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+          "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+          "published": "2026-12-22T18:14:00+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+          "published": "2026-12-22T15:19:40+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T11:56:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FTC, Utah, Pennsylvania file child safety lawsuit against Roblox",
+          "url": "https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/",
+          "published": "2026-12-22T17:37:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (Asia): “UK calls for release of Jimmy Lai following reports of hospitalisation” · CNA (Channel NewsAsia): “Hong Kong's Jimmy Lai hospitalised”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UK calls for release of Jimmy Lai following reports of hospitalisation",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T02:01:15+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+          "published": "2026-12-22T14:11:48+00:00"
+        },
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hong Kong's Jimmy Lai hospitalised",
+          "url": "https://www.channelnewsasia.com/east-asia/jimmy-lai-hospitalised-hong-kong-health-issues-6732146",
+          "published": "2026-12-22T13:04:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “First things first: A plan to deliver for American families” (The Hill)",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "First things first: A plan to deliver for American families",
+          "url": "https://thehill.com/opinion/congress-blog/6295850-democratic-congressional-priorities-2026/",
+          "published": "2026-12-22T16:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 16,
+    "center": 26,
+    "right": 8
+  },
+  "stats": {
+    "articles": 595,
+    "stories_found": 420,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
