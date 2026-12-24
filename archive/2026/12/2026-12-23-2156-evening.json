@@ -1,0 +1,756 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-24T02:56:01.979820+00:00",
+  "local_time": "Wednesday, December 23, 2026 · 9:56 PM EST",
+  "local_date": "Dec 23, 2026",
+  "slug": "2026-12-23-2156-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "topics": [
+        "Asia Business & Politics",
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more than enough votes to override a veto, but with the 119th Congress all but done , it's not clear how or when they would. Driving the news: Trump told the Wall Street Journal in an interview Tuesday,… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “China reportedly considering rare earth export ban after US curbs on AI chips”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNA (Channel NewsAsia): “China weighs broader rare earth curbs in response to US chip Bill: Sources” · CNBC: “Trump leaves open whether he’ll sign AI chip export control bill” · Axios: “Trump warns China chip curbs could force trade war, hinting at veto” · The Hill: “Trump caught in chip fight”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Trump warns that chips bill passed unanimously by the House could drive down stocks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 6,
+        "right": 1
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNA (Channel NewsAsia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+          "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+          "published": "2026-12-23T10:29:15+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "published": "2026-12-23T17:14:53+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks",
+          "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks",
+          "published": "2026-12-23T12:21:00+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+          "published": "2026-12-23T16:04:16+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+          "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "published": "2026-12-23T12:34:04+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump caught in chip fight",
+          "url": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
+          "published": "2026-12-23T22:13:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Rain adds challenge for Charlotte holiday travelers",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE, N.C. (QUEEN CITY NEWS) -- With Christmas just two days away, holiday travelers are hitting the roads to spend time with family and friends, but rainy weather is adding another challenge to their journeys. Rain fell across the Charlotte area Wednesday, leaving motorists navigating wet roads as they headed toward their holiday destinations. Despite [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Snow and heavy rains are making a mess of Christmas holiday travel”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Severe weather threatens busy US holiday travel” · WSOC-TV (ABC Charlotte): “Holiday travelers face chaos as storms disrupt Charlotte airport schedules” · Queen City News (FOX 46): “Rain adds challenge for Charlotte holiday travelers” · WCNC (NBC Charlotte): “More than 600 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Severe weather threatens busy US holiday travel",
+          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T12:54:11+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+          "published": "2026-12-23T17:19:49+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel",
+          "url": "https://dailycaller.com/2026/12/23/ambassador-european-airport-amid-holiday-belgium-bill-white-biometric-border-check",
+          "published": "2026-12-23T16:12:30+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Holiday travelers face chaos as storms disrupt Charlotte airport schedules",
+          "url": "https://www.wsoctv.com/news/local/holiday-travelers-face-chaos-storms-disrupt-charlotte-airport-schedules/PIJF447CZRCS7GEJ55JDWHQMEY/",
+          "published": "2026-12-23T22:34:02+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rain adds challenge for Charlotte holiday travelers",
+          "url": "https://www.qcnews.com/charlotte/rain-adds-challenge-for-charlotte-holiday-travelers/",
+          "published": "2026-12-23T21:59:00+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "More than 600 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel",
+          "url": "https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c",
+          "published": "2026-12-24T02:24:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "US and China agree to extend trade truce for another six months",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months” · The Guardian (US): “US and China agree to extend trade truce for another six months”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “U.S., China extend trade truce by six months as Trump weighs AI chip export bill” · BBC News (World): “US and China agree to extend trade truce by six months” · The Hill: “Bessent announces extension of US-China trade deal”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump, Xi agree to six-month extension of US-China trade deal”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "published": "2026-12-23T22:12:49+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+          "published": "2026-12-23T22:24:08+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump, Xi agree to six-month extension of US-China trade deal",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
+          "published": "2026-12-23T21:56:05+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T00:39:29+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US and China agree to extend trade truce for another six months",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "published": "2026-12-23T22:48:12+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Bessent announces extension of US-China trade deal",
+          "url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
+          "published": "2026-12-23T21:55:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump remembers Clint Eastwood: ‘The coolest of them all’",
+      "topics": [],
+      "summary": "President Trump praised the late actor Clint Eastwood as “fantastic,” honoring his career and political views after the 96-year-old passed away Tuesday. “Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies. He had a style that was unique — The coolest of them all!” Trump… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Remembering Clint Eastwood and his legacy in American cinema”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “How Hollywood gunslinger Clint Eastwood turned his sights on local politics” · Newsweek: “Clint Eastwood’s Final Legacy Faces a Race Against Time” · The Hill: “Trump remembers Clint Eastwood: ‘The coolest of them all’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’” · The Daily Caller: “Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 3
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+          "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T21:08:04+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Remembering Clint Eastwood and his legacy in American cinema",
+          "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
+          "published": "2026-12-23T23:20:33+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
+          "url": "https://www.foxnews.com/entertainment/clint-eastwoods-daughter-says-shell-always-remember-her-father-his-tender-heart",
+          "published": "2026-12-23T21:56:21+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Clint Eastwood’s Final Legacy Faces a Race Against Time",
+          "url": "https://www.newsweek.com/clint-eastwoods-final-legacy-faces-a-race-against-time-12865928",
+          "published": "2026-12-24T02:40:02+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood",
+          "url": "https://dailycaller.com/2026/12/23/tributes-pour-in-hollywood-pays-tribute-clint-eastwood-steven-spielberg-morgan-freeman",
+          "published": "2026-12-23T17:55:26+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump remembers Clint Eastwood: ‘The coolest of them all’",
+          "url": "https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/",
+          "published": "2026-12-23T14:51:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – as it happened",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Three advocacy groups filed suit in federal court to block recent state department directive, arguing it violates rights to due process and equal protection under the law Trump administration blocked from deporting Somali immigrants admitted as refugees Sign up for the Breaking News US email More now on the impacts of the US export crackdown in the wake of Nvidia boss Jensen Huang admitting to an affair with an alleged Chinese spy. Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips , a product that has become the… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – as it happened” · PBS NewsHour: “Federal judge halts Trump administration's plan to deport thousands of Somali refugees” · Al Jazeera English: “US judge halts Trump administration’s bid to expel Somali refugees”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Federal judge pauses Trump administration’s plan to deport Somali refugees”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Federal judge pauses Trump administration’s plan to deport Somali refugees",
+          "url": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/",
+          "published": "2026-12-23T18:40:40+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+          "published": "2026-12-24T00:48:59+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
+          "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
+          "published": "2026-12-23T21:00:35+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+          "published": "2026-12-23T19:46:43+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+          "published": "2026-12-24T01:12:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Democrats draw a line at the Red Cross",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Congressional Democrats are preparing for a Washington battle with President Trump over the headquarters of an organization born out of the suffering of America's Civil War. Why it matters: Democrats insist they want to spend their first 100 days in power addressing voters' concerns about affordability . But Trump is daring them to fight on his preferred terrain: land use, real estate development and D.C. beautification. \"They're basically stealing this building, and we can't let this stand,\" Rep. Rosa DeLauro (D-Conn.), the incoming chair of the House Appropriations Committee, said on MS… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ” · Al Jazeera English: “Why are Democrats calling out Trump’s $25m Red Cross building deal?”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Democrats draw a line at the Red Cross” · The Hill: “Trump eyes Red Cross building for White House complex: What to know”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Legal showdown expected over Trump library foundation’s purchase of Red Cross headquarters”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats draw a line at the Red Cross",
+          "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+          "published": "2026-12-23T10:10:05+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+          "published": "2026-12-23T11:41:43+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Legal showdown expected over Trump library foundation’s purchase of Red Cross headquarters",
+          "url": "https://www.washingtonexaminer.com/news/justice/4843465/legal-showdown-expected-trump-library-foundation-purchase-red-cross-headquarters/",
+          "published": "2026-12-23T22:29:57+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump eyes Red Cross building for White House complex: What to know",
+          "url": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
+          "published": "2026-12-23T14:59:52+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal",
+          "published": "2026-12-23T21:54:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Ruling party says it will wait for dialogue with students protesting chief justice's impeachment",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "The ruling Democratic Party of Korea said Wednesday it will \"humbly wait\" for an opportunity for dialogue as thousands of university students marched toward the National Assembly protesting the impeachment of Supreme Court Chief Justice Jo Hee-de. \"We will humbly wait for an opportunity to talk, keeping the door to dialogue open,\" Rep. Park Sung-joon, the ruling party's chief spokesperson, said in a written statement. Park said party leader Rep. Kim Min-seok has been taking the students' voices (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “South Korean students protest ousting of Supreme Court chief justice”"
+        },
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice” · The Korea Herald: “Ruling party says it will wait for dialogue with students protesting chief justice's impeachment”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice",
+          "url": "https://en.yna.co.kr/view/AEN20261223009152320",
+          "published": "2026-12-23T11:51:29+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "South Korean students protest ousting of Supreme Court chief justice",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice",
+          "published": "2026-12-23T21:43:40+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ruling party says it will wait for dialogue with students protesting chief justice's impeachment",
+          "url": "https://www.koreaherald.com/article/10979055",
+          "published": "2026-12-23T12:49:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Iranian drones that targeted U.S. forces stationed in the Middle East reportedly contained diverted Nvidia AI chips, according to a new report. The New York Times, citing officials who were not authorized to publicly discuss sensitive technology, reported that U.S. officers and their allies were able to trace certain components in the drones to smugglers… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hill: “Iranian drones targeting US forces in Middle East contained Nvidia chips: Report”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones” · Washington Examiner: “Nvidia chips found in Iranian attack drones that targeted US forces: Report”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 3,
+      "blindspot": "right",
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
+          "url": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
+          "published": "2026-12-23T19:56:05+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
+          "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china",
+          "published": "2026-12-23T18:58:04+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Nvidia chips found in Iranian attack drones that targeted US forces: Report",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
+          "published": "2026-12-23T21:53:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Durant's attorney slams Nike's decision to terminate endorsement deal",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Kevin Durant's attorney said Tuesday that Nike \"will have to answer\" for its decision to sever ties with the NBA star over what Durant says was his investment in a youth basketball league that is not affiliated with the sneaker giant. Alex Spiro, the attorney, said in a statement released to The Associated Press and other outlets that Nike's termination of Durant's lifetime contract was improper. Nike made the stunning move on Monday, ending an endorsement deal that had been in place for 19 year (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Durant's attorney slams Nike's decision to terminate endorsement deal”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “LeBron James clears air on status with Nike after Kevin Durant’s shock divorce”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Durant's attorney slams Nike's decision to terminate endorsement deal",
+          "url": "https://www.koreaherald.com/article/10979489",
+          "published": "2026-12-24T01:48:13+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "LeBron James clears air on status with Nike after Kevin Durant’s shock divorce",
+          "url": "https://nypost.com/2026/12/23/sports/lebron-james-clears-air-on-status-with-nike-after-kevin-durant-divorce/",
+          "published": "2026-12-24T02:45:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Will Howard makes his first NFL start for the Steelers against the Carolina Panthers, chasing a playoff run after Rodgers' exit and Rudolph's injury. (Fox News)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Newsweek: “Quarterback Will Howard Wants to Take Steelers to Playoffs”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Quarterback Will Howard Wants to Take Steelers to Playoffs",
+          "url": "https://www.newsweek.com/sports/nfl/quarterback-will-howard-wants-to-take-steelers-to-playoffs-12865750",
+          "published": "2026-12-24T01:38:56+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start",
+          "url": "https://www.foxnews.com/outkick-sports/will-howard-girlfriend-skyler-skoglund-shares-nfl-highlights-ahead-steelers-quarterback-first-start",
+          "published": "2026-12-24T00:58:52+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "5 matching article(s), latest: “Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’” (TechCrunch (AI))",
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "published": "2026-12-23T22:19:38+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Internet and Telecommunications Casebook Hot off the Virtual Press",
+          "url": "https://reason.com/volokh/2026/12/23/internet-and-telecommunications-casebook-hot-off-the-virtual-press/",
+          "published": "2026-12-23T18:32:43+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "published": "2026-12-23T16:07:21+00:00"
+        },
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "published": "2026-12-23T16:01:07+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why AI giants publicize their own nightmares",
+          "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+          "published": "2026-12-23T10:00:07+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 22,
+    "right": 11
+  },
+  "stats": {
+    "articles": 550,
+    "stories_found": 405,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

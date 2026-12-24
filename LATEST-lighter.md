@@ -1,91 +1,88 @@
-# The Lighter Brief: Midday edition
-_Wednesday, December 23, 2026 · 1:15 PM EST · 246 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Wednesday, December 23, 2026 · 9:56 PM EST · 260 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Snow and heavy rains are making a mess of Christmas holiday travel
-`US Headlines` · Covered by 6 outlets
+## 1. Rain adds challenge for Charlotte holiday travelers
+`US Headlines` `Charlotte` · Covered by 6 outlets
 
-Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast. (NPR)
+CHARLOTTE, N.C. (QUEEN CITY NEWS) -- With Christmas just two days away, holiday travelers are hitting the roads to spend time with family and friends, but rainy weather is adding another challenge to their journeys. Rain fell across the Charlotte area Wednesday, leaving motorists navigating wet roads as they headed toward their holiday destinations. Despite [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss): Severe weather threatens busy US holiday travel
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/holiday-travelers-face-chaos-storms-disrupt-charlotte-airport-schedules/PIJF447CZRCS7GEJ55JDWHQMEY/): Holiday travelers face chaos as storms disrupt Charlotte airport schedules
 - [NPR](https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel): Snow and heavy rains are making a mess of Christmas holiday travel
-- [Queen City News (FOX 46)](https://www.qcnews.com/weather/weather-forecast/christmas-travel-alert-heavy-rain-gusty-winds-and-flooding-concerns-before-a-cold-christmas-day/): Christmas travel alert: Heavy rain, gusty winds and flooding concerns before a cold Christmas day
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/heavy-rain-storms-christmas-eve-travel-impacts-severe-weather-flooding/275-dadb2e50-2209-4aba-98e6-af44dfc6e14c): Weather Alert: Heavy rain falling across Charlotte area, impacting holiday travel
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/rain-adds-challenge-for-charlotte-holiday-travelers/): Rain adds challenge for Charlotte holiday travelers
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c): More than 600 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
 
 
-## 2. Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program
-`US Headlines` · Covered by 4 outlets
+## 2. Law firm reimburses Charlotte-Mecklenburg Schools $302K amid controversy
+`Charlotte` · Covered by 3 outlets
 
-President Trump and Israeli Prime Minister Gadi Eisenkot agreed during their first in-person meeting Tuesday not to allow Iran to develop chemical weapons and to revive a joint effort to refocus their strategy toward Iran, Eisenkot said after the meeting. Why it matters: While Eisenkot still believes the chemical weapons threat from Iran isn't imminent, he struck a much tougher tone during a briefing with reporters than he had before taking office. Driving the news: Iran's alleged development of chemical weapons was at the center of former Prime Minister Benjamin Netanyahu's argument that… (Axios)
+Poyner Spruill is reimbursing CMS as it severs ties with the district amid concerns over contracts linked to a former executive. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/law-firm-severs-ties-with-cms-after-contract-controversy/JWQRPOXEWJANFC54GVVJZVCZ6I/): Law firm severs ties with CMS after contract controversy
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/law-firm-reimburses-charlotte-mecklenburg-schools-amid-controversy/275-2deaa0cd-f707-47ed-ab82-b9c2938e2ea4): Law firm reimburses Charlotte-Mecklenburg Schools $302K amid controversy
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-general-counsel-cuts-ties-with-district-amid-public-conversation/): Law firm cuts ties with CMS amid 'public conversation'
+
+
+## 3. After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent"
+`US Headlines` · Covered by 3 outlets
+
+President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any "immediate plan" for renewed strikes against Iran. "We are not looking for anything immediate," Trump told reporters at Mar-a-Lago after his first face-to-face meeting with Eisenkot. "Iran is doing very poorly. They have another week of oil left. And we are in a very strong position. We'll see what happens." Why it matters: Trump has previously said he'll decide in January on next steps in Iran. Unlike former Israeli Prime Minister Benjamin Netanyahu, Eisenkot does not… (Axios)
 
 **Read it yourself:**
 - [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss): No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
 - [NPR](https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel): Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel
-- [Axios](https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons): Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program
-- [The Hill](https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/): Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran
+- [Axios](https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes): After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent"
 
 
-## 3. Bam Margera accused of DUI
-`Jamaica` · Covered by 3 outlets
-
-Police arrested Bam Margera in Florida for DUI, noting his blood alcohol levels significantly exceeded the legal limit. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/jamaican-bam-bam-ends-2026-high/): Jamaican (Bam Bam) ends 2026 on a high
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/bam-margera-accused-dui/KBISU73EB5AVHLOMQ5EVLZ5GDM/): Bam Margera accused of DUI
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/23/former-jackass-star-bam-margera-arrested-florida/): Former ‘Jackass’ star Bam Margera arrested in Florida
-
-
-## 4. Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
-`Charlotte` `US Headlines` · Covered by 2 outlets
-
-Officials are urging passengers to monitor their flight status, as well as the weather in Charlotte and at their destinations, before heading to the airport. (WCNC (NBC Charlotte))
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/23/99-delays-charlotte-airport-amid-major-storm-track-flights-here/): Hundreds of delays at Charlotte airport amid major storm: Track flights here
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c): Over 200 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
-
-
-## 5. Drake Claims 13 Spots On Canada’s Year-End Streaming Songs Chart
-`US Headlines` `Hip Hop & Celebrity` · Covered by 2 outlets
-
-Drake more than triples his entries on Billboard's Canadian streaming songs chart with 13 of the year's 100 most-played tracks. (AllHipHop)
-
-**Read it yourself:**
-- [Billboard](https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/): Bobby Helms’ ‘Jingle Bell Rock’ Tops Streaming Songs Chart for the First Time
-- [AllHipHop](https://allhiphop.com/news/drake-canada-year-end-streaming-songs-chart-2026/): Drake Claims 13 Spots On Canada’s Year-End Streaming Songs Chart
-
-
-## 6. Salisbury man charged with solicitation of child by electronic device
-`Charlotte` · Covered by 2 outlets
-
-A 39-year-old Salisbury man was arrested Tuesday and charged with solicitation of a child by an electronic device, according to a release from the Mooresville Police Department. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/salisbury-man-charged-with-solicitation-child-by-electronic-device/AG6Y2OR6MZEP3IATIPPSZJNLY4/): Salisbury man charged with solicitation of child by electronic device
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/salisbury-north-carolina-man-arrested-child-sex-charges/275-69be2d85-3b6f-405b-9092-354dcde788c1): Salisbury man charged with solicitation of a child online
-
-
-## 7. Jamaican woman organises fundraiser to restore water supply at alma mater
+## 4. Waterhouse hammer Humble Lion 6-0 in JPL
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/jamaican-woman-organises-fundraiser-restore-water-supply-alma-mater/): Jamaican woman organises fundraiser to restore water supply at alma mater
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/waterhouse-hammer-humble-lion-6-0-jpl/): Waterhouse hammer Humble Lion 6-0 in JPL
 
 
-## 8. St Vincent gov’t seeking to replace Cuban doctors in district clinics
+## 5. Antigua seeks US legislator support to lift visa restrictions
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/st-vincent-govt-seeking-replace-cuban-doctors-district-clinics/): St Vincent gov’t seeking to replace Cuban doctors in district clinics
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/antigua-seeks-us-legislator-support-lift-visa-restrictions/): Antigua seeks US legislator support to lift visa restrictions
+
+
+## 6. 11 dead in bus crash in mountains of southern Mexico
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/11-dead-bus-crash-mountains-southern-mexico/): 11 dead in bus crash in mountains of southern Mexico
+
+
+## 7. 1neKyne refuses to give up on his musical dream
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/1nekyne-refuses-give-musical-dream/): 1neKyne refuses to give up on his musical dream
+
+
+## 8. Pooh Shiesty Wins Second Trial Delay In Gucci Mane Kidnapping Case
+`Hip Hop & Celebrity` · Covered by 2 outlets
+
+Pooh Shiesty's Dallas kidnapping case moves to September 2027 as the defense secures a second delay in his federal trial. (AllHipHop)
+
+**Read it yourself:**
+- [AllHipHop](https://allhiphop.com/news/pooh-shiesty-wins-second-trial-delay-in-gucci-mane-kidnapping-case/): Pooh Shiesty Wins Second Trial Delay In Gucci Mane Kidnapping Case
+- [XXL](https://www.xxlmag.com/pooh-shiesty-gucci-mane-kidnapping-case-new-trial-date/): Pooh Shiesty’s Gucci Mane Kidnapping Case Gets New Trial Date
 
 
 ---
