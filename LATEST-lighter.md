@@ -1,88 +1,87 @@
-# The Lighter Brief: Evening edition
-_Wednesday, December 23, 2026 · 9:56 PM EST · 260 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Thursday, December 24, 2026 · 12:56 PM EST · 191 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Rain adds challenge for Charlotte holiday travelers
-`US Headlines` `Charlotte` · Covered by 6 outlets
+## 1. NORAD tracks Santa Claus' journey for a 71st year
+`Cute Animals` `US Headlines` `Jamaica` · Covered by 4 outlets
 
-CHARLOTTE, N.C. (QUEEN CITY NEWS) -- With Christmas just two days away, holiday travelers are hitting the roads to spend time with family and friends, but rainy weather is adding another challenge to their journeys. Rain fell across the Charlotte area Wednesday, leaving motorists navigating wet roads as they headed toward their holiday destinations. Despite [...] (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/holiday-travelers-face-chaos-storms-disrupt-charlotte-airport-schedules/PIJF447CZRCS7GEJ55JDWHQMEY/): Holiday travelers face chaos as storms disrupt Charlotte airport schedules
-- [NPR](https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel): Snow and heavy rains are making a mess of Christmas holiday travel
-- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/rain-adds-challenge-for-charlotte-holiday-travelers/): Rain adds challenge for Charlotte holiday travelers
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/weather-impact/charlotte-airport-weather-flight-delays-cancellations-long-lines-security-severe-storms-heavy-rain-gusty-winds/275-34babedc-7c91-4ff2-bbaa-be304974378c): More than 600 flights delayed or canceled at Charlotte Douglas as storms impact holiday travel
-
-
-## 2. Law firm reimburses Charlotte-Mecklenburg Schools $302K amid controversy
-`Charlotte` · Covered by 3 outlets
-
-Poyner Spruill is reimbursing CMS as it severs ties with the district amid concerns over contracts linked to a former executive. (WCNC (NBC Charlotte))
+The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey across the globe. (UPI Odd News)
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/law-firm-severs-ties-with-cms-after-contract-controversy/JWQRPOXEWJANFC54GVVJZVCZ6I/): Law firm severs ties with CMS after contract controversy
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/law-firm-reimburses-charlotte-mecklenburg-schools-amid-controversy/275-2deaa0cd-f707-47ed-ab82-b9c2938e2ea4): Law firm reimburses Charlotte-Mecklenburg Schools $302K amid controversy
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-general-counsel-cuts-ties-with-district-amid-public-conversation/): Law firm cuts ties with CMS amid 'public conversation'
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/santa-cops/): Santa cops
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/wheres-santa-norad-keeps-track-big-man-he-makes-his-rounds/G7VOR6CZEZDLVLJOZC75VX7PV4/): Where’s Santa? NORAD keeps track of the big man as he makes his rounds
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/24/live-santa-claus-is-his-way-heres-how-you-can-follow-his-christmas-journey/): 🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey
+- [UPI Odd News](https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/): NORAD tracks Santa Claus' journey for a 71st year
 
 
-## 3. After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent"
-`US Headlines` · Covered by 3 outlets
-
-President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any "immediate plan" for renewed strikes against Iran. "We are not looking for anything immediate," Trump told reporters at Mar-a-Lago after his first face-to-face meeting with Eisenkot. "Iran is doing very poorly. They have another week of oil left. And we are in a very strong position. We'll see what happens." Why it matters: Trump has previously said he'll decide in January on next steps in Iran. Unlike former Israeli Prime Minister Benjamin Netanyahu, Eisenkot does not… (Axios)
-
-**Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss): No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
-- [NPR](https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel): Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel
-- [Axios](https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes): After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent"
-
-
-## 4. Waterhouse hammer Humble Lion 6-0 in JPL
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/waterhouse-hammer-humble-lion-6-0-jpl/): Waterhouse hammer Humble Lion 6-0 in JPL
-
-
-## 5. Antigua seeks US legislator support to lift visa restrictions
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/antigua-seeks-us-legislator-support-lift-visa-restrictions/): Antigua seeks US legislator support to lift visa restrictions
-
-
-## 6. 11 dead in bus crash in mountains of southern Mexico
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/11-dead-bus-crash-mountains-southern-mexico/): 11 dead in bus crash in mountains of southern Mexico
-
-
-## 7. 1neKyne refuses to give up on his musical dream
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/23/1nekyne-refuses-give-musical-dream/): 1neKyne refuses to give up on his musical dream
-
-
-## 8. Pooh Shiesty Wins Second Trial Delay In Gucci Mane Kidnapping Case
+## 2. Zohran Mamdani Salutes Tragedy Khadafi’s Queensbridge Legacy
 `Hip Hop & Celebrity` · Covered by 2 outlets
 
-Pooh Shiesty's Dallas kidnapping case moves to September 2027 as the defense secures a second delay in his federal trial. (AllHipHop)
+Zohran Mamdani mourns Tragedy Khadafi as New York's mayor reflects on the Queensbridge MC's mark on the city's Hip-Hop heritage. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/pooh-shiesty-wins-second-trial-delay-in-gucci-mane-kidnapping-case/): Pooh Shiesty Wins Second Trial Delay In Gucci Mane Kidnapping Case
-- [XXL](https://www.xxlmag.com/pooh-shiesty-gucci-mane-kidnapping-case-new-trial-date/): Pooh Shiesty’s Gucci Mane Kidnapping Case Gets New Trial Date
+- [Billboard](https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/): Tragedy Khadafi, New York Rap Architect, Dies at 55
+- [AllHipHop](https://allhiphop.com/news/zohran-mamdani-tragedy-khadafi-tribute/): Zohran Mamdani Salutes Tragedy Khadafi’s Queensbridge Legacy
+
+
+## 3. Charlotte braces for temperature plummet as rain clears for chilly Christmas Day
+`US Headlines` `Charlotte` · Covered by 2 outlets
+
+A strong storm is hitting the eastern U.S., bringing rain and mild temperatures through Christmas Eve before a cold front leads to a much colder, sunnier Christmas. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/24/wet-breezy-turning-cooler-carolinas-christmas-eve/): Tracking Christmas Eve rain, gusty winds in Carolinas: What to know
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Charlotte braces for temperature plummet as rain clears for chilly Christmas Day
+
+
+## 4. Vehicle break-ins reported near Fort Mill Bypass; police seek suspects
+`Charlotte` · Covered by 2 outlets
+
+The Fort Mill Police Department is searching the area off Fort Mill Bypass (SC Hwy 460), near Hensley, Williams, and Holbrook roads, for individuals believed to be involved in vehicle break-ins. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/vehicle-break-ins-reported-near-fort-mill-bypass-police-seek-suspects/HZAJCIFOJNENLPEOD6XGYF6FZI/): Vehicle break-ins reported near Fort Mill Bypass; police seek suspects
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/fort-mill/fort-mill-police-searching-for-suspects-connected-to-vehicle-break-ins/): Fort Mill Police searching for suspects connected to vehicle break-ins
+
+
+## 5. CMPD donates more than 10,000 toys to Helene-impacted children
+`Charlotte` · Covered by 2 outlets
+
+CMPD's South Division has donated more than 10,000 toys to children in Western NC over the past two years as families continue recovering from Helene. (WCNC (NBC Charlotte))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/more-than-10000-toys-donated-children-western-north-carolina/T3OHGIHHARBPDAL2ESSQGWPFGI/): More than 10,000 toys donated to children in western North Carolina
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/life/heartwarming/cmpd-donates-toys-to-helene-impacted-children-in-western-nc/275-8e7ce176-0978-4aaa-9304-187a806f2350): CMPD donates more than 10,000 toys to Helene-impacted children
+
+
+## 6. Selector Richie Feelings gives back to Bellevue Hospital
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/selector-richie-feelings-gives-back-bellevue-hospital/): Selector Richie Feelings gives back to Bellevue Hospital
+
+
+## 7. Suspect arrested after man gun butted in Mandeville
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/suspect-arrested-man-gun-butted-mandeville/): Suspect arrested after man gun butted in Mandeville
+
+
+## 8. ‘Our elders are integral to us’: House of Light Foundation committed to Jamaica’s seniors
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/elders-integral-us-house-light-foundation-committed-jamaicas-seniors/): ‘Our elders are integral to us’: House of Light Foundation committed to Jamaica’s seniors
 
 
 ---
