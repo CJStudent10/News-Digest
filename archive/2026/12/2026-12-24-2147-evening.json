@@ -1,0 +1,651 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-25T02:47:13.052681+00:00",
+  "local_time": "Thursday, December 24, 2026 · 9:47 PM EST",
+  "local_date": "Dec 24, 2026",
+  "slug": "2026-12-24-2147-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension” · NPR: “Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia” · PBS NewsHour: “Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding” · The Hill: “Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-24T18:59:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "published": "2026-12-24T13:52:43+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
+          "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
+          "published": "2026-12-24T14:12:42+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
+          "url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
+          "published": "2026-12-24T16:22:59+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "published": "2026-12-24T11:30:18+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+          "published": "2026-12-24T16:45:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+      "topics": [
+        "US Headlines",
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "WASHINGTON (AP) — US President Donald Trump on Thursday said he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. “I'll sign it,” Trump said, after noting he would be “reading it tonight shortly before Christmas.\" “But a lot of the details are up to the president,” Trump said. “We want to guard our lead chips, but other chips we want to sell, we want (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump says he will approve crackdown on Chinese access to advanced AI chips” · PBS NewsHour: “Trump says he'll sign chips export bill after announcing extension of trade truce with China”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Trump says he will sign a bill curbing China's access to advanced US computing chips” · The Hill: “Trump says he’ll sign chip export bill, but ‘details’ are up to him”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "url": "https://www.koreaherald.com/article/10980280",
+          "published": "2026-12-25T02:04:01+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "published": "2026-12-25T00:33:24+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+          "published": "2026-12-24T23:41:23+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+          "published": "2026-12-24T19:51:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "In our news wrap Thursday, a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people, a massive winter storm brought rainy conditions across the eastern United States and prosecutors in Singapore will bring criminal charges against Megaspeed, the company suspected of smuggling Nvidia chips into China. (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “News Wrap: Suicide bomber kills 27 at funeral in Pakistan” · NPR: “Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Pakistan: Suicide bombing at funeral kills at least 27 people” · BBC News (World): “At least 19 people killed in suicide bombing at Pakistan funeral”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-24T12:52:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+          "published": "2026-12-24T23:55:22+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T15:31:12+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "published": "2026-12-24T11:13:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat",
+      "topics": [],
+      "summary": "It’s Christmas Eve, and the North American Aerospace Defense Command’s Santa tracker is live, letting families follow Santa’s gift-delivery journey around the world, reindeer and all, despite the People for the Ethical Treatment of Animals’ push to give Rudolph and his team the night off. NORAD’s annual Christmas tradition is back for its 71st year, […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Where’s Santa? NORAD keeps track of the big man as he makes his rounds” · WBTV (CBS Charlotte): “🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey” · BBC News (World): “Where's Santa? Trump answers kids' calls to Norad tracker” · The Hill: “Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Where’s Santa? NORAD keeps track of the big man as he makes his rounds",
+          "url": "https://www.wsoctv.com/news/trending/wheres-santa-norad-keeps-track-big-man-he-makes-his-rounds/G7VOR6CZEZDLVLJOZC75VX7PV4/",
+          "published": "2026-12-24T13:04:11+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested",
+          "published": "2026-12-25T02:30:55+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4844431/norad-santa-tracker-goes-live-despite-peta-push-retirement/",
+          "published": "2026-12-24T20:23:12+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey",
+          "url": "https://www.wbtv.com/2026/12/24/live-santa-claus-is-his-way-heres-how-you-can-follow-his-christmas-journey/",
+          "published": "2026-12-24T16:32:58+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T22:55:49+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+          "published": "2026-12-24T22:56:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Thousands gather for Christmas in Bethlehem with cautious hope",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "BETHLEHEM, West Bank (AP) -- Thousands of people were gathering in Bethlehem’s Manger Square on Thursday for Christmas Eve celebrations, lifting spirits in the town revered as Jesus' birthplace as it struggles to rebound from years of wars and conflict. Crowds assembled outside the church built on the spot where Christians believe Jesus was born as a festive parade of scout bands playing drums and bagpipes echoed through the streets. Balloons and lights adorned the square. “This year is much bet (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Thousands gather for Christmas in Bethlehem” · Al Jazeera English: “Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Thousands gather for Christmas in Bethlehem with cautious hope”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://www.koreaherald.com/article/10980126",
+          "published": "2026-12-24T10:53:48+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Thousands gather for Christmas in Bethlehem",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+          "published": "2026-12-24T17:14:05+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226",
+          "published": "2026-12-24T19:52:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike something doesn’t mean you can sue”. The ruling hand’s Trump’s presidential library foundation a legal victory, coming days after a controversy began to brew over a proposed deal to purchase the American Red Cross’s beaux-arts headquarters in Washington at a knockdown price. Continue… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Judge tosses legal challenge to Trump’s planned Miami presidential library”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Judge dismisses challenge to planned Trump library in Miami”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Judge tosses legal challenge to Trump’s presidential library in Miami”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge dismisses challenge to planned Trump library in Miami",
+          "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
+          "published": "2026-12-24T14:25:12+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+          "published": "2026-12-24T15:06:36+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Judge tosses legal challenge to Trump’s presidential library in Miami",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4844407/judge-toss-legal-challenge-trump-presidential-library-miami/",
+          "published": "2026-12-24T19:28:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "One person critically injured in shooting at Monroe Crossing Mall, police say",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "One person is in critical condition following a shooting at Monroe Crossing Mall on Christmas Eve, according to the Monroe Police Department. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Person shot at mall in Union County on Christmas Eve, police say” · WSOC-TV (ABC Charlotte): “One person critically injured in shooting at Monroe Crossing Mall, police say” · Queen City News (FOX 46): “Victim critically injured after shooting at Monroe mall: Police” · WCNC (NBC Charlotte): “1 person shot at Monroe Crossing Mall, suspect not in custody”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Person shot at mall in Union County on Christmas Eve, police say",
+          "url": "https://www.wbtv.com/2026/12/24/person-shot-union-county-mall-christmas-eve-police-say/",
+          "published": "2026-12-24T21:47:52+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One person critically injured in shooting at Monroe Crossing Mall, police say",
+          "url": "https://www.wsoctv.com/news/local/one-person-critically-injured-shooting-monroe-crossing-mall-police-say/IQXQOWGAXJFCJJPVA327CP4DXU/",
+          "published": "2026-12-24T21:50:33+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Victim critically injured after shooting at Monroe mall: Police",
+          "url": "https://www.qcnews.com/crime-and-public-safety/victim-critically-injured-after-shooting-at-monroe-mall-police/",
+          "published": "2026-12-24T21:44:35+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1 person shot at Monroe Crossing Mall, suspect not in custody",
+          "url": "https://www.wcnc.com/article/news/crime/monroe-mall-shooting/275-2390f00f-a3f2-440b-b9bf-452ee4398e35",
+          "published": "2026-12-25T02:20:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Donald Trump said on Thursday that the U.S. government will move to review whether there is a need for the administration to take military action in Cuba within the next few weeks. “We don’t know, but over the next couple of weeks we’ll figure it out,” the president told NBC News in a phone […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Why are tensions high between the US and Cuba right now?” · BBC News (World): “Why talk of US military action against Cuba is growing” · The Hill: “Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump plans to ‘figure out’ need for military action against Cuba over next few weeks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T21:56:13+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
+          "published": "2026-12-24T22:49:31+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why talk of US military action against Cuba is growing",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T19:30:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
+          "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+          "published": "2026-12-24T20:26:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Suspect dead, officer recovering after Davidson standoff",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Around 11:30 a.m. on Christmas Eve, police responded to a shooting on the 500 block of Concord Road. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Officer injured, 6 people rescued from home following shooting investigation, suspect found dead” · Queen City News (FOX 46): “Suspect dead, officer recovering after Davidson standoff” · WCNC (NBC Charlotte): “Officer shot in Davidson, suspect found dead”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Officer injured, 6 people rescued from home following shooting investigation, suspect found dead",
+          "url": "https://www.wsoctv.com/news/local/shooting-under-investigation-davidson/GT5QVN24NRAG7JZP4IKLLJBXGM/",
+          "published": "2026-12-24T19:09:42+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Suspect dead, officer recovering after Davidson standoff",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/davidson/law-enforcement-investigating-reported-shooting-in-davidson/",
+          "published": "2026-12-24T17:37:56+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Officer shot in Davidson, suspect found dead",
+          "url": "https://www.wcnc.com/article/news/crime/shooting-investigation-in-davidson/275-e0d28001-8c8a-4ad3-a8b7-e69bc6a758ec",
+          "published": "2026-12-24T23:44:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Two tankers collided in waters off the southwestern county of Jindo, South Jeolla Province, on Friday, spilling bunker fuel into the sea. A 4,060 ton chemical tanker collided with a 7,333 ton petroleum product tanker in waters 3.7 kilometers south of Donggeocha Island in Jindo at around 4:20 a.m., authorities said. The chemical tanker was carrying 17 crew members aboard, while the product tanker had 18 aboard. None were injured in the accident, and both vessels have since dropped anchor. A fuel (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “2 tankers collide off S. Korea's southwestern coast, causing oil spill” · The Korea Herald: “Two tankers collide off South Korea's southwestern coast, causing oil spill”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+          "url": "https://en.yna.co.kr/view/AEN20261225001200315",
+          "published": "2026-12-25T02:27:22+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+          "url": "https://www.koreaherald.com/article/10980296",
+          "published": "2026-12-25T02:45:55+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 24,
+    "right": 4
+  },
+  "stats": {
+    "articles": 354,
+    "stories_found": 273,
+    "sources_ok": 38,
+    "sources_total": 39,
+    "failed": [
+      "Newsweek"
+    ]
+  }
+}
