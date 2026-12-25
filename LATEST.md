@@ -1,168 +1,165 @@
-# My Daily Brief: Evening edition
-_Thursday, December 24, 2026 · 9:47 PM EST · 354 articles from 38 outlets · basic mode (outlet blurbs)_
+# My Daily Brief: Midday edition
+_Friday, December 25, 2026 · 12:57 PM EST · 283 articles from 39 outlets · basic mode (outlet blurbs)_
 
 
-**Sources linked in this edition:** 11 left · 24 center · 4 right
+**Sources linked in this edition:** 10 left · 22 center · 5 right
 
 ---
 
-## 1. Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension
-`US Headlines` · Covered by 7 outlets (L 4 · C 2 · R 1)
+## 1. Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message
+`AI & Cybersecurity` · Covered by 9 outlets (L 4 · C 4 · R 1)
 
-Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading... (The Guardian (World))
+Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue reading... (The Guardian (World))
 
 **How it's being framed**
-- **Left:** The Guardian (World): “Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension” · NPR: “Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia” · PBS NewsHour: “Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire”
-- **Center:** Deutsche Welle: “Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding” · The Hill: “Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’”
-- **Right:** Fox News (World): “Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect”
+- **Left:** NPR: “Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message” · The Guardian (World): “Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message”
+- **Center:** BBC News (World): “Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing” · Deutsche Welle: “Pope Leo XIV marks Christmas with AI warning, hope for peace” · The Hill: “Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address”
+- **Right:** The Daily Caller: “Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message”
 
 **Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf) (center): Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding
-- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia) (lean-left): Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension
-- [Fox News (World)](https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect) (right): Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect
-- [The Hill](https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/) (center): Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’
-- [NPR](https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires) (lean-left): Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia
-- [PBS NewsHour](https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire) (lean-left): Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss) (center): Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+- [NPR](https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message) (lean-left): Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
+- [The Daily Caller](https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi) (right): Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message
+- [Deutsche Welle](https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf) (center): Pope Leo XIV marks Christmas with AI warning, hope for peace
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message) (lean-left): Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message
+- [The Hill](https://thehill.com/policy/international/6302231-pope-leo-christmas-address/) (center): Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address
 
 
 ## 2. Trump says he will sign a bill curbing China's access to advanced US computing chips
-`US Headlines` `AI & Cybersecurity` `Asia Business & Politics` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+`Asia Business & Politics` `AI & Cybersecurity` `US Headlines` · Covered by 7 outlets (L 3 · C 2 · R 2)
 
 WASHINGTON (AP) — US President Donald Trump on Thursday said he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. “I'll sign it,” Trump said, after noting he would be “reading it tonight shortly before Christmas." “But a lot of the details are up to the president,” Trump said. “We want to guard our lead chips, but other chips we want to sell, we want (The Korea Herald)
 
 **How it's being framed**
-- **Left:** The Guardian (US): “Trump says he will approve crackdown on Chinese access to advanced AI chips” · PBS NewsHour: “Trump says he'll sign chips export bill after announcing extension of trade truce with China”
-- **Center:** The Korea Herald: “Trump says he will sign a bill curbing China's access to advanced US computing chips” · The Hill: “Trump says he’ll sign chip export bill, but ‘details’ are up to him”
+- **Left:** The Guardian (US): “Trump says he will approve crackdown on Chinese access to advanced AI chips” · NPR: “Trump says he will sign a bill curbing China's access to advanced U.S. computing chips”
+- **Center:** BBC News (World): “China warns of global economic chaos over US chip law” · The Korea Herald: “Trump says he will sign a bill curbing China's access to advanced US computing chips”
+- **Right:** Fox Business: “Trump plans to sign sweeping AI chip export bill as China threatens countermeasures” · Washington Examiner: “China threatens to retaliate as Trump says he will sign chip restriction bill”
 
 **Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10980280) (center): Trump says he will sign a bill curbing China's access to advanced US computing chips
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss) (center): China warns of global economic chaos over US chip law
 - [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military) (lean-left): Trump says he will approve crackdown on Chinese access to advanced AI chips
-- [The Hill](https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/) (center): Trump says he’ll sign chip export bill, but ‘details’ are up to him
-- [PBS NewsHour](https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china) (lean-left): Trump says he'll sign chips export bill after announcing extension of trade truce with China
+- [Fox Business](https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation) (lean-right): Trump plans to sign sweeping AI chip export bill as China threatens countermeasures
+- [The Korea Herald](https://www.koreaherald.com/article/10980280) (center): Trump says he will sign a bill curbing China's access to advanced US computing chips
+- [NPR](https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips) (lean-left): Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
+- [Washington Examiner](https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/) (lean-right): China threatens to retaliate as Trump says he will sign chip restriction bill
 
 
-## 3. News Wrap: Suicide bomber kills 27 at funeral in Pakistan
-`AI & Cybersecurity` `Asia Business & Politics` · Covered by 4 outlets (L 2 · C 2 · R 0) · ⚠️ Mostly covered by left-leaning outlets
+## 3. Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile
+`US Headlines` · Covered by 5 outlets (L 2 · C 3 · R 0)
 
-In our news wrap Thursday, a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people, a massive winter storm brought rainy conditions across the eastern United States and prosecutors in Singapore will bring criminal charges against Megaspeed, the company suspected of smuggling Nvidia chips into China. (PBS NewsHour)
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “News Wrap: Suicide bomber kills 27 at funeral in Pakistan” · NPR: “Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan”
-- **Center:** Deutsche Welle: “Pakistan: Suicide bombing at funeral kills at least 27 people” · BBC News (World): “At least 19 people killed in suicide bombing at Pakistan funeral”
-
-**Read it yourself:**
-- [Deutsche Welle](https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf) (center): Pakistan: Suicide bombing at funeral kills at least 27 people
-- [PBS NewsHour](https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan) (lean-left): News Wrap: Suicide bomber kills 27 at funeral in Pakistan
-- [BBC News (World)](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss) (center): At least 19 people killed in suicide bombing at Pakistan funeral
-- [NPR](https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan) (lean-left): Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan
-
-
-## 4. NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat
-· Covered by 6 outlets (L 1 · C 4 · R 1)
-
-It’s Christmas Eve, and the North American Aerospace Defense Command’s Santa tracker is live, letting families follow Santa’s gift-delivery journey around the world, reindeer and all, despite the People for the Ethical Treatment of Animals’ push to give Rudolph and his team the night off. NORAD’s annual Christmas tradition is back for its 71st year, […] (Washington Examiner)
+Finnish President Alexander Stubb on Friday said that it is “highly likely” that an object shot down in his country’s airspace on Wednesday was a Russian cruise missile carrying explosives. “Finland is not facing a direct military threat,” Stubb said at a news conference according to a report from the Associated Press. “Nevertheless the incident… (The Hill)
 
 **How it's being framed**
-- **Left:** Al Jazeera English: “‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest”
-- **Center:** WSOC-TV (ABC Charlotte): “Where’s Santa? NORAD keeps track of the big man as he makes his rounds” · WBTV (CBS Charlotte): “🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey” · BBC News (World): “Where's Santa? Trump answers kids' calls to Norad tracker” · The Hill: “Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago”
-- **Right:** Washington Examiner: “NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat”
+- **Left:** PBS NewsHour: “Finnish president says it's 'highly likley' downed object was a Russian cruise missile” · Al Jazeera English: “Finland says it likely shot down an armed Russian cruise missile”
+- **Center:** Newsweek: “How Dangerous Is Kh-101 Missile? Finland Confirms Russian Weapon Shot Down” · Deutsche Welle: “Finland downed suspected Russian cruise missile, Stubb says” · The Hill: “Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/trending/wheres-santa-norad-keeps-track-big-man-he-makes-his-rounds/G7VOR6CZEZDLVLJOZC75VX7PV4/) (center): Where’s Santa? NORAD keeps track of the big man as he makes his rounds
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested) (lean-left): ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest
-- [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4844431/norad-santa-tracker-goes-live-despite-peta-push-retirement/) (lean-right): NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/24/live-santa-claus-is-his-way-heres-how-you-can-follow-his-christmas-journey/) (center): 🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey
-- [BBC News (World)](https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss) (center): Where's Santa? Trump answers kids' calls to Norad tracker
-- [The Hill](https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/) (center): Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago
+- [Newsweek](https://www.newsweek.com/kh-101-missiles-finland-russia-12873078) (center): How Dangerous Is Kh-101 Missile? Finland Confirms Russian Weapon Shot Down
+- [PBS NewsHour](https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile) (lean-left): Finnish president says it's 'highly likley' downed object was a Russian cruise missile
+- [Deutsche Welle](https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf) (center): Finland downed suspected Russian cruise missile, Stubb says
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile) (lean-left): Finland says it likely shot down an armed Russian cruise missile
+- [The Hill](https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/) (center): Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile
 
 
-## 5. Thousands gather for Christmas in Bethlehem with cautious hope
-`Korea` · Covered by 3 outlets (L 2 · C 1 · R 0) · ⚠️ Mostly covered by left-leaning outlets
-
-BETHLEHEM, West Bank (AP) -- Thousands of people were gathering in Bethlehem’s Manger Square on Thursday for Christmas Eve celebrations, lifting spirits in the town revered as Jesus' birthplace as it struggles to rebound from years of wars and conflict. Crowds assembled outside the church built on the spot where Christians believe Jesus was born as a festive parade of scout bands playing drums and bagpipes echoed through the streets. Balloons and lights adorned the square. “This year is much bet (The Korea Herald)
-
-**How it's being framed**
-- **Left:** PBS NewsHour: “Thousands gather for Christmas in Bethlehem” · Al Jazeera English: “Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem”
-- **Center:** The Korea Herald: “Thousands gather for Christmas in Bethlehem with cautious hope”
-
-**Read it yourself:**
-- [The Korea Herald](https://www.koreaherald.com/article/10980126) (center): Thousands gather for Christmas in Bethlehem with cautious hope
-- [PBS NewsHour](https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem) (lean-left): Thousands gather for Christmas in Bethlehem
-- [Al Jazeera English](https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226) (lean-left): Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem
-
-
-## 6. Judge tosses legal challenge to Trump’s planned Miami presidential library
-`US Headlines` · Covered by 3 outlets (L 1 · C 1 · R 1)
-
-Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike something doesn’t mean you can sue”. The ruling hand’s Trump’s presidential library foundation a legal victory, coming days after a controversy began to brew over a proposed deal to purchase the American Red Cross’s beaux-arts headquarters in Washington at a knockdown price. Continue… (The Guardian (US))
-
-**How it's being framed**
-- **Left:** The Guardian (US): “Judge tosses legal challenge to Trump’s planned Miami presidential library”
-- **Center:** The Hill: “Judge dismisses challenge to planned Trump library in Miami”
-- **Right:** Washington Examiner: “Judge tosses legal challenge to Trump’s presidential library in Miami”
-
-**Read it yourself:**
-- [The Hill](https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/) (center): Judge dismisses challenge to planned Trump library in Miami
-- [The Guardian (US)](https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami) (lean-left): Judge tosses legal challenge to Trump’s planned Miami presidential library
-- [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4844407/judge-toss-legal-challenge-trump-presidential-library-miami/) (lean-right): Judge tosses legal challenge to Trump’s presidential library in Miami
-
-
-## 7. One person critically injured in shooting at Monroe Crossing Mall, police say
+## 4. 2 arrested after Christmas Eve shooting at Monroe Crossing Mall, police say
 `Charlotte Local` · Covered by 4 outlets (L 0 · C 4 · R 0)
 
 One person is in critical condition following a shooting at Monroe Crossing Mall on Christmas Eve, according to the Monroe Police Department. (WSOC-TV (ABC Charlotte))
 
 **How it's being framed**
-- **Center:** WBTV (CBS Charlotte): “Person shot at mall in Union County on Christmas Eve, police say” · WSOC-TV (ABC Charlotte): “One person critically injured in shooting at Monroe Crossing Mall, police say” · Queen City News (FOX 46): “Victim critically injured after shooting at Monroe mall: Police” · WCNC (NBC Charlotte): “1 person shot at Monroe Crossing Mall, suspect not in custody”
+- **Center:** WBTV (CBS Charlotte): “Monroe mall shooting: 2 men arrested after being found in another state, police say” · WSOC-TV (ABC Charlotte): “2 arrested after Christmas Eve shooting at Monroe Crossing Mall, police say” · WCNC (NBC Charlotte): “Two arrests after Monroe Crossing Mall shooting leaves one person injured” · Queen City News (FOX 46): “Two people arrested across state lines in connection with Monroe mall shooting: Police”
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/24/person-shot-union-county-mall-christmas-eve-police-say/) (center): Person shot at mall in Union County on Christmas Eve, police say
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/one-person-critically-injured-shooting-monroe-crossing-mall-police-say/IQXQOWGAXJFCJJPVA327CP4DXU/) (center): One person critically injured in shooting at Monroe Crossing Mall, police say
-- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/victim-critically-injured-after-shooting-at-monroe-mall-police/) (center): Victim critically injured after shooting at Monroe mall: Police
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/monroe-mall-shooting/275-2390f00f-a3f2-440b-b9bf-452ee4398e35) (center): 1 person shot at Monroe Crossing Mall, suspect not in custody
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/25/monroe-mall-shooting-2-men-arrested-hours-later-after-being-found-another-state-police-say/) (center): Monroe mall shooting: 2 men arrested after being found in another state, police say
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/one-person-critically-injured-shooting-monroe-crossing-mall-police-say/IQXQOWGAXJFCJJPVA327CP4DXU/) (center): 2 arrested after Christmas Eve shooting at Monroe Crossing Mall, police say
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/monroe-mall-shooting/275-2390f00f-a3f2-440b-b9bf-452ee4398e35) (center): Two arrests after Monroe Crossing Mall shooting leaves one person injured
+- [Queen City News (FOX 46)](https://www.qcnews.com/crime-and-public-safety/two-arrested-across-state-lines-in-connection-with-monroe-mall-shooting-police/) (center): Two people arrested across state lines in connection with Monroe mall shooting: Police
 
 
-## 8. Trump plans to ‘figure out’ need for military action against Cuba over next few weeks
-`US Headlines` · Covered by 4 outlets (L 0 · C 3 · R 1)
+## 5. Bangladesh braces for possible return of ex-PM Sheikh Hasina
+`Asia Business & Politics` · Covered by 3 outlets (L 1 · C 2 · R 0)
 
-President Donald Trump said on Thursday that the U.S. government will move to review whether there is a need for the administration to take military action in Cuba within the next few weeks. “We don’t know, but over the next couple of weeks we’ll figure it out,” the president told NBC News in a phone […] (Washington Examiner)
+The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters. (Deutsche Welle)
 
 **How it's being framed**
-- **Center:** BBC News (US & Canada): “Why are tensions high between the US and Cuba right now?” · BBC News (World): “Why talk of US military action against Cuba is growing” · The Hill: “Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba”
-- **Right:** Washington Examiner: “Trump plans to ‘figure out’ need for military action against Cuba over next few weeks”
+- **Left:** Al Jazeera English: “Sandbags and diplomacy: Bangladesh on alert for possible Hasina return”
+- **Center:** Deutsche Welle: “Bangladesh braces for possible return of ex-PM Sheikh Hasina” · BBC News (World): “As Bangladesh's ousted leader says she'll return any minute, people fear violence”
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss) (center): Why are tensions high between the US and Cuba right now?
-- [Washington Examiner](https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/) (lean-right): Trump plans to ‘figure out’ need for military action against Cuba over next few weeks
-- [BBC News (World)](https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss) (center): Why talk of US military action against Cuba is growing
-- [The Hill](https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/) (center): Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba
+- [Deutsche Welle](https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf) (center): Bangladesh braces for possible return of ex-PM Sheikh Hasina
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return) (lean-left): Sandbags and diplomacy: Bangladesh on alert for possible Hasina return
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss) (center): As Bangladesh's ousted leader says she'll return any minute, people fear violence
 
 
-## 9. Suspect dead, officer recovering after Davidson standoff
-`Charlotte Local` · Covered by 3 outlets (L 0 · C 3 · R 0)
+## 6. King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’
+`AI & Cybersecurity` · Covered by 2 outlets (L 1 · C 0 · R 1)
 
-Around 11:30 a.m. on Christmas Eve, police responded to a shooting on the 500 block of Concord Road. (Queen City News (FOX 46))
+Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels he had encountered those reaching out to help others in need – the very essence of being human –… (The Guardian (World))
 
 **How it's being framed**
-- **Center:** WSOC-TV (ABC Charlotte): “Officer injured, 6 people rescued from home following shooting investigation, suspect found dead” · Queen City News (FOX 46): “Suspect dead, officer recovering after Davidson standoff” · WCNC (NBC Charlotte): “Officer shot in Davidson, suspect found dead”
+- **Left:** The Guardian (World): “King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’”
+- **Right:** New York Post: “Watch King Charles’ full 2026 Christmas message”
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/shooting-under-investigation-davidson/GT5QVN24NRAG7JZP4IKLLJBXGM/) (center): Officer injured, 6 people rescued from home following shooting investigation, suspect found dead
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/davidson/law-enforcement-investigating-reported-shooting-in-davidson/) (center): Suspect dead, officer recovering after Davidson standoff
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/shooting-investigation-in-davidson/275-e0d28001-8c8a-4ad3-a8b7-e69bc6a758ec) (center): Officer shot in Davidson, suspect found dead
+- [The Guardian (World)](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (lean-left): King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’
+- [New York Post](https://nypost.com/video/watch-king-charles-full-2026-christmas-message/) (lean-right): Watch King Charles’ full 2026 Christmas message
 
 
-## 10. Two tankers collide off South Korea's southwestern coast, causing oil spill
-`Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
+## 7. Russian attacks kill two in Ukraine amid claims of Christmas truce violations
+· Covered by 5 outlets (L 2 · C 2 · R 1)
 
-Two tankers collided in waters off the southwestern county of Jindo, South Jeolla Province, on Friday, spilling bunker fuel into the sea. A 4,060 ton chemical tanker collided with a 7,333 ton petroleum product tanker in waters 3.7 kilometers south of Donggeocha Island in Jindo at around 4:20 a.m., authorities said. The chemical tanker was carrying 17 crew members aboard, while the product tanker had 18 aboard. None were injured in the accident, and both vessels have since dropped anchor. A fuel (The Korea Herald)
+Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the same time on Christmas Day. Two more 48-hour pauses are scheduled for the holidays in a tentative sign of progress in the latest US-led… (The Guardian (World))
 
 **How it's being framed**
-- **Center:** Yonhap News (English): “2 tankers collide off S. Korea's southwestern coast, causing oil spill” · The Korea Herald: “Two tankers collide off South Korea's southwestern coast, causing oil spill”
+- **Left:** The Guardian (World): “Russian attacks kill two in Ukraine amid claims of Christmas truce violations” · Al Jazeera English: “Russia says ceasefire holding as both sides report thousands of violations”
+- **Center:** Deutsche Welle: “Ukraine: Christmas ceasefire largely holding despite minor violations” · BBC News (World): “Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it”
+- **Right:** Fox News: “Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire”
 
 **Read it yourself:**
-- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261225001200315) (center): 2 tankers collide off S. Korea's southwestern coast, causing oil spill
-- [The Korea Herald](https://www.koreaherald.com/article/10980296) (center): Two tankers collide off South Korea's southwestern coast, causing oil spill
+- [Deutsche Welle](https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf) (center): Ukraine: Christmas ceasefire largely holding despite minor violations
+- [The Guardian (World)](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations) (lean-left): Russian attacks kill two in Ukraine amid claims of Christmas truce violations
+- [Fox News](https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire) (right): Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire
+- [BBC News (World)](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss) (center): Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
+- [Al Jazeera English](https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations) (lean-left): Russia says ceasefire holding as both sides report thousands of violations
+
+
+## 8. UNC, Illinois donate shoes ahead of Duke's Mayo Bowl
+`Charlotte Local` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+CHARLOTTE N.C. (QUEEN CITY NEWS)-- The University of North Carolina and the University of Illinois are spreading some holiday cheer ahead of Saturday's Duke's Mayo Bowl. Student-athletes from both teams were in Charlotte giving 500 new shoes and socks to children at the Stratford Richardson YMCA. The event was in partnership with Samaritan's Feet International, [...] (Queen City News (FOX 46))
+
+**How it's being framed**
+- **Center:** WSOC-TV (ABC Charlotte): “UNC gears up for 2026 Duke’s Mayo Bowl against Illinois” · Queen City News (FOX 46): “UNC, Illinois donate shoes ahead of Duke's Mayo Bowl”
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/unc-gears-up-2026-dukes-mayo-bowl-against-illinois/KWUFUTQE6RGIBIW4AYRZAXZ2PE/) (center): UNC gears up for 2026 Duke’s Mayo Bowl against Illinois
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/unc-illinois-donate-shoes-ahead-of-dukes-mayo-bowl/) (center): UNC, Illinois donate shoes ahead of Duke's Mayo Bowl
+
+
+## 9. Korea Customs Service says cyberattack may have exposed 860,000 users' data
+`AI & Cybersecurity` `Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+The Korea Customs Service said Friday that a suspected AI-powered cyberattack on its online travel customs declaration website may have exposed the personal information of around 860,000 users. The agency said it detected suspicious access, believed to involve the use of artificial intelligence, on Tuesday and immediately blocked it. The exact scale and circumstances of the suspected data breach, however, remain under investigation. The information potentially exposed includes users' names, date (The Korea Herald)
+
+**How it's being framed**
+- **Center:** Yonhap News (English): “(LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site” · The Korea Herald: “Korea Customs Service says cyberattack may have exposed 860,000 users' data”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261225002551320) (center): (LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site
+- [The Korea Herald](https://www.koreaherald.com/article/10980360) (center): Korea Customs Service says cyberattack may have exposed 860,000 users' data
+
+
+## 10. Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies
+`AI & Cybersecurity` `Korea` · Covered by 2 outlets (L 0 · C 2 · R 0)
+
+A Ukrainian national was extradited from Georgia to South Korea on Friday on suspicion of playing a key role in an international ransomware group accused of extorting cryptocurrency from four South Korean universities and companies, according to police authorities. The member of Clop, a ransomware group known for targeting major organizations worldwide, had been detained in Georgia by local authorities in March. Police said they would thoroughly investigate the suspect's alleged involvement in c (The Korea Herald)
+
+**How it's being framed**
+- **Center:** Yonhap News (English): “Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies” · The Korea Herald: “Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies”
+
+**Read it yourself:**
+- [Yonhap News (English)](https://en.yna.co.kr/view/AEN20261225002200315) (center): Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies
+- [The Korea Herald](https://www.koreaherald.com/article/10980382) (center): Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies
 
 
 ---
@@ -171,7 +168,5 @@ Two tankers collided in waters off the southwestern county of Jindo, South Jeoll
 
 ### What is happening with AI regulation in the US and EU?
 
-No matching coverage this edition.
-
----
-_Feeds that failed this run: Newsweek_
+🆕 1 matching article(s), latest: “The hijacking of AI regulation” (Washington Examiner)
+- [Washington Examiner](https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/) (lean-right): The hijacking of AI regulation

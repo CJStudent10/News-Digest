@@ -1,86 +1,84 @@
-# The Lighter Brief: Evening edition
-_Thursday, December 24, 2026 · 9:47 PM EST · 179 articles from 21 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Friday, December 25, 2026 · 12:57 PM EST · 126 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago
-`US Headlines` · Covered by 5 outlets
+## 1. Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address
+`US Headlines` · Covered by 3 outlets
 
-President Trump and first lady Melania Trump helped children get into the holiday spirit Thursday by fielding calls from kids wondering when Santa Claus will stop by their town. Trump and the first lady took calls from kids for the North American Aerospace Defense Command (NORAD) Santa Tracker hotline while in Mar-a-Lago, telling them where… (The Hill)
-
-**Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/24/live-santa-claus-is-his-way-heres-how-you-can-follow-his-christmas-journey/): 🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss): Where's Santa? Trump answers kids' calls to Norad tracker
-- [The Hill](https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/): Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago
-- [UPI Odd News](https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/): NORAD tracks Santa Claus' journey for a 71st year
-
-
-## 2. CMPD donates more than 10,000 toys to Helene-impacted children
-`Charlotte` · Covered by 2 outlets
-
-CMPD's South Division has donated more than 10,000 toys to children in Western NC over the past two years as families continue recovering from Helene. (WCNC (NBC Charlotte))
+Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope… (The Hill)
 
 **Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/more-than-10000-toys-donated-children-western-north-carolina/T3OHGIHHARBPDAL2ESSQGWPFGI/): More than 10,000 toys donated to children in western North Carolina
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/life/heartwarming/cmpd-donates-toys-to-helene-impacted-children-in-western-nc/275-8e7ce176-0978-4aaa-9304-187a806f2350): CMPD donates more than 10,000 toys to Helene-impacted children
+- [Newsweek](https://www.newsweek.com/how-sspx-and-pope-leos-christmas-messages-compare-12873488): How SSPX and Pope Leo's Christmas Messages Compare
+- [NPR](https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message): Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
+- [The Hill](https://thehill.com/policy/international/6302231-pope-leo-christmas-address/): Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address
 
 
-## 3. WATCH: Holness pledges to protect Drewsland children from criminal gangs
+## 2. UNC, Illinois donate shoes ahead of Duke's Mayo Bowl
+`Charlotte` `US Headlines` · Covered by 2 outlets
+
+CHARLOTTE N.C. (QUEEN CITY NEWS)-- The University of North Carolina and the University of Illinois are spreading some holiday cheer ahead of Saturday's Duke's Mayo Bowl. Student-athletes from both teams were in Charlotte giving 500 new shoes and socks to children at the Stratford Richardson YMCA. The event was in partnership with Samaritan's Feet International, [...] (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/unc-gears-up-2026-dukes-mayo-bowl-against-illinois/KWUFUTQE6RGIBIW4AYRZAXZ2PE/): UNC gears up for 2026 Duke’s Mayo Bowl against Illinois
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/unc-illinois-donate-shoes-ahead-of-dukes-mayo-bowl/): UNC, Illinois donate shoes ahead of Duke's Mayo Bowl
+
+
+## 3. Football community mourns passing of Mount Pleasant FA founder Peter Gould
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/watch-holness-pledges-protect-drewsland-children-criminal-gangs/): WATCH: Holness pledges to protect Drewsland children from criminal gangs
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/25/football-community-mourns-passing-mount-pleasant-fa-founder-peter-gould/): Football community mourns passing of Mount Pleasant FA founder Peter Gould
 
 
-## 4. Beenie Man delivers Christmas cheer
+## 4. Whitmore demands more from Mount Pleasant despite fourth straight win
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/25/whitmore-demands-mount-pleasant-despite-fourth-straight-win/): Whitmore demands more from Mount Pleasant despite fourth straight win
+
+
+## 5. A Christmas shift filled with love: Senior nurse finds joy in caring for others
 `Jamaica` `US Headlines` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/beenie-man-delivers-christmas-cheer/): Beenie Man delivers Christmas cheer
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/25/christmas-shift-filled-love-senior-nurse-finds-joy-caring-others/): A Christmas shift filled with love: Senior nurse finds joy in caring for others
 
 
-## 5. Dancehall artiste Tajji challenges I-Octane’s account in songwriting dispute
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/dancehall-artiste-tajji-challenges-octanes-account-songwriting-dispute/): Dancehall artiste Tajji challenges I-Octane’s account in songwriting dispute
-
-
-## 6. T&T downgrades diplomatic relations with Cuba
-`Jamaica` · Covered by 1 outlet
+## 6. Nigeria food handout stampede kills 19 on Christmas day
+`Jamaica` `US Headlines` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/24/tt-downgrades-diplomatic-relations-cuba/): T&T downgrades diplomatic relations with Cuba
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/25/nigeria-food-handout-stampede-kills-19-christmas-day/): Nigeria food handout stampede kills 19 on Christmas day
 
 
-## 7. Cold front brings rain and plummeting temps to Charlotte on Christmas Eve
-`US Headlines` `Charlotte` · Covered by 2 outlets
+## 7. Carolina Panthers vs. Pittsburgh Steelers Week 16 preview
+`Charlotte` · Covered by 1 outlet
 
-A strong cold front brings rain and a sharp temperature drop to the Carolinas, making a chilly and brisk forecast for Christmas festivities and the holiday weekend. (WCNC (NBC Charlotte))
+The Panthers and Steelers start at 1 p.m. at Acrisure Stadium on Queen City News. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/24/wet-breezy-turning-cooler-carolinas-christmas-eve/): Tracking Christmas Eve rain, gusty winds in Carolinas: What to know
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Cold front brings rain and plummeting temps to Charlotte on Christmas Eve
+- [Queen City News (FOX 46)](https://www.qcnews.com/sports/black-and-blue-kickoff/carolina-panthers-vs-pittsburgh-steelers-week-16-preview/): Carolina Panthers vs. Pittsburgh Steelers Week 16 preview
 
 
-## 8. Clint Eastwood Dies At 96, But His Influence Runs Deep In Hip-Hop
+## 8. EXCLUSIVE: T-Pain Venue Dispute At Center Of Bid To Dismiss Retaliation Suit
 `Hip Hop & Celebrity` · Covered by 1 outlet
 
-Clint Eastwood's Westerns inspired generations of Hip-Hop lyrics, from Big Daddy Kane to Jay-Z, Eminem and Gorillaz. (AllHipHop)
+T-Pain's Wisconsin venue controversy figures in a former park employee's retaliation suit as two officials seek dismissal. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/clint-eastwood-dies-96-hip-hop-jay-z-nas/): Clint Eastwood Dies At 96, But His Influence Runs Deep In Hip-Hop
+- [AllHipHop](https://allhiphop.com/news/tpain-wisconsin-state-fair-retaliation-lawsuit/): EXCLUSIVE: T-Pain Venue Dispute At Center Of Bid To Dismiss Retaliation Suit
 
 
 ---
-_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Newsweek, Positive News, Fierce Pharma_
+_Feeds that failed this run: Radio Jamaica News, Nationwide News Network (Jamaica), Positive News, Fierce Pharma_
