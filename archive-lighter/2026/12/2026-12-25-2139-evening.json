@@ -1,0 +1,308 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-26T02:39:38.893097+00:00",
+  "local_time": "Friday, December 25, 2026 · 9:39 PM EST",
+  "local_date": "Dec 25, 2026",
+  "slug": "2026-12-25-2139-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Winter storms disrupt Christmas travel",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Winter storms are impacting parts of the United States, including its northern and eastern regions, and causing disruptions to Christmas Day travel with flight cancellations and delays Friday. More than 11,000 flights have been delayed on Friday with over 800 cancellations, according to flight tracking site FlightAware. This includes over 1,500 flights delayed within, into,… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T21:15:05+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+          "published": "2026-12-25T18:50:32+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Winter storms disrupt Christmas travel",
+          "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+          "published": "2026-12-25T17:40:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Spurs’ Victor Wembanyama Gifts NY Coal in The Form of 41 Points on X-Mas",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "And he was even injured earlier in the game against last year’s NBA champs. (Newsweek)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Wemby’s 41 points fuel Spurs in Christmas win over Knicks",
+          "url": "https://www.jamaicaobserver.com/2026/12/25/wembys-41-points-fuel-spurs-christmas-win-knicks/",
+          "published": "2026-12-25T20:31:59+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Spurs’ Victor Wembanyama Gifts NY Coal in The Form of 41 Points on X-Mas",
+          "url": "https://www.newsweek.com/sports/nba/spurs-victor-wembanyama-gifts-ny-coal-in-the-form-of-41-points-on-x-mas-12874241",
+          "published": "2026-12-25T22:27:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Optimum Jamaica brings Christmas cheer to Gregory Park children",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Optimum Jamaica brings Christmas cheer to Gregory Park children",
+          "url": "https://www.jamaicaobserver.com/2026/12/25/optimum-jamaica-brings-christmas-cheer-gregory-park-children/",
+          "published": "2026-12-25T21:58:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Carolina Panthers vs. Pittsburgh Steelers Week 16 preview",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The Panthers and Steelers start at 1 p.m. at Acrisure Stadium on Queen City News. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Carolina Panthers vs. Seattle Seahawks: Watch pre-game, game, and post-game with WBTV",
+          "url": "https://www.wbtv.com/2026/12/25/carolina-panthers-vs-seattle-seahawks-watch-pre-game-game-post-game-with-wbtv/",
+          "published": "2026-12-25T18:22:37+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Carolina Panthers vs. Pittsburgh Steelers Week 16 preview",
+          "url": "https://www.qcnews.com/sports/black-and-blue-kickoff/carolina-panthers-vs-pittsburgh-steelers-week-16-preview/",
+          "published": "2026-12-25T17:33:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Football community mourns passing of Mount Pleasant FA founder Peter Gould",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Football community mourns passing of Mount Pleasant FA founder Peter Gould",
+          "url": "https://www.jamaicaobserver.com/2026/12/25/football-community-mourns-passing-mount-pleasant-fa-founder-peter-gould/",
+          "published": "2026-12-25T17:47:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Brazil swelters under intense Christmas Day heat wave",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brazil swelters under intense Christmas Day heat wave",
+          "url": "https://www.jamaicaobserver.com/2026/12/25/brazil-swelters-intense-christmas-day-heat-wave/",
+          "published": "2026-12-25T19:05:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "topics": [
+        "Cute Animals",
+        "US Headlines"
+      ],
+      "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December. (BBC News (US & Canada))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Zoo welcomes baby pygmy hippo in time for Christmas",
+          "url": "https://www.wbtv.com/2026/12/25/zoo-welcomes-baby-pygmy-hippo-time-christmas/",
+          "published": "2026-12-25T19:45:20+00:00"
+        },
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+          "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T19:25:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "6ix9ine’s Sharks Locker Room Visit Draws Rebuke From Alternate Captain & Wife",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "6ix9ine's visit to the Sharks' locker room draws new criticism from alternate captain Alexander Wennberg and his wife Felicia. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "6ix9ine’s Sharks Locker Room Visit Draws Rebuke From Alternate Captain & Wife",
+          "url": "https://allhiphop.com/news/6ix9ine-sharks-alexander-wennberg-felicia-locker-room/",
+          "published": "2026-12-26T01:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 12,
+    "right": 0
+  },
+  "stats": {
+    "articles": 124,
+    "stories_found": 102,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

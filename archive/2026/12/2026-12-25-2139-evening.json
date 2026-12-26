@@ -1,0 +1,626 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-26T02:39:31.293062+00:00",
+  "local_time": "Friday, December 25, 2026 · 9:39 PM EST",
+  "local_date": "Dec 25, 2026",
+  "slug": "2026-12-25-2139-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message” · The Guardian (World): “Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Pope Leo XIV marks Christmas with AI warning, hope for peace” · The Hill: “Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message” · Washington Examiner: “Pope Leo asks world to ‘wake up’ about AI during Christmas address”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 2
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+          "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-25T12:30:00+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "published": "2026-12-25T12:21:37+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+          "url": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
+          "published": "2026-12-25T17:05:40+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+          "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+          "published": "2026-12-25T16:10:02+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "published": "2026-12-25T14:57:53+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+          "published": "2026-12-25T18:50:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "China threatens to retaliate as Trump says he will sign chip restriction bill",
+      "topics": [
+        "Asia Business & Politics",
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "The Chinese Communist Party is threatening to retaliate against the United States after President Donald Trump said he will sign legislation restricting China’s access to AI chips, raising the possibility of renewed trade tensions between the two countries. Trump on Thursday evening announced his intention to sign legislation on restricting exports of advanced chips and […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Trump says he will sign a bill curbing China's access to advanced U.S. computing chips”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “China warns of global economic chaos over US chip law”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Trump plans to sign sweeping AI chip export bill as China threatens countermeasures” · Washington Examiner: “China threatens to retaliate as Trump says he will sign chip restriction bill”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T14:01:20+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "published": "2026-12-25T10:56:42+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+          "published": "2026-12-25T08:51:15+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "China threatens to retaliate as Trump says he will sign chip restriction bill",
+          "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+          "published": "2026-12-25T15:44:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “News Wrap: Finland says object shot down in its airspace was likely a Russian missile” · The Guardian (World): “Nato to bolster defences after suspected Russian missile shot down over Finland”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Finland downed suspected Russian cruise missile, Stubb says” · The Hill: “Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “EU and NATO decry suspected Russian missile incursion into Finnish airspace”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Finland downed suspected Russian cruise missile, Stubb says",
+          "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-25T13:45:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+          "published": "2026-12-25T23:00:45+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
+          "published": "2026-12-25T20:42:52+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+          "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+          "published": "2026-12-25T12:58:02+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "published": "2026-12-25T22:54:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "1 dead, suspect critically injured after Christmas Day shooting in Gaston County",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "One person is dead, and a suspect is hospitalized with life-threatening injuries following a shooting in Gaston County on Christmas Day, according to police. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “1 dead, suspect critically injured after Christmas Day shooting in Gaston County” · WBTV (CBS Charlotte): “Father accused of fatally shooting son on Christmas Eve, police say” · WCNC (NBC Charlotte): “Davidson police sergeant recovering at home after Christmas Eve shooting” · Queen City News (FOX 46): “Suspect turns gun on themself after fatal shooting in Gaston County: Police”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1 dead, suspect critically injured after Christmas Day shooting in Gaston County",
+          "url": "https://www.wsoctv.com/news/local/1-dead-suspect-critically-injured-after-christmas-day-shooting-gaston-county/TOMXR6VAXBGUTEWW43VKTALV5U/",
+          "published": "2026-12-25T22:01:59+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Father accused of fatally shooting son on Christmas Eve, police say",
+          "url": "https://www.wbtv.com/2026/12/25/father-accused-fatally-shooting-son-christmas-eve-police-say/",
+          "published": "2026-12-25T20:57:12+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Davidson police sergeant recovering at home after Christmas Eve shooting",
+          "url": "https://www.wcnc.com/article/news/crime/davidson-police-sergeant-recovering-at-home-after-christmas-eve-shooting-officer-shot/275-72a3aa5d-8883-4c58-a760-60f644b86df5",
+          "published": "2026-12-26T01:44:47+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Suspect turns gun on themself after fatal shooting in Gaston County: Police",
+          "url": "https://www.qcnews.com/crime-and-public-safety/suspect-turns-gun-on-themself-after-fatal-shooting-in-gaston-county-police/",
+          "published": "2026-12-25T19:43:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "2 arrested after Christmas Eve shooting at Monroe Crossing Mall, police say",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "One person is in critical condition following a shooting at Monroe Crossing Mall on Christmas Eve, according to the Monroe Police Department. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Monroe mall shooting: 2 men arrested after being found in another state, police say” · WSOC-TV (ABC Charlotte): “2 arrested after Christmas Eve shooting at Monroe Crossing Mall, police say” · WCNC (NBC Charlotte): “Two arrests after Monroe Crossing Mall shooting leaves one person injured” · Queen City News (FOX 46): “Two people arrested across state lines in connection with Monroe mall shooting: Police”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monroe mall shooting: 2 men arrested after being found in another state, police say",
+          "url": "https://www.wbtv.com/2026/12/25/monroe-mall-shooting-2-men-arrested-hours-later-after-being-found-another-state-police-say/",
+          "published": "2026-12-25T16:42:09+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "2 arrested after Christmas Eve shooting at Monroe Crossing Mall, police say",
+          "url": "https://www.wsoctv.com/news/local/one-person-critically-injured-shooting-monroe-crossing-mall-police-say/IQXQOWGAXJFCJJPVA327CP4DXU/",
+          "published": "2026-12-25T15:01:16+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Two arrests after Monroe Crossing Mall shooting leaves one person injured",
+          "url": "https://www.wcnc.com/article/news/crime/monroe-mall-shooting/275-2390f00f-a3f2-440b-b9bf-452ee4398e35",
+          "published": "2026-12-25T09:32:12+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Two people arrested across state lines in connection with Monroe mall shooting: Police",
+          "url": "https://www.qcnews.com/crime-and-public-safety/two-arrested-across-state-lines-in-connection-with-monroe-mall-shooting-police/",
+          "published": "2026-12-25T14:39:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "IRGC's Brigadier General Hossein Mohebbi says Iran would turn U.S. artificial intelligence infrastructure across the Middle East \"into ashes.\" (Fox News (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Iran threatens US AI infrastructure if war resumes. What is at stake?”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Iran vows to destroy US artificial intelligence infrastructure if war resumes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+          "published": "2026-12-25T22:13:39+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+          "published": "2026-12-25T19:15:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "topics": [],
+      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes” · PBS NewsHour: “Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire” · Al Jazeera English: “Ukrainians fear renewed attacks as Christmas ceasefire ends”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Ukraine: 48-hour Christmas ceasefire with Russia comes to an end”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
+          "url": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-25T10:03:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "published": "2026-12-25T21:54:32+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+          "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+          "published": "2026-12-25T15:27:46+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+          "published": "2026-12-25T18:53:46+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends",
+          "published": "2026-12-25T20:18:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "King Charles III called for forgiveness in his Christmas message as Prince Harry and Meghan Markle spent the holiday in California, apart from the royals. (Fox News)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “King Charles III's Christmas speech calls for compassion in age of rapid tech advances”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+          "url": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
+          "published": "2026-12-25T18:31:16+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+          "url": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays",
+          "published": "2026-12-25T20:11:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Wind chill hits minus 20 degrees in Seoul",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "Seoul will experience its coldest morning this winter on Saturday, with temperatures dropping to minus 13 degrees Celsius and strong winds making it feel like minus 20 degrees. The cold snap stems from an influx of cold air at around minus 30 degrees Celsius from the north into the upper atmosphere, coupled with cold northwesterly winds blowing at lower altitudes along the edge of a continental high-pressure system over northern China. Cold wave alerts are in effect in 220 of the country's 235 l (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Wind chill hits minus 20 degrees in Seoul” · Yonhap News (English): “Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Wind chill hits minus 20 degrees in Seoul",
+          "url": "https://www.koreaherald.com/article/10980515",
+          "published": "2026-12-26T02:09:33+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
+          "url": "https://en.yna.co.kr/view/AEN20261226000700315",
+          "published": "2026-12-26T00:39:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "SEOUL, Dec. 26 (Yonhap) -- The Coast Guard said Saturday it is investigating the... (Yonhap News (English))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Coast Guard investigating cause of oil tanker collision off southwestern coast”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
+          "url": "https://en.yna.co.kr/view/AEN20261226000800315",
+          "published": "2026-12-26T02:31:31+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “The hijacking of AI regulation” (Washington Examiner)",
+      "links": [
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "The hijacking of AI regulation",
+          "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
+          "published": "2026-12-25T16:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 10,
+    "center": 17,
+    "right": 8
+  },
+  "stats": {
+    "articles": 274,
+    "stories_found": 202,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
