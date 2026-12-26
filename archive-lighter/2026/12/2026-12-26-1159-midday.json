@@ -1,0 +1,300 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-26T16:59:07.940740+00:00",
+  "local_time": "Saturday, December 26, 2026 · 11:59 AM EST",
+  "local_date": "Dec 26, 2026",
+  "slug": "2026-12-26-1159-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Split holiday weekend as rain returns to the region on Sunday",
+      "topics": [
+        "US Headlines",
+        "Charlotte"
+      ],
+      "summary": "(PINPOINT WEATHER) - After the bitter cold start this morning, we will be following it up with a seasonably chilly afternoon in the mid-to-upper 40s. We have a split weekend ahead: dry and sunny for Saturday, but rain returns for Sunday. Possibly some wet snow is for the mountains. Conditions look nice for the Duke’s [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rain returns Sunday with snow possible in North Carolina mountains",
+          "url": "https://www.wbtv.com/2026/12/26/first-alert-rain-returns-sunday-with-snow-possible-mountains/",
+          "published": "2026-12-26T11:36:58+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Cold but sunny day ahead before rain returns Sunday",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-cold-day-ahead-before-rain-returns-sunday/UCQ4XDQXPFE6NHN33FFUN4QDZU/",
+          "published": "2026-12-26T13:34:31+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Split holiday weekend as rain returns to the region on Sunday",
+          "url": "https://www.qcnews.com/weather/weather-forecast/split-holiday-weekend-as-rain-returns-to-the-region-on-sunday/",
+          "published": "2026-12-26T15:54:20+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Enjoy the sun today as rain is back Sunday!",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-26T12:55:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Russia attacked Ukraine’s capital shortly after a Christmas truce brokered by the Trump administration concluded early Saturday, according to Ukrainian officials. Fourteen people were injured — with seven in serious condition — and one person died on Saturday, according to Kyiv Mayor Vitali Klitschko. He reported the attack on Telegram a little over an hour… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+          "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+          "published": "2026-12-26T13:58:34+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "published": "2026-12-26T09:09:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+          "url": "https://www.jamaicaobserver.com/2026/12/26/paraguay-evacuates-town-7500-amid-floods-linked-el-nino/",
+          "published": "2026-12-26T15:21:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Judge formally charges man accused of throwing twin babies out of window in Paris suburb",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Judge formally charges man accused of throwing twin babies out of window in Paris suburb",
+          "url": "https://www.jamaicaobserver.com/2026/12/26/judge-formally-charges-man-accused-throwing-twin-babies-window-paris-suburb/",
+          "published": "2026-12-26T14:40:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Australia slump to 81-3 as rain plays havoc in third New Zealand Test",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Australia slump to 81-3 as rain plays havoc in third New Zealand Test",
+          "url": "https://www.jamaicaobserver.com/2026/12/26/australia-slump-81-3-rain-plays-havoc-third-new-zealand-test/",
+          "published": "2026-12-26T14:35:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Christmas Day crash results in multiple injuries",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Christmas Day crash results in multiple injuries",
+          "url": "https://www.jamaicaobserver.com/2026/12/26/christmas-day-crash-results-multiple-injuries/",
+          "published": "2026-12-26T14:24:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "DJ Akademiks Wants Drake To Ghostwrite His Meek Mill Response?",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "DJ Akademiks floated the idea of getting Drake to pen a response to Meek Mill’s Christmas diss track, creating an ironic potential twist in the feud. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "DJ Akademiks Wants Drake To Ghostwrite His Meek Mill Response?",
+          "url": "https://allhiphop.com/rumors/dj-akademiks-drake-ghostwrite-meek-mill-diss-response/",
+          "published": "2026-12-26T16:21:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Jaidyn Alexis’ Christmas Fight Prompts Blueface To Criticize Both Mothers",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "Jaidyn Alexis' holiday gathering ends in a confrontation involving both mothers as Blueface criticizes the adults involved. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jaidyn Alexis’ Christmas Fight Prompts Blueface To Criticize Both Mothers",
+          "url": "https://allhiphop.com/news/jaidyn-alexis-blueface-karlissa-christmas-altercation/",
+          "published": "2026-12-26T16:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 11,
+    "right": 0
+  },
+  "stats": {
+    "articles": 100,
+    "stories_found": 95,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
