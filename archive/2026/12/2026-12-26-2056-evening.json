@@ -1,0 +1,495 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-27T01:56:21.340742+00:00",
+  "local_time": "Saturday, December 26, 2026 · 8:56 PM EST",
+  "local_date": "Dec 26, 2026",
+  "slug": "2026-12-26-2056-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "topics": [],
+      "summary": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat After Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties. The US has deployed hundreds of troops to Guantánamo Bay, a military base at the south-east end of Cuba. The Pentagon described the troop movements as routine, but the move has heightened concerns about another US military intervention, 12 months after the US raid on Venezuela and 10… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “US lawmakers sound alarm as Trump hints attack on Cuba could be imminent” · Al Jazeera English: “US lawmakers increasingly warn Trump against taking military action in Cuba”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Why are tensions high between the US and Cuba right now?” · CNBC: “U.S. Navy warship spotted off Cuba as fears of a strike grow”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts” · Fox News (World): “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T17:10:46+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+          "published": "2026-12-26T22:47:40+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+          "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+          "published": "2026-12-26T23:27:44+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+          "published": "2026-12-26T21:04:40+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+          "published": "2026-12-26T16:39:26+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+          "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+          "published": "2026-12-26T13:32:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Motorcyclist killed in Christmas Day crash in Iredell County, troopers say",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "A 33-year-old motorcyclist died following a crash in Iredell County on Christmas Day, according to the North Carolina State Highway Patrol. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “Motorcyclist killed in 2-vehicle Christmas Day crash in Iredell County” · WSOC-TV (ABC Charlotte): “Motorcyclist killed in Christmas Day crash in Iredell County, troopers say” · WCNC (NBC Charlotte): “Motorcyclist dies after collision with turning vehicle in Iredell County” · Queen City News (FOX 46): “Motorcyclist believed to be impaired and speeding before fatal crash in Iredell County: NCSHP”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Motorcyclist killed in 2-vehicle Christmas Day crash in Iredell County",
+          "url": "https://www.wbtv.com/2026/12/26/motorcyclist-killed-2-vehicle-christmas-day-crash-iredell-county/",
+          "published": "2026-12-26T17:12:00+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Motorcyclist killed in Christmas Day crash in Iredell County, troopers say",
+          "url": "https://www.wsoctv.com/news/local/motorcyclist-killed-christmas-day-crash-iredell-county-troopers-say/GXCF3VGTEFHSZELUORLVLQJM2I/",
+          "published": "2026-12-26T17:33:29+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Motorcyclist dies after collision with turning vehicle in Iredell County",
+          "url": "https://www.wcnc.com/article/traffic/incidents/motorcyclist-dies-after-collision-with-turning-vehicle-in-iredell-county/275-00a79c25-99bc-4235-96a4-52b1514491d3",
+          "published": "2026-12-26T17:02:40+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Motorcyclist believed to be impaired and speeding before fatal crash in Iredell County: NCSHP",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/iredell-county/motorcyclist-believed-to-be-impaired-and-speeding-before-fatal-crash-in-iredell-county-ncshp/",
+          "published": "2026-12-26T17:01:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "One person killed, 16 hurt after crash on I-85 in northeast Charlotte",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Around 3 p.m., officials reported the crash on I-85 north, just past Exit 48 and the I-485 interchange. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “1 dead, 16 hurt after major crash on I-85 in Charlotte” · WSOC-TV (ABC Charlotte): “One person killed, 16 injured in multi-vehicle crash Saturday” · Queen City News (FOX 46): “One person killed, 16 hurt after crash on I-85 in northeast Charlotte”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1 dead, 16 hurt after major crash on I-85 in Charlotte",
+          "url": "https://www.wbtv.com/2026/12/26/1-dead-16-hurt-after-major-crash-i-85-charlotte/",
+          "published": "2026-12-26T20:51:35+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One person killed, 16 injured in multi-vehicle crash Saturday",
+          "url": "https://www.wsoctv.com/news/local/one-person-killed-16-injured-multiple-vehicle-crash-saturday/FMLV2AVIY5BLBILTHL5BP2SFGM/",
+          "published": "2026-12-26T20:58:45+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "One person killed, 16 hurt after crash on I-85 in northeast Charlotte",
+          "url": "https://www.qcnews.com/charlotte/one-person-killed-16-hurt-after-crash-on-i-85-in-northeast-charlotte/",
+          "published": "2026-12-26T20:34:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Ukraine: Zelenskyy warns of large Russian strikes before New Year” · BBC News (World): “Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-26T17:10:00+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+          "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+          "published": "2026-12-26T18:57:04+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T13:05:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "From trial to trial: Ex-president gets life sentence, chief justice is impeached",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "A series of high-profile trials got under way this year, leading to a life sentence for a former president accused of insurrection and nationwide gatherings of students opposed to the unprecedented impeachment of the Supreme Court chief justice. Former President Yoon Suk Yeol stood multiple trials while jailed, though the most significant one involved charges that he led an insurrection through his failed bid to impose martial law in December 2024. The Seoul Central District Court sentenced the (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “From trial to trial: Ex-president gets life sentence, chief justice is impeached” · Yonhap News (English): “(Yearender) From trial to trial: ex-president gets life sentence, chief justice is impeached”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "From trial to trial: Ex-president gets life sentence, chief justice is impeached",
+          "url": "https://www.koreaherald.com/article/10980777",
+          "published": "2026-12-27T00:53:45+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(Yearender) From trial to trial: ex-president gets life sentence, chief justice is impeached",
+          "url": "https://en.yna.co.kr/view/AEN20261223000800315",
+          "published": "2026-12-26T22:00:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "SEOUL, Dec. 27 (Yonhap) -- Students at two more South Korean universities have a... (Yonhap News (English))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+          "url": "https://en.yna.co.kr/view/AEN20261227000700315",
+          "published": "2026-12-27T01:42:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Kim Ju-ae returns to slopes in leather, fur and Swiss skis",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "North Korean leader Kim Jong-un's daughter, known as Ju-ae, is back on the slopes, this time swapping her all-white ski suit for a long, black leather coat with a fur-trimmed collar. Her apparent choice of high-end Swiss skis, however, remains unchanged. Photographs and footage released Saturday by North Korean state media showed Ju-ae skiing during a family visit to a newly opened ski resort in Samjiyon, Ryanggang Province, near the Chinese border. Dressed in a quilted leather coat with a beige (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Kim Ju-ae returns to slopes in leather, fur and Swiss skis”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kim Ju-ae returns to slopes in leather, fur and Swiss skis",
+          "url": "https://www.koreaherald.com/article/10980808",
+          "published": "2026-12-27T01:40:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Chips lose their shine as medical schools regain ground",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "South Korea's medical schools appear to be regaining ground in the competition for top students, with more applicants turning down offers from semiconductor engineering programs that provide a direct pathway to jobs at the country's largest chipmakers. According to admissions consultancy Jongro Academy on Sunday, 62 of the 103 students initially accepted into semiconductor engineering programs at Yonsei University and Korea University through early admissions for the 2027 academic year chose not (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Chips lose their shine as medical schools regain ground”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chips lose their shine as medical schools regain ground",
+          "url": "https://www.koreaherald.com/article/10980797",
+          "published": "2026-12-27T01:21:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "From playground to portfolio: Inside Korea's Pokemon card frenzy",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "At a trading card shop near Gangnam Station in southern Seoul, a rectangle of cardboard featuring Pikachu dressed as Super Mario carries a price tag of 48 million won ($35,900). The card, a Japanese promotional Mario Pikachu released in 2016, is among the most expensive collectibles at Card Nova TCG, a specialty trading card shop that opened five months ago. Elsewhere in the store, cards featuring popular Pokemon characters are available for as little as 1,000 won. Between these two extremes lie (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “From playground to portfolio: Inside Korea's Pokemon card frenzy”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "From playground to portfolio: Inside Korea's Pokemon card frenzy",
+          "url": "https://www.koreaherald.com/article/10980775",
+          "published": "2026-12-27T00:48:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "SEOUL, Dec. 27 (Yonhap) -- South Korea, one of the biggest beneficiaries of the ... (Yonhap News (English))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
+          "url": "https://en.yna.co.kr/view/AEN20261222005300320",
+          "published": "2026-12-26T22:00:12+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 2,
+    "center": 18,
+    "right": 3
+  },
+  "stats": {
+    "articles": 298,
+    "stories_found": 234,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
