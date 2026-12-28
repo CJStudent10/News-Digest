@@ -1,0 +1,314 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-28T21:42:51.769924+00:00",
+  "local_time": "Monday, December 28, 2026 · 4:42 PM EST",
+  "local_date": "Dec 28, 2026",
+  "slug": "2026-12-28-1642-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump, lawmakers clash over Cuba strike notifications",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump and some members of Congress were at odds Monday over whether lawmakers were notified ahead of the administration's plan to strike multiple targets in Cuba overnight. The big picture: Trump said Congress was informed before the strike, despite pushback from some politicians, igniting questions about the limits of Trump's presidential war powers and Congress's role in authorizing U.S. military action abroad. \"We told Congress, and Congress has been seeing it, and nobody's told us different,\" the president said during a news conference Monday. \"This is a separate branch, as you… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 6,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Locked and loaded and ready to go’: Trump warns of more powerful attack if Cuba responds to US strikes",
+          "url": "https://www.wbtv.com/2026/12/28/locked-loaded-ready-go-trump-warns-more-powerful-attack-if-cuba-responds-us-strikes/",
+          "published": "2026-12-28T15:50:31+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+          "published": "2026-12-28T16:42:44+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump, lawmakers clash over Cuba strike notifications",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
+          "published": "2026-12-28T17:23:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+          "published": "2026-12-28T15:36:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Pete Hegseth Repeats Biggie-Linked Line As Trump Accuses Cuba Of Funding Black Lives Matter",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "Jamaica"
+      ],
+      "summary": "Pete Hegseth recalled a Biggie-linked phrase as Trump accused Cuba of funding Black Lives Matter without evidence. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pete Hegseth Repeats Biggie-Linked Line As Trump Accuses Cuba Of Funding Black Lives Matter",
+          "url": "https://allhiphop.com/news/pete-hegseth-repeats-biggie-linked-line-as-trump-accuses-cuba-of-funding-black-lives-matter/",
+          "published": "2026-12-28T16:36:46+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump accuses Cuba of funding Black Lives Matter",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/trump-accuses-cuba-funding-black-lives-matter/",
+          "published": "2026-12-28T16:55:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Good News in History, December 28",
+      "topics": [
+        "Cute Animals",
+        "Jamaica"
+      ],
+      "summary": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered his talent for acting while working at a summer camp. He went on to win a Tony and two Academy Awards: Best Supporting Actor […] The post Good News in History, December 28 appeared first on Good News Network . (Good News Network)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Good News Network",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Good News in History, December 28",
+          "url": "https://www.goodnewsnetwork.org/events061228/",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monday, December 28, 2026",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/monday-december-28-2026/",
+          "published": "2026-12-28T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "NWC announces evening water disruption for sections of Kingston & St Andrew",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NWC announces evening water disruption for sections of Kingston & St Andrew",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/nwc-announces-evening-water-disruption-sections-kingston-st-andrew/",
+          "published": "2026-12-28T20:33:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "WATCH: Cham says he will continue using music to speak up for Jamaicans",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "WATCH: Cham says he will continue using music to speak up for Jamaicans",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/watch-cham-says-will-continue-using-music-speak-jamaicans/",
+          "published": "2026-12-28T20:29:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "'Avoid the area': 1 detained after incident on North Tryon Street, CMPD says",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Detectives said one person was taken into custody after an incident near the intersection of North Tryon Street and Sugar Creek Road. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "1 taken into custody during north Charlotte police activity",
+          "url": "https://www.wsoctv.com/news/local/police-activity-blocks-north-charlotte-street-1-custody/RGWQYRK6MBD5XCG6GBVMKGCIXQ/",
+          "published": "2026-12-28T16:56:16+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "'Avoid the area': 1 detained after incident on North Tryon Street, CMPD says",
+          "url": "https://www.wcnc.com/article/news/crime/northeast-charlotte-incident-one-person-detained-north-tryon-street/275-937f955d-e310-44de-908a-550a3d4ff393",
+          "published": "2026-12-28T10:42:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "JetBlue reroutes Kingston flight to avoid Cuba amid regional airspace disruption",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "JetBlue reroutes Kingston flight to avoid Cuba amid regional airspace disruption",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/jetblue-reroutes-kingston-flight-avoid-cuba-amid-regional-airspace-disruption/",
+          "published": "2026-12-28T18:16:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Gov’t continues efforts to bring Jamaican students home from Cuba",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gov’t continues efforts to bring Jamaican students home from Cuba",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/govt-continues-efforts-bring-jamaican-students-home-cuba/",
+          "published": "2026-12-28T17:39:39+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 220,
+    "stories_found": 189,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
