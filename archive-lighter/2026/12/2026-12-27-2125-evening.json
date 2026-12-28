@@ -1,0 +1,313 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-28T02:25:09.475629+00:00",
+  "local_time": "Sunday, December 27, 2026 · 9:25 PM EST",
+  "local_date": "Dec 27, 2026",
+  "slug": "2026-12-27-2125-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Winter weather and wind advisories in effect for mountain counties through Monday morning",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "(PINPOINT WEATHER) -- What a cold, wet finish to the weekend. If you live in the mountains, more like a winter wonderland! There were several reports of sleet mixing in over parts of the Piedmont, too, and a few snowflakes still can't be ruled out there before midnight. The rain is moving out tonight, setting [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Cold rain returns, wintery weather for some parts",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-cold-rain-returns-wintery-weather-some-parts/35FYVVFBDZCTVBVEKJADH4CH7Q/",
+          "published": "2026-12-27T13:52:20+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Expected snow prompts winter weather advisory in North Carolina mountains",
+          "url": "https://www.wbtv.com/2026/12/27/expected-snow-prompts-winter-weather-advisory-north-carolina-mountains/",
+          "published": "2026-12-27T14:58:36+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Winter weather and wind advisories in effect for mountain counties through Monday morning",
+          "url": "https://www.qcnews.com/weather/weather-forecast/winter-weather-and-wind-advisories-in-effect-for-mountain-counties-through-monday-morning/",
+          "published": "2026-12-27T23:54:28+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nasty weather shifts up the East Coast overnight through Monday",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-28T00:36:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "3 hospitalized, residents displaced after house fire in Concord",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Three people were taken to the hospital after a house fire in Concord early Sunday morning, according to the Concord Fire Department. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "3 hurt in massive Sunday-morning house fire in Cabarrus County",
+          "url": "https://www.wbtv.com/2026/12/27/3-hurt-massive-sunday-morning-house-fire-cabarrus-county/",
+          "published": "2026-12-27T16:33:03+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "3 hospitalized, residents displaced after house fire in Concord",
+          "url": "https://www.wsoctv.com/news/local/3-hospitalized-residents-displaced-after-house-fire-concord/URHYG53TNJB73FOIIASSYA4FTE/",
+          "published": "2026-12-27T15:43:16+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Three people hospitalized after two-alarm house fire in Concord",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/cabarrus-county/concord/three-people-hospitalized-after-two-alarm-house-fire-in-concord/",
+          "published": "2026-12-27T15:45:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Cuban President Miguel Díaz-Canel stated on Sunday that he believes a possible attack from the U.S. military against his island nation would be “unjustifiable.” “A U.S. military attack on Cuba would be unjustifiable and would lack legitimacy and legality. Cuba is not a threat to the U.S. and never will be, just as it has… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’",
+          "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+          "published": "2026-12-28T00:26:05+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "published": "2026-12-27T21:12:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "St Mary couple dies in crash",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "St Mary couple dies in crash",
+          "url": "https://www.jamaicaobserver.com/2026/12/27/st-mary-couple-dies-crash/",
+          "published": "2026-12-28T01:03:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "From the Bronx to Mayberry",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "From the Bronx to Mayberry",
+          "url": "https://www.jamaicaobserver.com/2026/12/27/from-the-bronx-to-mayberry/",
+          "published": "2026-12-28T00:45:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Car theft suspect shot in St Mary",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Car theft suspect shot in St Mary",
+          "url": "https://www.jamaicaobserver.com/2026/12/27/car-theft-suspect-shot-st-mary/",
+          "published": "2026-12-28T00:23:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Man hospitalised after machete attack in Stewart Town",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man hospitalised after machete attack in Stewart Town",
+          "url": "https://www.jamaicaobserver.com/2026/12/27/man-hospitalised-machete-attack-stewart-town/",
+          "published": "2026-12-28T00:08:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Karlissa Saffold Denies Starting Christmas Fight With Jaidyn Alexis",
+      "topics": [
+        "Hip Hop & Celebrity",
+        "US Headlines"
+      ],
+      "summary": "Karlissa Saffold gives her side of the Christmas Day fight with Jaidyn Alexis after the family dispute aired live on Kick. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Karlissa Saffold Denies Starting Christmas Fight With Jaidyn Alexis",
+          "url": "https://allhiphop.com/news/karlissa-saffold-denies-starting-christmas-fight-with-jaidyn-alexis/",
+          "published": "2026-12-27T22:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 136,
+    "stories_found": 112,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

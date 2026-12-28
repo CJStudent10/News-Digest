@@ -1,0 +1,659 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-28T02:25:01.043628+00:00",
+  "local_time": "Sunday, December 27, 2026 · 9:25 PM EST",
+  "local_date": "Dec 27, 2026",
+  "slug": "2026-12-27-2125-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Exclusive: Trump warns chip bill could lead to World War III",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics",
+        "AI & Cybersecurity"
+      ],
+      "summary": "The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios. The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" the message says. Why it matters: Trump is blaming… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump says he will not veto bill to toughen controls on AI chip exports” · PBS NewsHour: “Trump says he won't sign AI chips export control bill but it will become law without him”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Exclusive: Trump warns chip bill could lead to World War III” · The Hill: “White House warns chip export bill could trigger Chinese attack on Taiwan: Report”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Trump says he won't sign AI chip export bill, cites damage to farmers and China ties” · Washington Examiner: “Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 5,
+        "right": 3
+      },
+      "n_outlets": 11,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Exclusive: Trump warns chip bill could lead to World War III",
+          "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+          "published": "2026-12-27T21:52:33+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "published": "2026-12-28T00:39:46+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+          "published": "2026-12-27T21:54:53+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+          "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+          "published": "2026-12-27T20:14:41+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+          "published": "2026-12-27T22:11:32+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+          "published": "2026-12-28T00:51:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump wants to stop Americans from sending money to Somalia",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump announced plans Sunday to ban money transfers from the U.S. to Somalia, escalating his administration's campaign against the Somali American community . Why it matters: Trump's crackdown on Somali immigrants could stop Americans from supporting their overseas relatives and deepen a humanitarian crisis in one of the world's poorest countries . Driving the news: Trump said in a Truth Social post that he'd issue an executive order banning the transfers, known as remittances, in the name of combating fraud and terrorism. Trump alleged, without providing evidence, that stolen… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Trump threatens US remittance ban to stop alleged Somali ‘scammers’” · PBS NewsHour: “Trump targets Somali remittances in new national security move”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Trump says he plans to ban US cash transfers to Somalia” · Axios: “Trump wants to stop Americans from sending money to Somalia” · The Hill: “Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump moves to ban US money transfers to Somalia via executive order”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says he plans to ban US cash transfers to Somalia",
+          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:44:15+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
+          "published": "2026-12-27T20:45:19+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump moves to ban US money transfers to Somalia via executive order",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
+          "published": "2026-12-27T19:20:06+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump wants to stop Americans from sending money to Somalia",
+          "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+          "published": "2026-12-27T20:35:09+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump targets Somali remittances in new national security move",
+          "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+          "published": "2026-12-27T20:01:16+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+          "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+          "published": "2026-12-27T21:11:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers” · NPR: “Lawmakers warn Trump not to attack Cuba as US flexes its muscle” · Al Jazeera English: “How Trump’s fuel embargo is devastating healthcare in Cuba”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’",
+          "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+          "published": "2026-12-28T00:26:05+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "published": "2026-12-27T21:47:29+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+          "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+          "published": "2026-12-27T21:37:04+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "published": "2026-12-27T21:12:10+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+          "published": "2026-12-28T00:17:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Political newcomer Saičić declares victory in Serbia’s presidential election” · PBS NewsHour: “Serbia's student movement says its candidate Radomir Saicic won the presidential election” · Al Jazeera English: “Serbia’s student-backed Saicic declares victory in presidential election”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Serbia's student movement declares victory in presidential election” · BBC News (World): “Serbia's student-led movement declares victory in presidential election”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T20:31:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "published": "2026-12-27T22:33:48+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:08:48+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+          "published": "2026-12-27T16:10:01+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+          "published": "2026-12-27T20:50:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "Geoffrey Hinton, a Nobel laureate known as the “godfather of AI,” warned in a Sunday interview that experts say 2027 could be the year artificial intelligence “takes over.” When asked by host George Stephanopoulos on ABC News’s “This Week” what an AI takeover might look like, Hinton said: “It could take many forms, but if… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BBC News (Asia): “Indian courts have more than 50 million pending cases - can AI help?” · The Hill: “‘Godfather of AI’ warns AI has little incentive to ‘keep us around’”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “What AI Can Now Do in Law: The Example of Case Summary Videos”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T00:20:31+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "What AI Can Now Do in Law: The Example of Case Summary Videos",
+          "url": "https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/",
+          "published": "2026-12-27T18:43:03+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+          "published": "2026-12-27T16:24:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy rain on to many coastal communities in the nation’s eastern and western perimeters. The nor’easter, named for its powerful winds that blow from the north-east, was projected on Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Powerful nor'easter poised to strike 14-state region to start year's final week” · The Guardian (US): “Powerful storm poised to hit US east coast amid busy holiday travel season”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “US northeast braces for another powerful winter storm”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US northeast braces for another powerful winter storm",
+          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T22:04:40+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+          "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+          "published": "2026-12-27T18:20:57+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+          "published": "2026-12-27T20:55:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Winter weather and wind advisories in effect for mountain counties through Monday morning",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "(PINPOINT WEATHER) -- What a cold, wet finish to the weekend. If you live in the mountains, more like a winter wonderland! There were several reports of sleet mixing in over parts of the Piedmont, too, and a few snowflakes still can't be ruled out there before midnight. The rain is moving out tonight, setting [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “FORECAST: Cold rain returns, wintery weather for some parts” · WBTV (CBS Charlotte): “Expected snow prompts winter weather advisory in North Carolina mountains” · Queen City News (FOX 46): “Winter weather and wind advisories in effect for mountain counties through Monday morning” · WCNC (NBC Charlotte): “Nasty weather shifts up the East Coast overnight through Monday”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Cold rain returns, wintery weather for some parts",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-cold-rain-returns-wintery-weather-some-parts/35FYVVFBDZCTVBVEKJADH4CH7Q/",
+          "published": "2026-12-27T13:52:20+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Expected snow prompts winter weather advisory in North Carolina mountains",
+          "url": "https://www.wbtv.com/2026/12/27/expected-snow-prompts-winter-weather-advisory-north-carolina-mountains/",
+          "published": "2026-12-27T14:58:36+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Winter weather and wind advisories in effect for mountain counties through Monday morning",
+          "url": "https://www.qcnews.com/weather/weather-forecast/winter-weather-and-wind-advisories-in-effect-for-mountain-counties-through-monday-morning/",
+          "published": "2026-12-27T23:54:28+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nasty weather shifts up the East Coast overnight through Monday",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-28T00:36:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Panthers improve to 9-6 for first winning record since 2017 after ugly 16-6 win over Steelers",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "PITTSBURGH, PA (CAROLINA SPORTS LIVE/AP) -- The Steelers did not make it easy -- but the Panthers managed an ugly 16-6 win over Pittsburgh on the road -- the first time the team has won in Acrisure Stadium. The Panthers climbed to 9-6, securing their first winning record in a season since 2017. It was [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory” · Newsweek: “Steelers Make Unfortunate History Not Seen Since 1985 in Loss to Panthers” · WBTV (CBS Charlotte): “Panthers earn gutsy win over Steelers to clinch 1st winning season in 9 years” · Queen City News (FOX 46): “Panthers improve to 9-6 for first winning record since 2017 after ugly 16-6 win over Steelers”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+          "url": "https://www.wsoctv.com/news/local/panthers-make-life-miserable-new-steelers-qb-will-howard-during-ugly-16-6-victory/5MDEDLF5YJF75FZUO252PTNAFU/",
+          "published": "2026-12-27T21:47:47+00:00"
+        },
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Steelers Make Unfortunate History Not Seen Since 1985 in Loss to Panthers",
+          "url": "https://www.newsweek.com/sports/nfl/steelers-make-unfortunate-history-not-seen-since-1985-in-loss-to-panthers-12878488",
+          "published": "2026-12-27T23:59:26+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers earn gutsy win over Steelers to clinch 1st winning season in 9 years",
+          "url": "https://www.wbtv.com/2026/12/27/panthers-earn-gutsy-win-over-steelers-clinch-1st-winning-season-9-years/",
+          "published": "2026-12-27T21:34:12+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers improve to 9-6 for first winning record since 2017 after ugly 16-6 win over Steelers",
+          "url": "https://www.qcnews.com/nfl/carolina-panthers/panthers-improve-to-9-6-for-first-winning-record-since-2017-after-ugly-16-6-win-over-steelers/",
+          "published": "2026-12-27T21:46:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Man United climbs out of relegation zone after beating Forest, Arsenal held by Palace",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Manchester United wasn't at the bottom of the Premier League for long. A 2-0 win over Nottingham Forest on Sunday lifted English soccer’s underperforming powerhouse not only off the bottom of the standings but also out of the relegation zone entirely. Youri Tielemans and Marcus Rashford scored within the first six minutes of the second half at Old Trafford as United claimed just its third victory in 17 league games this season. While there is still much work to do for United's players and recent (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Manchester United beat Nottingham Forest 2-0 to move out of relegation zone”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Man United climbs out of relegation zone after beating Forest, Arsenal held by Palace”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man United climbs out of relegation zone after beating Forest, Arsenal held by Palace",
+          "url": "https://www.koreaherald.com/article/10981227",
+          "published": "2026-12-28T00:19:55+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone",
+          "published": "2026-12-27T19:04:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Former Kiwoom pitcher Rosenberg signs minor league deal with Angels",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Left-hander Kenny Rosenberg, 31, who spent two seasons with the Kiwoom Heroes of the Korea Baseball Organization (KBO), is returning to his former team, the Los Angeles Angels, in a bid to make it back to Major League Baseball (MLB). MLB Trade Rumors (MLBTR) reported Sunday that Rosenberg had recently signed a minor league contract with the Angels. Rosenberg will get a fresh start with his former club amid the MLB lockout, which has frozen transactions involving 40-man rosters. Selected by the T (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Ex-KBO pitcher Rosenberg reunites with Angels: report” · The Korea Herald: “Former Kiwoom pitcher Rosenberg signs minor league deal with Angels”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Ex-KBO pitcher Rosenberg reunites with Angels: report",
+          "url": "https://en.yna.co.kr/view/AEN20261228002500315",
+          "published": "2026-12-28T01:18:03+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Former Kiwoom pitcher Rosenberg signs minor league deal with Angels",
+          "url": "https://www.koreaherald.com/article/10981530",
+          "published": "2026-12-28T02:14:15+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 13,
+    "center": 22,
+    "right": 5
+  },
+  "stats": {
+    "articles": 330,
+    "stories_found": 236,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
