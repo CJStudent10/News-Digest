@@ -1,0 +1,347 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-29T19:11:42.647228+00:00",
+  "local_time": "Tuesday, December 29, 2026 · 2:11 PM EST",
+  "local_date": "Dec 29, 2026",
+  "slug": "2026-12-29-1411-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "North Carolina State Auditor Dave Boliek released the initial findings of an audit of Charlotte-Mecklenburg Schools on Tuesday, revealing widespread financial oversight failures and what state investigators characterized as coup-like tactics within the district. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools",
+          "url": "https://www.wsoctv.com/news/local/state-auditors-report-address-controversies-within-charlotte-mecklenburg-schools/UMUIEYJVZJF3BEBDKZXW65UQKY/",
+          "published": "2026-12-29T17:13:09+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live stream: State auditor to discuss findings of Charlotte-Mecklenburg Schools investigation",
+          "url": "https://www.wbtv.com/2026/12/29/live-stream-state-auditor-discuss-findings-charlotte-mecklenburg-schools-investigation/",
+          "published": "2026-12-29T15:13:56+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State audit of Charlotte-Mecklenburg Schools reveals 'coup-like tactics' and 'severely lacking oversight'",
+          "url": "https://www.wcnc.com/article/news/education/cms-financial-investigation-findings-expected-tuesday/275-84409e2a-70b2-446a-965c-ac998b2c9ca7",
+          "published": "2026-12-29T18:27:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "NC drivers to face historic gas tax hike starting this Friday",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "North Carolina gas taxes are scheduled to rise from 41 cents to 43.5 cents a gallon starting Friday, marking the highest rate in state history. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Gas tax to reach record high in North Carolina on New Year’s Day: What to know",
+          "url": "https://www.wbtv.com/2026/12/29/gas-tax-reach-record-high-north-carolina-new-years-day-what-know/",
+          "published": "2026-12-29T12:16:13+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "North Carolina’s gas tax will hit record high Friday",
+          "url": "https://www.wsoctv.com/news/local/north-carolina-gas-tax-will-hit-record-high-friday/ZAY4VD3OLNGHDH2GHS3DCDPD3Q/",
+          "published": "2026-12-29T17:19:06+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NC drivers to face historic gas tax hike starting this Friday",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-rises-friday/",
+          "published": "2026-12-29T12:49:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Democrats demand halt to any future military action in Cuba",
+      "topics": [
+        "US Headlines",
+        "Jamaica"
+      ],
+      "summary": "More than a dozen Senate Democrats sent a letter Tuesday to President Trump demanding a halt on any further military action in Cuba, following the U.S. strike on the island nation Monday. “We write to demand you halt any further illegal military action against Cuba and provide an urgent update regarding the justification for your… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UN chief urges end to military action in Cuba after US strikes",
+          "url": "https://www.jamaicaobserver.com/2026/12/29/un-chief-urges-end-military-action-cuba-us-strikes/",
+          "published": "2026-12-29T15:58:01+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats demand halt to any future military action in Cuba",
+          "url": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
+          "published": "2026-12-29T17:07:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Deadly fire breaks out at storage building used as home",
+      "topics": [
+        "Cute Animals"
+      ],
+      "summary": "A deadly fire broke out south of Hickory Sunday night. Now, investigators are hoping an autopsy provides more answers about the cause. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man, dog found dead after fire in Catawba County, officials say",
+          "url": "https://www.wbtv.com/2026/12/29/man-dog-found-dead-after-fire-catawba-county-officials-say/",
+          "published": "2026-12-29T14:15:31+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Deadly fire breaks out at storage building used as home",
+          "url": "https://www.wsoctv.com/news/local/deadly-fire-destroys-occupied-storage-building-catawba-county/AMTXZ5MNOJFSPK6WTKXJCZFW7Q/",
+          "published": "2026-12-29T17:13:41+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man found dead after fire at Newton storage building used as home",
+          "url": "https://www.wcnc.com/article/news/local/deadly-fire-lucky-lane-newton-nc/275-41feb90c-069c-40a4-b211-fb268b732434",
+          "published": "2026-12-29T13:53:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Good News in History, December 29",
+      "topics": [
+        "Cute Animals",
+        "Jamaica"
+      ],
+      "summary": "On this day 80 years ago, a decade and a half after the Irish War of Independence and its treaty-induced interim government, Ireland was born when it adopted its own Constitution. A document committed to democratic ideals that enshrined the people as masters, it also provided the right to every child for a free primary education provided by the State. (1937) The post Good News in History, December 29 appeared first on Good News Network . (Good News Network)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Good News Network",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Good News in History, December 29",
+          "url": "https://www.goodnewsnetwork.org/events061229/",
+          "published": "2026-12-29T08:00:00+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Tuesday, December 29, 2026",
+          "url": "https://www.jamaicaobserver.com/2026/12/29/tuesday-december-29-2026/",
+          "published": "2026-12-29T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "UN Security Council weighs fallout from US strikes on Cuba",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The United Nations Security Council is holding an emergency meeting Tuesday requested by Russia and China to discuss the U.S. military strikes against Cuba. The meeting comes as international criticism grows over President Trump’s decision to order the operation, which targeted a military facility and naval shipyard in Havana. U.N. Secretary-General António Guterres condemned the… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UN Security Council weighs fallout from US strikes on Cuba",
+          "url": "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/",
+          "published": "2026-12-29T14:27:51+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "published": "2026-12-29T11:20:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Snow showers for the mountains Tuesday, clouds return to the piedmont",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A new Winter Weather Advisory is in place for Ashe and Watauga counties Tuesday and Wednesday. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Winter weather advisory issued ahead of more snow in North Carolina mountains",
+          "url": "https://www.wbtv.com/2026/12/29/winter-weather-advisory-issued-ahead-more-snow-north-carolina-mountains/",
+          "published": "2026-12-29T12:48:27+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Snow showers for the mountains Tuesday, clouds return to the piedmont",
+          "url": "https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550",
+          "published": "2026-12-29T17:28:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Rep. María Elvira Salazar (R-Fla.) praised President Trump as a “hero” after he ordered limited strikes on Cuban weapons facilities Monday, saying he has an obligation to protect the U.S. from Cuba. “The president right now is a hero in Miami for the Cubans and for the Venezuelans, and it’s something that we need to… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+          "url": "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/",
+          "published": "2026-12-29T18:16:50+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 217,
+    "stories_found": 190,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
