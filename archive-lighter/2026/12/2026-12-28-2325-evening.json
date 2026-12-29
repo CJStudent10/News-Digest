@@ -1,0 +1,337 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-29T04:25:44.089228+00:00",
+  "local_time": "Monday, December 28, 2026 · 11:25 PM EST",
+  "local_date": "Dec 28, 2026",
+  "slug": "2026-12-28-2325-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump, lawmakers clash over Cuba strike notifications",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump and some members of Congress were at odds Monday over whether lawmakers were notified ahead of the administration's plan to strike multiple targets in Cuba overnight. The big picture: Trump said Congress was informed before the strike, despite pushback from some politicians, igniting questions about the limits of Trump's presidential war powers and Congress's role in authorizing U.S. military action abroad. \"We told Congress, and Congress has been seeing it, and nobody's told us different,\" the president said during a news conference Monday. \"This is a separate branch, as you… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T01:41:10+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Cuba vows defiance after U.S. military strikes",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+          "published": "2026-12-28T21:59:07+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump, lawmakers clash over Cuba strike notifications",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
+          "published": "2026-12-28T17:23:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+          "published": "2026-12-28T15:36:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Why Cuban Americans are celebrating Trump's Cuba strike",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Hundreds of Cuban Americans joined together Monday morning outside Miami's Cafe Versailles, the city's unofficial gathering place for moments of triumph, to celebrate the Trump administration's strikes on Havana , even as experts push back on the administration's reasoning for doing so. Why it matters: What's foreign policy to much of America is family history in Miami, where the prospect of ending Cuba's communist rule can eclipse concerns about the costs of military intervention. But the celebrations, amplified by Trump during his press conference, masked some of the divisions within the… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Protesters gather in Charlotte over U.S. strikes on Cuba as local politicians react",
+          "url": "https://www.wsoctv.com/news/local/charlotte-protest-planned-over-us-strikes-cuba-local-politicians-react/B6KJEA7E7BBIHNZHNEOOINY7OE/",
+          "published": "2026-12-29T04:02:16+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Fear’ and ‘hope’: Charlotte-area residents react to announced US strikes on Cuba",
+          "url": "https://www.wbtv.com/2026/12/29/fear-hope-charlotte-area-residents-react-announced-us-strikes-cuba/",
+          "published": "2026-12-29T00:03:53+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Cuban Americans are celebrating Trump's Cuba strike",
+          "url": "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba",
+          "published": "2026-12-28T21:21:47+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte-area Cuban Americans react to US strikes on Cuba",
+          "url": "https://www.qcnews.com/news/politics/charlotte-area-cuban-americans-react-to-us-strikes-on-cuba/",
+          "published": "2026-12-28T21:53:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "A blood test from St. Louis–based C2N Diagnostics, a Washington University startup, can accurately detect one of the brain changes of Alzheimer's disease in people with memory and thinking problems, and can substantially improve doctors' ability to diagnose the disease. This is according to a large international study led by researchers at WashU Medicine. (Medical Xpress)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
+          "url": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
+          "published": "2026-12-28T16:00:04+00:00"
+        },
+        {
+          "source": "NPR Health",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "New blood test can detect changes associated with Alzheimer's disease",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+          "published": "2026-12-28T22:04:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Juvenile accused in Kannapolis fire that was intentionally set, officials say",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A weekend fire that caused significant damage to a vacant, two-story building in Kannapolis was intentionally set, according to emergency officials. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Juvenile accused in Kannapolis fire that was intentionally set, officials say",
+          "url": "https://www.wsoctv.com/news/local/juvenile-involved-kannapolis-fire-that-was-intentionally-set-officials-say/L7NIQXGZYVA4XNCQ2ER7OBA5YU/",
+          "published": "2026-12-28T22:26:42+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Juvenile intentionally set Kannapolis house fire, officials say",
+          "url": "https://www.wbtv.com/2026/12/29/juvenile-intentionally-set-kannapolis-house-fire-officials-say/",
+          "published": "2026-12-29T03:50:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Brandon Miller named NBA Eastern Conference Player of the Week",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Charlotte Hornets star Brandon Miller has been named the NBA’s Eastern Conference Player of the Week after helping lead the team through a strong stretch of basketball. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte Hornets React to NBA Announcement for Brandon Miller",
+          "url": "https://www.newsweek.com/sports/nba/charlotte-hornets-react-to-nba-announcement-for-brandon-miller-12885132",
+          "published": "2026-12-29T02:01:14+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brandon Miller named NBA Eastern Conference Player of the Week",
+          "url": "https://www.wsoctv.com/news/local/brandon-miller-named-nba-eastern-conference-player-week/QJ7NL42I3NBL5MFPJDN7SUYKKI/",
+          "published": "2026-12-28T23:53:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Mexico star Julián Quiñones mourns death of wife Ana Gabriela Amato",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mexico star Julián Quiñones mourns death of wife Ana Gabriela Amato",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/mexico-star-julian-quinones-mourns-death-wife-ana-gabriela-amato/",
+          "published": "2026-12-29T02:53:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "NWC announces evening water disruption for sections of Kingston & St Andrew",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "NWC announces evening water disruption for sections of Kingston & St Andrew",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/nwc-announces-evening-water-disruption-sections-kingston-st-andrew/",
+          "published": "2026-12-28T20:33:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "WATCH: Cham says he will continue using music to speak up for Jamaicans",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "WATCH: Cham says he will continue using music to speak up for Jamaicans",
+          "url": "https://www.jamaicaobserver.com/2026/12/28/watch-cham-says-will-continue-using-music-speak-jamaicans/",
+          "published": "2026-12-28T20:29:47+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 15,
+    "right": 0
+  },
+  "stats": {
+    "articles": 208,
+    "stories_found": 177,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

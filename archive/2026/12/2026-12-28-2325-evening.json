@@ -1,0 +1,663 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-29T04:25:35.687508+00:00",
+  "local_time": "Monday, December 28, 2026 · 11:25 PM EST",
+  "local_date": "Dec 28, 2026",
+  "slug": "2026-12-28-2325-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump, lawmakers clash over Cuba strike notifications",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump and some members of Congress were at odds Monday over whether lawmakers were notified ahead of the administration's plan to strike multiple targets in Cuba overnight. The big picture: Trump said Congress was informed before the strike, despite pushback from some politicians, igniting questions about the limits of Trump's presidential war powers and Congress's role in authorizing U.S. military action abroad. \"We told Congress, and Congress has been seeing it, and nobody's told us different,\" the president said during a news conference Monday. \"This is a separate branch, as you… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “What we know about the U.S. military strike on Cuba” · NPR: “Cuba vows defiance after U.S. military strikes”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Trump calls US strikes on Cuba successful, expresses willingness to hold talks” · Axios: “Trump, lawmakers clash over Cuba strike notifications”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “Trump Admits There Was No Imminent Threat Before Cuban Strikes” · The Daily Caller: “Editor Daily Rundown: Trump Announces Successful Military Strike Against Cuba”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 10,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump calls US strikes on Cuba successful, expresses willingness to hold talks",
+          "url": "https://www.koreaherald.com/article/10982411",
+          "published": "2026-12-29T00:14:00+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What we know about the U.S. military strike on Cuba",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+          "published": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump Admits There Was No Imminent Threat Before Cuban Strikes",
+          "url": "https://reason.com/2026/12/28/trump-admits-there-was-no-imminent-threat-before-cuban-strikes/",
+          "published": "2026-12-28T16:15:52+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump, lawmakers clash over Cuba strike notifications",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
+          "published": "2026-12-28T17:23:36+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Cuba vows defiance after U.S. military strikes",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+          "published": "2026-12-28T21:59:07+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Editor Daily Rundown: Trump Announces Successful Military Strike Against Cuba",
+          "url": "https://dailycaller.com/2026/12/28/trump-military-strike-cuba-drone-plants-naval-shipyard",
+          "published": "2026-12-28T15:00:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Cuban Americans in Miami’s neighborhood known as Little Havana filled the streets on Monday to celebrate the US strike on the Caribbean nation, with many expressing confidence that the military action marked the beginning of the end for the island’s communist regime. A spontaneous street party that started in the south Florida Cuban American stronghold west of downtown Miami in the small hours… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Cuban Americans in Miami hail Trump and celebrate US strikes on the island”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Protesters gather in Charlotte over U.S. strikes on Cuba as local politicians react” · WBTV (CBS Charlotte): “‘Fear’ and ‘hope’: Charlotte-area residents react to announced US strikes on Cuba” · Axios: “Why Cuban Americans are celebrating Trump's Cuba strike” · Queen City News (FOX 46): “Charlotte-area Cuban Americans react to US strikes on Cuba”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Protesters gather in Charlotte over U.S. strikes on Cuba as local politicians react",
+          "url": "https://www.wsoctv.com/news/local/charlotte-protest-planned-over-us-strikes-cuba-local-politicians-react/B6KJEA7E7BBIHNZHNEOOINY7OE/",
+          "published": "2026-12-29T04:02:16+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+          "published": "2026-12-28T18:20:10+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Fear’ and ‘hope’: Charlotte-area residents react to announced US strikes on Cuba",
+          "url": "https://www.wbtv.com/2026/12/29/fear-hope-charlotte-area-residents-react-announced-us-strikes-cuba/",
+          "published": "2026-12-29T00:03:53+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Cuban Americans are celebrating Trump's Cuba strike",
+          "url": "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba",
+          "published": "2026-12-28T21:21:47+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte-area Cuban Americans react to US strikes on Cuba",
+          "url": "https://www.qcnews.com/news/politics/charlotte-area-cuban-americans-react-to-us-strikes-on-cuba/",
+          "published": "2026-12-28T21:53:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Inside Democrats' game plan to fight Trump on Cuba",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to respond to the Trump administration's strikes on Cuba , according to half a dozen House Democrats. Why it matters: Democrats retake control of both chambers of Congress on Jan. 3. They plan to use their power to try to stymie President Trump's latest foreign intervention. Incoming House committee chairs said on the members-only call they are eyeing an array of Cuba-related actions next week in coordination with the Senate, sources told Axios. Those could include votes… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Democrats vow to restrain Trump on Cuba once they take power in Congress”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Democrats push war powers measure after Trump's strikes on Cuba” · Axios: “Inside Democrats' game plan to fight Trump on Cuba” · The Hill: “Jeffries says House Democrats will advance Cuba war powers resolution next week”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Hakeem Jeffries Confirms Trump Medicaid Cuts Will Be On Chopping Block For Democrat-Dominated Congress”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T01:41:10+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+          "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
+          "published": "2026-12-28T19:47:25+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Hakeem Jeffries Confirms Trump Medicaid Cuts Will Be On Chopping Block For Democrat-Dominated Congress",
+          "url": "https://dailycaller.com/2026/12/28/hakeem-jeffries-trump-medicaid-cuts-big-beautiful-bill-democrats-congress",
+          "published": "2026-12-28T16:41:54+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Inside Democrats' game plan to fight Trump on Cuba",
+          "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+          "published": "2026-12-28T23:46:23+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
+          "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
+          "published": "2026-12-28T21:21:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and aerial threat to the US. A series of less than convincing images followed: a couple of missiles, a few dozen small sea drones of uncertain viability, and a handful of small, flimsy delta-winged drones… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Trump claims Cuban drones posed a threat to the US. Not everyone is convinced” · The Guardian (US): “US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba” · Al Jazeera English: “Why did the US attack Cuba?”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island” · BBC News (World): “Why has the US struck Cuba and what do we know so far?” · The Korea Herald: “Thousands of Cubans march in Havana to oppose US attack”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+          "published": "2026-12-29T02:47:37+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+          "published": "2026-12-28T19:30:29+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T02:58:07+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "published": "2026-12-29T00:42:34+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Thousands of Cubans march in Havana to oppose US attack",
+          "url": "https://www.koreaherald.com/article/10982889",
+          "published": "2026-12-29T03:37:18+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Why did the US attack Cuba?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba",
+          "published": "2026-12-29T00:09:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "War in Gaza death toll reaches 75,000: Health Ministry",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Gaza's Health Ministry announced Monday that 75,000 people have been killed in the Palestinian territory since the start of Israel's war with Hamas, triggered by the group's attack on Oct. 7, 2023. The ministry, which operates under Hamas authority, is responsible for counting deaths in the Gaza Strip, and its figures are considered reliable by the United Nations. With the death of health worker Anwar Abu Riyala, the overall toll from the war \"now stands at 75,000,\" the ministry said in a statem (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says” · Al Jazeera English: “75,000 Palestinians killed in Israel’s genocidal war on Gaza”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “War in Gaza death toll reaches 75,000: Health Ministry”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "War in Gaza death toll reaches 75,000: Health Ministry",
+          "url": "https://www.koreaherald.com/article/10982916",
+          "published": "2026-12-29T03:48:43+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+          "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+          "published": "2026-12-28T22:04:33+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza",
+          "published": "2026-12-28T21:59:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Ousted prime minister Sheikh Hasina denied entry into Bangladesh” · Al Jazeera English: “What difficulties does Sheikh Hasina pose for Bangladesh and India?”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (Asia): “Why Sheikh Hasina's attempt to return is dividing Bangladesh” · BBC News (World): “Hasina's foiled homecoming tests India's gamble on Bangladesh”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T11:38:57+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "published": "2026-12-28T13:06:30+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T00:02:30+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india",
+          "published": "2026-12-28T20:28:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines",
+        "AI & Cybersecurity"
+      ],
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […] (The Verge)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “What to know about how new U.S. chip export controls may affect China and the world” · The Verge: “Trump refuses to sign tougher AI export control bill — but will let it become law”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Trump says he will let export control bill become law without his signature”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump says he will let export control bill become law without his signature",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "published": "2026-12-28T14:21:13+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "What to know about how new U.S. chip export controls may affect China and the world",
+          "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+          "published": "2026-12-28T22:56:48+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "published": "2026-12-28T15:13:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines",
+        "Charlotte Local"
+      ],
+      "summary": "The Chinese and Russian governments roundly condemned Monday's U.S. attack on Cuban drone facilities , calling it a violation of international law. Why it matters: The island has long provided Washington's geopolitical rivals a strategic foothold in its own backyard; both countries have allegedly used it for intelligence operations . President Trump hinted as much during a news conference Monday morning, saying Cuba had let itself be used as a \"base for espionage and other menacing activities by foreign powers.\" What they're saying: \" The U.S. again used force against a sovereign state. This… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Axios: “China, Russia condemn U.S. strikes on Cuba, pledge support for Havana” · The Hill: “China, Russia condemn ‘unlawful’ Cuba strike, pledge support”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+          "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+          "published": "2026-12-28T17:38:20+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+          "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+          "published": "2026-12-28T20:52:52+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China, Russia condemn ‘unlawful’ Cuba strike, pledge support",
+          "url": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/",
+          "published": "2026-12-28T15:31:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Musinsa Standard to open about 40 new stores in 2027",
+      "topics": [
+        "Korea",
+        "Asia Business & Politics"
+      ],
+      "summary": "Musinsa Standard, the casualwear brand operated by Korean fashion retailer Musinsa, plans to open about 40 new stores in 2027, with more than half of the new locations planned overseas. Since opening its first store in Seoul’s Hongdae neighborhood in 2021, the brand has expanded to 53 locations, including 47 in Korea, five in China and one in the Philippines. The company plans to more than double its annual store openings from 18 this year, adding 16 stores in Korea, seven in China, three in Jap (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Musinsa Standard to open about 40 new stores in 2027”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Iconic retailer Carter’s closes nearly 40 stores, with 150 on the chopping block”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Musinsa Standard to open about 40 new stores in 2027",
+          "url": "https://www.koreaherald.com/article/10982921",
+          "published": "2026-12-29T04:01:06+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Iconic retailer Carter’s closes nearly 40 stores, with 150 on the chopping block",
+          "url": "https://www.foxbusiness.com/retail/iconic-retailer-carters-closes-nearly-40-stores-150-chopping-block",
+          "published": "2026-12-28T22:32:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers. (NPR)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "published": "2026-12-28T17:16:45+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "published": "2026-12-28T12:24:34+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 14,
+    "center": 20,
+    "right": 5
+  },
+  "stats": {
+    "articles": 499,
+    "stories_found": 371,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
