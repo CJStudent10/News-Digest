@@ -1,0 +1,314 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2026-12-30T18:44:32.841703+00:00",
+  "local_time": "Wednesday, December 30, 2026 · 1:44 PM EST",
+  "local_date": "Dec 30, 2026",
+  "slug": "2026-12-30-1344-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Google said Tuesday that copies of code from two of its Gemini 4 AI models were stolen in a “cyber intrusion” over the Christmas holiday. A hacker exploited a vulnerability using an employee credential and was able to gain access to a testing environment hosting the models on Dec. 24 and 25, according to the… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T10:47:35+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "published": "2026-12-30T17:16:54+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+          "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/",
+          "published": "2026-12-30T15:57:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Cuba flight delay - Jamaican students stranded after evacuation plan stalls; foreign ministry says new arrangements made for today",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "More than 100 Jamaican students hoping to escape the uncertainty and disruption gripping Cuba were left disappointed yesterday after an evacuation flight arranged to bring them home was abruptly cancelled. The latest developments prompted criticism from Opposition Leader Mark Golding, even as the Government scrambled to secure alternative arrangements for the students return. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuba flight delay - Jamaican students stranded after evacuation plan stalls; foreign ministry says new arrangements made for today",
+          "url": "http://jamaica-gleaner.com/article/news/20261230/cuba-flight-delay-jamaican-students-stranded-after-evacuation-plan-stalls",
+          "published": "2026-12-30T06:07:27+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Chartered flight for Jamaican students now en route to Cuba — Johnson Smith",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/chartered-flight-jamaican-students-now-en-route-cuba-johnson-smith/",
+          "published": "2026-12-30T15:51:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "How low should your blood pressure go? Researchers make the case for going lower",
+      "topics": [
+        "Health & Medicine",
+        "Jamaica"
+      ],
+      "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level. (ScienceDaily (Health & Medicine))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "ScienceDaily (Health & Medicine)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How low should your blood pressure go? Researchers make the case for going lower",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+          "published": "2026-12-30T11:38:12+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pressure points",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/pressure-points/",
+          "published": "2026-12-30T05:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Mike Jackson named NFC defensive player of the week as Panthers defense dominates",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Carolina Panthers cornerback Mike Jackson has been named the Week 16 NFC Defensive Player of the Week following his performance in Carolina’s 16-6 victory over the Pittsburgh Steelers, the team announced on Wednesday. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panthers cornerback named player of the week after 2-interception game",
+          "url": "https://www.wbtv.com/2026/12/30/panthers-cornerback-named-player-week-after-2-interception-game/",
+          "published": "2026-12-30T18:07:04+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Mike Jackson named NFC defensive player of the week as Panthers defense dominates",
+          "url": "https://www.wsoctv.com/news/local/mike-jackson-named-nfc-defensive-player-week-panthers-defense-dominates/C6EU7I4P6VDR7MYYCA2SZ56ITY/",
+          "published": "2026-12-30T17:49:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Uplift ready to take his career to new heights in 2027",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Uplift ready to take his career to new heights in 2027",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/uplift-ready-take-career-new-heights-2027/",
+          "published": "2026-12-30T18:27:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Kaylyn spreads her wings with new single and management",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kaylyn spreads her wings with new single and management",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/kaylyn-spreads-wings-new-single-management/",
+          "published": "2026-12-30T18:21:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Rowan County man charged with abducting 15-year-old in Wilmington",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "A Rowan County man accused of abducting a 15-year-old girl is behind bars in Wilmington. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Man charged with abducting 15-year-old at Target in North Carolina allegedly met girl on Snapchat",
+          "url": "https://www.wbtv.com/2026/12/30/man-charged-with-abducting-15-year-old-target-north-carolina-allegedly-met-girl-snapchat/",
+          "published": "2026-12-30T15:58:32+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rowan County man charged with abducting 15-year-old in Wilmington",
+          "url": "https://www.wsoctv.com/news/local/rowan-county-man-charged-with-abducting-15-year-old-wilmington/KQND75ICL5ADHGRPLZ7DXLZOM4/",
+          "published": "2026-12-30T11:31:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Panama’s president corrects Trump to his face on canal history",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "Panamanian President José Raúl Mulino corrected President Trump’s claim that Panama bought control of the nation’s canal for $1 during a Tuesday dinner at Mar-a-Lago in Florida hosted for leaders from 14 Latin American and Caribbean nations. “I have to say the president’s country [Panama] made perhaps the greatest real estate deal in history. They bought… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Panama’s president corrects Trump to his face on canal history",
+          "url": "https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/",
+          "published": "2026-12-30T16:39:43+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 13,
+    "right": 0
+  },
+  "stats": {
+    "articles": 222,
+    "stories_found": 197,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

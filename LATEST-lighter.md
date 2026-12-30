@@ -1,89 +1,86 @@
-# The Lighter Brief: Evening edition
-_Tuesday, December 29, 2026 · 10:01 PM EST · 235 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Wednesday, December 30, 2026 · 1:44 PM EST · 222 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools
-`Charlotte` · Covered by 3 outlets
-
-North Carolina State Auditor Dave Boliek released the initial findings of an audit of Charlotte-Mecklenburg Schools on Tuesday, revealing widespread financial oversight failures and what state investigators characterized as coup-like tactics within the district. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/state-auditors-report-address-controversies-within-charlotte-mecklenburg-schools/UMUIEYJVZJF3BEBDKZXW65UQKY/): State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/29/hidden-taxpayers-state-auditor-urges-changes-charlotte-mecklenburg-schools-after-investigation/): ‘Hidden from taxpayers’: State auditor urges changes at Charlotte-Mecklenburg Schools after investigation
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/cms-financial-investigation-findings-expected-tuesday/275-84409e2a-70b2-446a-965c-ac998b2c9ca7): State audit of Charlotte-Mecklenburg Schools reveals 'coup-like tactics' and 'severely lacking oversight'
-
-
-## 2. 'Reducing their ego size': CMS board member calls for change after explosive state audit
-`Charlotte` · Covered by 3 outlets
-
-A Charlotte-Mecklenburg Schools board member says the district has no choice but to make changes following a scathing state audit that uncovered questionable consulting contracts, weak financial oversight, and alleged efforts to influence district leadership. (Queen City News (FOX 46))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cms-audit-raises-questions-about-contracts-oversight-leadership-changes/UJT6DXF5VRBELM4ICDZMUZZH44/): CMS audit raises questions about contracts, oversight and leadership changes
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-board-member-says-district-will-course-correct-following-nc-state-auditors-report/): 'Reducing their ego size': CMS board member calls for change after explosive state audit
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/cms-board-statement-state-audit-coup-like-tactics-financial-oversight/275-8de38cb8-e8f8-4a37-92bc-ef83a74c45a0): CMS board responds to 'concerning' state audit with plans to rebuild public trust
-
-
-## 3. Lil Wayne Will Receive The First Hollywood Walk Of Fame Star Of 2027
-`Hip Hop & Celebrity` · Covered by 3 outlets
-
-Lil Wayne will become the first entertainer honored on the Hollywood Walk of Fame in 2027 with a January 14 ceremony. (AllHipHop)
-
-**Read it yourself:**
-- [Billboard](https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/): Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027
-- [AllHipHop](https://allhiphop.com/news/lil-wayne-first-hollywood-walk-of-fame-star-2027/): Lil Wayne Will Receive The First Hollywood Walk Of Fame Star Of 2027
-- [XXL](https://www.xxlmag.com/lil-wayne-walk-of-fame-first-star-2027/): Lil Wayne to Get First Hollywood Walk of Fame Star of 2027
-
-
-## 4. Jamaican students in Cuba expected to return home tomorrow
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/29/jamaican-students-cuba-expected-return-home-tomorrow/): Jamaican students in Cuba expected to return home tomorrow
-
-
-## 5. NHT refund applications move exclusively to NHT Online January 1
-`Jamaica` · Covered by 1 outlet
-
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/29/nht-refund-applications-move-exclusively-nht-online-january-1/): NHT refund applications move exclusively to NHT Online January 1
-
-
-## 6. Two arrested after standoff during north Charlotte eviction
-`Charlotte` · Covered by 2 outlets
-
-Two people were arrested after a court-ordered eviction at a north Charlotte home turned into a standoff Tuesday, according to the Mecklenburg County Sheriff’s Office. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/two-arrested-after-standoff-during-north-charlotte-eviction/DQ3EQFZ5HNHNFPWSPVAAMKC6DM/): Two arrested after standoff during north Charlotte eviction
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/2-charged-after-eviction-leads-to-barricaded-suspect-situation/275-442e7f6d-ca2e-4a34-a2b4-5a9d5a2ff940): 2 charged after eviction leads to barricaded suspect situation in north Charlotte
-
-
-## 7. Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI
+## 1. Google: Gemini 4 AI code stolen in Christmas intrusion
 `US Headlines` · Covered by 3 outlets
 
-Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced. Why it matters: It is sure to be a blockbuster hearing in which lawmakers grill the nation's leading AI entrepreneurs on the risks posed by their rapidly developing technology. It's also a coup for Pallone, who has been pushing back against efforts by Democratic colleagues to dilute his jurisdiction on AI by standing up a new select committee on the topic. What they're saying: "The… (Axios)
+Google said Tuesday that copies of code from two of its Gemini 4 AI models were stolen in a “cyber intrusion” over the Christmas holiday. A hacker exploited a vulnerability using an employee credential and was able to gain access to a testing environment hosting the models on Dec. 24 and 25, according to the… (The Hill)
 
 **Read it yourself:**
-- [Newsweek](https://www.newsweek.com/ai-politics/musk-altman-zuckerberg-to-face-congress-on-ai-safety-where-they-stand-12892765): Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand
-- [Axios](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing): Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI
-- [The Hill](https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/): Altman, Musk, Zuckerberg to appear before House panel
+- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss): Google says cutting-edge AI code stolen in Christmas hack
+- [NPR](https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker): Hacker steals Google's powerful AI code, feds search for attacker
+- [The Hill](https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/): Google: Gemini 4 AI code stolen in Christmas intrusion
 
 
-## 8. Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’
+## 2. Cuba flight delay - Jamaican students stranded after evacuation plan stalls; foreign ministry says new arrangements made for today
+`Jamaica` · Covered by 2 outlets
+
+More than 100 Jamaican students hoping to escape the uncertainty and disruption gripping Cuba were left disappointed yesterday after an evacuation flight arranged to bring them home was abruptly cancelled. The latest developments prompted criticism from Opposition Leader Mark Golding, even as the Government scrambled to secure alternative arrangements for the students return. (The Jamaica Gleaner)
+
+**Read it yourself:**
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261230/cuba-flight-delay-jamaican-students-stranded-after-evacuation-plan-stalls): Cuba flight delay - Jamaican students stranded after evacuation plan stalls; foreign ministry says new arrangements made for today
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/chartered-flight-jamaican-students-now-en-route-cuba-johnson-smith/): Chartered flight for Jamaican students now en route to Cuba — Johnson Smith
+
+
+## 3. How low should your blood pressure go? Researchers make the case for going lower
+`Health & Medicine` `Jamaica` · Covered by 2 outlets
+
+Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level. (ScienceDaily (Health & Medicine))
+
+**Read it yourself:**
+- [ScienceDaily (Health & Medicine)](https://www.sciencedaily.com/releases/2026/12/261222034139.htm): How low should your blood pressure go? Researchers make the case for going lower
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/pressure-points/): Pressure points
+
+
+## 4. Mike Jackson named NFC defensive player of the week as Panthers defense dominates
+`Charlotte` · Covered by 2 outlets
+
+Carolina Panthers cornerback Mike Jackson has been named the Week 16 NFC Defensive Player of the Week following his performance in Carolina’s 16-6 victory over the Pittsburgh Steelers, the team announced on Wednesday. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/30/panthers-cornerback-named-player-week-after-2-interception-game/): Panthers cornerback named player of the week after 2-interception game
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/mike-jackson-named-nfc-defensive-player-week-panthers-defense-dominates/C6EU7I4P6VDR7MYYCA2SZ56ITY/): Mike Jackson named NFC defensive player of the week as Panthers defense dominates
+
+
+## 5. Uplift ready to take his career to new heights in 2027
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/uplift-ready-take-career-new-heights-2027/): Uplift ready to take his career to new heights in 2027
+
+
+## 6. Kaylyn spreads her wings with new single and management
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/kaylyn-spreads-wings-new-single-management/): Kaylyn spreads her wings with new single and management
+
+
+## 7. Rowan County man charged with abducting 15-year-old in Wilmington
+`Charlotte` · Covered by 2 outlets
+
+A Rowan County man accused of abducting a 15-year-old girl is behind bars in Wilmington. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/30/man-charged-with-abducting-15-year-old-target-north-carolina-allegedly-met-girl-snapchat/): Man charged with abducting 15-year-old at Target in North Carolina allegedly met girl on Snapchat
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/rowan-county-man-charged-with-abducting-15-year-old-wilmington/KQND75ICL5ADHGRPLZ7DXLZOM4/): Rowan County man charged with abducting 15-year-old in Wilmington
+
+
+## 8. Panama’s president corrects Trump to his face on canal history
 `Jamaica` `US Headlines` · Covered by 1 outlet
 
-Rep. María Elvira Salazar (R-Fla.) praised President Trump as a “hero” after he ordered limited strikes on Cuban weapons facilities Monday, saying he has an obligation to protect the U.S. from Cuba. “The president right now is a hero in Miami for the Cubans and for the Venezuelans, and it’s something that we need to… (The Hill)
+Panamanian President José Raúl Mulino corrected President Trump’s claim that Panama bought control of the nation’s canal for $1 during a Tuesday dinner at Mar-a-Lago in Florida hosted for leaders from 14 Latin American and Caribbean nations. “I have to say the president’s country [Panama] made perhaps the greatest real estate deal in history. They bought… (The Hill)
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/): Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’
+- [The Hill](https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/): Panama’s president corrects Trump to his face on canal history
 
 
 ---
