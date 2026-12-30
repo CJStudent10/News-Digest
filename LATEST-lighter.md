@@ -1,5 +1,5 @@
-# The Lighter Brief: Midday edition
-_Tuesday, December 29, 2026 · 2:11 PM EST · 217 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Tuesday, December 29, 2026 · 10:01 PM EST · 235 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
@@ -12,70 +12,69 @@ North Carolina State Auditor Dave Boliek released the initial findings of an aud
 
 **Read it yourself:**
 - [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/state-auditors-report-address-controversies-within-charlotte-mecklenburg-schools/UMUIEYJVZJF3BEBDKZXW65UQKY/): State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/29/live-stream-state-auditor-discuss-findings-charlotte-mecklenburg-schools-investigation/): Live stream: State auditor to discuss findings of Charlotte-Mecklenburg Schools investigation
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/29/hidden-taxpayers-state-auditor-urges-changes-charlotte-mecklenburg-schools-after-investigation/): ‘Hidden from taxpayers’: State auditor urges changes at Charlotte-Mecklenburg Schools after investigation
 - [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/cms-financial-investigation-findings-expected-tuesday/275-84409e2a-70b2-446a-965c-ac998b2c9ca7): State audit of Charlotte-Mecklenburg Schools reveals 'coup-like tactics' and 'severely lacking oversight'
 
 
-## 2. NC drivers to face historic gas tax hike starting this Friday
+## 2. 'Reducing their ego size': CMS board member calls for change after explosive state audit
 `Charlotte` · Covered by 3 outlets
 
-North Carolina gas taxes are scheduled to rise from 41 cents to 43.5 cents a gallon starting Friday, marking the highest rate in state history. (Queen City News (FOX 46))
+A Charlotte-Mecklenburg Schools board member says the district has no choice but to make changes following a scathing state audit that uncovered questionable consulting contracts, weak financial oversight, and alleged efforts to influence district leadership. (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/29/gas-tax-reach-record-high-north-carolina-new-years-day-what-know/): Gas tax to reach record high in North Carolina on New Year’s Day: What to know
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/north-carolina-gas-tax-will-hit-record-high-friday/ZAY4VD3OLNGHDH2GHS3DCDPD3Q/): North Carolina’s gas tax will hit record high Friday
-- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/nc-gas-tax-rises-friday/): NC drivers to face historic gas tax hike starting this Friday
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cms-audit-raises-questions-about-contracts-oversight-leadership-changes/UJT6DXF5VRBELM4ICDZMUZZH44/): CMS audit raises questions about contracts, oversight and leadership changes
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-board-member-says-district-will-course-correct-following-nc-state-auditors-report/): 'Reducing their ego size': CMS board member calls for change after explosive state audit
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/education/cms-board-statement-state-audit-coup-like-tactics-financial-oversight/275-8de38cb8-e8f8-4a37-92bc-ef83a74c45a0): CMS board responds to 'concerning' state audit with plans to rebuild public trust
 
 
-## 3. Democrats demand halt to any future military action in Cuba
-`US Headlines` `Jamaica` · Covered by 2 outlets
+## 3. Lil Wayne Will Receive The First Hollywood Walk Of Fame Star Of 2027
+`Hip Hop & Celebrity` · Covered by 3 outlets
 
-More than a dozen Senate Democrats sent a letter Tuesday to President Trump demanding a halt on any further military action in Cuba, following the U.S. strike on the island nation Monday. “We write to demand you halt any further illegal military action against Cuba and provide an urgent update regarding the justification for your… (The Hill)
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/29/un-chief-urges-end-military-action-cuba-us-strikes/): UN chief urges end to military action in Cuba after US strikes
-- [The Hill](https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/): Democrats demand halt to any future military action in Cuba
-
-
-## 4. Deadly fire breaks out at storage building used as home
-`Cute Animals` · Covered by 3 outlets
-
-A deadly fire broke out south of Hickory Sunday night. Now, investigators are hoping an autopsy provides more answers about the cause. (WSOC-TV (ABC Charlotte))
+Lil Wayne will become the first entertainer honored on the Hollywood Walk of Fame in 2027 with a January 14 ceremony. (AllHipHop)
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/29/man-dog-found-dead-after-fire-catawba-county-officials-say/): Man, dog found dead after fire in Catawba County, officials say
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/deadly-fire-destroys-occupied-storage-building-catawba-county/AMTXZ5MNOJFSPK6WTKXJCZFW7Q/): Deadly fire breaks out at storage building used as home
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/local/deadly-fire-lucky-lane-newton-nc/275-41feb90c-069c-40a4-b211-fb268b732434): Man found dead after fire at Newton storage building used as home
+- [Billboard](https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/): Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027
+- [AllHipHop](https://allhiphop.com/news/lil-wayne-first-hollywood-walk-of-fame-star-2027/): Lil Wayne Will Receive The First Hollywood Walk Of Fame Star Of 2027
+- [XXL](https://www.xxlmag.com/lil-wayne-walk-of-fame-first-star-2027/): Lil Wayne to Get First Hollywood Walk of Fame Star of 2027
 
 
-## 5. Good News in History, December 29
-`Cute Animals` `Jamaica` · Covered by 2 outlets
-
-On this day 80 years ago, a decade and a half after the Irish War of Independence and its treaty-induced interim government, Ireland was born when it adopted its own Constitution. A document committed to democratic ideals that enshrined the people as masters, it also provided the right to every child for a free primary education provided by the State. (1937) The post Good News in History, December 29 appeared first on Good News Network . (Good News Network)
-
-**Read it yourself:**
-- [Good News Network](https://www.goodnewsnetwork.org/events061229/): Good News in History, December 29
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/29/tuesday-december-29-2026/): Tuesday, December 29, 2026
+## 4. Jamaican students in Cuba expected to return home tomorrow
+`Jamaica` · Covered by 1 outlet
 
 
-## 6. UN Security Council weighs fallout from US strikes on Cuba
-`US Headlines` · Covered by 2 outlets
-
-The United Nations Security Council is holding an emergency meeting Tuesday requested by Russia and China to discuss the U.S. military strikes against Cuba. The meeting comes as international criticism grows over President Trump’s decision to order the operation, which targeted a military facility and naval shipyard in Havana. U.N. Secretary-General António Guterres condemned the… (The Hill)
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/): UN Security Council weighs fallout from US strikes on Cuba
-- [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack): U.N. Security Council to hold emergency meeting on Trump's Cuba attack
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/29/jamaican-students-cuba-expected-return-home-tomorrow/): Jamaican students in Cuba expected to return home tomorrow
 
 
-## 7. Snow showers for the mountains Tuesday, clouds return to the piedmont
+## 5. NHT refund applications move exclusively to NHT Online January 1
+`Jamaica` · Covered by 1 outlet
+
+
+
+**Read it yourself:**
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/29/nht-refund-applications-move-exclusively-nht-online-january-1/): NHT refund applications move exclusively to NHT Online January 1
+
+
+## 6. Two arrested after standoff during north Charlotte eviction
 `Charlotte` · Covered by 2 outlets
 
-A new Winter Weather Advisory is in place for Ashe and Watauga counties Tuesday and Wednesday. (WCNC (NBC Charlotte))
+Two people were arrested after a court-ordered eviction at a north Charlotte home turned into a standoff Tuesday, according to the Mecklenburg County Sheriff’s Office. (WSOC-TV (ABC Charlotte))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/29/winter-weather-advisory-issued-ahead-more-snow-north-carolina-mountains/): Winter weather advisory issued ahead of more snow in North Carolina mountains
-- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/weather/forecast/charlotte-weather-forecast-update/275-50501550): Snow showers for the mountains Tuesday, clouds return to the piedmont
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/two-arrested-after-standoff-during-north-charlotte-eviction/DQ3EQFZ5HNHNFPWSPVAAMKC6DM/): Two arrested after standoff during north Charlotte eviction
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/2-charged-after-eviction-leads-to-barricaded-suspect-situation/275-442e7f6d-ca2e-4a34-a2b4-5a9d5a2ff940): 2 charged after eviction leads to barricaded suspect situation in north Charlotte
+
+
+## 7. Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI
+`US Headlines` · Covered by 3 outlets
+
+Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced. Why it matters: It is sure to be a blockbuster hearing in which lawmakers grill the nation's leading AI entrepreneurs on the risks posed by their rapidly developing technology. It's also a coup for Pallone, who has been pushing back against efforts by Democratic colleagues to dilute his jurisdiction on AI by standing up a new select committee on the topic. What they're saying: "The… (Axios)
+
+**Read it yourself:**
+- [Newsweek](https://www.newsweek.com/ai-politics/musk-altman-zuckerberg-to-face-congress-on-ai-safety-where-they-stand-12892765): Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand
+- [Axios](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing): Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI
+- [The Hill](https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/): Altman, Musk, Zuckerberg to appear before House panel
 
 
 ## 8. Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’

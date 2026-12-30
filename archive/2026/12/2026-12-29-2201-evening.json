@@ -1,0 +1,645 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-30T03:01:52.219717+00:00",
+  "local_time": "Tuesday, December 29, 2026 · 10:01 PM EST",
+  "local_date": "Dec 29, 2026",
+  "slug": "2026-12-29-2201-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Meta’s chief AI officer reportedly suggested at a private retreat over the summer that evolving technologies would replace humans in the workforce in the coming years. “We will all recognize that obviously the AI is going to be better at making money than us,” Meta executive Alexandr Wang said during a retreat for Silicon Valley… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work”"
+        },
+        {
+          "lean": "center",
+          "framing": "TechCrunch (AI): “Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture” · The Hill: “Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "TechCrunch (AI)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "published": "2026-12-30T00:02:26+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "published": "2026-12-29T22:44:41+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+          "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+          "published": "2026-12-30T01:57:25+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report",
+          "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+          "published": "2026-12-30T01:15:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced. Why it matters: It is sure to be a blockbuster hearing in which lawmakers grill the nation's leading AI entrepreneurs on the risks posed by their rapidly developing technology. It's also a coup for Pallone, who has been pushing back against efforts by Democratic colleagues to dilute his jurisdiction on AI by standing up a new select committee on the topic. What they're saying: \"The… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand” · CNBC: “House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February” · Axios: “Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI” · The Hill: “Altman, Musk, Zuckerberg to appear before House panel”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand",
+          "url": "https://www.newsweek.com/ai-politics/musk-altman-zuckerberg-to-face-congress-on-ai-safety-where-they-stand-12892765",
+          "published": "2026-12-30T02:47:46+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+          "published": "2026-12-29T18:11:47+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "published": "2026-12-29T21:53:43+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "published": "2026-12-29T15:57:08+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Altman, Musk, Zuckerberg to appear before House panel",
+          "url": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
+          "published": "2026-12-29T16:05:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “A rare near-apology from Putin – but was Finland incursion really an accident?”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Finland's president tells BBC how Putin apologised for downed Russian missile” · The Hill: “Putin admits Russian missile ‘regrettably’ violated Finnish airspace”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T16:44:33+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "published": "2026-12-29T12:08:45+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+          "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+          "published": "2026-12-30T01:22:47+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Putin admits Russian missile ‘regrettably’ violated Finnish airspace",
+          "url": "https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/",
+          "published": "2026-12-29T14:05:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump blames Democratic attacks for failure to reach Iran deal",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump on Tuesday blamed Democrats for the continuation of the Iran war and said they are not united with Republicans in efforts to bring an end to the conflict. “Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Iran war live: Trump says US ‘not fighting very much, just hanging around’”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “Trump blames Democratic attacks for failure to reach Iran deal”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana” · The Daily Caller: “Trump’s Cuba Strikes Even Less Popular Than Iran War, Poll Reveals”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump blames Democratic attacks for failure to reach Iran deal",
+          "url": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
+          "published": "2026-12-29T16:22:36+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+          "published": "2026-12-30T00:00:00+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+          "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+          "published": "2026-12-29T20:33:17+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump’s Cuba Strikes Even Less Popular Than Iran War, Poll Reveals",
+          "url": "https://dailycaller.com/2026/12/29/americans-reject-cuba-strikes-poll-shows",
+          "published": "2026-12-29T18:55:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "US isolated as UN security council members condemn attack on Cuba",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “US isolated as UN security council members condemn attack on Cuba” · Al Jazeera English: “UN Security Council members spar over US strike on Cuba, international law”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting” · The Hill: “UN Security Council weighs fallout from US strikes on Cuba”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T01:21:28+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "published": "2026-12-29T21:44:29+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "UN Security Council weighs fallout from US strikes on Cuba",
+          "url": "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/",
+          "published": "2026-12-29T14:27:51+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+          "published": "2026-12-29T19:15:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences A fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders. The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said. Local residents posted on social media early Tuesday that the flames were within several hundred feet of houses and apartment complexes, while emergency crews used bulldozers to dig… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Brush fire threatening homes and forcing evacuations on Hawaii's Big Island” · The Guardian (US): “Brush fire on Hawaii’s Big Island threatens homes and forces evacuations”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Brush fire threatens homes and forces evacuations on Hawaii's Big Island”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brush fire threatens homes and forces evacuations on Hawaii's Big Island",
+          "url": "https://www.koreaherald.com/article/10984013",
+          "published": "2026-12-30T02:33:39+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+          "url": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
+          "published": "2026-12-29T18:40:10+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+          "published": "2026-12-29T15:40:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Nigeria presidential hopeful vows to restore fuel subsidies",
+      "topics": [
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "KANO, Nigeria (AFP) -- Nigeria's leading opposition presidential candidate Atiku Abubakar on Tuesday pledged to restore costly fuel subsidies as he campaigned in Kano, a key northern city and opposition stronghold. Abubakar, 80, the African Democratic Congress presidential candidate, is the only major challenger from northern Nigeria to President Bola Tinubu, who is seeking a second term on Jan. 16. Abubakar also promised to improve power supplies in a country plagued by blackouts. \"I will resto (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Nigerian presidential candidate pledges to restore fuel subsidies”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Nigeria: ADC appeals ruling against presidential candidate” · The Korea Herald: “Nigeria presidential hopeful vows to restore fuel subsidies”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nigeria: ADC appeals ruling against presidential candidate",
+          "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-29T21:22:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+          "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies",
+          "published": "2026-12-30T02:19:40+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Nigeria presidential hopeful vows to restore fuel subsidies",
+          "url": "https://www.koreaherald.com/article/10984011",
+          "published": "2026-12-30T02:31:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "An 11-year-old takes Mongolia's highest Buddhist throne",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "NPR: “Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Eleven-year-old becomes Mongolia's top Buddhist leader” · Deutsche Welle: “An 11-year-old takes Mongolia's highest Buddhist throne”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T02:07:07+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "published": "2026-12-29T17:36:55+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+          "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-29T14:14:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Monster storms take aim at California with huge amounts of rain and snow possible",
+      "topics": [
+        "Korea",
+        "Charlotte Local"
+      ],
+      "summary": "LOS ANGELES (AP) — A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California on Tuesday while the East Coast continued to dig out from a nor’easter that left residents from North Carolina to Maine reeling from power outages, floods and hours spent on frozen highways. The system that moved into the Canadian Maritimes left at least five people dead. Hundreds of thousands of customers remained without power, including many i (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Monster storms take aim at California with huge amounts of rain and snow possible”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Monster storms take aim at California with huge amounts of rain and snow possible”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+          "url": "https://www.koreaherald.com/article/10984007",
+          "published": "2026-12-30T02:30:31+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+          "url": "https://www.pbs.org/newshour/nation/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible",
+          "published": "2026-12-29T21:06:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "North Carolina State Auditor Dave Boliek released the initial findings of an audit of Charlotte-Mecklenburg Schools on Tuesday, revealing widespread financial oversight failures and what state investigators characterized as coup-like tactics within the district. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools” · WBTV (CBS Charlotte): “‘Hidden from taxpayers’: State auditor urges changes at Charlotte-Mecklenburg Schools after investigation” · WCNC (NBC Charlotte): “State audit of Charlotte-Mecklenburg Schools reveals 'coup-like tactics' and 'severely lacking oversight'”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools",
+          "url": "https://www.wsoctv.com/news/local/state-auditors-report-address-controversies-within-charlotte-mecklenburg-schools/UMUIEYJVZJF3BEBDKZXW65UQKY/",
+          "published": "2026-12-29T23:48:25+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "‘Hidden from taxpayers’: State auditor urges changes at Charlotte-Mecklenburg Schools after investigation",
+          "url": "https://www.wbtv.com/2026/12/29/hidden-taxpayers-state-auditor-urges-changes-charlotte-mecklenburg-schools-after-investigation/",
+          "published": "2026-12-29T21:48:41+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "State audit of Charlotte-Mecklenburg Schools reveals 'coup-like tactics' and 'severely lacking oversight'",
+          "url": "https://www.wcnc.com/article/news/education/cms-financial-investigation-findings-expected-tuesday/275-84409e2a-70b2-446a-965c-ac998b2c9ca7",
+          "published": "2026-12-29T20:39:37+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "2 matching article(s), latest: “Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand” (Newsweek)",
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand",
+          "url": "https://www.newsweek.com/ai-politics/musk-altman-zuckerberg-to-face-congress-on-ai-safety-where-they-stand-12892765",
+          "published": "2026-12-30T02:47:46+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "published": "2026-12-29T13:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 20,
+    "right": 4
+  },
+  "stats": {
+    "articles": 515,
+    "stories_found": 397,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
