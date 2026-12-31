@@ -1,0 +1,329 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-31T03:06:46.244857+00:00",
+  "local_time": "Wednesday, December 30, 2026 · 10:06 PM EST",
+  "local_date": "Dec 30, 2026",
+  "slug": "2026-12-30-2206-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "First NC measles case since February found in young child in Charlotte",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE, N.C. (QUEEN CITY NEWS) -- A child who has tested positive for measles traveled to several Charlotte hospitals and the airport last week, according to the North Carolina Department of Health and Human Services (NCDHHS). NCDHHS and Mecklenburg County Public Health Department announced Wednesday that the young child tested positive following recent international travel. [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Measles case found in child marks 4th infection in Mecklenburg County",
+          "url": "https://www.wsoctv.com/news/local/measles-case-found-child-marks-4th-infection-mecklenburg-county/QNTANQ5BVNA23I3DWZWKUHIHN4/",
+          "published": "2026-12-30T22:51:41+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Child tests positive for measles in Mecklenburg County",
+          "url": "https://www.wbtv.com/2026/12/30/child-tests-positive-measles-mecklenburg-county/",
+          "published": "2026-12-30T22:17:54+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "First NC measles case since February found in young child in Charlotte",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/first-nc-measles-case-since-february-found-in-young-child-in-charlotte/",
+          "published": "2026-12-30T22:32:04+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Young child diagnosed with measles in Mecklenburg County",
+          "url": "https://www.wcnc.com/article/news/health/child-diagnosed-measles-mecklenburg-county/275-d96a0e6d-71aa-4704-9120-fa3a3407cf22",
+          "published": "2026-12-30T22:25:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Schumer calls for AI guardrails after Google data breach",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) called on Congress to pass legislation that would strengthen guardrails on artificial intelligence following a Google data breach. On Tuesday, Google said copies of code from two of its Gemini 4 AI models were stolen after a hacker used an employee credential and gained access to a testing… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T10:47:35+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "published": "2026-12-30T17:16:54+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer calls for AI guardrails after Google data breach",
+          "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+          "published": "2026-12-30T22:21:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "CMPD reminds parents of 10 p.m. curfew on New Year’s Eve",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Charlotte-Mecklenburg police are reminding parents that the city’s youth protection ordinance will remain in effect on New Year’s Eve, requiring anyone under 18 to be home before 10 p.m. unless accompanied by a parent or guardian. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte police remind families of youth curfew ahead of New Year’s Eve celebrations",
+          "url": "https://www.wbtv.com/2026/12/30/charlotte-police-remind-families-youth-curfew-ahead-new-years-eve-celebrations/",
+          "published": "2026-12-30T20:19:48+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMPD reminds parents of 10 p.m. curfew on New Year’s Eve",
+          "url": "https://www.wsoctv.com/news/local/cmpd-reminds-parents-10-pm-curfew-new-years-eve/NLNK6L2KMNBLJEGT6HYTI5KKBE/",
+          "published": "2026-12-30T22:34:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Waterhouse hammer Chapelton Maroons 6-1 to join leaders atop JPL",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Waterhouse hammer Chapelton Maroons 6-1 to join leaders atop JPL",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/waterhouse-hammer-chapelton-maroons-6-1-join-leaders-atop-jpl/",
+          "published": "2026-12-31T02:54:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "PNP youth groups reaffirm solidarity with Cuba",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "PNP youth groups reaffirm solidarity with Cuba",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/pnp-youth-groups-reaffirm-solidarity-cuba/",
+          "published": "2026-12-31T02:50:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Could CMS officials face criminal charges? Former judge weighs in on audit findings",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) — As federal and state investigations into Charlotte-Mecklenburg Schools continue, a former Mecklenburg County district court judge weighed in on the possible legal implications. This comes after North Carolina State Auditor Dave Boliek released a 400-page report detailing questionable consulting contracts, alleged behind-the-scenes dealings, and a lack of financial oversight within [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS board member faces more calls to resign",
+          "url": "https://www.wsoctv.com/news/local/former-cms-board-member-speaks-out-about-contracts-questioned-state-audit/L36R5Q26QFBBPK5MMNCQ7UBETE/",
+          "published": "2026-12-30T22:31:32+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Could CMS officials face criminal charges? Former judge weighs in on audit findings",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/could-cms-officials-face-criminal-charges-former-judge-weighs-in-on-audit-findings/",
+          "published": "2026-12-30T23:42:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Project STAR brings Christmas cheer to Salt Spring, Savanna-la-Mar residents",
+      "topics": [
+        "Jamaica",
+        "US Headlines"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Project STAR brings Christmas cheer to Salt Spring, Savanna-la-Mar residents",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/project-star-brings-christmas-cheer-salt-spring-savanna-la-mar-residents/",
+          "published": "2026-12-30T23:33:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Measles cases approaching 10,000 for 2026",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "summary": "The U.S. is approaching 10,000 measles cases by the end of the year, a significant increase from the 2,300 recorded in 2025 as the country struggles with the once-eliminated disease. Updated data from the Centers for Disease Control and Prevention (CDC) show the country recorded 9,934 cases of the disease in 2026 as of Tuesday,… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Measles cases approaching 10,000 for 2026",
+          "url": "https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/",
+          "published": "2026-12-30T18:16:23+00:00"
+        },
+        {
+          "source": "Medical Xpress",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Measles surges toward 10,000 US cases",
+          "url": "https://medicalxpress.com/news/2026-12-measles-surges-cases.html",
+          "published": "2026-12-30T10:39:33+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 1,
+    "center": 15,
+    "right": 0
+  },
+  "stats": {
+    "articles": 237,
+    "stories_found": 200,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

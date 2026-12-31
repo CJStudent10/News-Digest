@@ -1,86 +1,88 @@
-# The Lighter Brief: Midday edition
-_Wednesday, December 30, 2026 · 1:44 PM EST · 222 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Evening edition
+_Wednesday, December 30, 2026 · 10:06 PM EST · 237 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. Google: Gemini 4 AI code stolen in Christmas intrusion
+## 1. First NC measles case since February found in young child in Charlotte
+`Charlotte` · Covered by 4 outlets
+
+CHARLOTTE, N.C. (QUEEN CITY NEWS) -- A child who has tested positive for measles traveled to several Charlotte hospitals and the airport last week, according to the North Carolina Department of Health and Human Services (NCDHHS). NCDHHS and Mecklenburg County Public Health Department announced Wednesday that the young child tested positive following recent international travel. [...] (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/measles-case-found-child-marks-4th-infection-mecklenburg-county/QNTANQ5BVNA23I3DWZWKUHIHN4/): Measles case found in child marks 4th infection in Mecklenburg County
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/30/child-tests-positive-measles-mecklenburg-county/): Child tests positive for measles in Mecklenburg County
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/u-s/north-carolina/first-nc-measles-case-since-february-found-in-young-child-in-charlotte/): First NC measles case since February found in young child in Charlotte
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/health/child-diagnosed-measles-mecklenburg-county/275-d96a0e6d-71aa-4704-9120-fa3a3407cf22): Young child diagnosed with measles in Mecklenburg County
+
+
+## 2. Schumer calls for AI guardrails after Google data breach
 `US Headlines` · Covered by 3 outlets
 
-Google said Tuesday that copies of code from two of its Gemini 4 AI models were stolen in a “cyber intrusion” over the Christmas holiday. A hacker exploited a vulnerability using an employee credential and was able to gain access to a testing environment hosting the models on Dec. 24 and 25, according to the… (The Hill)
+Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) called on Congress to pass legislation that would strengthen guardrails on artificial intelligence following a Google data breach. On Tuesday, Google said copies of code from two of its Gemini 4 AI models were stolen after a hacker used an employee credential and gained access to a testing… (The Hill)
 
 **Read it yourself:**
 - [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss): Google says cutting-edge AI code stolen in Christmas hack
 - [NPR](https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker): Hacker steals Google's powerful AI code, feds search for attacker
-- [The Hill](https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/): Google: Gemini 4 AI code stolen in Christmas intrusion
+- [The Hill](https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/): Schumer calls for AI guardrails after Google data breach
 
 
-## 2. Cuba flight delay - Jamaican students stranded after evacuation plan stalls; foreign ministry says new arrangements made for today
-`Jamaica` · Covered by 2 outlets
-
-More than 100 Jamaican students hoping to escape the uncertainty and disruption gripping Cuba were left disappointed yesterday after an evacuation flight arranged to bring them home was abruptly cancelled. The latest developments prompted criticism from Opposition Leader Mark Golding, even as the Government scrambled to secure alternative arrangements for the students return. (The Jamaica Gleaner)
-
-**Read it yourself:**
-- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20261230/cuba-flight-delay-jamaican-students-stranded-after-evacuation-plan-stalls): Cuba flight delay - Jamaican students stranded after evacuation plan stalls; foreign ministry says new arrangements made for today
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/chartered-flight-jamaican-students-now-en-route-cuba-johnson-smith/): Chartered flight for Jamaican students now en route to Cuba — Johnson Smith
-
-
-## 3. How low should your blood pressure go? Researchers make the case for going lower
-`Health & Medicine` `Jamaica` · Covered by 2 outlets
-
-Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level. (ScienceDaily (Health & Medicine))
-
-**Read it yourself:**
-- [ScienceDaily (Health & Medicine)](https://www.sciencedaily.com/releases/2026/12/261222034139.htm): How low should your blood pressure go? Researchers make the case for going lower
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/pressure-points/): Pressure points
-
-
-## 4. Mike Jackson named NFC defensive player of the week as Panthers defense dominates
+## 3. CMPD reminds parents of 10 p.m. curfew on New Year’s Eve
 `Charlotte` · Covered by 2 outlets
 
-Carolina Panthers cornerback Mike Jackson has been named the Week 16 NFC Defensive Player of the Week following his performance in Carolina’s 16-6 victory over the Pittsburgh Steelers, the team announced on Wednesday. (WSOC-TV (ABC Charlotte))
+Charlotte-Mecklenburg police are reminding parents that the city’s youth protection ordinance will remain in effect on New Year’s Eve, requiring anyone under 18 to be home before 10 p.m. unless accompanied by a parent or guardian. (WSOC-TV (ABC Charlotte))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/30/panthers-cornerback-named-player-week-after-2-interception-game/): Panthers cornerback named player of the week after 2-interception game
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/mike-jackson-named-nfc-defensive-player-week-panthers-defense-dominates/C6EU7I4P6VDR7MYYCA2SZ56ITY/): Mike Jackson named NFC defensive player of the week as Panthers defense dominates
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/30/charlotte-police-remind-families-youth-curfew-ahead-new-years-eve-celebrations/): Charlotte police remind families of youth curfew ahead of New Year’s Eve celebrations
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cmpd-reminds-parents-10-pm-curfew-new-years-eve/NLNK6L2KMNBLJEGT6HYTI5KKBE/): CMPD reminds parents of 10 p.m. curfew on New Year’s Eve
 
 
-## 5. Uplift ready to take his career to new heights in 2027
+## 4. Waterhouse hammer Chapelton Maroons 6-1 to join leaders atop JPL
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/uplift-ready-take-career-new-heights-2027/): Uplift ready to take his career to new heights in 2027
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/waterhouse-hammer-chapelton-maroons-6-1-join-leaders-atop-jpl/): Waterhouse hammer Chapelton Maroons 6-1 to join leaders atop JPL
 
 
-## 6. Kaylyn spreads her wings with new single and management
+## 5. PNP youth groups reaffirm solidarity with Cuba
 `Jamaica` · Covered by 1 outlet
 
 
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/kaylyn-spreads-wings-new-single-management/): Kaylyn spreads her wings with new single and management
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/pnp-youth-groups-reaffirm-solidarity-cuba/): PNP youth groups reaffirm solidarity with Cuba
 
 
-## 7. Rowan County man charged with abducting 15-year-old in Wilmington
+## 6. Could CMS officials face criminal charges? Former judge weighs in on audit findings
 `Charlotte` · Covered by 2 outlets
 
-A Rowan County man accused of abducting a 15-year-old girl is behind bars in Wilmington. (WSOC-TV (ABC Charlotte))
+CHARLOTTE (QUEEN CITY NEWS) — As federal and state investigations into Charlotte-Mecklenburg Schools continue, a former Mecklenburg County district court judge weighed in on the possible legal implications. This comes after North Carolina State Auditor Dave Boliek released a 400-page report detailing questionable consulting contracts, alleged behind-the-scenes dealings, and a lack of financial oversight within [...] (Queen City News (FOX 46))
 
 **Read it yourself:**
-- [WBTV (CBS Charlotte)](https://www.wbtv.com/2026/12/30/man-charged-with-abducting-15-year-old-target-north-carolina-allegedly-met-girl-snapchat/): Man charged with abducting 15-year-old at Target in North Carolina allegedly met girl on Snapchat
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/rowan-county-man-charged-with-abducting-15-year-old-wilmington/KQND75ICL5ADHGRPLZ7DXLZOM4/): Rowan County man charged with abducting 15-year-old in Wilmington
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/former-cms-board-member-speaks-out-about-contracts-questioned-state-audit/L36R5Q26QFBBPK5MMNCQ7UBETE/): CMS board member faces more calls to resign
+- [Queen City News (FOX 46)](https://www.qcnews.com/news/charlotte-mecklenburg-schools/could-cms-officials-face-criminal-charges-former-judge-weighs-in-on-audit-findings/): Could CMS officials face criminal charges? Former judge weighs in on audit findings
 
 
-## 8. Panama’s president corrects Trump to his face on canal history
+## 7. Project STAR brings Christmas cheer to Salt Spring, Savanna-la-Mar residents
 `Jamaica` `US Headlines` · Covered by 1 outlet
 
-Panamanian President José Raúl Mulino corrected President Trump’s claim that Panama bought control of the nation’s canal for $1 during a Tuesday dinner at Mar-a-Lago in Florida hosted for leaders from 14 Latin American and Caribbean nations. “I have to say the president’s country [Panama] made perhaps the greatest real estate deal in history. They bought… (The Hill)
+
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/): Panama’s president corrects Trump to his face on canal history
+- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/30/project-star-brings-christmas-cheer-salt-spring-savanna-la-mar-residents/): Project STAR brings Christmas cheer to Salt Spring, Savanna-la-Mar residents
+
+
+## 8. Measles cases approaching 10,000 for 2026
+`Health & Medicine` · Covered by 2 outlets
+
+The U.S. is approaching 10,000 measles cases by the end of the year, a significant increase from the 2,300 recorded in 2025 as the country struggles with the once-eliminated disease. Updated data from the Centers for Disease Control and Prevention (CDC) show the country recorded 9,934 cases of the disease in 2026 as of Tuesday,… (The Hill)
+
+**Read it yourself:**
+- [The Hill](https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/): Measles cases approaching 10,000 for 2026
+- [Medical Xpress](https://medicalxpress.com/news/2026-12-measles-surges-cases.html): Measles surges toward 10,000 US cases
 
 
 ---

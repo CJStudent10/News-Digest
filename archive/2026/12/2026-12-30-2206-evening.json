@@ -1,0 +1,611 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2026-12-31T03:06:38.124616+00:00",
+  "local_time": "Wednesday, December 30, 2026 · 10:06 PM EST",
+  "local_date": "Dec 30, 2026",
+  "slug": "2026-12-30-2206-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Schumer calls for AI guardrails after Google data breach",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) called on Congress to pass legislation that would strengthen guardrails on artificial intelligence following a Google data breach. On Tuesday, Google said copies of code from two of its Gemini 4 AI models were stolen after a hacker used an employee credential and gained access to a testing… (The Hill)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Google’s Gemini AI code breach is being investigated by the FBI” · NPR: “Hacker steals Google's powerful AI code, feds search for attacker”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Google says cutting-edge AI code stolen in Christmas hack” · CNBC: “Google says the Gemini hack was material. It hasn’t said why” · Deutsche Welle: “Google's Gemini AI code stolen by unknown hacker” · The Hill: “Schumer calls for AI guardrails after Google data breach”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T10:47:35+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "published": "2026-12-30T14:28:47+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "published": "2026-12-30T18:24:15+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "published": "2026-12-30T17:16:54+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-30T10:06:00+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Schumer calls for AI guardrails after Google data breach",
+          "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+          "published": "2026-12-30T22:21:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump signs ban on war and death bets on prediction markets",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump signed a bill into law Monday banning bets on war, death or terrorism on federally regulated prediction markets , the White House announced Tuesday evening. Why it matters: The law seeks to stop Americans from gamifying tragedy or egging on potential threats and is the first bill regulating prediction markets to pass both chambers of this Congress. What they're saying: \"Betting on war and death jeopardizes our national security by creating a perverse environment in which violence is incentivized and insiders are allowed to profit off privileged or classified information,\" Sen.… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Trump signs ban on prediction market gambling involving war and death”"
+        },
+        {
+          "lean": "center",
+          "framing": "Ars Technica: “Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.” · Axios: “Trump signs ban on war and death bets on prediction markets” · The Hill: “Trump signs bill banning prediction market wagers on death, military actions”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump signs bill banning prediction market bets on deaths and wars”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Ars Technica",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+          "published": "2026-12-30T12:00:04+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "published": "2026-12-30T18:25:25+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump signs bill banning prediction market bets on deaths and wars",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
+          "published": "2026-12-30T23:14:56+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump signs ban on war and death bets on prediction markets",
+          "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+          "published": "2026-12-30T20:34:38+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump signs bill banning prediction market wagers on death, military actions",
+          "url": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/",
+          "published": "2026-12-30T19:02:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Trump convenes Iran meeting as he considers fresh strikes",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump is expected to hold a meeting on Wednesday evening with his national security team about Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser, Nitzan Alon. Behind the scenes: Vice President Vance, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Chairman of the Joint Chiefs of Staff Gen. Dan Caine, CIA Director John… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Trump reportedly mulling new attacks on Iran”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Trump convenes Iran meeting as he considers fresh strikes”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Trump convenes national security meeting at Mar-a-Lago to weigh Iran move” · New York Post: “Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump convenes Iran meeting as he considers fresh strikes",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+          "published": "2026-12-30T21:13:14+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump reportedly mulling new attacks on Iran",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "published": "2026-12-31T02:29:02+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+          "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+          "published": "2026-12-30T23:45:09+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
+          "url": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
+          "published": "2026-12-31T01:24:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Everything We Know About US Citizen Hatem Mohtaseb Detained by Israel",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "Many Democratic U.S. politicians have since voiced their concern for Mohtaseb on social media, calling for his release. (Newsweek)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “Everything We Know About US Citizen Hatem Mohtaseb Detained by Israel”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge In Israel”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Everything We Know About US Citizen Hatem Mohtaseb Detained by Israel",
+          "url": "https://www.newsweek.com/everything-we-know-about-us-citizen-hatem-mohtaseb-detained-by-israel-12900682",
+          "published": "2026-12-31T02:58:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb",
+          "published": "2026-12-30T20:55:39+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge In Israel",
+          "url": "https://dailycaller.com/2026/12/30/hatem-mohtaseb-held-israeli-police-chris-van-hollen-gaza-abdul-el-sayed-palestine",
+          "published": "2026-12-30T20:52:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Could CMS officials face criminal charges? Former judge weighs in on audit findings",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE (QUEEN CITY NEWS) — As federal and state investigations into Charlotte-Mecklenburg Schools continue, a former Mecklenburg County district court judge weighed in on the possible legal implications. This comes after North Carolina State Auditor Dave Boliek released a 400-page report detailing questionable consulting contracts, alleged behind-the-scenes dealings, and a lack of financial oversight within [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “At least four CMS board members call for Sneed resignation after state auditor's report”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “CMS board member faces more calls to resign” · Queen City News (FOX 46): “Could CMS officials face criminal charges? Former judge weighs in on audit findings”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS board member faces more calls to resign",
+          "url": "https://www.wsoctv.com/news/local/former-cms-board-member-speaks-out-about-contracts-questioned-state-audit/L36R5Q26QFBBPK5MMNCQ7UBETE/",
+          "published": "2026-12-30T22:31:32+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "At least four CMS board members call for Sneed resignation after state auditor's report",
+          "url": "https://www.wfae.org/education/2026-12-30/at-least-four-cms-board-members-call-for-sneed-resignation-after-state-auditors-report",
+          "published": "2026-12-30T22:02:20+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Could CMS officials face criminal charges? Former judge weighs in on audit findings",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/could-cms-officials-face-criminal-charges-former-judge-weighs-in-on-audit-findings/",
+          "published": "2026-12-30T23:42:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "First NC measles case since February found in young child in Charlotte",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "CHARLOTTE, N.C. (QUEEN CITY NEWS) -- A child who has tested positive for measles traveled to several Charlotte hospitals and the airport last week, according to the North Carolina Department of Health and Human Services (NCDHHS). NCDHHS and Mecklenburg County Public Health Department announced Wednesday that the young child tested positive following recent international travel. [...] (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Measles case found in child marks 4th infection in Mecklenburg County” · WBTV (CBS Charlotte): “Child tests positive for measles in Mecklenburg County” · Queen City News (FOX 46): “First NC measles case since February found in young child in Charlotte” · WCNC (NBC Charlotte): “Young child diagnosed with measles in Mecklenburg County”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Measles case found in child marks 4th infection in Mecklenburg County",
+          "url": "https://www.wsoctv.com/news/local/measles-case-found-child-marks-4th-infection-mecklenburg-county/QNTANQ5BVNA23I3DWZWKUHIHN4/",
+          "published": "2026-12-30T22:51:41+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Child tests positive for measles in Mecklenburg County",
+          "url": "https://www.wbtv.com/2026/12/30/child-tests-positive-measles-mecklenburg-county/",
+          "published": "2026-12-30T22:17:54+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "First NC measles case since February found in young child in Charlotte",
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/first-nc-measles-case-since-february-found-in-young-child-in-charlotte/",
+          "published": "2026-12-30T22:32:04+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Young child diagnosed with measles in Mecklenburg County",
+          "url": "https://www.wcnc.com/article/news/health/child-diagnosed-measles-mecklenburg-county/275-d96a0e6d-71aa-4704-9120-fa3a3407cf22",
+          "published": "2026-12-30T22:25:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Israeli Arab alliance urges FIFA action over racist chants”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Israeli Arab alliance urges FIFA action over racist chants",
+          "url": "https://www.koreaherald.com/article/10985014",
+          "published": "2026-12-31T01:02:53+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+          "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+          "published": "2026-12-30T14:36:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "[팟캐스트] (832) 고객 대신 전화하는 AI…콜센터 상담원들의 새로운 고충",
+      "topics": [
+        "AI & Cybersecurity",
+        "Korea"
+      ],
+      "summary": "When AI calls, humans want to hang up 진행자: 차민정, Tannith Kriel 기사 요약: 개인 AI 에이전트가 이용자를 대신해 보험사, 은행 등에 전화를 걸면서, 콜센터 상담원들이 AI와 직접 통화하는 일이 늘어나고 있다. 반복적인 질문과 장시간 통화 등으로 상담원들의 업무 부담이 커지는 가운데, 개인정보 보호와 AI의 대리 권한 범위도 새로운 쟁점으로 떠올랐다. [1] Call center workers have long struggled with abusive customers. Now they face a new type of caller that can be just as exhausting without raising its voice: artificial intelligence. struggle with: ~로 어려움을 겪다, ~와 씨름하다 abusive: 폭언/욕설 등이 모욕적, 공격적인 face: (문제/상황)에 직면하다, 맞닥뜨리다 (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “The year AI hacked it all”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “[팟캐스트] (832) 고객 대신 전화하는 AI…콜센터 상담원들의 새로운 고충”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "[팟캐스트] (832) 고객 대신 전화하는 AI…콜센터 상담원들의 새로운 고충",
+          "url": "https://www.koreaherald.com/article/10978997",
+          "published": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The year AI hacked it all",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "published": "2026-12-30T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+      "topics": [
+        "Asia Business & Politics",
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "BEIJING (AP) — China's military last year increased its pace of operations around Taiwan and its capability to forcibly unify with the island, while its growing abilities and activity intensified the potential to spark crises that could involve the US and regional allies, according to an annual Pentagon assessment released Tuesday. The China Military Power Report to the US Congress noted the 2025 developments suggested Beijing was seeking to improve its ability to pursue unification with Taiwan (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Will the US strike on Cuba bolster China’s claim on Taiwan?”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Pentagon says China has advanced its military capabilities as concerns grow over Taiwan”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+          "url": "https://www.koreaherald.com/article/10984625",
+          "published": "2026-12-30T10:26:03+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan",
+          "published": "2026-12-30T21:00:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Kim puts China first, then pledges Putin ‘all possible assistance’",
+      "topics": [
+        "Korea",
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "North Korean leader Kim Jong-un pledged “all possible assistance” to Russia in a New Year’s message to President Vladimir Putin, a day after declaring stronger ties with China his country’s foremost foreign policy priority. The message, sent Wednesday and published on the front page of Thursday’s edition of Rodong Sinmun, the official newspaper of the ruling Workers’ Party of Korea, was the first of Kim’s New Year’s greetings to foreign leaders to be made public. “Based on the Treaty on Comprehe (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “Kim puts China first, then pledges Putin ‘all possible assistance’” · Yonhap News (English): “N. Korea's Kim vows 'unshakable' support for Putin ahead of new year”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kim puts China first, then pledges Putin ‘all possible assistance’",
+          "url": "https://www.koreaherald.com/article/10985258",
+          "published": "2026-12-31T02:44:06+00:00"
+        },
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "N. Korea's Kim vows 'unshakable' support for Putin ahead of new year",
+          "url": "https://en.yna.co.kr/view/AEN20261231000300315",
+          "published": "2026-12-30T22:26:18+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 9,
+    "center": 20,
+    "right": 4
+  },
+  "stats": {
+    "articles": 515,
+    "stories_found": 388,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
