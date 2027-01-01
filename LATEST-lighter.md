@@ -1,84 +1,89 @@
-# The Lighter Brief: Evening edition
-_Thursday, December 31, 2026 · 10:17 PM EST · 206 articles from 22 outlets · basic mode (outlet blurbs)_
+# The Lighter Brief: Midday edition
+_Friday, January 1, 2027 · 2:04 PM EST · 154 articles from 22 outlets · basic mode (outlet blurbs)_
 
 
 
 ---
 
-## 1. DC planning meeting on Trump projects gets off to contentious start
-`US Headlines` · Covered by 3 outlets
+## 1. Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests
+`Charlotte` `US Headlines` · Covered by 4 outlets
 
-A special National Capital Planning Commission (NCPC) meeting Thursday to approve several of President Trump’s planned projects in the District of Columbia started off on contentious footing, with panel members tussling. The NCPC is weighing Trump’s proposal to overhaul the East Potomac Park public golf courses, the redevelopment of the Tidal Basin, a planned promenade… (The Hill)
+Thousands celebrated New Year's in Uptown without major incidents, but police reported 25 arrests, including juveniles for curfew violations. (WCNC (NBC Charlotte))
 
 **Read it yourself:**
-- [BBC News (US & Canada)](https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss): Board approves Trump's plan to remake DC park into pro-level golf course
-- [NPR](https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval): Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain
-- [The Hill](https://thehill.com/homenews/administration/6310262-ncpc-trump-projects-dc-clash/): DC planning meeting on Trump projects gets off to contentious start
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/cmpd-rolls-out-safety-initiatives-curfew-new-years-eve-festivities/EMM4IIC3RNCZREURBK2USKNQ4Y/): New Year’s Eve marks first major holiday under Uptown’s enhanced curfew
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2027/01/01/25-arrested-during-new-years-eve-celebrations-uptown-charlotte/): 25 arrested during New Year’s Eve celebrations in Uptown Charlotte
+- [WCNC (NBC Charlotte)](https://www.wcnc.com/article/news/crime/cmpd-arrests-25-during-new-years-eve-celebration-in-uptown-charlotte/275-677925b5-bb68-4c5e-abd0-40ef598a979d): Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/17-teenagers-among-25-arrested-during-new-years-eve-celebrations-in-uptown-charlotte/): 17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte
 
 
-## 2. Trump revives a Red Scare law that sought to outlaw an American political party
+## 2. U.S. intelligence chiefs warn of Cuba's growing drone capabilities
 `US Headlines` `Jamaica` · Covered by 2 outlets
 
-President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communist Party. Driving the news: Trump's memorandum orders Attorney General Todd Blanche to identify potential targets for enforcement of the Communist Control Act of 1954. Trump accused Cuba of decades… (Axios)
+Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action , according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligence agencies to Congress. Why it matters: The letter was sent several days after the U.S. strike in Cuba and amid sharp Democratic criticism of the Trump administration. Many Democrats raised doubts about whether Cuba had a significant attack drone program that threatened the U.S. and justified a strike. The letter,… (Axios)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/31/trump-dusts-off-red-scare-law-target-cuba-sympathizers/): Trump dusts off ‘Red Scare’ law to target Cuba sympathizers
-- [Axios](https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare): Trump revives a Red Scare law that sought to outlaw an American political party
+- [Jamaica Observer](https://www.jamaicaobserver.com/2027/01/01/us-intelligence-says-cuba-developing-drone-weapons/): US intelligence says Cuba was developing drone weapons
+- [Axios](https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities): U.S. intelligence chiefs warn of Cuba's growing drone capabilities
 
 
-## 3. Caribbean Overseas Territories seek increased British naval presence amid tensions over Cuba
-`Jamaica` · Covered by 1 outlet
+## 3. Cops seal wage deal - Agreement includes $80,000 performance payment, one-off grant and 5 per cent increases
+`Jamaica` · Covered by 2 outlets
 
-
-
-**Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/31/caribbean-overseas-territories-seek-increased-british-naval-presence-amid-tensions-cuba/): Caribbean Overseas Territories seek increased British naval presence amid tensions over Cuba
-
-
-## 4. Trump levels 15 percent tariffs on refined copper imports
-`US Headlines` · Covered by 2 outlets
-
-The United States will impose a 15-percent tariff on refined copper imports in 2027, the White House announced Wednesday, adding that these tariffs will increase to 30 percent in 2028. Citing concerns about U.S. reliance on foreign copper refining industries, the White House release stated that offshoring refinement of domestic copper leaves the U.S. vulnerable… (The Hill)
+Rank-and-file members of the Jamaica Constabulary Force (JCF) are set to receive two separate $80,000 payments and additional salary increases under a new wage agreement signed by the Jamaica Police Federation and the Government yesterday, finally bringing to an end a lengthy period of negotiations. The agreement was signed yesterday at the Ministry of Finance and the Public Service, bringing an end to a protracted process during which the Federation rejected several Government offers, the latest in November. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [The Hill](https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/): Trump levels 15 percent tariffs on refined copper imports
-- [NPR](https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent): The U.S. raises tariffs on vehicles and auto parts from Canada to 35%
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20270101/cops-seal-wage-deal-agreement-includes-80000-performance-payment-one-grant): Cops seal wage deal - Agreement includes $80,000 performance payment, one-off grant and 5 per cent increases
+- [Jamaica Observer](https://www.jamaicaobserver.com/2027/01/01/police-federation-govt-sign-wage-agreement/): Police federation, Gov’t sign wage agreement
 
 
-## 5. Law creating ‘smoke-free generation’ enters force in UK
-`Jamaica` · Covered by 1 outlet
+## 4. Motorists to get three-month reprieve to pay outstanding traffic tickets
+`Jamaica` · Covered by 2 outlets
 
-
+Motorists will be allowed to settle outstanding traffic tickets issued over a three-year period, starting today, under a Government-approved reprieve that will run until March 31 this year. Tax Administration Jamaica (TAJ) says it will facilitate payments for tickets issued between February 1, 2024 and March 31, 2027, during the three-month period, through its online and in-person payment channels. (The Jamaica Gleaner)
 
 **Read it yourself:**
-- [Jamaica Observer](https://www.jamaicaobserver.com/2026/12/31/law-creating-smoke-free-generation-enters-force-uk/): Law creating ‘smoke-free generation’ enters force in UK
+- [Jamaica Observer](https://www.jamaicaobserver.com/2027/01/01/traffic-ticket-reprieve/): Traffic ticket reprieve
+- [The Jamaica Gleaner](http://jamaica-gleaner.com/article/news/20270101/motorists-get-three-month-reprieve-pay-outstanding-traffic-tickets): Motorists to get three-month reprieve to pay outstanding traffic tickets
 
 
-## 6. Brooke Valentine Survives Heart Attack Days After Giving Birth To Twin Boys
+## 5. Charlotte woman wins $100,000 on scratch-off at 7-Eleven
+`Charlotte` · Covered by 2 outlets
+
+Angela Clavel Arce bought her winning Fiery 7’s ticket at a 7-Eleven on University City Boulevard. (Queen City News (FOX 46))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/woman-wins-100k-scratch-off-bought-charlotte-7-eleven/SURZYMMQPFHKZP3L6V635GS5CA/): Woman wins $100K on scratch-off bought at Charlotte 7-Eleven
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/charlotte-woman-wins-100000-on-scratch-off-at-7-eleven/): Charlotte woman wins $100,000 on scratch-off at 7-Eleven
+
+
+## 6. Twin girls among first babies born in the new year at regional hospitals
+`Charlotte` · Covered by 2 outlets
+
+Hospital systems welcomed their first arrivals of 2027 early Friday, including twin girls at Novant Health and several newborns delivered within minutes of midnight across Atrium Health facilities. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/local/twin-girls-among-first-babies-born-regional-hospital-systems/ZOI2OC2NNJBPHLHZJPTSF524RE/): Twin girls among first babies born in the new year at regional hospitals
+- [Queen City News (FOX 46)](https://www.qcnews.com/charlotte/photos-meet-charlottes-first-babies-of-2027-including-midnight-twins/): PHOTOS: Meet Charlotte's first babies of 2027, including midnight twins
+
+
+## 7. FORECAST: Charlotte area to see sunny start to new year before rain chances return
+`Charlotte` · Covered by 2 outlets
+
+To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app. (WSOC-TV (ABC Charlotte))
+
+**Read it yourself:**
+- [WBTV (CBS Charlotte)](https://www.wbtv.com/2027/01/01/sunny-start-2027-before-cold-rain-returns-carolinas/): Sunny start to 2027 before cold rain returns to the Carolinas
+- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/weather/forecasts/forecast-charlotte-area-see-sunny-start-new-year-before-rain-chances-return/7UO6MWTNCVGNBBUUOTMU6WFNOA/): FORECAST: Charlotte area to see sunny start to new year before rain chances return
+
+
+## 8. Yotuel Challenges Critics Of U.S. Strike On Cuba
 `Hip Hop & Celebrity` · Covered by 1 outlet
 
-Brooke Valentine's husband Marcus Black shares the medical crisis that followed their twin sons' birth and his wife's ICU stay. (AllHipHop)
+Yotuel calls for the voices of people living in Cuba to be heard as he addresses criticism of the United States' strike. (AllHipHop)
 
 **Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/brooke-valentine-survives-heart-attack-days-after-giving-birth-to-twin-boys/): Brooke Valentine Survives Heart Attack Days After Giving Birth To Twin Boys
-
-
-## 7. Rapsody Reveals She Rarely Talks To Mentor 9th Wonder Anymore
-`Hip Hop & Celebrity` · Covered by 1 outlet
-
-Rapsody says communication with her former producer is rare, while 9th Wonder wants the focus on her Grammy nomination. (AllHipHop)
-
-**Read it yourself:**
-- [AllHipHop](https://allhiphop.com/news/rapsody-reveals-she-rarely-talks-to-mentor-9th-wonder-anymore/): Rapsody Reveals She Rarely Talks To Mentor 9th Wonder Anymore
-
-
-## 8. Telemundo Charlotte les desea un feliz 2027
-`Charlotte` · Covered by 1 outlet
-
-Telemundo Charlotte celebra la llegada del 2027 con un mensaje de esperanza, unión y prosperidad para nuestra comunidad. (WSOC-TV (ABC Charlotte))
-
-**Read it yourself:**
-- [WSOC-TV (ABC Charlotte)](https://www.wsoctv.com/news/telemundo/telemundo-charlotte-les-desea-un-feliz-2027/YV3TSDARDRCXHDQT4JPTXYHNWI/): Telemundo Charlotte les desea un feliz 2027
+- [AllHipHop](https://allhiphop.com/news/yotuel-challenges-critics-of-u-s-strike-on-cuba/): Yotuel Challenges Critics Of U.S. Strike On Cuba
 
 
 ---

@@ -1,0 +1,643 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Midday",
+  "generated_at": "2027-01-01T19:04:28.712418+00:00",
+  "local_time": "Friday, January 1, 2027 · 2:04 PM EST",
+  "local_date": "Jan 1, 2027",
+  "slug": "2027-01-01-1404-midday",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action , according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligence agencies to Congress. Why it matters: The letter was sent several days after the U.S. strike in Cuba and amid sharp Democratic criticism of the Trump administration. Many Democrats raised doubts about whether Cuba had a significant attack drone program that threatened the U.S. and justified a strike. The letter,… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Cuba relying on China to develop drones, US intel assessment claims” · PBS NewsHour: “Read what intelligence agencies told Congress about Cuba after U.S. strikes”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Cuba says drones targeted in US strikes were for 'defensive' use” · Axios: “U.S. intelligence chiefs warn of Cuba's growing drone capabilities”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes” · Washington Examiner: “Intelligence chiefs warn Congress that China aiding Cuba’s drone buildup”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T18:18:02+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Cuba relying on China to develop drones, US intel assessment claims",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
+          "published": "2027-01-01T17:42:13+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+          "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+          "published": "2027-01-01T15:53:18+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+          "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+          "published": "2027-01-01T16:33:54+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+          "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+          "published": "2027-01-01T18:18:36+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Intelligence chiefs warn Congress that China aiding Cuba’s drone buildup",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4849706/intelligence-chiefs-warn-congress-china-russia-aiding-cuba-drone-development/",
+          "published": "2027-01-01T18:06:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets. (PBS NewsHour)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “Trump boosts tariff on autos from Canada to 35% in latest protectionist move” · Al Jazeera English: “Trump raises Canada car tariffs: Why it’s a major escalation of trade war”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Trump raises US auto tariffs on Canada in trade war escalation” · Deutsche Welle: “US raises tariffs on Canadian vehicles, auto parts”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Canada is the real trade bully — and K Street is helping it fight Trump”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T04:10:27+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+          "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+          "published": "2027-01-01T14:23:29+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Canada is the real trade bully — and K Street is helping it fight Trump",
+          "url": "https://www.foxnews.com/opinion/canada-real-trade-bully-k-street-helping-fight-trump",
+          "published": "2027-01-01T18:38:06+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US raises tariffs on Canadian vehicles, auto parts",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+          "published": "2027-01-01T08:37:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+          "published": "2027-01-01T14:16:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "China looks to tighten government control over AI with new draft law",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics",
+        "US Headlines"
+      ],
+      "summary": "China released a draft law Friday that would promote the use of artificial intelligence while curbing its “extreme” risks. The proposal, currently under consideration by the Standing Committee of the National People’s Congress, would apply to all AI provided or used in China and seeks to “ensure that AI is people-centered” and a “force for […] (Washington Examiner)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “China calls for strict controls on AI to curb 'extreme risks' in new draft law”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hill: “China calls for strict controls on AI to curb ‘extreme risks’ in new draft law”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “China looks to tighten government control over AI with new draft law”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+          "url": "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
+          "published": "2027-01-01T13:42:56+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+          "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+          "published": "2027-01-01T15:22:52+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "China looks to tighten government control over AI with new draft law",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
+          "published": "2027-01-01T17:33:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Rescues continue as 72 die in two avalanches in Indian-administered Kashmir” · The Guardian (World): “Deep snow hampers rescue efforts in avalanche-hit Kashmir region”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “India news: Race to find dozens missing under snow in Kashmir” · BBC News (Asia): “Kashmir avalanches kill at least 72 people”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "India news: Race to find dozens missing under snow in Kashmir",
+          "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+          "published": "2027-01-01T05:22:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir",
+          "published": "2027-01-01T17:33:51+00:00"
+        },
+        {
+          "source": "BBC News (Asia)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Kashmir avalanches kill at least 72 people",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T18:29:39+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "published": "2027-01-01T18:28:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Three people injured as truck explodes on Manhattan street",
+      "topics": [],
+      "summary": "Vehicle extensively damaged in East Village but authorities say there does not appear to be any criminality At least three people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 219 East 10th Street, between First and Second Avenues. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Three people injured as truck explodes on Manhattan street” · PBS NewsHour: “Small-truck explosion on New York street injures 8, FDNY says”"
+        },
+        {
+          "lean": "center",
+          "framing": "Newsweek: “New York City Vehicle Explosion in Manhattan's East Village: What We Know” · BBC News (World): “Truck explosion in New York City injures at least three”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News: “Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY” · The Daily Caller: “Several Injured After Box Truck Apparently Explodes In Manhattan”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Newsweek",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New York City Vehicle Explosion in Manhattan's East Village: What We Know",
+          "url": "https://www.newsweek.com/box-truck-explosion-manhattan-east-village-new-years-day-12910329",
+          "published": "2027-01-01T17:19:58+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Three people injured as truck explodes on Manhattan street",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+          "published": "2027-01-01T18:40:05+00:00"
+        },
+        {
+          "source": "Fox News",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+          "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
+          "published": "2027-01-01T17:33:33+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Truck explosion in New York City injures at least three",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T17:52:19+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Small-truck explosion on New York street injures 8, FDNY says",
+          "url": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says",
+          "published": "2027-01-01T18:44:04+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Several Injured After Box Truck Apparently Explodes In Manhattan",
+          "url": "https://dailycaller.com/2027/01/01/new-york-truck-explosion-new-years-day-manhattan-homeless",
+          "published": "2027-01-01T18:15:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Thousands celebrated New Year's in Uptown without major incidents, but police reported 25 arrests, including juveniles for curfew violations. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “New Year’s Eve marks first major holiday under Uptown’s enhanced curfew” · WBTV (CBS Charlotte): “25 arrested during New Year’s Eve celebrations in Uptown Charlotte” · WCNC (NBC Charlotte): “Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests” · Queen City News (FOX 46): “17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New Year’s Eve marks first major holiday under Uptown’s enhanced curfew",
+          "url": "https://www.wsoctv.com/news/local/cmpd-rolls-out-safety-initiatives-curfew-new-years-eve-festivities/EMM4IIC3RNCZREURBK2USKNQ4Y/",
+          "published": "2027-01-01T03:13:59+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "25 arrested during New Year’s Eve celebrations in Uptown Charlotte",
+          "url": "https://www.wbtv.com/2027/01/01/25-arrested-during-new-years-eve-celebrations-uptown-charlotte/",
+          "published": "2027-01-01T15:31:34+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+          "url": "https://www.wcnc.com/article/news/crime/cmpd-arrests-25-during-new-years-eve-celebration-in-uptown-charlotte/275-677925b5-bb68-4c5e-abd0-40ef598a979d",
+          "published": "2027-01-01T12:02:42+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte",
+          "url": "https://www.qcnews.com/charlotte/17-teenagers-among-25-arrested-during-new-years-eve-celebrations-in-uptown-charlotte/",
+          "published": "2027-01-01T11:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements. (CNBC)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "CNBC: “OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "published": "2027-01-01T17:22:10+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+          "url": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
+          "published": "2027-01-01T18:32:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Charlotte woman wins $100,000 on scratch-off at 7-Eleven",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Angela Clavel Arce bought her winning Fiery 7’s ticket at a 7-Eleven on University City Boulevard. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Woman wins $100K on scratch-off bought at Charlotte 7-Eleven” · Queen City News (FOX 46): “Charlotte woman wins $100,000 on scratch-off at 7-Eleven”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Woman wins $100K on scratch-off bought at Charlotte 7-Eleven",
+          "url": "https://www.wsoctv.com/news/local/woman-wins-100k-scratch-off-bought-charlotte-7-eleven/SURZYMMQPFHKZP3L6V635GS5CA/",
+          "published": "2027-01-01T15:03:14+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte woman wins $100,000 on scratch-off at 7-Eleven",
+          "url": "https://www.qcnews.com/charlotte/charlotte-woman-wins-100000-on-scratch-off-at-7-eleven/",
+          "published": "2027-01-01T18:24:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "North Korea held a lavish celebratory event in Pyongyang on New Year's Eve, with leader Kim Jong-un hailing last year's efforts as a success and calling for \"more vigorous struggle\" to advance the country's development, state media said Friday. Kim attended the large-scale performance held at the May Day Stadium in the capital late Thursday night, accompanied by his daughter, Ju-ae, and his wife, Ri Sol-ju, as well as top North Korean officials, the Korean Central News Agency (KCNA) reported. Ki (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) N.K. leader calls for more 'vigorous struggle' at New Year's celebrations” · The Korea Herald: “N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) N.K. leader calls for more 'vigorous struggle' at New Year's celebrations",
+          "url": "https://en.yna.co.kr/view/AEN20270101002651315",
+          "published": "2027-01-01T10:08:06+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations",
+          "url": "https://www.koreaherald.com/article/10986002",
+          "published": "2027-01-01T06:06:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "North Korean leader Kim Jong-un touted a recent test-firing of an anti-air missile system during a visit to a key munitions factory, calling it a \"pivotal breakthrough\" in his country's military buildup, the North's state media reported Friday. Kim also dismissed claims that Pyongyang relies on foreign assistance for its weapons programs, insisting that the development has been achieved with domestic talent, according to the Korean Central News Agency (KCNA). During the visit to the factory on W (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “(LEAD) N. Korean leader touts 'pivotal breakthrough' in anti-missile defense” · The Korea Herald: “N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "(LEAD) N. Korean leader touts 'pivotal breakthrough' in anti-missile defense",
+          "url": "https://en.yna.co.kr/view/AEN20270101001751315",
+          "published": "2027-01-01T07:46:11+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
+          "url": "https://www.koreaherald.com/article/10985967",
+          "published": "2027-01-01T03:56:28+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "2 matching article(s), latest: “New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours” (New York Post)",
+      "links": [
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+          "url": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
+          "published": "2027-01-01T18:32:04+00:00"
+        },
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "published": "2027-01-01T17:22:10+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 9,
+    "center": 20,
+    "right": 7
+  },
+  "stats": {
+    "articles": 338,
+    "stories_found": 258,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Midday",
+  "generated_at": "2027-01-01T19:04:35.425466+00:00",
+  "local_time": "Friday, January 1, 2027 · 2:04 PM EST",
+  "local_date": "Jan 1, 2027",
+  "slug": "2027-01-01-1404-midday",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+      "topics": [
+        "Charlotte",
+        "US Headlines"
+      ],
+      "summary": "Thousands celebrated New Year's in Uptown without major incidents, but police reported 25 arrests, including juveniles for curfew violations. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New Year’s Eve marks first major holiday under Uptown’s enhanced curfew",
+          "url": "https://www.wsoctv.com/news/local/cmpd-rolls-out-safety-initiatives-curfew-new-years-eve-festivities/EMM4IIC3RNCZREURBK2USKNQ4Y/",
+          "published": "2027-01-01T03:13:59+00:00"
+        },
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "25 arrested during New Year’s Eve celebrations in Uptown Charlotte",
+          "url": "https://www.wbtv.com/2027/01/01/25-arrested-during-new-years-eve-celebrations-uptown-charlotte/",
+          "published": "2027-01-01T15:31:34+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+          "url": "https://www.wcnc.com/article/news/crime/cmpd-arrests-25-during-new-years-eve-celebration-in-uptown-charlotte/275-677925b5-bb68-4c5e-abd0-40ef598a979d",
+          "published": "2027-01-01T12:02:42+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte",
+          "url": "https://www.qcnews.com/charlotte/17-teenagers-among-25-arrested-during-new-years-eve-celebrations-in-uptown-charlotte/",
+          "published": "2027-01-01T11:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "topics": [
+        "US Headlines",
+        "Jamaica"
+      ],
+      "summary": "Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action , according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligence agencies to Congress. Why it matters: The letter was sent several days after the U.S. strike in Cuba and amid sharp Democratic criticism of the Trump administration. Many Democrats raised doubts about whether Cuba had a significant attack drone program that threatened the U.S. and justified a strike. The letter,… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US intelligence says Cuba was developing drone weapons",
+          "url": "https://www.jamaicaobserver.com/2027/01/01/us-intelligence-says-cuba-developing-drone-weapons/",
+          "published": "2027-01-01T18:24:07+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+          "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+          "published": "2027-01-01T16:33:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Cops seal wage deal - Agreement includes $80,000 performance payment, one-off grant and 5 per cent increases",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Rank-and-file members of the Jamaica Constabulary Force (JCF) are set to receive two separate $80,000 payments and additional salary increases under a new wage agreement signed by the Jamaica Police Federation and the Government yesterday, finally bringing to an end a lengthy period of negotiations. The agreement was signed yesterday at the Ministry of Finance and the Public Service, bringing an end to a protracted process during which the Federation rejected several Government offers, the latest in November. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cops seal wage deal - Agreement includes $80,000 performance payment, one-off grant and 5 per cent increases",
+          "url": "http://jamaica-gleaner.com/article/news/20270101/cops-seal-wage-deal-agreement-includes-80000-performance-payment-one-grant",
+          "published": "2027-01-01T06:07:14+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Police federation, Gov’t sign wage agreement",
+          "url": "https://www.jamaicaobserver.com/2027/01/01/police-federation-govt-sign-wage-agreement/",
+          "published": "2027-01-01T05:07:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Motorists to get three-month reprieve to pay outstanding traffic tickets",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Motorists will be allowed to settle outstanding traffic tickets issued over a three-year period, starting today, under a Government-approved reprieve that will run until March 31 this year. Tax Administration Jamaica (TAJ) says it will facilitate payments for tickets issued between February 1, 2024 and March 31, 2027, during the three-month period, through its online and in-person payment channels. (The Jamaica Gleaner)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Traffic ticket reprieve",
+          "url": "https://www.jamaicaobserver.com/2027/01/01/traffic-ticket-reprieve/",
+          "published": "2027-01-01T05:18:00+00:00"
+        },
+        {
+          "source": "The Jamaica Gleaner",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Motorists to get three-month reprieve to pay outstanding traffic tickets",
+          "url": "http://jamaica-gleaner.com/article/news/20270101/motorists-get-three-month-reprieve-pay-outstanding-traffic-tickets",
+          "published": "2027-01-01T06:06:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Charlotte woman wins $100,000 on scratch-off at 7-Eleven",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Angela Clavel Arce bought her winning Fiery 7’s ticket at a 7-Eleven on University City Boulevard. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Woman wins $100K on scratch-off bought at Charlotte 7-Eleven",
+          "url": "https://www.wsoctv.com/news/local/woman-wins-100k-scratch-off-bought-charlotte-7-eleven/SURZYMMQPFHKZP3L6V635GS5CA/",
+          "published": "2027-01-01T15:03:14+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Charlotte woman wins $100,000 on scratch-off at 7-Eleven",
+          "url": "https://www.qcnews.com/charlotte/charlotte-woman-wins-100000-on-scratch-off-at-7-eleven/",
+          "published": "2027-01-01T18:24:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Twin girls among first babies born in the new year at regional hospitals",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Hospital systems welcomed their first arrivals of 2027 early Friday, including twin girls at Novant Health and several newborns delivered within minutes of midnight across Atrium Health facilities. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Twin girls among first babies born in the new year at regional hospitals",
+          "url": "https://www.wsoctv.com/news/local/twin-girls-among-first-babies-born-regional-hospital-systems/ZOI2OC2NNJBPHLHZJPTSF524RE/",
+          "published": "2027-01-01T16:36:27+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "PHOTOS: Meet Charlotte's first babies of 2027, including midnight twins",
+          "url": "https://www.qcnews.com/charlotte/photos-meet-charlottes-first-babies-of-2027-including-midnight-twins/",
+          "published": "2027-01-01T17:23:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "FORECAST: Charlotte area to see sunny start to new year before rain chances return",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Sunny start to 2027 before cold rain returns to the Carolinas",
+          "url": "https://www.wbtv.com/2027/01/01/sunny-start-2027-before-cold-rain-returns-carolinas/",
+          "published": "2027-01-01T02:22:58+00:00"
+        },
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "FORECAST: Charlotte area to see sunny start to new year before rain chances return",
+          "url": "https://www.wsoctv.com/weather/forecasts/forecast-charlotte-area-see-sunny-start-new-year-before-rain-chances-return/7UO6MWTNCVGNBBUUOTMU6WFNOA/",
+          "published": "2027-01-01T17:07:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Yotuel Challenges Critics Of U.S. Strike On Cuba",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Yotuel calls for the voices of people living in Cuba to be heard as he addresses criticism of the United States' strike. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Yotuel Challenges Critics Of U.S. Strike On Cuba",
+          "url": "https://allhiphop.com/news/yotuel-challenges-critics-of-u-s-strike-on-cuba/",
+          "published": "2027-01-01T19:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 0,
+    "center": 17,
+    "right": 0
+  },
+  "stats": {
+    "articles": 154,
+    "stories_found": 137,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}
