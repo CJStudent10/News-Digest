@@ -1,0 +1,297 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2027-01-01T03:17:27.375069+00:00",
+  "local_time": "Thursday, December 31, 2026 · 10:17 PM EST",
+  "local_date": "Dec 31, 2026",
+  "slug": "2026-12-31-2217-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "DC planning meeting on Trump projects gets off to contentious start",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "A special National Capital Planning Commission (NCPC) meeting Thursday to approve several of President Trump’s planned projects in the District of Columbia started off on contentious footing, with panel members tussling. The NCPC is weighing Trump’s proposal to overhaul the East Potomac Park public golf courses, the redevelopment of the Tidal Basin, a planned promenade… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:46:16+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+          "published": "2026-12-31T23:16:36+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "DC planning meeting on Trump projects gets off to contentious start",
+          "url": "https://thehill.com/homenews/administration/6310262-ncpc-trump-projects-dc-clash/",
+          "published": "2026-12-31T17:55:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Trump revives a Red Scare law that sought to outlaw an American political party",
+      "topics": [
+        "US Headlines",
+        "Jamaica"
+      ],
+      "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communist Party. Driving the news: Trump's memorandum orders Attorney General Todd Blanche to identify potential targets for enforcement of the Communist Control Act of 1954. Trump accused Cuba of decades… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump dusts off ‘Red Scare’ law to target Cuba sympathizers",
+          "url": "https://www.jamaicaobserver.com/2026/12/31/trump-dusts-off-red-scare-law-target-cuba-sympathizers/",
+          "published": "2027-01-01T01:17:42+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+          "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+          "published": "2026-12-31T23:44:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Caribbean Overseas Territories seek increased British naval presence amid tensions over Cuba",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Caribbean Overseas Territories seek increased British naval presence amid tensions over Cuba",
+          "url": "https://www.jamaicaobserver.com/2026/12/31/caribbean-overseas-territories-seek-increased-british-naval-presence-amid-tensions-cuba/",
+          "published": "2027-01-01T02:20:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump levels 15 percent tariffs on refined copper imports",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The United States will impose a 15-percent tariff on refined copper imports in 2027, the White House announced Wednesday, adding that these tariffs will increase to 30 percent in 2028. Citing concerns about U.S. reliance on foreign copper refining industries, the White House release stated that offshoring refinement of domestic copper leaves the U.S. vulnerable… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump levels 15 percent tariffs on refined copper imports",
+          "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+          "published": "2026-12-31T15:37:32+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "published": "2026-12-31T22:50:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Law creating ‘smoke-free generation’ enters force in UK",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Law creating ‘smoke-free generation’ enters force in UK",
+          "url": "https://www.jamaicaobserver.com/2026/12/31/law-creating-smoke-free-generation-enters-force-uk/",
+          "published": "2027-01-01T00:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Brooke Valentine Survives Heart Attack Days After Giving Birth To Twin Boys",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Brooke Valentine's husband Marcus Black shares the medical crisis that followed their twin sons' birth and his wife's ICU stay. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Brooke Valentine Survives Heart Attack Days After Giving Birth To Twin Boys",
+          "url": "https://allhiphop.com/news/brooke-valentine-survives-heart-attack-days-after-giving-birth-to-twin-boys/",
+          "published": "2027-01-01T03:17:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Rapsody Reveals She Rarely Talks To Mentor 9th Wonder Anymore",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "Rapsody says communication with her former producer is rare, while 9th Wonder wants the focus on her Grammy nomination. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rapsody Reveals She Rarely Talks To Mentor 9th Wonder Anymore",
+          "url": "https://allhiphop.com/news/rapsody-reveals-she-rarely-talks-to-mentor-9th-wonder-anymore/",
+          "published": "2027-01-01T03:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Telemundo Charlotte les desea un feliz 2027",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Telemundo Charlotte celebra la llegada del 2027 con un mensaje de esperanza, unión y prosperidad para nuestra comunidad. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Telemundo Charlotte les desea un feliz 2027",
+          "url": "https://www.wsoctv.com/news/telemundo/telemundo-charlotte-les-desea-un-feliz-2027/YV3TSDARDRCXHDQT4JPTXYHNWI/",
+          "published": "2026-12-31T23:06:27+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 10,
+    "right": 0
+  },
+  "stats": {
+    "articles": 206,
+    "stories_found": 181,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

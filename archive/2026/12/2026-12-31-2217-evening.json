@@ -1,0 +1,649 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2027-01-01T03:17:20.903145+00:00",
+  "local_time": "Thursday, December 31, 2026 · 10:17 PM EST",
+  "local_date": "Dec 31, 2026",
+  "slug": "2026-12-31-2217-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “US raises tariffs on Canadian autos from 25 to 35 percent” · The Guardian (World): “Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war”"
+        },
+        {
+          "lean": "center",
+          "framing": "CNBC: “Trump hikes Canada auto tariffs to 35%” · The Hill: “New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox Business: “Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back” · Washington Examiner: “Trump hikes tariffs on Canadian vehicles and auto parts to 35%”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 3
+      },
+      "n_outlets": 9,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump hikes Canada auto tariffs to 35%",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "published": "2026-12-31T23:22:08+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+          "published": "2027-01-01T00:17:15+00:00"
+        },
+        {
+          "source": "Fox Business",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+          "published": "2026-12-31T23:35:43+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
+          "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
+          "published": "2026-12-31T11:00:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published": "2026-12-31T23:20:27+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
+          "published": "2026-12-31T23:45:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading... (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Dozens feared dead after avalanche ‘buries’ Kashmir village” · PBS NewsHour: “Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people” · NPR: “India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “India news: Scores feared dead after avalanche buries Kashmir village” · BBC News (World): “At least 60 dead after avalanche buries Kashmir village” · The Korea Herald: “At least 65 people killed by avalanche in Himalayan village in Kashmir”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 7,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-31T09:38:00+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+          "published": "2026-12-31T14:46:28+00:00"
+        },
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:43:18+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+          "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+          "published": "2026-12-31T22:01:17+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+          "url": "https://www.koreaherald.com/article/10985753",
+          "published": "2026-12-31T11:29:16+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "published": "2026-12-31T11:13:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The National Capital Planning Commission held vote days before it loses Republican members in the new year A key federal panel in Washington DC has approved a controversial plan pushed by Donald Trump to convert a historic public park and golf course into a championship-level golf course, despite the widespread objections of local residents. The 7-4 vote by the National Capital Planning Commission (NCPC) represents a major step for Trump’s proposal just days before Democrats take over Congress and gain the opportunity to change the composition of the commission. Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Panel approves Trump’s Washington DC park renovation despite widespread local opposition” · NPR: “Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (US & Canada): “Board approves Trump's plan to remake DC park into pro-level golf course” · The Hill: “DC planning commission approves Trump’s East Potomac Park golf course renovations”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “Board backs Trump’s DC golf course plan in rushed meeting before Dems take control of Congress” · Washington Examiner: “Federal planning commission approves Trump’s DC golf course overhaul”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2
+      },
+      "n_outlets": 6,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:46:16+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+          "published": "2026-12-31T20:53:04+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Board backs Trump’s DC golf course plan in rushed meeting before Dems take control of Congress",
+          "url": "https://nypost.com/2026/12/31/us-news/board-backs-trumps-dc-golf-course-plan-in-rushed-meeting-before-dems-take-control-of-congress/",
+          "published": "2027-01-01T02:24:44+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "DC planning commission approves Trump’s East Potomac Park golf course renovations",
+          "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+          "published": "2027-01-01T00:31:16+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+          "published": "2026-12-31T23:16:36+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Federal planning commission approves Trump’s DC golf course overhaul",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/",
+          "published": "2027-01-01T02:35:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Trump names Lee Zeldin as new UN ambassador",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "President Trump said Thursday that Environmental Protection Agency administrator Lee Zeldin will double as acting U.S. ambassador to the United Nations, effective immediately. Why it matters: The man spearheading Trump's dramatic overhaul of federal climate regulations will now also represent the U.S. on the world stage, as the president faces mounting international opposition to his expanding use of military force abroad. Driving the news: Zeldin succeeds Mike Waltz, who will join the White House on Friday as Trump's third press secretary of his second term. Waltz spent Tuesday defending… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations” · The Guardian (US): “Trump names EPA chief Lee Zeldin as acting US ambassador to UN”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “Trump names Lee Zeldin as new UN ambassador” · The Hill: “Live updates: Trump names Zeldin interim UN ambassador; DC project plans face debate”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 5,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump names Lee Zeldin as new UN ambassador",
+          "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+          "published": "2026-12-31T22:25:50+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
+          "published": "2026-12-31T22:27:48+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+          "url": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+          "published": "2026-12-31T21:53:33+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Live updates: Trump names Zeldin interim UN ambassador; DC project plans face debate",
+          "url": "https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/",
+          "published": "2026-12-31T21:27:34+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+          "published": "2026-12-31T22:48:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "topics": [
+        "Asia Business & Politics",
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading... (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Trump signs bill banning Chinese car sales in US until at least 2042” · PBS NewsHour: “Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers”"
+        },
+        {
+          "lean": "center",
+          "framing": "BBC News (World): “Why has the US banned Chinese cars?” · The Hill: “Trump signs legislation banning Chinese cars through 2042”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": "left",
+      "links": [
+        {
+          "source": "BBC News (World)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T15:16:36+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "published": "2026-12-31T10:27:05+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump signs legislation banning Chinese cars through 2042",
+          "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+          "published": "2026-12-31T16:58:38+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+          "published": "2026-12-31T17:46:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Virginia is the 5th state this month to declare a cyber emergency",
+      "topics": [
+        "AI & Cybersecurity",
+        "US Headlines"
+      ],
+      "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world. Why it matters : State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027. Spanberger's order cites a more than 30-fold jump in global incident-response calls since Dec. 1, an increase that's left government offices scrambling to keep payroll, unemployment and benefits… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "BleepingComputer: “Virginia declares state of emergency over escalating AI cyberattacks” · Axios: “Virginia is the 5th state this month to declare a cyber emergency” · The Hill: “These 5 states have declared emergencies over AI-driven cyberattacks”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 1
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+          "published": "2026-12-31T20:56:54+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
+          "url": "https://dailycaller.com/2026/12/31/virginia-state-of-emergency-cyberattacks-abigail-spanberger-national-guard-snap-ebt",
+          "published": "2026-12-31T21:38:02+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Virginia is the 5th state this month to declare a cyber emergency",
+          "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+          "published": "2026-12-31T20:41:50+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
+          "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+          "published": "2026-12-31T20:49:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+      "topics": [
+        "US Headlines",
+        "Korea"
+      ],
+      "summary": "President Trump signed an executive order Wednesday that would block Americans from sending money to Somalia, following through on a threat he made earlier this week. The big picture: The sweeping ban marks a sharp escalation in the administration's campaign against the Somali American community and threatens a lifeline to those supporting relatives overseas. The ban goes further than U.S. restrictions on sending money to even North Korea and Cuba, despite Somalia being a U.S. counterterrorism partner. Driving the news: Trump cited the threat posed by terrorist group al-Shabaab. The ban… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Axios: “Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea” · The Hill: “Trump bans money transfers to Somalia in latest crackdown”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Trump’s terrorist-financing crackdown backed by government records on US-Somali money transfers”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+          "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+          "published": "2026-12-31T18:09:36+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Trump’s terrorist-financing crackdown backed by government records on US-Somali money transfers",
+          "url": "https://www.washingtonexaminer.com/news/investigations/4849315/terrorist-financing-crackdown-somali-money-transfers/",
+          "published": "2026-12-31T22:12:47+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Trump bans money transfers to Somalia in latest crackdown",
+          "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/",
+          "published": "2026-12-31T16:12:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "The Case for Selling American AI Chips to China",
+      "topics": [
+        "AI & Cybersecurity",
+        "Asia Business & Politics"
+      ],
+      "summary": "America’s technological dominance is better served by keeping China dependent on American technology than by incentivizing it to build an independent semiconductor industry. (Reason)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hill: “China is deploying a Sun Tzu-style campaign against American AI — and it’s working”"
+        },
+        {
+          "lean": "right",
+          "framing": "Reason: “The Case for Selling American AI Chips to China”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "China is deploying a Sun Tzu-style campaign against American AI — and it’s working",
+          "url": "https://thehill.com/opinion/technology/6308498-china-ai-infrastructure-propaganda/",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "source": "Reason",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "The Case for Selling American AI Chips to China",
+          "url": "https://reason.com/2026/12/31/the-case-for-selling-american-ai-chips-to-china/",
+          "published": "2026-12-31T20:41:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Telemundo Charlotte les desea un feliz 2027",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Telemundo Charlotte celebra la llegada del 2027 con un mensaje de esperanza, unión y prosperidad para nuestra comunidad. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Telemundo Charlotte les desea un feliz 2027”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Telemundo Charlotte les desea un feliz 2027",
+          "url": "https://www.wsoctv.com/news/telemundo/telemundo-charlotte-les-desea-un-feliz-2027/YV3TSDARDRCXHDQT4JPTXYHNWI/",
+          "published": "2026-12-31T23:06:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "Wellness franchise to open first NC location in Brooklyn Village",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "The Tox, a Los Angeles-based aesthetic wellness franchise, will host the grand opening of its first North Carolina location in Charlotte on Jan. 7. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Wellness franchise to open first NC location in Brooklyn Village”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Wellness franchise to open first NC location in Brooklyn Village",
+          "url": "https://www.wsoctv.com/news/local/wellness-franchise-open-first-nc-location-brooklyn-village/UYA73M7T3FE25BNHHKBGUDJW7Y/",
+          "published": "2026-12-31T23:04:06+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "no_new_developments",
+      "update": "No matching coverage this edition.",
+      "links": []
+    }
+  ],
+  "balance": {
+    "left": 11,
+    "center": 19,
+    "right": 8
+  },
+  "stats": {
+    "articles": 437,
+    "stories_found": 322,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
