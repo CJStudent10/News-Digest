@@ -1,0 +1,360 @@
+{
+  "title": "The Lighter Brief",
+  "edition": "Evening",
+  "generated_at": "2027-01-02T02:56:32.402049+00:00",
+  "local_time": "Friday, January 1, 2027 · 9:56 PM EST",
+  "local_date": "Jan 1, 2027",
+  "slug": "2027-01-01-2156-evening",
+  "mode": "basic",
+  "style": "light",
+  "profile": "lighter",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "U.S. and Israel launch major strikes against Iran",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "The U.S. and Israeli militaries conducted strikes against multiple targets in Iran on Friday, U.S. and Israeli officials said. Why it matters: The resumption of major combat — dubbed \"Operation True Alliance,\" according to an Israeli official — comes after months of economic pressure and diplomatic efforts failed to end the war. Iranian state media reported the strikes took place in Tehran, Qom, Isfahan, Karaj and several other cities. The strikes came after President Trump met with his national security team on Friday and less than 48 hours before the new Democratic-controlled Congress… (Axios)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US strikes Iran, Trump warns against retaliation",
+          "url": "https://www.jamaicaobserver.com/2027/01/01/us-strikes-iran-trump-warns-retaliation/",
+          "published": "2027-01-02T00:26:27+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "published": "2027-01-01T23:48:46+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. and Israel launch major strikes against Iran",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "published": "2027-01-02T01:31:16+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US resumes major attacks against Iran",
+          "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
+          "published": "2027-01-01T23:26:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Propane tank believed to have caused truck explosion that injured 8 in New York City",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "Police say eight people are injured after a propane tank aboard a box truck exploded in New York City's East Village on New Year's Day, destroying the vehicle and shattering nearby windows. (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Truck explosion in New York City injures eight people",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T20:38:39+00:00"
+        },
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Makeshift stove in truck causes blast in New York, eight injured",
+          "url": "https://www.jamaicaobserver.com/2027/01/01/makeshift-stove-truck-causes-blast-new-york-eight-injured/",
+          "published": "2027-01-01T21:49:16+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Propane tank believed to have caused truck explosion that injured 8 in New York City",
+          "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
+          "published": "2027-01-01T18:59:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "CMS Board to pursue censure of former chair Stephanie Sneed following State Auditor's report",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "State investigators said CMS could not provide complete documentation from $900,000 in consulting invoices about what work was performed or whether services were delivered. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS board moves forward with censure of Stephanie Sneed",
+          "url": "https://www.wsoctv.com/news/local/cms-board-moves-forward-with-censure-stephanie-sneed/RIAZHSDOORDINNAOTQD3IC3BDE/",
+          "published": "2027-01-01T23:21:54+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS Board to pursue censure of former chair Stephanie Sneed following State Auditor's report",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-board-to-pursue-censure-of-former-chair-stephanie-sneed-following-state-auditors-report/",
+          "published": "2027-01-01T21:50:54+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pressure mounts for censure, resignation of CMS Board Member Stephanie Sneed",
+          "url": "https://www.wcnc.com/article/news/education/pressure-mounts-for-censure-resignation-of-cms-board-member-stephanie-sneeds-auditor-report/275-d7416ee3-e50b-44f8-aea0-529d2d88fc2c",
+          "published": "2027-01-02T02:32:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "Thousands celebrated New Year's in Uptown without major incidents, but police reported 25 arrests, including juveniles for curfew violations. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "25 arrested during New Year’s Eve celebrations in Uptown Charlotte",
+          "url": "https://www.wbtv.com/2027/01/01/25-arrested-during-new-years-eve-celebrations-uptown-charlotte/",
+          "published": "2027-01-01T15:31:34+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+          "url": "https://www.wcnc.com/article/news/crime/cmpd-arrests-25-during-new-years-eve-celebration-in-uptown-charlotte/275-677925b5-bb68-4c5e-abd0-40ef598a979d",
+          "published": "2027-01-01T21:49:32+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte",
+          "url": "https://www.qcnews.com/charlotte/17-teenagers-among-25-arrested-during-new-years-eve-celebrations-in-uptown-charlotte/",
+          "published": "2027-01-01T11:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "How a Trump appointee is trying to keep power over DC projects",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "National Capital Planning Commission (NCPC) Chair Mark Paoletta surprised the rest of the board Thursday with a proposal that would allow President Trump’s allies to maintain power even after Democrats take control of Congress on Sunday. The meeting was already extraordinary, scheduled outside the usual calendar in a final push to approve four of Trump’s… (The Hill)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "BBC News (US & Canada)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Board advances four of Trump's controversial DC renovation projects",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T15:02:17+00:00"
+        },
+        {
+          "source": "NPR",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+          "published": "2027-01-01T09:17:40+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "How a Trump appointee is trying to keep power over DC projects",
+          "url": "https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/",
+          "published": "2027-01-01T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Popular Charlotte nightclub The Roxbury to reopen in 2027",
+      "topics": [
+        "Charlotte"
+      ],
+      "summary": "The Roxbury, a longtime Charlotte nightclub, announced Friday on Instagram that it will return in summer 2027 to the Queen City. (WSOC-TV (ABC Charlotte))",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Popular Charlotte nightclub The Roxbury to reopen in 2027",
+          "url": "https://www.wsoctv.com/news/local/popular-charlotte-nightclub-roxbury-reopen-2027/UC3KVVSTIVDKDHEER7RXXAKVQ4/",
+          "published": "2027-01-01T22:21:55+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Former uptown Charlotte nightclub getting new life in 2027",
+          "url": "https://www.qcnews.com/charlotte/former-uptown-charlotte-nightclub-getting-new-life-in-2027/",
+          "published": "2027-01-01T19:49:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Motorcyclist dies in New Year’s Day crash in Trelawny",
+      "topics": [
+        "Jamaica"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Jamaica Observer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Motorcyclist dies in New Year’s Day crash in Trelawny",
+          "url": "https://www.jamaicaobserver.com/2027/01/01/motorcyclist-dies-new-years-day-crash-trelawny/",
+          "published": "2027-01-01T23:50:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "GloRilla Brings GloVerse Out Of Beta With 5,800+ Beauty Professionals",
+      "topics": [
+        "Hip Hop & Celebrity"
+      ],
+      "summary": "GloRilla's beauty app comes out of beta on New Year's Day with thousands of customers and professionals ready to connect. (AllHipHop)",
+      "key_facts": [],
+      "perspectives": [],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 1,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "AllHipHop",
+          "lean": "center",
+          "bucket": "center",
+          "title": "GloRilla Brings GloVerse Out Of Beta With 5,800+ Beauty Professionals",
+          "url": "https://allhiphop.com/news/glorilla-gloverse-beauty-bookings-5800-professionals/",
+          "published": "2027-01-02T02:30:00+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "balance": {
+    "left": 2,
+    "center": 18,
+    "right": 0
+  },
+  "stats": {
+    "articles": 171,
+    "stories_found": 147,
+    "sources_ok": 22,
+    "sources_total": 26,
+    "failed": [
+      "Radio Jamaica News",
+      "Nationwide News Network (Jamaica)",
+      "Positive News",
+      "Fierce Pharma"
+    ]
+  }
+}

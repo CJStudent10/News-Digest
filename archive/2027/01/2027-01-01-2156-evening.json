@@ -1,0 +1,609 @@
+{
+  "title": "My Daily Brief",
+  "edition": "Evening",
+  "generated_at": "2027-01-02T02:56:25.046862+00:00",
+  "local_time": "Friday, January 1, 2027 · 9:56 PM EST",
+  "local_date": "Jan 1, 2027",
+  "slug": "2027-01-01-2156-evening",
+  "mode": "basic",
+  "style": "balanced",
+  "profile": "main",
+  "overview": "",
+  "stories": [
+    {
+      "id": "s1",
+      "headline": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "topics": [
+        "US Headlines"
+      ],
+      "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our… (The Guardian (World))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (World): “Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes” · The Guardian (US): “US and Israel launch airstrikes against Iran as Trump reignites conflict”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “U.S. and Israel launch major strikes against Iran” · The Hill: “US resumes major attacks against Iran”"
+        },
+        {
+          "lean": "right",
+          "framing": "Washington Examiner: “Iran hits Israel and the UAE in retaliatory strikes” · The Daily Caller: “US, Israel Resume Major Strikes Against Iran”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 5,
+        "center": 5,
+        "right": 2
+      },
+      "n_outlets": 12,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. and Israel launch major strikes against Iran",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "published": "2027-01-02T01:31:16+00:00"
+        },
+        {
+          "source": "The Guardian (World)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "published": "2027-01-02T02:43:04+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Iran hits Israel and the UAE in retaliatory strikes",
+          "url": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/",
+          "published": "2027-01-02T02:32:09+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US resumes major attacks against Iran",
+          "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
+          "published": "2027-01-01T23:26:13+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "published": "2027-01-02T02:14:50+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "US, Israel Resume Major Strikes Against Iran",
+          "url": "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted",
+          "published": "2027-01-02T00:22:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "headline": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+      "topics": [],
+      "summary": "Wake Forest and Texas to meet on Saturday at 4pm ET Roads around Pasadena stadium submerged by flooding Rose Parade postponed for first time in 138 years The Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread flooding and the threat of tornadoes to southern California, with organizers urging fans to stay away from the stadium. The College Football Playoff quarter-final between No 4 Wake Forest and No 5 Texas will kick off at 1pm local time (4pm ET) on Saturday following a joint decision by tournament organizers, local authorities, both universities… (The Guardian (US))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Guardian (US): “Rose Bowl postponed for first time as flooding and tornado threat batter southern California” · PBS NewsHour: “Rose Bowl postponed until Saturday due to Southern California storms and flooding”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “Rose Bowl postponed to Saturday due to severe weather: Where to watch it” · The Hill: “Rose Bowl game postponed due to Southern California storm”"
+        },
+        {
+          "lean": "right",
+          "framing": "The Daily Caller: “Rose Bowl Game Postponed Until Saturday Due To El Nino Superstorm” · Washington Examiner: “Rose Bowl postponed as severe storms hit Southern California”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 2
+      },
+      "n_outlets": 8,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rose Bowl postponed to Saturday due to severe weather: Where to watch it",
+          "url": "https://www.wsoctv.com/news/local/rose-bowl-postponed-saturday-due-severe-weather-where-watch-it/FDDZRLFY2BC5BCDZI6KAWCQQDE/",
+          "published": "2027-01-01T19:11:21+00:00"
+        },
+        {
+          "source": "The Guardian (US)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+          "published": "2027-01-01T19:07:23+00:00"
+        },
+        {
+          "source": "The Daily Caller",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Rose Bowl Game Postponed Until Saturday Due To El Nino Superstorm",
+          "url": "https://dailycaller.com/2027/01/01/rose-bowl-game-postponed-saturday-el-nino-superstorm-college-football",
+          "published": "2027-01-01T19:50:49+00:00"
+        },
+        {
+          "source": "The Hill",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Rose Bowl game postponed due to Southern California storm",
+          "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
+          "published": "2027-01-01T19:27:25+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
+          "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
+          "published": "2027-01-01T19:20:29+00:00"
+        },
+        {
+          "source": "Washington Examiner",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "Rose Bowl postponed as severe storms hit Southern California",
+          "url": "https://www.washingtonexaminer.com/sports/4849824/rose-bowl-postponed-severe-storms-southern-california-college-football-playoff/",
+          "published": "2027-01-01T20:24:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "headline": "CMS Board to pursue censure of former chair Stephanie Sneed following State Auditor's report",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "State investigators said CMS could not provide complete documentation from $900,000 in consulting invoices about what work was performed or whether services were delivered. (Queen City News (FOX 46))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "WFAE (Charlotte NPR): “CMS board member begins censure process of former chair Stephanie Sneed”"
+        },
+        {
+          "lean": "center",
+          "framing": "WSOC-TV (ABC Charlotte): “CMS board moves forward with censure of Stephanie Sneed” · Queen City News (FOX 46): “CMS Board to pursue censure of former chair Stephanie Sneed following State Auditor's report” · WCNC (NBC Charlotte): “Pressure mounts for censure, resignation of CMS Board Member Stephanie Sneed”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 4,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WSOC-TV (ABC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS board moves forward with censure of Stephanie Sneed",
+          "url": "https://www.wsoctv.com/news/local/cms-board-moves-forward-with-censure-stephanie-sneed/RIAZHSDOORDINNAOTQD3IC3BDE/",
+          "published": "2027-01-01T23:21:54+00:00"
+        },
+        {
+          "source": "WFAE (Charlotte NPR)",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "CMS board member begins censure process of former chair Stephanie Sneed",
+          "url": "https://www.wfae.org/education/2027-01-01/cms-board-member-begins-censure-process-of-former-chair-stephanie-sneed",
+          "published": "2027-01-01T22:36:20+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "CMS Board to pursue censure of former chair Stephanie Sneed following State Auditor's report",
+          "url": "https://www.qcnews.com/news/charlotte-mecklenburg-schools/cms-board-to-pursue-censure-of-former-chair-stephanie-sneed-following-state-auditors-report/",
+          "published": "2027-01-01T21:50:54+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Pressure mounts for censure, resignation of CMS Board Member Stephanie Sneed",
+          "url": "https://www.wcnc.com/article/news/education/pressure-mounts-for-censure-resignation-of-cms-board-member-stephanie-sneeds-auditor-report/275-d7416ee3-e50b-44f8-aea0-529d2d88fc2c",
+          "published": "2027-01-02T02:32:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "headline": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "topics": [
+        "US Headlines",
+        "Asia Business & Politics"
+      ],
+      "summary": "Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action , according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligence agencies to Congress. Why it matters: The letter was sent several days after the U.S. strike in Cuba and amid sharp Democratic criticism of the Trump administration. Many Democrats raised doubts about whether Cuba had a significant attack drone program that threatened the U.S. and justified a strike. The letter,… (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "PBS NewsHour: “News Wrap: Intelligence agencies stop short of calling Cuba threat imminent”"
+        },
+        {
+          "lean": "center",
+          "framing": "Axios: “U.S. intelligence chiefs warn of Cuba's growing drone capabilities”"
+        },
+        {
+          "lean": "right",
+          "framing": "Fox News (World): “Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+          "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+          "published": "2027-01-01T16:33:54+00:00"
+        },
+        {
+          "source": "PBS NewsHour",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+          "published": "2027-01-01T23:50:08+00:00"
+        },
+        {
+          "source": "Fox News (World)",
+          "lean": "right",
+          "bucket": "right",
+          "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+          "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+          "published": "2027-01-01T15:53:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "headline": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+      "topics": [
+        "Korea",
+        "US Headlines"
+      ],
+      "summary": "The U.S. military used the GBU-43 Massive Ordnance Air Blast bomb in its renewed strikes on Iran, two U.S. officials told Axios. Why it matters: It's the first time the military used the bomb — referred to as \"Mother of All Bombs,\" or MOAB — in a decade. It was last used in Afghanistan against an ISIS tunnel complex. Zoom in: The MOAB, the largest non-nuclear weapon in the American arsenal, was dropped from a C-130. It was aimed at an Islamic Revolutionary Guard Corp base, one of the officials said. Go deeper: Trump threatens Iran obliteration as war reignites (Axios)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Korea Herald: “US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on Iranian island” · Axios: “What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran”"
+        },
+        {
+          "lean": "right",
+          "framing": "New York Post: “US drops ‘Mother of All Bombs’ on Iran for first time during fresh airstrikes: report”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on Iranian island",
+          "url": "https://www.koreaherald.com/article/10986207",
+          "published": "2027-01-02T02:45:07+00:00"
+        },
+        {
+          "source": "New York Post",
+          "lean": "lean-right",
+          "bucket": "right",
+          "title": "US drops ‘Mother of All Bombs’ on Iran for first time during fresh airstrikes: report",
+          "url": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/",
+          "published": "2027-01-02T02:09:05+00:00"
+        },
+        {
+          "source": "Axios",
+          "lean": "center",
+          "bucket": "center",
+          "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+          "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+          "published": "2027-01-02T02:44:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "headline": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial (The Hacker News)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "The Verge: “Anthropic says it ‘unintentionally’ sent chat and location data to a third party”"
+        },
+        {
+          "lean": "center",
+          "framing": "The Hacker News: “Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hacker News",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "published": "2027-01-01T10:32:44+00:00"
+        },
+        {
+          "source": "The Verge",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "published": "2027-01-01T16:56:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "headline": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+      "topics": [
+        "Charlotte Local"
+      ],
+      "summary": "Thousands celebrated New Year's in Uptown without major incidents, but police reported 25 arrests, including juveniles for curfew violations. (WCNC (NBC Charlotte))",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "WBTV (CBS Charlotte): “25 arrested during New Year’s Eve celebrations in Uptown Charlotte” · WCNC (NBC Charlotte): “Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests” · Queen City News (FOX 46): “17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "n_outlets": 3,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "WBTV (CBS Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "25 arrested during New Year’s Eve celebrations in Uptown Charlotte",
+          "url": "https://www.wbtv.com/2027/01/01/25-arrested-during-new-years-eve-celebrations-uptown-charlotte/",
+          "published": "2027-01-01T15:31:34+00:00"
+        },
+        {
+          "source": "WCNC (NBC Charlotte)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Uptown Charlotte's New Year’s Eve celebration ends with 25 arrests",
+          "url": "https://www.wcnc.com/article/news/crime/cmpd-arrests-25-during-new-years-eve-celebration-in-uptown-charlotte/275-677925b5-bb68-4c5e-abd0-40ef598a979d",
+          "published": "2027-01-01T21:49:32+00:00"
+        },
+        {
+          "source": "Queen City News (FOX 46)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "17 teenagers among 25 arrested during New Year's Eve celebrations in uptown Charlotte",
+          "url": "https://www.qcnews.com/charlotte/17-teenagers-among-25-arrested-during-new-years-eve-celebrations-in-uptown-charlotte/",
+          "published": "2027-01-01T11:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "headline": "Cuba marks revolution anniversary amid questions over US strikes",
+      "topics": [
+        "Asia Business & Politics"
+      ],
+      "summary": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US. (Deutsche Welle)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "left",
+          "framing": "Al Jazeera English: “Cuba relying on China to develop drones, US intel assessment claims”"
+        },
+        {
+          "lean": "center",
+          "framing": "Deutsche Welle: “Cuba marks revolution anniversary amid questions over US strikes”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Deutsche Welle",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Cuba marks revolution anniversary amid questions over US strikes",
+          "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+          "published": "2027-01-01T20:48:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "lean": "lean-left",
+          "bucket": "left",
+          "title": "Cuba relying on China to develop drones, US intel assessment claims",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
+          "published": "2027-01-01T17:42:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "headline": "Box office hits post-pandemic low in December as 'Avengers: Doomsday' falls short",
+      "topics": [
+        "Korea"
+      ],
+      "summary": "The number of moviegoers in South Korea fell below 10 million in December for the first time in five years, marking the lowest figure for the month since the COVID-19 pandemic, data showed Saturday. According to the Korean Film Council's integrated ticketing system, theaters drew around 9.6 million moviegoers last month, the first time the monthly figure had fallen below 10 million since December 2021, when 8.5 million people visited cinemas amid the pandemic. The figure was also well below the (The Korea Herald)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "Yonhap News (English): “Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short” · The Korea Herald: “Box office hits post-pandemic low in December as 'Avengers: Doomsday' falls short”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "Yonhap News (English)",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+          "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+          "published": "2027-01-02T01:15:40+00:00"
+        },
+        {
+          "source": "The Korea Herald",
+          "lean": "center",
+          "bucket": "center",
+          "title": "Box office hits post-pandemic low in December as 'Avengers: Doomsday' falls short",
+          "url": "https://www.koreaherald.com/article/10986201",
+          "published": "2027-01-02T02:04:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "topics": [
+        "AI & Cybersecurity"
+      ],
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was (The Hacker News)",
+      "key_facts": [],
+      "perspectives": [
+        {
+          "lean": "center",
+          "framing": "The Hacker News: “New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction” · BleepingComputer: “New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies”"
+        }
+      ],
+      "disputed": [],
+      "why": "",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "n_outlets": 2,
+      "blindspot": null,
+      "links": [
+        {
+          "source": "The Hacker News",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "published": "2027-01-02T01:52:58+00:00"
+        },
+        {
+          "source": "BleepingComputer",
+          "lean": "center",
+          "bucket": "center",
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "published": "2027-01-01T13:31:39+00:00"
+        }
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "id": "example-ai-regulation",
+      "question": "What is happening with AI regulation in the US and EU?",
+      "issue_number": null,
+      "status": "new_developments",
+      "update": "1 matching article(s), latest: “OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1” (CNBC)",
+      "links": [
+        {
+          "source": "CNBC",
+          "lean": "center",
+          "bucket": "center",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "published": "2027-01-01T17:22:10+00:00"
+        }
+      ]
+    }
+  ],
+  "balance": {
+    "left": 8,
+    "center": 19,
+    "right": 6
+  },
+  "stats": {
+    "articles": 358,
+    "stories_found": 261,
+    "sources_ok": 39,
+    "sources_total": 39,
+    "failed": []
+  }
+}
